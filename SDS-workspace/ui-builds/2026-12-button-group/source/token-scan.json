@@ -1,0 +1,408 @@
+{
+ "summary": {
+  "snapshot": "2026-11-02",
+  "outDirs": [
+   "SDS-workspace\\ui-builds\\2026-12-button-group\\out"
+  ],
+  "files": 7,
+  "findings": 35,
+  "allowed": 0,
+  "skippedRelativeSizes": 0
+ },
+ "findings": [
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 36,
+   "kind": "HARDCODED",
+   "detail": "background: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 46,
+   "kind": "HARDCODED",
+   "detail": "border: #dfe3e8 trùng token border/secondary-disable → var(--sa-border-secondary-disable) | var(--sa-border-gray-stronger) | var(--sa-border-primary-disable) (chọn token đúng ý nghĩa)",
+   "value": "#dfe3e8",
+   "suggest": "--sa-border-secondary-disable",
+   "alternatives": [
+    "--sa-border-secondary-disable",
+    "--sa-border-gray-stronger",
+    "--sa-border-primary-disable"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 64,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "box-shadow: rgba(0, 0, 0, 0.05) (#0000000d) không có trong token nào",
+   "value": "#0000000d"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 64,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "box-shadow: rgba(16, 24, 40, 0.05) (#1018280d) không có trong token nào",
+   "value": "#1018280d"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 101,
+   "kind": "HARDCODED",
+   "detail": "background: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 102,
+   "kind": "HARDCODED",
+   "detail": "color: #3c4043 trùng token text/on-primary-black-weak → var(--sa-text-on-primary-black-weak) | var(--sa-color-base-black-weak) | var(--sa-component-button-group-group-text) (chọn token đúng ý nghĩa)",
+   "value": "#3c4043",
+   "suggest": "--sa-text-on-primary-black-weak",
+   "alternatives": [
+    "--sa-text-on-primary-black-weak",
+    "--sa-color-base-black-weak",
+    "--sa-component-button-group-group-text"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 104,
+   "kind": "HARDCODED",
+   "detail": "box-shadow: #dfe3e8 trùng token border/secondary-disable → var(--sa-border-secondary-disable) | var(--sa-border-gray-stronger) | var(--sa-border-primary-disable) (chọn token đúng ý nghĩa)",
+   "value": "#dfe3e8",
+   "suggest": "--sa-border-secondary-disable",
+   "alternatives": [
+    "--sa-border-secondary-disable",
+    "--sa-border-gray-stronger",
+    "--sa-border-primary-disable"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 113,
+   "kind": "HARDCODED",
+   "detail": "box-shadow: #dfe3e8 trùng token border/secondary-disable → var(--sa-border-secondary-disable) | var(--sa-border-gray-stronger) | var(--sa-border-primary-disable) (chọn token đúng ý nghĩa)",
+   "value": "#dfe3e8",
+   "suggest": "--sa-border-secondary-disable",
+   "alternatives": [
+    "--sa-border-secondary-disable",
+    "--sa-border-gray-stronger",
+    "--sa-border-primary-disable"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 173,
+   "kind": "HARDCODED",
+   "detail": "background: #f7f7f8 trùng token chart/heatmap-level-0 → var(--sa-chart-heatmap-level-0) | var(--sa-surface-primary-disable) | var(--sa-background-default) (chọn token đúng ý nghĩa)",
+   "value": "#f7f7f8",
+   "suggest": "--sa-chart-heatmap-level-0",
+   "alternatives": [
+    "--sa-chart-heatmap-level-0",
+    "--sa-surface-primary-disable",
+    "--sa-background-default"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 177,
+   "kind": "HARDCODED",
+   "detail": "color: #048845 trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+   "value": "#048845",
+   "suggest": "--sa-border-primary",
+   "alternatives": [
+    "--sa-border-primary",
+    "--sa-surface-primary",
+    "--sa-text-primary-green"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 183,
+   "kind": "HARDCODED",
+   "detail": "background: #f7f7f8 trùng token chart/heatmap-level-0 → var(--sa-chart-heatmap-level-0) | var(--sa-surface-primary-disable) | var(--sa-background-default) (chọn token đúng ý nghĩa)",
+   "value": "#f7f7f8",
+   "suggest": "--sa-chart-heatmap-level-0",
+   "alternatives": [
+    "--sa-chart-heatmap-level-0",
+    "--sa-surface-primary-disable",
+    "--sa-background-default"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 184,
+   "kind": "HARDCODED",
+   "detail": "color: #3c4043 trùng token text/on-primary-black-weak → var(--sa-text-on-primary-black-weak) | var(--sa-color-base-black-weak) | var(--sa-component-button-group-group-text) (chọn token đúng ý nghĩa)",
+   "value": "#3c4043",
+   "suggest": "--sa-text-on-primary-black-weak",
+   "alternatives": [
+    "--sa-text-on-primary-black-weak",
+    "--sa-color-base-black-weak",
+    "--sa-component-button-group-group-text"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 198,
+   "kind": "HARDCODED",
+   "detail": "color: #cbcfd3 trùng token border/gray-hover → var(--sa-border-gray-hover) | var(--sa-foreground-on-bg) | var(--sa-text-disable) (chọn token đúng ý nghĩa)",
+   "value": "#cbcfd3",
+   "suggest": "--sa-border-gray-hover",
+   "alternatives": [
+    "--sa-border-gray-hover",
+    "--sa-foreground-on-bg",
+    "--sa-text-disable"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 206,
+   "kind": "HARDCODED",
+   "detail": "color: #048845 trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+   "value": "#048845",
+   "suggest": "--sa-border-primary",
+   "alternatives": [
+    "--sa-border-primary",
+    "--sa-surface-primary",
+    "--sa-text-primary-green"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 233,
+   "kind": "HARDCODED",
+   "detail": "box-shadow: #dfe3e8 trùng token border/secondary-disable → var(--sa-border-secondary-disable) | var(--sa-border-gray-stronger) | var(--sa-border-primary-disable) (chọn token đúng ý nghĩa)",
+   "value": "#dfe3e8",
+   "suggest": "--sa-border-secondary-disable",
+   "alternatives": [
+    "--sa-border-secondary-disable",
+    "--sa-border-gray-stronger",
+    "--sa-border-primary-disable"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 253,
+   "kind": "HARDCODED",
+   "detail": "box-shadow: #dfe3e8 trùng token border/secondary-disable → var(--sa-border-secondary-disable) | var(--sa-border-gray-stronger) | var(--sa-border-primary-disable) (chọn token đúng ý nghĩa)",
+   "value": "#dfe3e8",
+   "suggest": "--sa-border-secondary-disable",
+   "alternatives": [
+    "--sa-border-secondary-disable",
+    "--sa-border-gray-stronger",
+    "--sa-border-primary-disable"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 256,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "background: rgba(255, 0, 0, 0.06) (#ff00000f) không có trong token nào",
+   "value": "#ff00000f"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 261,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "background: rgba(255, 0, 0, 0.08) (#ff000014) không có trong token nào",
+   "value": "#ff000014"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 262,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "box-shadow: rgba(255, 0, 0, 0.32) (#ff000052) không có trong token nào",
+   "value": "#ff000052"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 268,
+   "kind": "HARDCODED",
+   "detail": "box-shadow: #dfe3e8 trùng token border/secondary-disable → var(--sa-border-secondary-disable) | var(--sa-border-gray-stronger) | var(--sa-border-primary-disable) (chọn token đúng ý nghĩa)",
+   "value": "#dfe3e8",
+   "suggest": "--sa-border-secondary-disable",
+   "alternatives": [
+    "--sa-border-secondary-disable",
+    "--sa-border-gray-stronger",
+    "--sa-border-primary-disable"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 287,
+   "kind": "HARDCODED",
+   "detail": "color: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 298,
+   "kind": "HARDCODED",
+   "detail": "border-left: #36a06a trùng token chart/heatmap-level-5 → var(--sa-chart-heatmap-level-5) | var(--sa-color-primary-400) | var(--sa-component-button-split-button-opacity-line) (chọn token đúng ý nghĩa)",
+   "value": "#36a06a",
+   "suggest": "--sa-chart-heatmap-level-5",
+   "alternatives": [
+    "--sa-chart-heatmap-level-5",
+    "--sa-color-primary-400",
+    "--sa-component-button-split-button-opacity-line"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 303,
+   "kind": "HARDCODED",
+   "detail": "color: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 306,
+   "kind": "HARDCODED",
+   "detail": "background: #047c3f trùng token surface/primary-hover → var(--sa-surface-primary-hover) | var(--sa-color-primary-600) | var(--sa-component-checkbox-hover) (chọn token đúng ý nghĩa)",
+   "value": "#047c3f",
+   "suggest": "--sa-surface-primary-hover",
+   "alternatives": [
+    "--sa-surface-primary-hover",
+    "--sa-color-primary-600",
+    "--sa-component-checkbox-hover"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-group.css",
+   "line": 315,
+   "kind": "HARDCODED",
+   "detail": "background: #047c3f trùng token surface/primary-hover → var(--sa-surface-primary-hover) | var(--sa-color-primary-600) | var(--sa-component-checkbox-hover) (chọn token đúng ý nghĩa)",
+   "value": "#047c3f",
+   "suggest": "--sa-surface-primary-hover",
+   "alternatives": [
+    "--sa-surface-primary-hover",
+    "--sa-color-primary-600",
+    "--sa-component-checkbox-hover"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-slot.css",
+   "line": 76,
+   "kind": "HARDCODED",
+   "detail": "background-color: rgba(255, 255, 255, 0) trùng token color/opacity/white/0 → var(--sa-color-opacity-white-0) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff00",
+   "suggest": "--sa-color-opacity-white-0",
+   "alternatives": [
+    "--sa-color-opacity-white-0"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-slot.css",
+   "line": 130,
+   "kind": "HARDCODED",
+   "detail": "background-color: #048845 trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+   "value": "#048845",
+   "suggest": "--sa-border-primary",
+   "alternatives": [
+    "--sa-border-primary",
+    "--sa-surface-primary",
+    "--sa-text-primary-green"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\button-slot.css",
+   "line": 144,
+   "kind": "HARDCODED",
+   "detail": "background-color: rgba(255, 255, 255, 0) trùng token color/opacity/white/0 → var(--sa-color-opacity-white-0) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff00",
+   "suggest": "--sa-color-opacity-white-0",
+   "alternatives": [
+    "--sa-color-opacity-white-0"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\demo.css",
+   "line": 2,
+   "kind": "HARDCODED",
+   "detail": "background: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\demo.css",
+   "line": 2,
+   "kind": "HARDCODED",
+   "detail": "color: #1f1f1f trùng token background/secondary-inverse → var(--sa-background-secondary-inverse) | var(--sa-text-secondary-black) | var(--sa-text-secondary-hover) (chọn token đúng ý nghĩa)",
+   "value": "#1f1f1f",
+   "suggest": "--sa-background-secondary-inverse",
+   "alternatives": [
+    "--sa-background-secondary-inverse",
+    "--sa-text-secondary-black",
+    "--sa-text-secondary-hover"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\demo.css",
+   "line": 2,
+   "kind": "HARDCODED",
+   "detail": "font: 14px = 14px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-2xl)",
+   "value": 14,
+   "suggest": "--sa-typography-size-fs-2xl"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\demo.css",
+   "line": 3,
+   "kind": "HARDCODED",
+   "detail": "font-size: 20px = 20px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-base-1)",
+   "value": 20,
+   "suggest": "--sa-typography-size-fs-base-1"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\demo.css",
+   "line": 4,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "font-size: 15px = 15px không có trong thang cỡ chữ SDS (gần nhất 14px)",
+   "value": 15
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\demo.css",
+   "line": 6,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "color: #5f6368 (#5f6368) không có trong token nào",
+   "value": "#5f6368"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-button-group\\out\\native\\demo.css",
+   "line": 6,
+   "kind": "HARDCODED",
+   "detail": "font-size: 12px = 12px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-lg)",
+   "value": 12,
+   "suggest": "--sa-typography-size-fs-lg"
+  }
+ ]
+}

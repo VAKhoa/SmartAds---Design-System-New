@@ -12,7 +12,7 @@ export const navigation = [
 // Logo and Layout are added for the requested SDS documentation taxonomy.
 export const plannedNavigation = [
   { title: 'Foundation', slug: 'foundation', items: ['Colors', 'Typography', 'Spacing', 'Layout', 'Icons', 'Logo'] },
-  { title: 'Components', slug: 'components', items: ['Button', 'Badge', 'Card', 'Input', 'Dialog', 'Select', 'Checkbox', 'Switch', 'Alert', 'Avatar', 'Tooltips'] },
+  { title: 'Components', slug: 'components', items: ['Button', 'Button Group', 'Badge', 'Card', 'Input', 'Dialog', 'Select', 'Checkbox', 'Radio Button', 'Switch', 'Alert', 'Avatar', 'Tooltips'] },
   { title: 'Patterns', slug: 'patterns', items: ['Forms', 'Data Tables', 'Navigation'] },
 ].map(group => ({ ...group, items: group.items.map(title => {
   const slug = title.toLowerCase().replaceAll(' ', '-');

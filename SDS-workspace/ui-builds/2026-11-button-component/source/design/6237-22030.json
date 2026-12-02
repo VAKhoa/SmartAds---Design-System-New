@@ -1,0 +1,27 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "const imgVuesaxLinearArrowRight = \"https://www.figma.com/api/mcp/asset/d805536a-9ebf-41ae-8ed3-9bcfd234efb9.svg\";\n\ntype ButtonMainSystemProps = {\n  className?: string;\n  iconPosition?: \"fair left\";\n  size?: \"md\";\n  state?: \"Press\";\n  type?: \"Outline Primary\";\n};\n\nfunction ButtonMainSystem({ className, iconPosition = \"fair left\", size = \"md\", state = \"Press\", type = \"Outline Primary\" }: ButtonMainSystemProps) {\n  return (\n    <div className={className || \"bg-[var(--component\\\\/button\\\\/surface\\\\/primary-subdued\\\\/select,#f4fff4)] border border-[var(--component\\\\/button\\\\/border\\\\/primary\\\\/default,#048845)] border-solid content-stretch flex isolate items-center justify-between overflow-clip pl-[var(--spacing\\\\/lg-\\\\(base\\\\),16px)] pr-[var(--spacing\\\\/md,12px)] py-[var(--spacing\\\\/sm-plus,10px)] relative rounded-[var(--radius\\\\/md,8px)] w-[117px]\"} data-node-id=\"6237:22030\">\n      <div className=\"content-stretch flex flex-[1_0_0] gap-[var(--spacing\\/none,0px)] items-center justify-center min-w-px px-[var(--spacing\\/sm,8px)] py-[var(--spacing\\/none,0px)] relative z-[3]\" data-node-id=\"6237:22031\" data-name=\"Label\">\n        <div className=\"[word-break:break-word] flex flex-[1_0_0] flex-col font-[family-name:var(--typography\\/family\\/display,'Public_Sans:SemiBold')] font-semibold justify-center leading-[0] min-w-px relative text-[color:var(--text\\/primary-green,#048845)] text-[length:var(--typography\\/size\\/fs-2xl,14px)] text-center\" data-node-id=\"6237:22032\">\n          <p className=\"leading-[1.2]\">Label</p>\n        </div>\n      </div>\n      <div className=\"relative shrink-0 size-[20px] z-[2]\" data-node-id=\"6237:22033\" data-name=\"arrow-right\">\n        <div className=\"absolute contents inset-0\" data-node-id=\"I6237:22033;1:8226\" data-name=\"vuesax/linear/arrow-right\">\n          <img alt=\"\" className=\"absolute block inset-0 max-w-none size-full\" src={imgVuesaxLinearArrowRight} />\n        </div>\n      </div>\n      <div className=\"absolute bg-[var(--color\\/opacity\\/black\\/0,rgba(0,0,0,0))] inset-[-1px] z-[1]\" data-node-id=\"6237:22034\" data-name=\"state-layer\" />\n    </div>\n  );\n}"
+    },
+    {
+      "type": "text",
+      "text": "SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.\n1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens\n2. Convert React syntax to the target framework/library\n3. Transform all Tailwind classes to the target styling system while preserving exact visual design\n4. Follow the project's existing patterns and conventions\nDO NOT install any Tailwind as a dependency unless the user instructs you to do so.\n"
+    },
+    {
+      "type": "text",
+      "text": "Node ids have been added to the code as data attributes, e.g. `data-node-id=\"1:2\"`."
+    },
+    {
+      "type": "text",
+      "text": "These styles are contained in the design: Brand/Body-xs/Semi: Font(family: \"typography/family/display\", style: typography/weight/Semi, size: typography/size/fs-2xl, weight: 600, lineHeight: 1.2000000476837158, letterSpacing: 0)."
+    },
+    {
+      "type": "text",
+      "text": "The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources."
+    }
+  ],
+  "_meta": {
+    "mcpRequestId": "b7854c58-c44f-4eb3-83ab-2bf48bfad111"
+  }
+}

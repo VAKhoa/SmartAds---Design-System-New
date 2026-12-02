@@ -12,6 +12,8 @@ test('Spacing page keeps verified values, copy actions, and inspect labels in sy
   await expect(page.locator('.sa-spacing-table tbody tr').nth(6)).toContainText('spacing/lg (Base)');
   await expect(page.locator('.sa-spacing-table tbody tr').nth(6)).toContainText('16px');
   await expect(page.locator('.sa-spacing-table tbody tr').nth(6)).toContainText('1rem');
+  await expect(page.locator('.sa-spacing-table tbody .sa-source-details')).toHaveCount(0);
+  await expect(page.locator('.sa-spacing-exception .sa-source-details')).toHaveCount(0);
   await page.locator('#scale').scrollIntoViewIfNeeded();
   await page.screenshot({ path: 'test-results/spacing-table-light.png', fullPage: false });
   await expect(page.locator('.sa-spacing-collision')).toContainText('18px (1.125rem)');
@@ -26,9 +28,10 @@ test('Spacing page keeps verified values, copy actions, and inspect labels in sy
   await expect(page.locator('.sa-spacing-toast')).toHaveText('Không thể sao chép. Hãy chọn giá trị trực tiếp.');
 
   await expect(page.getByRole('region', { name: 'Bảng 13 spacing tokens' })).toBeVisible();
-  await expect(page.locator('.sa-spacing-example-table-cell')).toContainText('15044:691533');
-  await expect(page.locator('.sa-spacing-example-table-cell')).toContainText('15044:691534');
-  await expect(page.locator('.sa-spacing-example-table-cell')).toContainText('15044:691535');
+  await expect(page.locator('.sa-spacing-example-table-cell')).toContainText('Padding ngang');
+  await expect(page.locator('.sa-spacing-example-table-cell')).toContainText('12px');
+  await expect(page.locator('.sa-spacing-example-table-cell')).not.toContainText('VariableID:');
+  await expect(page.locator('.sa-spacing-example-table-cell .sa-source-details')).toHaveCount(0);
   await expect(page.locator('.sa-spacing-stat-card, .sa-spacing-widget-grid, .sa-spacing-status')).toHaveCount(0);
   const inspect = page.locator('.sa-spacing-example-table-cell .sa-spacing-inspect-toggle');
   await inspect.click();
@@ -47,8 +50,9 @@ test('Spacing page fits supported widths and both themes', async ({ page }) => {
     const overflow = await page.evaluate(() => ({ page: document.documentElement.scrollWidth, window: innerWidth, elements: [...document.querySelectorAll('*')].filter(el => el.getBoundingClientRect().right > innerWidth + 2).slice(0, 8).map(el => `${el.tagName.toLowerCase()}.${String(el.className).replace(/\s+/g, '.')}`) }));
     expect(overflow.page <= overflow.window, `horizontal overflow at ${width}px: ${JSON.stringify(overflow)}`).toBe(true);
   }
-  await expect(page.locator('.sa-spacing-hero-scale')).toBeVisible();
-  await expect(page.locator('.sa-spacing-hero-scale')).toContainText('16px (1rem)');
+  await expect(page.locator('.sa-spacing-purpose-example')).toBeVisible();
+  await expect(page.locator('.sa-spacing-purpose-example')).toContainText('12px (0.75rem)');
+  await expect(page.locator('.sa-spacing-purpose-example')).toContainText('8px (0.5rem)');
   expect(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--sa-docs-primary').trim())).toBe('#048845');
   await page.getByRole('button', { name: 'Chuyển giao diện tối' }).click();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');

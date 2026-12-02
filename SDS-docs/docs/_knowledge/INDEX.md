@@ -1,8 +1,13 @@
 # SDS Knowledge Base — INDEX
 
 > Kho tri thức của Knowledge Keeper. **Không phải nguồn gốc**: Figma > `variable-figma-export/` > `docs/_audit/*` > kho này. Khi mâu thuẫn, nguồn gốc thắng và mâu thuẫn được ghi ở [open-questions.md](open-questions.md).
-> Tổng hợp ban đầu: **2026-11-15**; cập nhật **2026-11-16** · Dữ liệu repo: commit `5571e94` (2026-11-13) + thay đổi chưa commit đến 2026-11-15 · Snapshot Figma 2026-11-02, đối chiếu live 2026-11-14.
+> Tổng hợp ban đầu: **2026-11-15**; rà soát chỉ mục website/component **2026-11-26**. Các số HEAD/commit trong phần lịch sử bên dưới là ghi nhận cũ, không phải trạng thái working tree hiện tại. Snapshot và thay đổi Figma theo `FIGMA-CHANGELOG.md`; lượt cập nhật cấu trúc docs này không đọc Figma live.
 > Độ tin cậy: **High** = đọc trực tiếp ở file nguồn, còn nguyên; **Med** = suy ra từ báo cáo có ngày; **Low** = từ chat/chưa xác minh.
+> **Button interaction follow-up acceptance PASS01/12/2026** (in-review): source3.045 variants/81 bindings/122 Light aliases/5.935 AutoLayout/3.800 slots/38 SVG giữ nguyên SHA a489…, dữ liệu27/11 +supplement30/11. Module66b2… dùng một native button/một cây nội dung, HUG text overrides giữ padding thật; static matrix tách riêng. Verifier kiểm docs8 viewport/theme +2 clipboard +catalog sample; handoff7 gates/35 actual state snapshots/5 recipes/40 dependencies, inset20/20px, pointer/keyboard/icon-only PASS; disabled được kiểm trong deep71 snapshots2ab4 (diff66b2 chỉoptionKey), không thuộc35 handoff snapshots. Current token68 findings/0 allowlist được chấp nhận có công khai:15 A/B +46 observed (31E/10NOT_FOUND/5UNBOUND) +6 host +1 parser false positive; không phải scan sạch. Task `2026-12-button-interaction-fix/qa/report.md`, `final-handoff.json`, `token-review.json`; website18 bài/11 route trống,0 package phát hành.
+
+> Coverage gap cũ đã được sửa và ghi rõ: static3.045-scene PASS không kiểm hết pseudo-state overlap hoặc auto-width sau label/Boolean overrides. Nhãn recipe Hủy4919:8352 là Ghost Border; prose Secondary Gray cũ sai, raw source luôn đúng. Handoffb0/50-findings ở task cũ là lịch sử, không phải output hiện tại.
+
+> **P9 — FINAL PASS02/12/2026** (rule duyệt01/12): FE không hiển thị định danh Figma, kể cả details/code pane/tooltip/accessible names/search. `.md` gốc/source và raw clipboard/native provenance vẫn được giữ cho AI/debug; tên token/CSS/giá trị/mã chức năng và Figma/Markdown links không bị xóa. Current30nav=19 bài+11 trống/5Components, build32static. Full60 observations được nối bằng các bounded closures; final Group CSS4/4,19HTML0residual/0unclassified +2ratios, preservation/source refs PASS. Map165 first-seen giữ nguyên, không claim team restore hay provenance76extra labels. Canonical `website-ui-rules.md`, mục “Định danh Figma và bản hiển thị”; task `2026-12-hide-figma-identifiers/qa/report.md`.
 
 ## Mục lục theo chủ đề
 
@@ -12,18 +17,17 @@
 | Nguồn sự thật & thứ tự ưu tiên | Figma > snapshot > audit > code repo > kho | [topics/sources-of-truth.md](topics/sources-of-truth.md) | `AGENTS.md` §4 | 2026-11-15 | High |
 | Quyết định D1–D12 | Đã chốt: D1, D3 (neutral), D4, D9, D10, D11, D12; mở: D2, D5–D8 | [decisions.md](decisions.md) | `AGENTS.md` §5; `open-decisions.md` | 2026-11-15 | High |
 | Token | 660 variable/6 collection (2026-11-16), 132 style; gate A17/B219/E424; Light-only; trung tính = `color/neutral` | [topics/tokens.md](topics/tokens.md) | `SDS-CONTEXT.md`, `SDS-RECONCILIATION.md`, `SDS-AUDIT.md`, `rename-map.json` | 2026-11-14 | High/Med |
-| Component | 145 Figma (77 qua gate, nhóm B), 0 component sản phẩm trong repo; code bàn giao HTML/CSS/JS thuần | [topics/components.md](topics/components.md) | `component-code-rules.md`, `SDS-CONTEXT.md` §6–8 | 2026-11-14 | High/Med |
-| Website docs | Next.js + React; 7 Introduction + Resource + 6 Foundation; 14 route trống | [topics/website.md](topics/website.md) | `SDS-rules.md`, `website-ui-rules.md`, `website/README.md`, `content-guide.md` | 2026-11-14 | High |
+| Component | 5 bài Avatar/Checkbox/Radio Button/Button/Button Group (draft), 0 thư viện sản phẩm đã phát hành; code bàn giao HTML/CSS/JS thuần, shared docs workbench | [topics/components.md](topics/components.md) | `component-code-rules.md`, `content-guide.md`, `website/README.md` | 2026-12-02 (inventory); 25/11 (Avatar/Checkbox/Radio), 27–30/11 (Button), bài Button Group01/12 | High/Med |
+| Website docs | Next.js + React; 30 route điều hướng =19 bài (7 Introduction + Resource + 6 Foundation + 5 Components), 11 route trống; P9 display projection FINAL PASS02/12; các kết quả kiểm cũ theo đúng phạm vi trong topic; cấu trúc 26/11 đã duyệt; Maker build/targeted tests và Verifier Source/Rules/UI PASS theo phạm vi ghi trong topic; mục lục “On this page” cột phải duyệt 27/11 (P8) | [topics/website.md](topics/website.md) | `website-ui-rules.md`, task brief 26/11, `website/README.md`, `content-guide.md` | 2026-12-02 | High |
 | Quy trình & lệnh kiểm tra | Chọn việc → file; lệnh test/build; checklist đồng bộ sau mỗi thay đổi | [topics/workflow.md](topics/workflow.md) | `workspace-guide.md`, `AGENTS.md` §7–8 | 2026-11-13 | High |
 | Truy cập Figma | Chỉ đọc; `whoami` = `info@smartads.tech`; chỉ đúng file được giao | [topics/figma-access.md](topics/figma-access.md) | `AGENTS.md` §10 | 2026-11-15 | High |
-| Hệ thống agent | Agent Core + Tokens/Components Handler + Knowledge Keeper + 5 vai kỹ năng (Website Builder, UI QA Auditor, Board Designer, Ad Format Builder, Rules Verifier); kiểm chứng chéo; bản cài Claude Code ở `.claude/agents/` | [agents.md](agents.md) | `docs/_audit/agents/*` | 2026-11-17 | High |
+| Hệ thống agent | Agent Core + Tokens/Components Handler + Knowledge Keeper + 6 vai kỹ năng (Website Builder, UI QA Auditor, Board Designer, Design Handoff, Ad Format Builder, Rules Verifier); kiểm chứng chéo; bản cài Claude Code ở `.claude/agents/` | [agents.md](agents.md) | `docs/_audit/agents/*` | 2026-11-19 | High |
 | Thuật ngữ | A–E, gate, Light-only, handoff… | [glossary.md](glossary.md) | nhiều file | 2026-11-15 | High |
 | Việc/câu hỏi chờ quyết + mâu thuẫn phát hiện | 9 câu Audit §6, D2–D8, lệch thông tin giữa file | [open-questions.md](open-questions.md) | `SDS-AUDIT.md` §6 + rà soát | 2026-11-15 | High |
 | Nhật ký kho | Ai duyệt, thêm/sửa gì | [CHANGELOG.md](CHANGELOG.md) | — | 2026-11-15 | — |
 
-## Lịch sử thay đổi repo (git, 8 commit)
-`5472736` 2026-11-02 first commit · `839c88e` 2026-11-03 Cm · `777c422` 2026-11-03 AI Agents page từ Figma · `8335e94` 2026-11-04 Update-04-11-2026 · `10eabbc` 2026-11-06 docs + typography UI · `31400ca` 2026-11-09 Spacing · `4e35567` 2026-11-12 Logo · `5571e94` 2026-11-13 Icon. Remote: `VAKhoa/SmartAds---Design-System-New`, nhánh `main` (theo `SDS-RECONCILIATION.md`).
-Công việc 2026-11-14/15 (audit, `build-tokens`, rename-map (nay 98 mục), viết lại `AGENTS.md`, thư mục `_audit/agents/`, kho này) **chưa commit** (git status 2026-11-16). 2026-11-16: gộp `color/neutral`, xóa 3 họ màu, D3/D4/D11/D12 — đọc `docs/_audit/FIGMA-CHANGELOG.md` trước khi dùng số liệu trong SDS-CONTEXT/AUDIT/RECONCILIATION.
+## Lịch sử thay đổi repo (HEAD `9f903d3`, 12 commit tại 2026-11-18)
+Các thay đổi trước đó về audit, token, vai trò agent, `skills-source/` và `SDS-workspace/` đã nằm trong lịch sử commit; HEAD ngày 2026-11-18 là `9f903d3` (“Add Claude Code agents, skills-source, SDS-workspace; restructure skills and docs”). **Riêng lượt sửa trang Colors 2026-11-18 vẫn chưa commit** theo `git status` lúc rà soát chỉ mục. Figma đã gộp `color/neutral` và xóa ba họ màu ngày 2026-11-16; đọc `docs/_audit/FIGMA-CHANGELOG.md` trước khi dùng số liệu trong SDS-CONTEXT/AUDIT/RECONCILIATION.
 
 ## Bản đồ nhanh "cần gì → mở file nào"
 - Giá trị token/component có ngày: `SDS-docs/docs/_audit/SDS-CONTEXT.md`.

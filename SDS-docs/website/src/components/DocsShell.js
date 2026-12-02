@@ -2,13 +2,17 @@
 
 import siteInfo from '../data/site.generated.json';
 
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { navigation, plannedNavigation } from '../lib/navigation';
 import { figmaResourcePage } from '../lib/figma-resources';
 import Icon from './Icon';
 import Logo from './Logo';
 import SourceFileLinks from './SourceFileLinks';
+import DocsTableControls from './DocsTableControls';
+import SidebarTag, { sidebarTagId } from './SidebarTag';
+import PageToc from './PageToc';
+import sidebarTags from '../data/sidebar-tags.generated.json';
 
 const normalize = value => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
 const statuses = { draft: 'Bản nháp', 'in-review': 'Chờ duyệt', beta: 'Beta', stable: 'Ổn định' };
@@ -20,8 +24,12 @@ export default function DocsShell({ document: doc, searchIndex, previous, next, 
   const copyTimeout = useRef(null);
   const [query, setQuery] = useState('');
   const [copyState, setCopyState] = useState('');
-  const [activeHeading, setActiveHeading] = useState('');
   const [dark, setDark] = useState(false);
+  const mainRef = useRef(null);
+  const layoutRef = useRef(null);
+  // Toggle the TOC column class directly: a state update here would re-render the shell and
+  // remount the inline SidebarContent component (losing its DOM and scroll position).
+  const setTocAvailable = useCallback(available => { layoutRef.current?.classList.toggle('sa-reading-layout-toc', Boolean(available)); }, []);
   const primarySource = doc.sourceHref && doc.file
     ? { path: doc.file, description: 'Mở file Markdown gốc của trang này.', href: doc.sourceHref }
     : null;
@@ -48,18 +56,9 @@ export default function DocsShell({ document: doc, searchIndex, previous, next, 
   }, []);
 
   useEffect(() => {
-    setActiveHeading('');
     setCopyState('');
     closeDialogs();
-    const observer = new IntersectionObserver(entries => {
-      for (const entry of entries) if (entry.isIntersecting) setActiveHeading(entry.target.id);
-    }, { rootMargin: '-80px 0px -65% 0px' });
-    doc.headings.forEach(heading => {
-      const element = window.document.getElementById(heading.id);
-      if (element) observer.observe(element);
-    });
-    return () => observer.disconnect();
-  }, [doc.id, doc.headings]);
+  }, [doc.id]);
 
   const results = useMemo(() => {
     const words = normalize(query.trim()).split(/\s+/).filter(Boolean);
@@ -77,40 +76,42 @@ export default function DocsShell({ document: doc, searchIndex, previous, next, 
   }
 
   async function copyPage() {
-    try { await navigator.clipboard.writeText(doc.markdown); setCopyState('Đã sao chép'); }
+    try { await navigator.clipboard.writeText(doc.publicMarkdown || doc.markdown); setCopyState('Đã sao chép'); }
     catch { setCopyState('Không thể sao chép. Hãy chọn và sao chép nội dung trực tiếp.'); }
     clearTimeout(copyTimeout.current);
     copyTimeout.current = setTimeout(() => setCopyState(''), 4000);
   }
 
-  function SidebarContent() {
+  // Tag trạng thái (In Review, BETA, New, Error) lấy từ src/data/sidebar-tags.generated.json (sinh bởi scripts/prepare.mjs).
+  // Tab chưa có bài không có mục trong dữ liệu nên không có tag. scope tách id giữa sidebar desktop và menu mobile.
+  function navItem(scope, item, props = {}) {
+    const tag = sidebarTags[item.id];
+    return <>
+      <Link {...props} href={item.href} onClick={closeDialogs} aria-current={doc.id === item.id ? 'page' : undefined} aria-describedby={tag ? sidebarTagId(scope, item.id) : undefined}>{item.title}</Link>
+      <SidebarTag scope={scope} id={item.id} tag={tag}/>
+    </>;
+  }
+
+  function SidebarContent({ scope }) {
     return <>
       <section className="sa-nav-group">
         <h2 className="sa-sidebar-heading">Getting Started</h2>
         <nav aria-label="Introduction"><ul className="sa-nav-list">{navigation.map(item =>
-          <li key={item.id}><Link href={item.href} onClick={closeDialogs} aria-current={doc.id === item.id ? 'page' : undefined}>{item.title}</Link></li>
+          <li className="sa-nav-item" key={item.id}>{navItem(scope, item)}</li>
         )}</ul></nav>
       </section>
       <section className="sa-nav-group">
         <h2 className="sa-sidebar-heading">Resource</h2>
-        <Link className="sa-resource-link" href={figmaResourcePage.href} onClick={closeDialogs} aria-current={doc.id === figmaResourcePage.id ? 'page' : undefined}>Figma file</Link>
+        <div className="sa-nav-item">{navItem(scope, { ...figmaResourcePage, title: 'Figma file' }, { className: 'sa-resource-link' })}</div>
       </section>
       {plannedNavigation.map(group => <section className="sa-nav-group" key={group.title}>
         <h2 className="sa-sidebar-heading">{group.title}</h2>
-        <ul className="sa-nav-list">{group.items.map(title => <li key={title.id}><Link href={title.href} onClick={closeDialogs} aria-current={doc.id === title.id ? 'page' : undefined}>{title.title}</Link></li>)}</ul>
+        <ul className="sa-nav-list">{group.items.map(title => <li className="sa-nav-item" key={title.id}>{navItem(scope, title)}</li>)}</ul>
       </section>)}
 
     </>;
   }
 
-  function TocLinks({ mobile = false }) {
-    return <nav aria-label={mobile ? 'Mục lục trên điện thoại' : 'Mục lục trang'}><ul>{doc.headings.map(heading =>
-      <li key={heading.id}><a href={`#${heading.id}`} aria-current={activeHeading === heading.id ? 'location' : undefined} onClick={event => {
-        setActiveHeading(heading.id);
-        if (mobile) event.currentTarget.closest('details').open = false;
-      }}>{heading.text}</a></li>
-    )}</ul></nav>;
-  }
 
   return <>
     <a className="sa-skip-link" href="#main-content">Đến nội dung chính</a>
@@ -129,9 +130,9 @@ export default function DocsShell({ document: doc, searchIndex, previous, next, 
     </header>
 
     <div className="sa-workspace">
-      <aside className="sa-sidebar" aria-label="Điều hướng tài liệu"><SidebarContent/></aside>
-      <div className={`sa-reading-layout${empty ? ' sa-reading-layout-empty' : ''}${resource ? ' sa-reading-layout-resource' : ''}`}>
-        <main id="main-content" className={`sa-main${resource ? ' sa-main-resource' : ''}`} tabIndex="-1" aria-label={empty ? doc.title : undefined}>
+      <aside className="sa-sidebar" aria-label="Điều hướng tài liệu"><SidebarContent scope="desktop"/></aside>
+      <div ref={layoutRef} className={`sa-reading-layout${empty ? ' sa-reading-layout-empty' : ''}${resource ? ' sa-reading-layout-resource' : ''}`}>
+        <main ref={mainRef} id="main-content" className={`sa-main${resource ? ' sa-main-resource' : ''}`} tabIndex="-1" aria-label={empty ? doc.title : undefined}>
           {!empty && <>
           <div className="sa-page-toolbar">
             <nav className="sa-breadcrumb" aria-label="Đường dẫn trang">{resource ? <span>Resource</span> : <Link href="/">{doc.section || 'Introduction'}</Link>}<Icon name="chevron" size={13}/><span>{doc.title}</span></nav>
@@ -149,10 +150,10 @@ export default function DocsShell({ document: doc, searchIndex, previous, next, 
             <p className="sa-lead">{doc.description}</p>
           </div>
           {displayedSourceFiles.length > 0 && <SourceFileLinks files={displayedSourceFiles}/>}
+          {!empty && <DocsTableControls pageId={doc.id}/>}
           {resource ? children : <>
-          <details className="sa-mobile-toc"><summary>Trên trang này <Icon name="down" size={16}/></summary><TocLinks mobile/></details>
           <article aria-label={doc.title}>{children}</article>
-          <div className="sa-article-meta"><span>Cập nhật {doc.updated}</span><span>Nguồn: {doc.sources.map((source, i) => <span key={source.url}>{i > 0 && ' · '}<a href={source.url} target="_blank" rel="noreferrer">{source.label}<span className="sr-only"> (tab mới)</span></a></span>)}</span></div>
+          <details className="sa-article-meta"><summary>Chi tiết nguồn trang</summary><span>Cập nhật {doc.updated}</span><span>Nguồn: {doc.sources.map((source, i) => <span key={source.url}>{i > 0 && ' · '}<a href={source.url} target="_blank" rel="noreferrer">{source.label}<span className="sr-only"> (tab mới)</span></a></span>)}</span></details>
           <nav className="sa-pagination" aria-label="Trang trước và sau">
             {previous ? <Link href={previous.href} aria-label={`Trang trước: ${previous.title}`}><Icon name="back" size={16}/><span>{previous.title}</span></Link> : <span/>}
             {next ? <Link href={next.href} className="sa-pagination-next" aria-label={`Trang sau: ${next.title}`}><span>{next.title}</span><Icon name="arrow" size={16}/></Link> : <span/>}
@@ -161,12 +162,12 @@ export default function DocsShell({ document: doc, searchIndex, previous, next, 
           </>}
           {!empty && <footer className="sa-footer"><div className="sa-footer-brand"><Logo dark={dark}/><span>SmartAds Design System <span className="sa-footer-version">v{siteInfo.version}</span></span></div><span className="sa-footer-update">Last update <time dateTime={siteInfo.updatedAt} title="UTC+07:00">{siteInfo.label}</time></span></footer>}
         </main>
-        {!empty && !resource && <aside className="sa-toc" aria-label="Trên trang này"><p>Trên trang này</p><TocLinks/><div className="sa-toc-help"><Icon name="book" size={18}/><strong>Mới làm quen với SDS?</strong><span>Tìm điểm bắt đầu theo vai trò của bạn.</span><Link href="/introduction/getting-started/">Getting Started <Icon name="arrow" size={14}/></Link></div></aside>}
+        {!empty && <PageToc key={doc.id} rootRef={mainRef} onAvailabilityChange={setTocAvailable}/>}
       </div>
     </div>
 
     <dialog ref={menuDialog} className="sa-menu-dialog" aria-label="Menu tài liệu" onClick={event => { if (event.target === event.currentTarget) event.currentTarget.close(); }}>
-      <div className="sa-menu-inner"><div className="sa-mobile-menu-header"><Link href="/" onClick={closeDialogs} aria-label="SmartAds Design System — trang chủ"><Logo dark={dark}/></Link><button className="sa-icon-button" onClick={() => menuDialog.current?.close()} aria-label="Đóng menu"><Icon name="close"/></button></div><SidebarContent/></div>
+      <div className="sa-menu-inner"><div className="sa-mobile-menu-header"><Link href="/" onClick={closeDialogs} aria-label="SmartAds Design System — trang chủ"><Logo dark={dark}/></Link><button className="sa-icon-button" onClick={() => menuDialog.current?.close()} aria-label="Đóng menu"><Icon name="close"/></button></div><SidebarContent scope="menu"/></div>
     </dialog>
 
     <dialog ref={searchDialog} className="sa-search-dialog" aria-label="Tìm kiếm tài liệu" onClick={event => { if (event.target === event.currentTarget) event.currentTarget.close(); }}>

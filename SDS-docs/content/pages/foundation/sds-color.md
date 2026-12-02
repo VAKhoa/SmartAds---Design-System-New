@@ -1,8 +1,8 @@
 ---
 title: Colors
-description: Bảng màu, vai trò token và cách kiểm tra Light/Dark của SmartAds Design System.
+description: Tra màu theo vai trò và xem nguồn Primitive của SDS.
 section: Foundation
-updated: 16/11/2026
+updated: 01/12/2026
 status: draft
 sources:
   - label: Figma SmartAds Design System — Color
@@ -15,23 +15,34 @@ sources:
 
 ## Phạm vi và trạng thái
 
+<details>
+<summary>Chi tiết nguồn</summary>
+
 Đây là tài liệu **draft** của hệ màu SDS. Trang Color trong Figma (`55:153`) hiện có ba phần: ví dụ kiểm tra contrast (`11898:82644`), bảng Primitives Color (`11898:82732`) và Gradient (`11898:82872`). Bảng Figma là minh họa trực quan; danh mục variable bên dưới lấy từ các collection thật, không suy ra chỉ từ số ô màu trên canvas.
 
-Ngày 04/11/2026, tôi đọc trực tiếp Figma và thấy **191 color variables** trong collection `Primitives ` (mode `Value`; từ 16/11/2026 còn **161** sau khi xóa `color/secondary light`, `color/red dark`, `color/orange`), **293 color variables** trong `Alias` (hai mode `Accessible (Light Mode)` và `Accessible (Dark Mode)`), cùng **7 paint styles dạng linear gradient**. Các bảng đầy đủ cuối trang được dựng từ bản export ngày 02/11/2026 trong `SDS-docs/variable-figma-export/`. Toàn bộ **484 ID, tên và giá trị màu đã giải alias theo mode** trong export được đối chiếu với Figma ngày 04/11/2026 và khớp. Export vẫn là snapshot, không tự cập nhật khi Figma đổi.
+Ngày 04/11/2026, bản đọc Figma có **191 color variables** trong collection `Primitives ` và **293 color variables** trong `Alias` (tổng 484). Bản chụp trong `SDS-docs/variable-figma-export/` được cập nhật ngày 16/11/2026 sau khi gộp `color/neutral` và xóa ba họ `color/secondary light`, `color/red dark`, `color/orange`: hiện còn **161 Primitive + 293 Alias = 454 color variables**. Bảy paint styles linear gradient là dữ liệu riêng, không tính vào tổng này. Số 484 là mốc lịch sử 04/11, không còn là số hiện tại. Bản chụp không tự cập nhật khi Figma đổi.
+
+Theo D9, token **sản phẩm chỉ triển khai Light mode**. D12 đã chốt **tạm ẩn Dark, không xóa**, nhưng thao tác ẩn trong Figma chưa được xác minh là đã áp dụng. Các giá trị Dark còn trong snapshot và bảng tra cứu phía dưới được giữ làm dữ liệu nguồn; không dùng chúng như hướng dẫn triển khai sản phẩm. Dark theme của website tài liệu là lớp giao diện riêng.
 
 `#048845` là `color/primary/500` (`VariableID:6:28`) và là màu primary của website SDS ở light mode. Trong dark mode, lớp website docs dùng `#8CC8A9` từ `color/primary/200` (`VariableID:6:25`) cho chữ/link/focus và `#57AF82` từ `color/primary/300` (`VariableID:6:26`) cho nền nút primary với chữ `#09090A`. Đây là ánh xạ vai trò của website để tăng độ rõ trên nền tối, không thay giá trị alias Figma hay phê duyệt token sản phẩm mới. Nhiều tên khác vẫn phản ánh lịch sử thiết kế và chưa được chuẩn hóa; bảng này mô tả **tên đang tồn tại**, không phê duyệt một hệ đặt tên mới.
 
+</details>
+
 ## Cách chọn màu khi thiết kế và lập trình
 
-1. **Bắt đầu từ vai trò**: chọn variable trong `Alias` theo mục đích như `background/*`, `surface/*`, `text/*`, `border/*` hoặc `component/*`. Kiểm tra cả Light và Dark.
+Catalog Alias cung cấp tìm kiếm, lọc và số kết quả của 293 variable màu nguồn. Mỗi **Token badge (nhãn token)** nền xám chứa tên Figma và CSS custom property theo rule; các giá trị trong bảng và metadata giữ đúng snapshot. Danh mục màu gốc vẫn là các dãy bậc/HEX để xem thang màu, không bị thay bằng bảng token mới. Bảng dài có lựa chọn mật độ Thoáng/Gọn và header cố định trong vùng cuộn nội bộ.
+
+1. **Bắt đầu từ vai trò**: chọn variable trong `Alias` theo mục đích như `background/*`, `surface/*`, `text/*`, `border/*` hoặc `component/*`. Đối chiếu giá trị Light cho sản phẩm hiện tại.
 2. **Dùng token component khi có**: ví dụ nút chính đã có `component/button/surface/primary-accent/default`. Đừng tự lấy token của một component khác để dùng lại.
 3. **Tra Primitives để hiểu giá trị gốc**: `color/primary/500` giải ra `#048845`. Primitives là nguồn của alias; không coi một bước màu gốc là quyết định dùng cho mọi bối cảnh.
-4. **Kiểm tra cặp màu thực tế**: contrast phụ thuộc foreground, background, mode và state. Tên token riêng lẻ không chứng minh được khả năng đọc.
+4. **Kiểm tra cặp màu thực tế**: contrast phụ thuộc foreground, background và state trong Light mode đang triển khai. Tên token riêng lẻ không chứng minh được khả năng đọc.
 5. **Giữ tên gốc khi tra cứu**: các tên như `sematic/*`, `background/sucess`, `primary-press` và `primary-disable` đang có trong Figma. Đề xuất sửa tên phải qua `tokens/rename-map.json` và review trước khi áp dụng.
 
-Ví dụ quan hệ đã kiểm chứng: `surface/primary` → `color/primary/500` → `#048845` ở cả hai mode. `surface/primary-hover` dùng `color/primary/600` ở Light nhưng `color/primary/700` ở Dark. Như vậy **không được giả định alias giữ nguyên bước màu giữa các mode**.
+Ví dụ quan hệ đã kiểm chứng: ở Light, `surface/primary` → `color/primary/500` → `#048845`; `surface/primary-hover` → `color/primary/600` → `#047C3F`. Các ánh xạ Dark trong bảng nguồn có thể khác, nhưng nằm ngoài phạm vi triển khai hiện tại.
 
 ## Màu thương hiệu và trạng thái chính
+
+Cột Light là tham chiếu cho sản phẩm hiện tại. Cột Dark giữ lại đúng giá trị trong snapshot Figma để đối chiếu, **tạm ẩn khỏi hướng dẫn triển khai**.
 
 | Token đang có trong Figma | Light | Dark | ID / ghi chú |
 | --- | --- | --- | --- |
@@ -45,7 +56,9 @@ Ví dụ quan hệ đã kiểm chứng: `surface/primary` → `color/primary/500
 
 Tên CSS nếu xuất từ **tên Figma hiện tại** theo quy tắc tiền tố đã duyệt sẽ có dạng `--sa-surface-primary`, `--sa-surface-primary-hover`. Đây là quy tắc chuyển tên, chưa phải cam kết mọi token đã được phát hành thành gói CSS sản phẩm.
 
-## Nền, chữ và đường viền theo mode
+## Nền, chữ và đường viền theo vai trò
+
+Sử dụng cột Light cho UI sản phẩm. Cột Dark chỉ ghi nhận dữ liệu nguồn còn lưu trong Figma.
 
 | Vai trò quan sát được | Light | Dark | Lưu ý sử dụng |
 | --- | --- | --- | --- |
@@ -73,240 +86,17 @@ Các tỷ lệ trên được tính từ hex giải alias trong export, không p
 
 ## Gradient
 
-Figma có 7 paint styles `GRADIENT_LINEAR`, được kiểm tra lại ngày 04/11/2026. Chúng không phải một hex đơn và không nên được mô tả như color variable. Các tên hiện có: `Gradient/gradient-linear-avatar`, `Gradient/gradient-linear-neutral`, `Gradient/gradient-linear-dark`, `Gradient/gradient-linear-primary`, `Gradient/gradient-linear-ai-dina`, `Gradient/gradient-linear-blur-chatDina`, `Gradient/gradient-linear-siver`. Tên `siver` là tên nguồn hiện tại, cần review nếu đổi thành `silver`. Xem frame [Gradient trong Figma](https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=11898-82872&m=dev) và `variable-figma-export/styles.json` để tra style ID, stops, opacity, transform chính xác.
+Figma có 7 paint styles `GRADIENT_LINEAR`, được kiểm tra lại ngày 04/11/2026. Chúng không phải một hex đơn và không nên được mô tả như color variable. Các tên hiện có: `Gradient/gradient-linear-avatar`, `Gradient/gradient-linear-neutral`, `Gradient/gradient-linear-dark`, `Gradient/gradient-linear-primary`, `Gradient/gradient-linear-ai-dina`, `Gradient/gradient-linear-blur-chatDina`, `Gradient/gradient-linear-siver`. Tên `siver` là tên nguồn hiện tại, cần review nếu đổi thành `silver`. Xem frame [Gradient trong Figma](https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=11898-82872&m=dev) và `variable-figma-export/styles.json` để tra theo tên style, stops, opacity và transform chính xác.
 
 ## Danh mục màu gốc
 
-Bảng dưới giữ nguyên **161 tên và giá trị** từ `variables.primitives.json` (bản chụp 02/11/2026, cập nhật 16/11/2026: gộp `color/neutral`, xóa ba họ màu không dùng). Màu alpha ghi 8 chữ số hex. Đây là bảng tra cứu, không phải hướng dẫn lấy Primitive trực tiếp cho UI.
+Chỉ để tra cứu nguồn của Alias, không dùng trực tiếp trong UI. Mỗi ô hiển thị bậc hoặc tên gốc và mã HEX từ snapshot Figma ngày 16/11/2026.
 
-### base (3)
+<!-- smartads-color-primitives -->
 
-| Figma variable | Value |
-| --- | --- |
-| `color/base/black` | `#000000` |
-| `color/base/black-weak` | `#3C4043` |
-| `color/base/white` | `#FFFFFF` |
+## Danh mục Alias trong snapshot Figma
 
-### blue (10)
-
-| Figma variable | Value |
-| --- | --- |
-| `color/blue/100` | `#C3CFFA` |
-| `color/blue/200` | `#A6B7F8` |
-| `color/blue/300` | `#7D96F5` |
-| `color/blue/400` | `#6482F3` |
-| `color/blue/50` | `#ECEFFE` |
-| `color/blue/500` | `#3D63F0` |
-| `color/blue/600` | `#385ADA` |
-| `color/blue/700` | `#2B46AA` |
-| `color/blue/800` | `#223684` |
-| `color/blue/900` | `#1A2A65` |
-
-### brand (8)
-
-| Figma variable | Value |
-| --- | --- |
-| `color/brand/fpt/Color-F-20%` | `#1169B033` |
-| `color/brand/fpt/Color-P-20%` | `#F2722733` |
-| `color/brand/fpt/Color-T-20%` | `#16B14B33` |
-| `color/brand/fpt/F` | `#1169B0` |
-| `color/brand/fpt/P` | `#F27227` |
-| `color/brand/fpt/T` | `#16B14B` |
-| `color/brand/smartads/text-logo` | `#637381` |
-| `color/brand/smartads/text-powered` | `#919EAB` |
-
-### green (10)
-
-| Figma variable | Value |
-| --- | --- |
-| `color/green/100` | `#BAE0B7` |
-| `color/green/200` | `#99D194` |
-| `color/green/300` | `#6BBB63` |
-| `color/green/400` | `#4EAE45` |
-| `color/green/50` | `#ECFFEA` |
-| `color/green/500` | `#229A16` |
-| `color/green/600` | `#1F8C14` |
-| `color/green/700` | `#186D10` |
-| `color/green/800` | `#13550C` |
-| `color/green/900` | `#0E4109` |
-
-### green light (3)
-
-| Figma variable | Value |
-| --- | --- |
-| `color/green light/100` | `#EDFEEC` |
-| `color/green light/200` | `#DFFCDD` |
-| `color/green light/50` | `#F4FFF4` |
-
-### neutral (13)
-
-Thang trung tính duy nhất, gộp từ `color/gray` và `color/secondary dark` ngày 16/11/2026 (ID variable giữ nguyên). Bậc 50–800 có sắc xanh lạnh nhẹ; 650, 900, 950 là xám thuần.
-
-| Figma variable | Value |
-| --- | --- |
-| `color/neutral/50` | `#FCFCFD` |
-| `color/neutral/100` | `#F7F7F8` |
-| `color/neutral/200` | `#F0F2F4` |
-| `color/neutral/300` | `#EAECF0` |
-| `color/neutral/350` | `#E5E9ED` |
-| `color/neutral/400` | `#DFE3E8` |
-| `color/neutral/500` | `#CBCFD3` |
-| `color/neutral/600` | `#9EA1A5` |
-| `color/neutral/650` | `#8C8C8C` |
-| `color/neutral/700` | `#7B7D80` |
-| `color/neutral/800` | `#5E5F61` |
-| `color/neutral/900` | `#3C3C3C` |
-| `color/neutral/950` | `#1F1F1F` |
-
-### opacity (69)
-
-| Figma variable | Value |
-| --- | --- |
-| `color/opacity/black/0` | `#00000000` |
-| `color/opacity/black/10` | `#0000001A` |
-| `color/opacity/black/16` | `#00000029` |
-| `color/opacity/black/18` | `#0000002E` |
-| `color/opacity/black/2` | `#00000005` |
-| `color/opacity/black/20` | `#00000033` |
-| `color/opacity/black/4` | `#0000000A` |
-| `color/opacity/black/40` | `#00000066` |
-| `color/opacity/black/6` | `#0000000F` |
-| `color/opacity/black/60` | `#00000099` |
-| `color/opacity/black/8` | `#00000014` |
-| `color/opacity/blue/0` | `#3D63F000` |
-| `color/opacity/blue/10` | `#3D63F01A` |
-| `color/opacity/blue/15` | `#3D63F026` |
-| `color/opacity/blue/20` | `#3D63F033` |
-| `color/opacity/blue/8` | `#3D63F014` |
-| `color/opacity/gray/0` | `#5E5F6100` |
-| `color/opacity/gray/10` | `#5E5F611A` |
-| `color/opacity/gray/15` | `#5E5F6126` |
-| `color/opacity/gray/20` | `#5E5F6133` |
-| `color/opacity/gray/25` | `#5E5F6140` |
-| `color/opacity/gray/8` | `#5E5F6114` |
-| `color/opacity/gray/80` | `#5E5F61CC` |
-| `color/opacity/gray/85` | `#5E5F61D9` |
-| `color/opacity/gray/90` | `#5E5F61E5` |
-| `color/opacity/green/0` | `#229A1600` |
-| `color/opacity/green/10` | `#229A161A` |
-| `color/opacity/green/15` | `#229A1626` |
-| `color/opacity/green/20` | `#229A1633` |
-| `color/opacity/green/8` | `#229A1614` |
-| `color/opacity/primary/0` | `#04884500` |
-| `color/opacity/primary/10` | `#0488451A` |
-| `color/opacity/primary/15` | `#04884526` |
-| `color/opacity/primary/20` | `#04884533` |
-| `color/opacity/primary/25` | `#04884540` |
-| `color/opacity/primary/30` | `#0488454D` |
-| `color/opacity/primary/4` | `#0488450A` |
-| `color/opacity/primary/50` | `#04884580` |
-| `color/opacity/primary/70` | `#048845B2` |
-| `color/opacity/primary/75` | `#048845BF` |
-| `color/opacity/primary/8` | `#04884514` |
-| `color/opacity/primary/80` | `#048845CC` |
-| `color/opacity/primary/85` | `#048845D9` |
-| `color/opacity/primary/90` | `#048845E5` |
-| `color/opacity/red/0` | `#E33E3200` |
-| `color/opacity/red/10` | `#E33E321A` |
-| `color/opacity/red/15` | `#E33E3226` |
-| `color/opacity/red/20` | `#E33E3233` |
-| `color/opacity/red/25` | `#E33E3240` |
-| `color/opacity/red/30` | `#E33E324D` |
-| `color/opacity/red/50` | `#E33E3280` |
-| `color/opacity/red/70` | `#E33E32B2` |
-| `color/opacity/red/75` | `#E33E32BF` |
-| `color/opacity/red/8` | `#E33E3214` |
-| `color/opacity/red/80` | `#E33E32CC` |
-| `color/opacity/red/85` | `#E33E32D9` |
-| `color/opacity/red/90` | `#E33E32E5` |
-| `color/opacity/white/0` | `#FFFFFF00` |
-| `color/opacity/white/10` | `#FFFFFF1A` |
-| `color/opacity/white/16` | `#FFFFFF29` |
-| `color/opacity/white/18` | `#FFFFFF2E` |
-| `color/opacity/white/2` | `#FFFFFF05` |
-| `color/opacity/white/4` | `#FFFFFF0A` |
-| `color/opacity/white/8` | `#FFFFFF14` |
-| `color/opacity/yellow/0` | `#FAAD1400` |
-| `color/opacity/yellow/10` | `#FAAD141A` |
-| `color/opacity/yellow/15` | `#FAAD1426` |
-| `color/opacity/yellow/20` | `#FAAD1433` |
-| `color/opacity/yellow/8` | `#FAAD1414` |
-
-### primary (10)
-
-| Figma variable | Value |
-| --- | --- |
-| `color/primary/100` | `#B1DAC5` |
-| `color/primary/200` | `#8CC8A9` |
-| `color/primary/300` | `#57AF82` |
-| `color/primary/400` | `#36A06A` |
-| `color/primary/50` | `#E6F3EC` |
-| `color/primary/500` | `#048845` |
-| `color/primary/600` | `#047C3F` |
-| `color/primary/700` | `#036131` |
-| `color/primary/800` | `#024B26` |
-| `color/primary/900` | `#02391D` |
-
-### red light (10)
-
-| Figma variable | Value |
-| --- | --- |
-| `color/red light/100` | `#F6C3BF` |
-| `color/red light/200` | `#F2A6A1` |
-| `color/red light/300` | `#EC7E76` |
-| `color/red light/400` | `#E9655B` |
-| `color/red light/50` | `#FCECEB` |
-| `color/red light/500` | `#E33E32` |
-| `color/red light/600` | `#CF382E` |
-| `color/red light/700` | `#A12C24` |
-| `color/red light/800` | `#7D221C` |
-| `color/red light/900` | `#5F1A15` |
-
-### secondary dark (9, deprecated)
-
-Từ 16/11/2026 các màu này đã gộp vào `color/neutral`; trong Figma chúng còn tồn tại với ghi chú `DEPRECATED` và không còn token hay component nào trỏ vào. Không dùng cho thiết kế mới.
-
-| Figma variable | Value |
-| --- | --- |
-| `color/secondary dark/10` | `#FDFDFD` |
-| `color/secondary dark/100` | `#E8E8E8` |
-| `color/secondary dark/200` | `#E1E1E1` |
-| `color/secondary dark/30` | `#F4F6F5` |
-| `color/secondary dark/300` | `#CECECE` |
-| `color/secondary dark/400` | `#BBBBBB` |
-| `color/secondary dark/50` | `#F0F0F0` |
-| `color/secondary dark/600` | `#828282` |
-| `color/secondary dark/700` | `#636363` |
-
-### semantic tokens (6)
-
-| Figma variable | Value |
-| --- | --- |
-| `color/semantic tokens/color-ai-2light-blue` | `#CCE8FE` |
-| `color/semantic tokens/color-ai-light-blue` | `#CDF1FF` |
-| `color/semantic tokens/color-ai-pink` | `#CDA0FF` |
-| `color/semantic tokens/color-ai-purple` | `#8489F5` |
-| `color/semantic tokens/color-ai-violet` | `#B591E9` |
-| `color/semantic tokens/color-ai-white` | `#F6F8FA` |
-
-### yellow (10)
-
-| Figma variable | Value |
-| --- | --- |
-| `color/yellow/100` | `#FDE6B6` |
-| `color/yellow/200` | `#FDD993` |
-| `color/yellow/300` | `#FCC862` |
-| `color/yellow/400` | `#FBBD43` |
-| `color/yellow/50` | `#FFF7E8` |
-| `color/yellow/500` | `#FAAD14` |
-| `color/yellow/600` | `#E49D12` |
-| `color/yellow/700` | `#B27B0E` |
-| `color/yellow/800` | `#8A5F0B` |
-| `color/yellow/900` | `#694908` |
-
-## Danh mục Alias theo Light và Dark
-
-293 variables trong `variables.alias.json` (snapshot 02/11/2026; các tham chiếu màu trung tính đọc lại từ Figma ngày 16/11/2026). Cột `Nguồn Light / Dark` giữ tên alias gốc nếu variable trỏ tới Primitive; dấu `-` nghĩa là Figma lưu giá trị trực tiếp. Đây là dữ liệu quan sát, không phải tên đã được chuẩn hóa.
+293 variables trong `variables.alias.json` (snapshot 02/11/2026; các tham chiếu màu trung tính đọc lại từ Figma ngày 16/11/2026). **Cột Light là phạm vi triển khai hiện tại; Dark chỉ là dữ liệu nguồn còn lưu, tạm ẩn khỏi sử dụng sản phẩm theo D9/D12.** Cột `Nguồn Light / Dark` giữ tên alias gốc nếu variable trỏ tới Primitive; dấu `-` nghĩa là Figma lưu giá trị trực tiếp. Đây là dữ liệu quan sát, không phải tên đã được chuẩn hóa.
 
 ### background (8)
 
@@ -633,7 +423,7 @@ Từ 16/11/2026 các màu này đã gộp vào `color/neutral`; trong Figma chú
 | `text/primary-green` | `#048845` | `#048845` | `color/primary/500` / `color/primary/500` |
 | `text/primary-white` | `#FFFFFF` | `#FFFFFF` | `color/base/white` / `color/base/white` |
 | `text/secondary` | `#7B7D80` | `#DFE3E8` | `color/neutral/700` / `color/neutral/400` |
-| `text/secondary-black (700)` | `#3C3C3C` | `#3C3C3C` | `color/neutral/900` / `color/neutral/900` |
+| `text/secondary-black-weak` | `#3C3C3C` | `#3C3C3C` | `color/neutral/900` / `color/neutral/900` |
 | `text/secondary-black (main)` | `#1F1F1F` | `#DFE3E8` | `color/neutral/950` / `color/neutral/400` |
 | `text/secondary-hover` | `#1F1F1F` | `#1F1F1F` | `color/neutral/950` / `color/neutral/950` |
 | `text/secondary-inverse` | `#DFE3E8` | `#9EA1A5` | `color/neutral/400` / `color/neutral/600` |
@@ -649,6 +439,6 @@ Từ 16/11/2026 các màu này đã gộp vào `color/neutral`; trong Figma chú
 ## Điểm cần review
 
 - Kiểm tra lại các tên Figma có khoảng trắng, sai chính tả hoặc state chưa thống nhất (`sematic`, `sucess`, `press`, `disable`, `siver`). Không đổi tên trong tài liệu này thay cho Figma.
-- `gray` và `secondary dark` đã gộp thành `color/neutral` (16/11/2026). `secondary light`, `red dark`, `orange` đã bị xóa khỏi Figma (16/11/2026); ba alias mode Dark ghi `treo` ở bảng dưới cần trỏ lại. Xác nhận vai trò của `green light` và các giá trị được lưu trực tiếp trong Alias trước khi chốt quy ước đặt tên.
-- Review các cặp màu chưa đạt ngưỡng contrast ở trên và kiểm tra state Light/Dark, overlay, chart, component theo màn hình thật.
+- `gray` và một phần `secondary dark` đã gộp thành `color/neutral` (16/11/2026); chín Primitive `secondary dark` còn lại đã DEPRECATED. `secondary light`, `red dark`, `orange` đã bị xóa khỏi Figma. Ba alias Dark mất nguồn được giữ nguyên theo quyết định hiện tại vì Dark ngoài phạm vi sản phẩm; chỉ xem xét rebind nếu sau này người dùng quyết định mở lại Dark. Xác nhận vai trò của `green light` và các giá trị được lưu trực tiếp trong Alias trước khi chốt quy ước đặt tên.
+- Review các cặp màu Light chưa đạt ngưỡng contrast ở trên và kiểm tra state, overlay, chart, component theo màn hình sản phẩm thực tế.
 - Khi Figma thay đổi: đọc lại variables/styles, cập nhật `variable-figma-export/` với ngày lấy dữ liệu, đối chiếu ID và alias, sửa bài này, build website và kiểm tra route `/foundation/colors/`.

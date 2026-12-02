@@ -1,0 +1,419 @@
+{
+  "checkedAt": "2026-11-27T07:26:05.379Z",
+  "verdict": "PASS",
+  "scope": "Source Light alias provenance and gate metadata only; native CSS consumption is checked after implementation READY",
+  "directBindings": 81,
+  "aliasRecords": 122,
+  "gates": {
+    "B": 49,
+    "A": 8,
+    "NOT_FOUND": 3,
+    "E": 21
+  },
+  "checks": [
+    {
+      "name": "raw successful payload equals parsed data",
+      "pass": true
+    },
+    {
+      "name": "all and only complete direct binding IDs",
+      "pass": true
+    },
+    {
+      "name": "unique alias records",
+      "pass": true
+    },
+    {
+      "name": "native mapping has all and only direct IDs",
+      "pass": true
+    },
+    {
+      "name": "independent Light alias resolution and CSS gates",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "closure has no unrelated records",
+      "pass": true,
+      "detail": {
+        "reached": 122,
+        "records": 122
+      }
+    },
+    {
+      "name": "no Dark mode record selected",
+      "pass": true,
+      "detail": [
+        "sm",
+        "Value",
+        "Accessible (Light Mode)",
+        "Light",
+        "Mode 1"
+      ]
+    },
+    {
+      "name": "all CSS name collisions have equal actual values",
+      "pass": true,
+      "detail": [
+        {
+          "cssName": "--sa-component-icon-common-primary-green",
+          "ids": [
+            "VariableID:150:707",
+            "VariableID:9cc60f902feddd6d3a7b156ac0ca62b2f0197288/15669:265"
+          ],
+          "values": [
+            {
+              "r": 0.01568627543747425,
+              "g": 0.5333333611488342,
+              "b": 0.2705882489681244,
+              "a": 1
+            },
+            {
+              "r": 0.01568627543747425,
+              "g": 0.5333333611488342,
+              "b": 0.2705882489681244,
+              "a": 1
+            }
+          ],
+          "equalValues": true
+        }
+      ]
+    }
+  ],
+  "blockedBindingsForDesignerReview": [
+    {
+      "id": "VariableID:33af805db07802bd30a1e53fff341697925f05d6/9700:83",
+      "name": "Text/text-white-on-color",
+      "gate": "NOT_FOUND",
+      "reasons": [],
+      "resolvedLight": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:939:397",
+      "name": "typography/size/fs-xs",
+      "gate": "E",
+      "reasons": [
+        "scale-order"
+      ],
+      "resolvedLight": 16
+    },
+    {
+      "id": "VariableID:939:420",
+      "name": "typography/weight/Semi",
+      "gate": "E",
+      "reasons": [
+        "naming"
+      ],
+      "resolvedLight": "Semi"
+    },
+    {
+      "id": "VariableID:160:444",
+      "name": "surface/neutral-white",
+      "gate": "E",
+      "reasons": [
+        "value-named"
+      ],
+      "resolvedLight": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:150:706",
+      "name": "text/primary-green",
+      "gate": "E",
+      "reasons": [
+        "value-named"
+      ],
+      "resolvedLight": {
+        "r": 0.01568627543747425,
+        "g": 0.5333333611488342,
+        "b": 0.2705882489681244,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:15:24",
+      "name": "text/gray-on-surface",
+      "gate": "E",
+      "reasons": [
+        "value-named",
+        "a11y:4.13"
+      ],
+      "resolvedLight": {
+        "r": 0.48235294222831726,
+        "g": 0.4901960790157318,
+        "b": 0.501960813999176,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:939:396",
+      "name": "typography/size/fs-2xl",
+      "gate": "E",
+      "reasons": [
+        "scale-order"
+      ],
+      "resolvedLight": 14
+    },
+    {
+      "id": "VariableID:4900:5252",
+      "name": "typography/size/fs-xl",
+      "gate": "E",
+      "reasons": [
+        "scale-order"
+      ],
+      "resolvedLight": 13
+    },
+    {
+      "id": "VariableID:2176:2111",
+      "name": "border/gray-stronger",
+      "gate": "E",
+      "reasons": [
+        "value-named",
+        "duplicate:border/secondary-disable"
+      ],
+      "resolvedLight": {
+        "r": 0.8745098114013672,
+        "g": 0.8901960849761963,
+        "b": 0.9098039269447327,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:3611:38412",
+      "name": "text/on-primary-black-weak",
+      "gate": "E",
+      "reasons": [
+        "value-named"
+      ],
+      "resolvedLight": {
+        "r": 0.23529411852359772,
+        "g": 0.250980406999588,
+        "b": 0.26274511218070984,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:4957:4966",
+      "name": "component/icon/common/link",
+      "gate": "E",
+      "reasons": [
+        "orphan"
+      ],
+      "resolvedLight": {
+        "r": 0.4901960790157318,
+        "g": 0.5882353186607361,
+        "b": 0.9607843160629272,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:4957:4924",
+      "name": "text/link",
+      "gate": "E",
+      "reasons": [
+        "duplicate:text/accent",
+        "a11y:3.48"
+      ],
+      "resolvedLight": {
+        "r": 0.3921568691730499,
+        "g": 0.5098039507865906,
+        "b": 0.9529411792755127,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:1047:451",
+      "name": "text/gray",
+      "gate": "E",
+      "reasons": [
+        "value-named",
+        "a11y:2.59"
+      ],
+      "resolvedLight": {
+        "r": 0.6196078658103943,
+        "g": 0.6313725709915161,
+        "b": 0.6470588445663452,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:4754:32691",
+      "name": "spacing/lg (Base)",
+      "gate": "E",
+      "reasons": [
+        "naming"
+      ],
+      "resolvedLight": 16
+    },
+    {
+      "id": "VariableID:44:48",
+      "name": "text/on-primary-white",
+      "gate": "E",
+      "reasons": [
+        "value-named",
+        "a11y:4.44"
+      ],
+      "resolvedLight": {
+        "r": 0.9882352948188782,
+        "g": 0.9882352948188782,
+        "b": 0.9921568632125854,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:4957:4987",
+      "name": "component/button/surface/integrity/link-default",
+      "gate": "E",
+      "reasons": [
+        "hardcode"
+      ],
+      "resolvedLight": {
+        "r": 0.9509614706039429,
+        "g": 0.959134578704834,
+        "b": 1,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:9cc60f902feddd6d3a7b156ac0ca62b2f0197288/15669:265",
+      "name": "component/icon/common/primary-green",
+      "gate": "NOT_FOUND",
+      "reasons": [],
+      "resolvedLight": {
+        "r": 0.01568627543747425,
+        "g": 0.5333333611488342,
+        "b": 0.2705882489681244,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:12:853",
+      "name": "text/primary-white",
+      "gate": "E",
+      "reasons": [
+        "value-named"
+      ],
+      "resolvedLight": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:160:443",
+      "name": "component/icon/common/secondary-gray",
+      "gate": "E",
+      "reasons": [
+        "orphan"
+      ],
+      "resolvedLight": {
+        "r": 0.6196078658103943,
+        "g": 0.6313725709915161,
+        "b": 0.6470588445663452,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:00cbad29e66150dee4837b2fd44ade72657406f0/16211:501",
+      "name": "Primary/Normal",
+      "gate": "NOT_FOUND",
+      "reasons": [],
+      "resolvedLight": {
+        "r": 0,
+        "g": 0.39999985694885254,
+        "b": 1,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:44:42",
+      "name": "text/success",
+      "gate": "E",
+      "reasons": [
+        "a11y:3.68"
+      ],
+      "resolvedLight": {
+        "r": 0.13333334028720856,
+        "g": 0.6039215922355652,
+        "b": 0.08627451211214066,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:200:1156",
+      "name": "text/warning",
+      "gate": "E",
+      "reasons": [
+        "a11y:1.90"
+      ],
+      "resolvedLight": {
+        "r": 0.9803921580314636,
+        "g": 0.6784313917160034,
+        "b": 0.0784313753247261,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:44:45",
+      "name": "text/danger",
+      "gate": "E",
+      "reasons": [
+        "a11y:4.20"
+      ],
+      "resolvedLight": {
+        "r": 0.8901960849761963,
+        "g": 0.24313725531101227,
+        "b": 0.19607843458652496,
+        "a": 1
+      }
+    },
+    {
+      "id": "VariableID:50:105",
+      "name": "surface/info",
+      "gate": "E",
+      "reasons": [
+        "duplicate:surface/accent"
+      ],
+      "resolvedLight": {
+        "r": 0.239215686917305,
+        "g": 0.38823530077934265,
+        "b": 0.9411764740943909,
+        "a": 1
+      }
+    }
+  ],
+  "collisions": [
+    {
+      "cssName": "--sa-component-icon-common-primary-green",
+      "ids": [
+        "VariableID:150:707",
+        "VariableID:9cc60f902feddd6d3a7b156ac0ca62b2f0197288/15669:265"
+      ],
+      "values": [
+        {
+          "r": 0.01568627543747425,
+          "g": 0.5333333611488342,
+          "b": 0.2705882489681244,
+          "a": 1
+        },
+        {
+          "r": 0.01568627543747425,
+          "g": 0.5333333611488342,
+          "b": 0.2705882489681244,
+          "a": 1
+        }
+      ],
+      "equalValues": true
+    }
+  ]
+}

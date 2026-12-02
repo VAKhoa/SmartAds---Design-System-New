@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-01T01:49:53.375Z",
+  "verdict": "FAIL",
+  "checks": [
+    {
+      "name": "Example 1: keyboard CSS copy, native HTML pair, preview parity and handoff class coverage",
+      "pass": true,
+      "classes": 29
+    },
+    {
+      "name": "Example 2: keyboard CSS copy, native HTML pair, preview parity and handoff class coverage",
+      "pass": true,
+      "classes": 19
+    },
+    {
+      "name": "Example CSS closure assertion",
+      "pass": false,
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false"
+    }
+  ],
+  "requests": [],
+  "errors": [],
+  "scope": "Targeted closure of example CSS copy and standalone dependency coverage; previous complete native/UI checks retained"
+}

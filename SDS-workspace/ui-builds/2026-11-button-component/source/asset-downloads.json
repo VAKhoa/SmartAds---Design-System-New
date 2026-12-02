@@ -1,0 +1,1152 @@
+[
+  {
+    "id": "asset-0",
+    "groupId": "asset-0",
+    "status": "downloaded",
+    "file": "assets/asset-0.svg",
+    "publicPath": "/figma/button/asset-0.svg",
+    "width": 24,
+    "height": 24,
+    "viewBox": "0 0 24 24",
+    "sha256": "7094e02c598a919cf9c39699394dcfea8be581ed094525c78d372dc85782677d",
+    "sizeBytes": 1343,
+    "sourceNodeId": "4772:61161",
+    "imageNodeId": "4772:61161",
+    "sourcePayload": "design/4772-61266.json",
+    "mappingProof": {
+      "kind": "exact-root-asset",
+      "wholeNodeEquivalent": true
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-1",
+    "groupId": "asset-1",
+    "status": "downloaded",
+    "file": "assets/asset-1.svg",
+    "publicPath": "/figma/button/asset-1.svg",
+    "width": 24,
+    "height": 24,
+    "viewBox": "0 0 24 24",
+    "sha256": "97637729f4802a8c6d9a16a8f0a1cb746c2394b5f0ce2142519fe3ba3904a49f",
+    "sizeBytes": 1344,
+    "sourceNodeId": "4772:61164",
+    "imageNodeId": "4772:61164",
+    "sourcePayload": "design/4772-61266.json",
+    "mappingProof": {
+      "kind": "exact-root-asset",
+      "wholeNodeEquivalent": true
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-2",
+    "groupId": "asset-2",
+    "status": "downloaded",
+    "file": "assets/asset-2.svg",
+    "publicPath": "/figma/button/asset-2.svg",
+    "width": 20,
+    "height": 20,
+    "viewBox": "0 0 20 20",
+    "sha256": "3732e91dd134242fa72b1b18f4208491d7998135d32e0798d0769774bcd14a05",
+    "sizeBytes": 2189,
+    "sourceNodeId": "4900:2837",
+    "imageNodeId": "4900:2837",
+    "sourcePayload": "design/4900-2836.json",
+    "mappingProof": {
+      "kind": "exact-root-asset",
+      "wholeNodeEquivalent": true
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-3",
+    "groupId": "asset-3",
+    "status": "downloaded",
+    "file": "assets/asset-3.svg",
+    "publicPath": "/figma/button/asset-3.svg",
+    "width": 20,
+    "height": 20,
+    "viewBox": "0 0 20 20",
+    "sha256": "63f94d2a7f3c6600d6acbb562315321dc730a335001b91a22db783daca3b1c75",
+    "sizeBytes": 2190,
+    "sourceNodeId": "4900:2840",
+    "imageNodeId": "4900:2840",
+    "sourcePayload": "design/4900-2836.json",
+    "mappingProof": {
+      "kind": "exact-root-asset",
+      "wholeNodeEquivalent": true
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-4",
+    "groupId": "asset-4",
+    "status": "downloaded",
+    "file": "assets/asset-4.svg",
+    "publicPath": "/figma/button/asset-4.svg",
+    "width": 16,
+    "height": 16,
+    "viewBox": "0 0 16 16",
+    "sha256": "af3badd782285728464dc14566452415e8127e0d7d1ef198dfc5249d2a1c6c01",
+    "sizeBytes": 2061,
+    "sourceNodeId": "4900:4661",
+    "imageNodeId": "4900:4661",
+    "sourcePayload": "design/4900-4660.json",
+    "mappingProof": {
+      "kind": "exact-root-asset",
+      "wholeNodeEquivalent": true
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-5",
+    "groupId": "asset-5",
+    "status": "downloaded",
+    "file": "assets/asset-5.svg",
+    "publicPath": "/figma/button/asset-5.svg",
+    "width": 16,
+    "height": 16,
+    "viewBox": "0 0 16 16",
+    "sha256": "02ac1461fa397937734a68926ec57804d10749cdf88a67d70bedb82160937c72",
+    "sizeBytes": 2062,
+    "sourceNodeId": "4900:4664",
+    "imageNodeId": "4900:4664",
+    "sourcePayload": "design/4900-4660.json",
+    "mappingProof": {
+      "kind": "exact-root-asset",
+      "wholeNodeEquivalent": true
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-6",
+    "groupId": "asset-6",
+    "status": "downloaded",
+    "file": "assets/asset-6.svg",
+    "publicPath": "/figma/button/asset-6.svg",
+    "width": 24,
+    "height": 24,
+    "viewBox": "0 0 24 24",
+    "sha256": "dc4c4d528ee4d138bf18c51ab47ede71cd6219f9a3f9692189f93fd0977df4c2",
+    "sizeBytes": 534,
+    "sourceNodeId": "4880:64277",
+    "imageNodeId": "I4880:64277;1:8189",
+    "sourcePayload": "design/4880-64276.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I4880:64277;1:8189",
+          "parentId": "4880:64277",
+          "x": 0,
+          "y": 0,
+          "width": 24,
+          "height": 24,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-7",
+    "groupId": "asset-7",
+    "status": "downloaded",
+    "file": "assets/asset-7.svg",
+    "publicPath": "/figma/button/asset-7.svg",
+    "width": 24,
+    "height": 24,
+    "viewBox": "0 0 24 24",
+    "sha256": "a77afeaa555c6f35a5f6be699d643d33b1b1317481d854ab5b9be3dd81d13ba1",
+    "sizeBytes": 538,
+    "sourceNodeId": "4880:64280",
+    "imageNodeId": "I4880:64280;1:8226",
+    "sourcePayload": "design/4880-64276.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I4880:64280;1:8226",
+          "parentId": "4880:64280",
+          "x": 0,
+          "y": 0,
+          "width": 24,
+          "height": 24,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-8",
+    "groupId": "asset-8",
+    "status": "downloaded",
+    "file": "assets/asset-8.svg",
+    "publicPath": "/figma/button/asset-8.svg",
+    "width": 20,
+    "height": 20,
+    "viewBox": "0 0 20 20",
+    "sha256": "bf160e6c35c20ffef88f0169b26d6b69a494617815818eea8fd77278ea6165dc",
+    "sizeBytes": 551,
+    "sourceNodeId": "4900:2843",
+    "imageNodeId": "I4900:2843;1:8189",
+    "sourcePayload": "design/4900-2842.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I4900:2843;1:8189",
+          "parentId": "4900:2843",
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 20,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-9",
+    "groupId": "asset-9",
+    "status": "downloaded",
+    "file": "assets/asset-9.svg",
+    "publicPath": "/figma/button/asset-9.svg",
+    "width": 20,
+    "height": 20,
+    "viewBox": "0 0 20 20",
+    "sha256": "69d7f25f19780d7fa682f825056924f3f10166faa4df679a8a69629d8a42c999",
+    "sizeBytes": 554,
+    "sourceNodeId": "4900:2846",
+    "imageNodeId": "I4900:2846;1:8226",
+    "sourcePayload": "design/4900-2842.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I4900:2846;1:8226",
+          "parentId": "4900:2846",
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 20,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-10",
+    "groupId": "asset-10",
+    "status": "downloaded",
+    "file": "assets/asset-10.svg",
+    "publicPath": "/figma/button/asset-10.svg",
+    "width": 16,
+    "height": 16,
+    "viewBox": "0 0 16 16",
+    "sha256": "f535002c9e41d395323c623743178b0701da647e3796300a3ee13c3ebf5fdd05",
+    "sizeBytes": 547,
+    "sourceNodeId": "4900:4667",
+    "imageNodeId": "I4900:4667;1:8189",
+    "sourcePayload": "design/4900-4666.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I4900:4667;1:8189",
+          "parentId": "4900:4667",
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "height": 16,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-11",
+    "groupId": "asset-11",
+    "status": "downloaded",
+    "file": "assets/asset-11.svg",
+    "publicPath": "/figma/button/asset-11.svg",
+    "width": 16,
+    "height": 16,
+    "viewBox": "0 0 16 16",
+    "sha256": "e8ffb5d7bf1bb89cded5142dbb32474042cda5e59b02ad83fcccf3c95394fe10",
+    "sizeBytes": 548,
+    "sourceNodeId": "4900:4670",
+    "imageNodeId": "I4900:4670;1:8226",
+    "sourcePayload": "design/4900-4666.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I4900:4670;1:8226",
+          "parentId": "4900:4670",
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "height": 16,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-12",
+    "groupId": "asset-12",
+    "status": "downloaded",
+    "file": "assets/asset-12.svg",
+    "publicPath": "/figma/button/asset-12.svg",
+    "width": 24,
+    "height": 24,
+    "viewBox": "0 0 24 24",
+    "sha256": "5e94b22f0cc05451d1424a4d3df027d3e25de163cbc00fbaa4e68799b651c44f",
+    "sizeBytes": 538,
+    "sourceNodeId": "4925:53785",
+    "imageNodeId": "I4925:53785;1:8189",
+    "sourcePayload": "design/4925-53784.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I4925:53785;1:8189",
+          "parentId": "4925:53785",
+          "x": 0,
+          "y": 0,
+          "width": 24,
+          "height": 24,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-13",
+    "groupId": "asset-13",
+    "status": "downloaded",
+    "file": "assets/asset-13.svg",
+    "publicPath": "/figma/button/asset-13.svg",
+    "width": 20,
+    "height": 20,
+    "viewBox": "0 0 20 20",
+    "sha256": "4194f1e617c68affef43f032533a56e68613aae1cdcecd6ff507fab1f321dd61",
+    "sizeBytes": 555,
+    "sourceNodeId": "4912:6623",
+    "imageNodeId": "I4912:6623;1:8189",
+    "sourcePayload": "design/4912-6622.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I4912:6623;1:8189",
+          "parentId": "4912:6623",
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 20,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-14",
+    "groupId": "asset-14",
+    "status": "downloaded",
+    "file": "assets/asset-14.svg",
+    "publicPath": "/figma/button/asset-14.svg",
+    "width": 16,
+    "height": 16,
+    "viewBox": "0 0 16 16",
+    "sha256": "63498f19a7503089c3c148ed68395f474d91659e6388d38ce66b67165f8fb358",
+    "sizeBytes": 551,
+    "sourceNodeId": "4957:12274",
+    "imageNodeId": "I4957:12274;1:8189",
+    "sourcePayload": "design/4957-12273.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I4957:12274;1:8189",
+          "parentId": "4957:12274",
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "height": 16,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-18",
+    "groupId": "asset-18",
+    "status": "downloaded",
+    "file": "assets/asset-18.svg",
+    "publicPath": "/figma/button/asset-18.svg",
+    "width": 20,
+    "height": 20,
+    "viewBox": "0 0 20 20",
+    "sha256": "170ce23030e01908cdad236ddca6a312be9f2593ef9d1fafc954d546e19d9098",
+    "sizeBytes": 558,
+    "sourceNodeId": "6237:22033",
+    "imageNodeId": "I6237:22033;1:8226",
+    "sourcePayload": "design/6237-22030.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I6237:22033;1:8226",
+          "parentId": "6237:22033",
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 20,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-27"
+  },
+  {
+    "id": "asset-15",
+    "groupId": "asset-15",
+    "status": "downloaded",
+    "file": "assets/asset-15.svg",
+    "publicPath": "/figma/button/asset-15.svg",
+    "width": 24,
+    "height": 24,
+    "viewBox": "0 0 24 24",
+    "sha256": "eae6f5ec28c1f1eef42087a905d62fc719796524065211067753a6b49a8e8915",
+    "sizeBytes": 538,
+    "sourceNodeId": "4886:64744",
+    "imageNodeId": "I4886:64744;1:8189",
+    "sourcePayload": "icon-design/asset-15.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I4886:64744;1:8189",
+          "parentId": "4886:64744",
+          "x": 0,
+          "y": 0,
+          "width": 24,
+          "height": 24,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-16",
+    "groupId": "asset-16",
+    "status": "downloaded",
+    "file": "assets/asset-16.svg",
+    "publicPath": "/figma/button/asset-16.svg",
+    "width": 24,
+    "height": 24,
+    "viewBox": "0 0 24 24",
+    "sha256": "d89af4081dba6321cbe2ed66be48c2dc70591202ed22f4b48bbfdb46a66511f9",
+    "sizeBytes": 542,
+    "sourceNodeId": "4886:64747",
+    "imageNodeId": "I4886:64747;1:8226",
+    "sourcePayload": "icon-design/asset-16.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I4886:64747;1:8226",
+          "parentId": "4886:64747",
+          "x": 0,
+          "y": 0,
+          "width": 24,
+          "height": 24,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-17",
+    "groupId": "asset-17",
+    "status": "downloaded",
+    "file": "assets/asset-17.svg",
+    "publicPath": "/figma/button/asset-17.svg",
+    "width": 20,
+    "height": 20,
+    "viewBox": "0 0 20 20",
+    "sha256": "4194f1e617c68affef43f032533a56e68613aae1cdcecd6ff507fab1f321dd61",
+    "sizeBytes": 555,
+    "sourceNodeId": "5061:8618",
+    "imageNodeId": "I5061:8618;1:8189",
+    "sourcePayload": "icon-design/asset-17.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I5061:8618;1:8189",
+          "parentId": "5061:8618",
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 20,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-19",
+    "groupId": "asset-19",
+    "status": "downloaded",
+    "file": "assets/asset-19.svg",
+    "publicPath": "/figma/button/asset-19.svg",
+    "width": 16,
+    "height": 16,
+    "viewBox": "0 0 16 16",
+    "sha256": "63498f19a7503089c3c148ed68395f474d91659e6388d38ce66b67165f8fb358",
+    "sizeBytes": 551,
+    "sourceNodeId": "5128:7986",
+    "imageNodeId": "I5128:7986;1:8189",
+    "sourcePayload": "icon-design/asset-19.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I5128:7986;1:8189",
+          "parentId": "5128:7986",
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "height": 16,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-20",
+    "groupId": "asset-20",
+    "status": "downloaded",
+    "file": "assets/asset-20.svg",
+    "publicPath": "/figma/button/asset-20.svg",
+    "width": 16,
+    "height": 16,
+    "viewBox": "0 0 16 16",
+    "sha256": "0d8887e882a65e9d862752bf6bed742fe974531109a2909e35eaecc9483b3d8d",
+    "sizeBytes": 552,
+    "sourceNodeId": "5128:7989",
+    "imageNodeId": "I5128:7989;1:8226",
+    "sourcePayload": "icon-design/asset-20.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I5128:7989;1:8226",
+          "parentId": "5128:7989",
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "height": 16,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-21",
+    "groupId": "asset-21",
+    "status": "downloaded",
+    "file": "assets/asset-21.svg",
+    "publicPath": "/figma/button/asset-21.svg",
+    "width": 24,
+    "height": 24,
+    "viewBox": "0 0 24 24",
+    "sha256": "eae6f5ec28c1f1eef42087a905d62fc719796524065211067753a6b49a8e8915",
+    "sizeBytes": 538,
+    "sourceNodeId": "4888:1883",
+    "imageNodeId": "I4888:1883;1:8189",
+    "sourcePayload": "icon-design/asset-21.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I4888:1883;1:8189",
+          "parentId": "4888:1883",
+          "x": 0,
+          "y": 0,
+          "width": 24,
+          "height": 24,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-22",
+    "groupId": "asset-22",
+    "status": "downloaded",
+    "file": "assets/asset-22.svg",
+    "publicPath": "/figma/button/asset-22.svg",
+    "width": 20,
+    "height": 20,
+    "viewBox": "0 0 20 20",
+    "sha256": "4194f1e617c68affef43f032533a56e68613aae1cdcecd6ff507fab1f321dd61",
+    "sizeBytes": 555,
+    "sourceNodeId": "5061:8634",
+    "imageNodeId": "I5061:8634;1:8189",
+    "sourcePayload": "icon-design/asset-22.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I5061:8634;1:8189",
+          "parentId": "5061:8634",
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 20,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-23",
+    "groupId": "asset-23",
+    "status": "downloaded",
+    "file": "assets/asset-23.svg",
+    "publicPath": "/figma/button/asset-23.svg",
+    "width": 16,
+    "height": 16,
+    "viewBox": "0 0 16 16",
+    "sha256": "63498f19a7503089c3c148ed68395f474d91659e6388d38ce66b67165f8fb358",
+    "sizeBytes": 551,
+    "sourceNodeId": "5128:8002",
+    "imageNodeId": "I5128:8002;1:8189",
+    "sourcePayload": "icon-design/asset-23.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I5128:8002;1:8189",
+          "parentId": "5128:8002",
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "height": 16,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-24",
+    "groupId": "asset-24",
+    "status": "downloaded",
+    "file": "assets/asset-24.svg",
+    "publicPath": "/figma/button/asset-24.svg",
+    "width": 20,
+    "height": 20,
+    "viewBox": "0 0 20 20",
+    "sha256": "e13912470df1bf219d7aee49b376eed2a79d46e74250433361343b8f0505b42b",
+    "sizeBytes": 2209,
+    "sourceNodeId": "12929:15906",
+    "imageNodeId": "12929:15906",
+    "sourcePayload": "icon-design/asset-24.json",
+    "mappingProof": {
+      "kind": "exact-root-asset",
+      "wholeNodeEquivalent": true
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-25",
+    "groupId": "asset-25",
+    "status": "downloaded",
+    "file": "assets/asset-25.svg",
+    "publicPath": "/figma/button/asset-25.svg",
+    "width": 20,
+    "height": 20,
+    "viewBox": "0 0 20 20",
+    "sha256": "e3c1be4ec8656ed97996adf2a97d7963457fe647266c7bd734184f796c57c2d1",
+    "sizeBytes": 2210,
+    "sourceNodeId": "12929:15909",
+    "imageNodeId": "12929:15909",
+    "sourcePayload": "icon-design/asset-25.json",
+    "mappingProof": {
+      "kind": "exact-root-asset",
+      "wholeNodeEquivalent": true
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-26",
+    "groupId": "asset-26",
+    "status": "downloaded",
+    "file": "assets/asset-26.svg",
+    "publicPath": "/figma/button/asset-26.svg",
+    "width": 20,
+    "height": 20,
+    "viewBox": "0 0 20 20",
+    "sha256": "4cb56497cff1036552bbff913701648e799731d922b4f1d4663bb5e309c8c406",
+    "sizeBytes": 623,
+    "sourceNodeId": "12929:15918",
+    "imageNodeId": "I12929:15918;1:8189",
+    "sourcePayload": "icon-design/asset-26.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I12929:15918;1:8189",
+          "parentId": "12929:15918",
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 20,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-27",
+    "groupId": "asset-27",
+    "status": "downloaded",
+    "file": "assets/asset-27.svg",
+    "publicPath": "/figma/button/asset-27.svg",
+    "width": 20,
+    "height": 20,
+    "viewBox": "0 0 20 20",
+    "sha256": "c816d71dd59862a5e995b10e92a052bb26dd90273a7a1d5a9955ed4d23b9dddb",
+    "sizeBytes": 626,
+    "sourceNodeId": "12929:15921",
+    "imageNodeId": "I12929:15921;1:8226",
+    "sourcePayload": "icon-design/asset-27.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I12929:15921;1:8226",
+          "parentId": "12929:15921",
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 20,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-28",
+    "groupId": "asset-28",
+    "status": "downloaded",
+    "file": "assets/asset-28.svg",
+    "publicPath": "/figma/button/asset-28.svg",
+    "width": 20,
+    "height": 20,
+    "viewBox": "0 0 20 20",
+    "sha256": "fe30781abfdd2dc6fa98893c8a5a58a5ed66feadbc95fc2e346f8acc0505315d",
+    "sizeBytes": 558,
+    "sourceNodeId": "12929:15964",
+    "imageNodeId": "I12929:15964;1:8226",
+    "sourcePayload": "icon-design/asset-28.json",
+    "mappingProof": {
+      "kind": "same-size-glyph-with-native-wrapper-paint",
+      "wholeNodeEquivalent": false,
+      "chain": [
+        {
+          "nodeId": "I12929:15964;1:8226",
+          "parentId": "12929:15964",
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 20,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": "12929:15964"
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-29",
+    "groupId": "asset-29",
+    "status": "downloaded",
+    "file": "assets/asset-29.svg",
+    "publicPath": "/figma/button/asset-29.svg",
+    "width": 20,
+    "height": 20,
+    "viewBox": "0 0 20 20",
+    "sha256": "669b388e7a37c3964dec04533fba39c4c35de95768f92e57d767c43fd0a0b2f2",
+    "sizeBytes": 558,
+    "sourceNodeId": "12936:39599",
+    "imageNodeId": "I12936:39599;1:8226",
+    "sourcePayload": "icon-design/asset-29.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I12936:39599;1:8226",
+          "parentId": "12936:39599",
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 20,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-30",
+    "groupId": "asset-30",
+    "status": "downloaded",
+    "file": "assets/asset-30.svg",
+    "publicPath": "/figma/button/asset-30.svg",
+    "width": 24,
+    "height": 24,
+    "viewBox": "0 0 24 24",
+    "sha256": "979e139888b0b1936252d840de66b738529039191e0ba372719a838cb10b83d4",
+    "sizeBytes": 610,
+    "sourceNodeId": "12932:597021",
+    "imageNodeId": "I12932:597021;1:8226",
+    "sourcePayload": "icon-design/asset-30.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I12932:597021;1:8226",
+          "parentId": "12932:597021",
+          "x": 0,
+          "y": 0,
+          "width": 24,
+          "height": 24,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-31",
+    "groupId": "asset-31",
+    "status": "downloaded",
+    "file": "assets/asset-31.svg",
+    "publicPath": "/figma/button/asset-31.svg",
+    "width": 16,
+    "height": 16,
+    "viewBox": "0 0 16 16",
+    "sha256": "f09bcb504f99578c04448cab87d6a4976af70226b5602862ec61737fc864e2cf",
+    "sizeBytes": 620,
+    "sourceNodeId": "12930:16832",
+    "imageNodeId": "I12930:16832;1:8226",
+    "sourcePayload": "icon-design/asset-31.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I12930:16832;1:8226",
+          "parentId": "12930:16832",
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "height": 16,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-32",
+    "groupId": "asset-32",
+    "status": "downloaded",
+    "file": "assets/asset-32.svg",
+    "publicPath": "/figma/button/asset-32.svg",
+    "width": 16,
+    "height": 16,
+    "viewBox": "0 0 16 16",
+    "sha256": "76a25969f0c5d01a4c8d1dd35a90e84312beb53c15d6b5a0969d27bba6759146",
+    "sizeBytes": 552,
+    "sourceNodeId": "12230:524316",
+    "imageNodeId": "I12230:524316;1:8226",
+    "sourcePayload": "icon-design/asset-32.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I12230:524316;1:8226",
+          "parentId": "12230:524316",
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "height": 16,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-33",
+    "groupId": "asset-33",
+    "status": "downloaded",
+    "file": "assets/asset-33.svg",
+    "publicPath": "/figma/button/asset-33.svg",
+    "width": 16,
+    "height": 16,
+    "viewBox": "0 0 16 16",
+    "sha256": "0d8887e882a65e9d862752bf6bed742fe974531109a2909e35eaecc9483b3d8d",
+    "sizeBytes": 552,
+    "sourceNodeId": "12932:598077",
+    "imageNodeId": "I12932:598077;1:8226",
+    "sourcePayload": "icon-design/asset-33.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I12932:598077;1:8226",
+          "parentId": "12932:598077",
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "height": 16,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-34",
+    "groupId": "asset-34",
+    "status": "downloaded",
+    "file": "assets/asset-34.svg",
+    "publicPath": "/figma/button/asset-34.svg",
+    "width": 16,
+    "height": 16,
+    "viewBox": "0 0 16 16",
+    "sha256": "71332c6d033f6d97087db60da5f2387702c5eeaac8066919bbd4f433786dc4f7",
+    "sizeBytes": 552,
+    "sourceNodeId": "12936:38091",
+    "imageNodeId": "I12936:38091;1:8226",
+    "sourcePayload": "icon-design/asset-34.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I12936:38091;1:8226",
+          "parentId": "12936:38091",
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "height": 16,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-35",
+    "groupId": "asset-35",
+    "status": "downloaded",
+    "file": "assets/asset-35.svg",
+    "publicPath": "/figma/button/asset-35.svg",
+    "width": 16,
+    "height": 16,
+    "viewBox": "0 0 16 16",
+    "sha256": "0d8887e882a65e9d862752bf6bed742fe974531109a2909e35eaecc9483b3d8d",
+    "sizeBytes": 552,
+    "sourceNodeId": "12936:35466",
+    "imageNodeId": "I12936:35466;1:8226",
+    "sourcePayload": "icon-design/asset-35.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I12936:35466;1:8226",
+          "parentId": "12936:35466",
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "height": 16,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-36",
+    "groupId": "asset-36",
+    "status": "downloaded",
+    "file": "assets/asset-36.svg",
+    "publicPath": "/figma/button/asset-36.svg",
+    "width": 16,
+    "height": 16,
+    "viewBox": "0 0 16 16",
+    "sha256": "870a831c3dc81a7923d4b4081c949e4d3cde6640113158a636a57767b569198d",
+    "sizeBytes": 620,
+    "sourceNodeId": "12932:586390",
+    "imageNodeId": "I12932:586390;1:8226",
+    "sourcePayload": "icon-design/asset-36.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I12932:586390;1:8226",
+          "parentId": "12932:586390",
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "height": 16,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  },
+  {
+    "id": "asset-37",
+    "groupId": "asset-37",
+    "status": "downloaded",
+    "file": "assets/asset-37.svg",
+    "publicPath": "/figma/button/asset-37.svg",
+    "width": 24,
+    "height": 24,
+    "viewBox": "0 0 24 24",
+    "sha256": "69c563a0b1e12a908b5a125c1f9e1b82db6ae5041d7c1cb04b8158221ae3d6a4",
+    "sizeBytes": 606,
+    "sourceNodeId": "12932:17926",
+    "imageNodeId": "I12932:17926;1:8189",
+    "sourcePayload": "icon-design/asset-37.json",
+    "mappingProof": {
+      "kind": "same-size-zero-offset-sole-transparent-chain",
+      "wholeNodeEquivalent": true,
+      "chain": [
+        {
+          "nodeId": "I12932:17926;1:8189",
+          "parentId": "12932:17926",
+          "x": 0,
+          "y": 0,
+          "width": 24,
+          "height": 24,
+          "rotation": 0,
+          "opacity": 1
+        }
+      ],
+      "wrapperPaintOwner": null
+    },
+    "sourceReadDate": "2026-11-30"
+  }
+]

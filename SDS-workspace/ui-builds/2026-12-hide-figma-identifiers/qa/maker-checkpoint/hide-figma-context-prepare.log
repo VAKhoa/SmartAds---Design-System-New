@@ -1,0 +1,6 @@
+
+> smartads-sds-docs@0.2.0 prepare:content
+> node scripts/prepare.mjs
+
+Prepared MingCute 3.1.0: 2263 names × 2 styles.
+Prepared 19 documentation pages and the Figma theme.

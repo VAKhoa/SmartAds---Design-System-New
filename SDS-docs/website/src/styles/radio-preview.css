@@ -1,0 +1,9 @@
+/* Docs controls only. Product Radio CSS is isolated inside the preview iframe. */
+.sa-radio-viewer { margin: 48px 0; min-width: 0; scroll-margin-top: 90px; }
+.sa-radio-mode { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
+.sa-radio-mode button { padding: 8px 12px; border: 1px solid var(--sa-docs-border); border-radius: 6px; color: var(--sa-docs-heading); background: var(--sa-docs-bg); font: inherit; font-size: 13px; line-height: 2; cursor: pointer; }
+.sa-radio-mode button[aria-pressed="true"] { border-color: var(--sa-docs-primary); background: var(--sa-docs-selected); }
+.sa-radio-filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sa-radio-viewer-note { color: var(--sa-docs-muted); font-size: 13px; line-height: 2; margin: 16px 0; }
+.sa-radio-viewer .sa-code-preview iframe { min-height: 180px; }
+@media (max-width: 767px) { .sa-radio-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } .sa-radio-filters > label:first-child { grid-column: 1 / -1; } }

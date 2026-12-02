@@ -1,0 +1,109 @@
+{
+  "batchId": "icons-2026-11-30-02",
+  "calls": [
+    {
+      "tool": "get_design_context",
+      "arguments": {
+        "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+        "nodeId": "5128:8002",
+        "sessionId": "c49f8454-5b2a-4e38-8509-6b014e5eabe6",
+        "clientLanguages": "html,css,javascript",
+        "clientFrameworks": "none",
+        "skillNames": "figma-design-to-code",
+        "excludeScreenshot": true
+      },
+      "output": "icon-design/asset-23.json"
+    },
+    {
+      "tool": "get_design_context",
+      "arguments": {
+        "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+        "nodeId": "12929:15906",
+        "sessionId": "c49f8454-5b2a-4e38-8509-6b014e5eabe6",
+        "clientLanguages": "html,css,javascript",
+        "clientFrameworks": "none",
+        "skillNames": "figma-design-to-code",
+        "excludeScreenshot": true
+      },
+      "output": "icon-design/asset-24.json"
+    },
+    {
+      "tool": "get_design_context",
+      "arguments": {
+        "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+        "nodeId": "12929:15909",
+        "sessionId": "c49f8454-5b2a-4e38-8509-6b014e5eabe6",
+        "clientLanguages": "html,css,javascript",
+        "clientFrameworks": "none",
+        "skillNames": "figma-design-to-code",
+        "excludeScreenshot": true
+      },
+      "output": "icon-design/asset-25.json"
+    },
+    {
+      "tool": "get_design_context",
+      "arguments": {
+        "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+        "nodeId": "12929:15918",
+        "sessionId": "c49f8454-5b2a-4e38-8509-6b014e5eabe6",
+        "clientLanguages": "html,css,javascript",
+        "clientFrameworks": "none",
+        "skillNames": "figma-design-to-code",
+        "excludeScreenshot": true
+      },
+      "output": "icon-design/asset-26.json"
+    },
+    {
+      "tool": "get_design_context",
+      "arguments": {
+        "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+        "nodeId": "12929:15921",
+        "sessionId": "c49f8454-5b2a-4e38-8509-6b014e5eabe6",
+        "clientLanguages": "html,css,javascript",
+        "clientFrameworks": "none",
+        "skillNames": "figma-design-to-code",
+        "excludeScreenshot": true
+      },
+      "output": "icon-design/asset-27.json"
+    },
+    {
+      "tool": "get_design_context",
+      "arguments": {
+        "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+        "nodeId": "12929:15964",
+        "sessionId": "c49f8454-5b2a-4e38-8509-6b014e5eabe6",
+        "clientLanguages": "html,css,javascript",
+        "clientFrameworks": "none",
+        "skillNames": "figma-design-to-code",
+        "excludeScreenshot": true
+      },
+      "output": "icon-design/asset-28.json"
+    },
+    {
+      "tool": "get_design_context",
+      "arguments": {
+        "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+        "nodeId": "12936:39599",
+        "sessionId": "c49f8454-5b2a-4e38-8509-6b014e5eabe6",
+        "clientLanguages": "html,css,javascript",
+        "clientFrameworks": "none",
+        "skillNames": "figma-design-to-code",
+        "excludeScreenshot": true
+      },
+      "output": "icon-design/asset-29.json"
+    },
+    {
+      "tool": "get_design_context",
+      "arguments": {
+        "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+        "nodeId": "12932:597021",
+        "sessionId": "c49f8454-5b2a-4e38-8509-6b014e5eabe6",
+        "clientLanguages": "html,css,javascript",
+        "clientFrameworks": "none",
+        "skillNames": "figma-design-to-code",
+        "excludeScreenshot": true
+      },
+      "output": "icon-design/asset-30.json"
+    }
+  ]
+}

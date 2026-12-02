@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-11-30T02:22:09.498Z",
+  "rendererSHA256": "b0b58df97b6b2e445cfdfe36aea6ea9dd588319bbbca480a813bec178f55156d",
+  "groups": 613,
+  "variants": 3045,
+  "compileErrors": [],
+  "labeledGroups": 456,
+  "groupsMissingBoundFontFamilyCSS": 0,
+  "undefinedTraceIDs": 0,
+  "verdict": "PASS"
+}

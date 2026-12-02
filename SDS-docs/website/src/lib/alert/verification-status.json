@@ -1,0 +1,627 @@
+{
+ "generated": "2026-12-02",
+ "figmaReadDate": "2026-12-02",
+ "legend": {
+  "read": "có design context Figma của chính variant (đọc 02/12/2026)",
+  "inferred": "Suy từ biến thể cùng bộ, chưa đối chiếu Figma",
+  "unverified": "[UNVERIFIED] chưa có nguồn style, trang minh họa ghi chú thay vì mẫu"
+ },
+ "counts": {
+  "read": 56,
+  "inferred": 57,
+  "unverified": 4
+ },
+ "bySet": {
+  "inline-alert": {
+   "read": 16,
+   "inferred": 32,
+   "unverified": 4
+  },
+  "alert-plain-inline": {
+   "read": 27,
+   "inferred": 0,
+   "unverified": 0
+  },
+  "toast-alert": {
+   "read": 11,
+   "inferred": 25,
+   "unverified": 0
+  },
+  "_notification-alert": {
+   "read": 2,
+   "inferred": 0,
+   "unverified": 0
+  }
+ },
+ "variants": {
+  "2219:6599": {
+   "set": "inline-alert",
+   "name": "State=Info, Style=Border Outlined, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "read"
+  },
+  "3610:27928": {
+   "set": "inline-alert",
+   "name": "State=Info, Style=Filled Tinted, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "read"
+  },
+  "3611:38374": {
+   "set": "inline-alert",
+   "name": "State=Info, Style=Filled Subtle (Main), Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "read"
+  },
+  "8466:142921": {
+   "set": "inline-alert",
+   "name": "State=Info, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=false",
+   "status": "read"
+  },
+  "14470:286082": {
+   "set": "inline-alert",
+   "name": "State=Info, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=true",
+   "status": "read"
+  },
+  "14470:286242": {
+   "set": "inline-alert",
+   "name": "State=Info, Style=System Banner, Requirement Info=false, Has Description=false, Button Action=true",
+   "status": "read"
+  },
+  "12933:714877": {
+   "set": "inline-alert",
+   "name": "State=Info, Style=Filled Neutral, Requirement Info=false, Has Description=false, Button Action=false",
+   "status": "inferred"
+  },
+  "5731:84303": {
+   "set": "inline-alert",
+   "name": "State=Info, Style=Filled Neutral, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "read"
+  },
+  "3532:90": {
+   "set": "inline-alert",
+   "name": "State=Info, Style=Border Outlined, Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "read"
+  },
+  "3611:38221": {
+   "set": "inline-alert",
+   "name": "State=Info, Style=Filled Subtle (Main), Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "read"
+  },
+  "5737:93173": {
+   "set": "inline-alert",
+   "name": "State=Info, Style=Filled Neutral, Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "unverified",
+   "note": "Màu tiêu đề của Requirement Info ở Filled Neutral chưa có nguồn (Subtle dùng màu state, Neutral không yêu cầu dùng đen)."
+  },
+  "3504:12041": {
+   "set": "inline-alert",
+   "name": "State=Info, Style=Border Left Outline, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "read"
+  },
+  "3532:1267": {
+   "set": "inline-alert",
+   "name": "State=Info, Style=Border Left Outline, Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "2219:6603": {
+   "set": "inline-alert",
+   "name": "State=Success, Style=Border Outlined, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "3610:27932": {
+   "set": "inline-alert",
+   "name": "State=Success, Style=Filled Tinted, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "read"
+  },
+  "3611:38378": {
+   "set": "inline-alert",
+   "name": "State=Success, Style=Filled Subtle (Main), Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "8466:142929": {
+   "set": "inline-alert",
+   "name": "State=Success, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=false",
+   "status": "read"
+  },
+  "14470:286088": {
+   "set": "inline-alert",
+   "name": "State=Success, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=true",
+   "status": "inferred"
+  },
+  "14470:286251": {
+   "set": "inline-alert",
+   "name": "State=Success, Style=System Banner, Requirement Info=false, Has Description=false, Button Action=true",
+   "status": "inferred"
+  },
+  "12933:714883": {
+   "set": "inline-alert",
+   "name": "State=Success, Style=Filled Neutral, Requirement Info=false, Has Description=false, Button Action=false",
+   "status": "inferred"
+  },
+  "5731:84308": {
+   "set": "inline-alert",
+   "name": "State=Success, Style=Filled Neutral, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "3532:931": {
+   "set": "inline-alert",
+   "name": "State=Success, Style=Border Outlined, Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "3611:38242": {
+   "set": "inline-alert",
+   "name": "State=Success, Style=Filled Subtle (Main), Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "5737:93194": {
+   "set": "inline-alert",
+   "name": "State=Success, Style=Filled Neutral, Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "unverified",
+   "note": "Màu tiêu đề của Requirement Info ở Filled Neutral chưa có nguồn (Subtle dùng màu state, Neutral không yêu cầu dùng đen)."
+  },
+  "3504:12045": {
+   "set": "inline-alert",
+   "name": "State=Success, Style=Border Left Outline, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "3532:1271": {
+   "set": "inline-alert",
+   "name": "State=Success, Style=Border Left Outline, Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "2219:6606": {
+   "set": "inline-alert",
+   "name": "State=Error, Style=Border Outlined, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "read"
+  },
+  "3610:27935": {
+   "set": "inline-alert",
+   "name": "State=Error, Style=Filled Tinted, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "3611:38381": {
+   "set": "inline-alert",
+   "name": "State=Error, Style=Filled Subtle (Main), Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "8466:142936": {
+   "set": "inline-alert",
+   "name": "State=Error, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=false",
+   "status": "inferred"
+  },
+  "12933:714888": {
+   "set": "inline-alert",
+   "name": "State=Error, Style=Filled Neutral, Requirement Info=false, Has Description=false, Button Action=false",
+   "status": "inferred"
+  },
+  "5731:84312": {
+   "set": "inline-alert",
+   "name": "State=Error, Style=Filled Neutral, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "read"
+  },
+  "3532:934": {
+   "set": "inline-alert",
+   "name": "State=Error, Style=Border Outlined, Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "3611:38262": {
+   "set": "inline-alert",
+   "name": "State=Error, Style=Filled Subtle (Main), Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "5737:93214": {
+   "set": "inline-alert",
+   "name": "State=Error, Style=Filled Neutral, Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "unverified",
+   "note": "Màu tiêu đề của Requirement Info ở Filled Neutral chưa có nguồn (Subtle dùng màu state, Neutral không yêu cầu dùng đen)."
+  },
+  "3504:12048": {
+   "set": "inline-alert",
+   "name": "State=Error, Style=Border Left Outline, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "3532:1274": {
+   "set": "inline-alert",
+   "name": "State=Error, Style=Border Left Outline, Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "2219:6609": {
+   "set": "inline-alert",
+   "name": "State=Waring, Style=Border Outlined, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "3610:27938": {
+   "set": "inline-alert",
+   "name": "State=Waring, Style=Filled Tinted, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "3611:38384": {
+   "set": "inline-alert",
+   "name": "State=Waring, Style=Filled Subtle (Main), Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "14470:207736": {
+   "set": "inline-alert",
+   "name": "State=Waring, Style=Filled Subtle (Main), Requirement Info=false, Has Description=true, Button Action=true",
+   "status": "read"
+  },
+  "14470:286259": {
+   "set": "inline-alert",
+   "name": "State=Waring, Style=System Banner, Requirement Info=false, Has Description=true, Button Action=true",
+   "status": "inferred"
+  },
+  "7467:217706": {
+   "set": "inline-alert",
+   "name": "State=Waring, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=false",
+   "status": "inferred"
+  },
+  "12933:714893": {
+   "set": "inline-alert",
+   "name": "State=Waring, Style=Filled Neutral, Requirement Info=false, Has Description=false, Button Action=false",
+   "status": "inferred"
+  },
+  "5731:84316": {
+   "set": "inline-alert",
+   "name": "State=Waring, Style=Filled Neutral, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "3532:937": {
+   "set": "inline-alert",
+   "name": "State=Waring, Style=Border Outlined, Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "3611:38282": {
+   "set": "inline-alert",
+   "name": "State=Waring, Style=Filled Subtle (Main), Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "5737:93234": {
+   "set": "inline-alert",
+   "name": "State=Waring, Style=Filled Neutral, Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "unverified",
+   "note": "Màu tiêu đề của Requirement Info ở Filled Neutral chưa có nguồn (Subtle dùng màu state, Neutral không yêu cầu dùng đen)."
+  },
+  "3504:12051": {
+   "set": "inline-alert",
+   "name": "State=Waring, Style=Border Left Outline, Requirement Info=false, Has Description=true, Button Action=false",
+   "status": "read"
+  },
+  "3532:1277": {
+   "set": "inline-alert",
+   "name": "State=Waring, Style=Border Left Outline, Requirement Info=true, Has Description=true, Button Action=false",
+   "status": "inferred"
+  },
+  "14007:173958": {
+   "set": "inline-alert",
+   "name": "State=Error, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=true",
+   "status": "inferred"
+  },
+  "14470:286267": {
+   "set": "inline-alert",
+   "name": "State=Error, Style=System Banner, Requirement Info=false, Has Description=false, Button Action=true",
+   "status": "inferred"
+  },
+  "5747:108767": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Left, State=alt_info, Text Color=Color State",
+   "status": "read"
+  },
+  "5747:108796": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Center, State=alt_info, Text Color=Color State",
+   "status": "read"
+  },
+  "5747:108904": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Right, State=alt_info, Text Color=Color State",
+   "status": "read"
+  },
+  "5747:108765": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Left, State=alt_sucess, Text Color=Color State",
+   "status": "read"
+  },
+  "5747:108799": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Center, State=alt_sucess, Text Color=Color State",
+   "status": "read"
+  },
+  "5747:108907": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Right, State=alt_sucess, Text Color=Color State",
+   "status": "read"
+  },
+  "5747:108766": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Left, State=alt_error, Text Color=Color State",
+   "status": "read"
+  },
+  "5747:108802": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Center, State=alt_error, Text Color=Color State",
+   "status": "read"
+  },
+  "5747:108910": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Right, State=alt_error, Text Color=Color State",
+   "status": "read"
+  },
+  "5747:108764": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Left, State=alt_waring, Text Color=Color State",
+   "status": "read"
+  },
+  "5747:108805": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Center, State=alt_waring, Text Color=Color State",
+   "status": "read"
+  },
+  "5747:108913": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Right, State=alt_waring, Text Color=Color State",
+   "status": "read"
+  },
+  "7646:152793": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Left, State=alt_info_gray, Text Color=Color Default",
+   "status": "read"
+  },
+  "7646:152799": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Center, State=alt_info_gray, Text Color=Color Default",
+   "status": "read"
+  },
+  "7646:152796": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Right, State=alt_info_gray, Text Color=Color Default",
+   "status": "read"
+  },
+  "7646:151821": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Left, State=alt_info, Text Color=Color Default",
+   "status": "read"
+  },
+  "7646:151827": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Center, State=alt_info, Text Color=Color Default",
+   "status": "read"
+  },
+  "7646:151824": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Right, State=alt_info, Text Color=Color Default",
+   "status": "read"
+  },
+  "7646:151830": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Left, State=alt_sucess, Text Color=Color Default",
+   "status": "read"
+  },
+  "7646:151836": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Center, State=alt_sucess, Text Color=Color Default",
+   "status": "read"
+  },
+  "7646:151833": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Right, State=alt_sucess, Text Color=Color Default",
+   "status": "read"
+  },
+  "7646:151839": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Left, State=alt_error, Text Color=Color Default",
+   "status": "read"
+  },
+  "7646:151845": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Center, State=alt_error, Text Color=Color Default",
+   "status": "read"
+  },
+  "7646:151842": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Right, State=alt_error, Text Color=Color Default",
+   "status": "read"
+  },
+  "7646:151848": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Left, State=alt_waring, Text Color=Color Default",
+   "status": "read"
+  },
+  "7646:151854": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Center, State=alt_waring, Text Color=Color Default",
+   "status": "read"
+  },
+  "7646:151851": {
+   "set": "alert-plain-inline",
+   "name": "Alignment=Right, State=alt_waring, Text Color=Color Default",
+   "status": "read"
+  },
+  "5652:54037": {
+   "set": "toast-alert",
+   "name": "Type=Single line, State=Sucess, Animation=Active run",
+   "status": "read"
+  },
+  "12141:170679": {
+   "set": "toast-alert",
+   "name": "Type=Single line, State=Warning, Animation=Active run",
+   "status": "read"
+  },
+  "12141:170770": {
+   "set": "toast-alert",
+   "name": "Type=Single line, State=Error, Animation=Active run",
+   "status": "read"
+  },
+  "12151:770": {
+   "set": "toast-alert",
+   "name": "Type=Single line, State=Info, Animation=Active run",
+   "status": "read"
+  },
+  "12110:341811": {
+   "set": "toast-alert",
+   "name": "Type=Multi line, State=Sucess, Animation=Active run",
+   "status": "read"
+  },
+  "12154:248987": {
+   "set": "toast-alert",
+   "name": "Type=Interactive, State=Sucess, Animation=Active run",
+   "status": "read"
+  },
+  "12134:170276": {
+   "set": "toast-alert",
+   "name": "Type=Multi line, State=Warning, Animation=Active run",
+   "status": "inferred"
+  },
+  "12934:717659": {
+   "set": "toast-alert",
+   "name": "Type=Interactive, State=Warning, Animation=Active run",
+   "status": "read"
+  },
+  "12134:170392": {
+   "set": "toast-alert",
+   "name": "Type=Multi line, State=Error, Animation=Active run",
+   "status": "inferred"
+  },
+  "12933:717070": {
+   "set": "toast-alert",
+   "name": "Type=Interactive, State=Error, Animation=Active run",
+   "status": "read"
+  },
+  "12134:170509": {
+   "set": "toast-alert",
+   "name": "Type=Multi line, State=Info, Animation=Active run",
+   "status": "inferred"
+  },
+  "12933:717371": {
+   "set": "toast-alert",
+   "name": "Type=Interactive, State=Info, Animation=Active run",
+   "status": "read"
+  },
+  "5652:54048": {
+   "set": "toast-alert",
+   "name": "Type=Single line, State=Sucess, Animation=Active overtime",
+   "status": "read"
+  },
+  "12141:170685": {
+   "set": "toast-alert",
+   "name": "Type=Single line, State=Warning, Animation=Active overtime",
+   "status": "inferred"
+  },
+  "12141:170776": {
+   "set": "toast-alert",
+   "name": "Type=Single line, State=Error, Animation=Active overtime",
+   "status": "inferred"
+  },
+  "12151:776": {
+   "set": "toast-alert",
+   "name": "Type=Single line, State=Info, Animation=Active overtime",
+   "status": "inferred"
+  },
+  "12110:341817": {
+   "set": "toast-alert",
+   "name": "Type=Multi line, State=Sucess, Animation=Active overtime",
+   "status": "inferred"
+  },
+  "12154:249019": {
+   "set": "toast-alert",
+   "name": "Type=Interactive, State=Sucess, Animation=Active overtime",
+   "status": "inferred"
+  },
+  "12134:170284": {
+   "set": "toast-alert",
+   "name": "Type=Multi line, State=Warning, Animation=Active overtime",
+   "status": "inferred"
+  },
+  "12934:717667": {
+   "set": "toast-alert",
+   "name": "Type=Interactive, State=Warning, Animation=Active overtime",
+   "status": "inferred"
+  },
+  "12134:170400": {
+   "set": "toast-alert",
+   "name": "Type=Multi line, State=Error, Animation=Active overtime",
+   "status": "inferred"
+  },
+  "12933:717078": {
+   "set": "toast-alert",
+   "name": "Type=Interactive, State=Error, Animation=Active overtime",
+   "status": "inferred"
+  },
+  "12134:170517": {
+   "set": "toast-alert",
+   "name": "Type=Multi line, State=Info, Animation=Active overtime",
+   "status": "inferred"
+  },
+  "12933:717379": {
+   "set": "toast-alert",
+   "name": "Type=Interactive, State=Info, Animation=Active overtime",
+   "status": "inferred"
+  },
+  "5652:54059": {
+   "set": "toast-alert",
+   "name": "Type=Single line, State=Sucess, Animation=Hidden",
+   "status": "read"
+  },
+  "12141:170691": {
+   "set": "toast-alert",
+   "name": "Type=Single line, State=Warning, Animation=Hidden",
+   "status": "inferred"
+  },
+  "12141:170782": {
+   "set": "toast-alert",
+   "name": "Type=Single line, State=Error, Animation=Hidden",
+   "status": "inferred"
+  },
+  "12151:782": {
+   "set": "toast-alert",
+   "name": "Type=Single line, State=Info, Animation=Hidden",
+   "status": "inferred"
+  },
+  "12110:341823": {
+   "set": "toast-alert",
+   "name": "Type=Multi line, State=Sucess, Animation=Hidden",
+   "status": "inferred"
+  },
+  "12154:249051": {
+   "set": "toast-alert",
+   "name": "Type=Interactive, State=Sucess, Animation=Hidden",
+   "status": "inferred"
+  },
+  "12134:170292": {
+   "set": "toast-alert",
+   "name": "Type=Multi line, State=Warning, Animation=Hidden",
+   "status": "inferred"
+  },
+  "12934:717675": {
+   "set": "toast-alert",
+   "name": "Type=Interactive, State=Warning, Animation=Hidden",
+   "status": "inferred"
+  },
+  "12134:170408": {
+   "set": "toast-alert",
+   "name": "Type=Multi line, State=Error, Animation=Hidden",
+   "status": "inferred"
+  },
+  "12933:717086": {
+   "set": "toast-alert",
+   "name": "Type=Interactive, State=Error, Animation=Hidden",
+   "status": "inferred"
+  },
+  "12134:170525": {
+   "set": "toast-alert",
+   "name": "Type=Multi line, State=Info, Animation=Hidden",
+   "status": "inferred"
+  },
+  "12933:717387": {
+   "set": "toast-alert",
+   "name": "Type=Interactive, State=Info, Animation=Hidden",
+   "status": "inferred"
+  },
+  "14478:315230": {
+   "set": "_notification-alert",
+   "name": "Line=2",
+   "status": "read"
+  },
+  "14478:315229": {
+   "set": "_notification-alert",
+   "name": "Line=1",
+   "status": "read"
+  }
+ }
+}

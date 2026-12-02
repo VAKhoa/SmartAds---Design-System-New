@@ -1,0 +1,48 @@
+
+> smartads-sds-docs@0.2.0 prebuild
+> npm run prepare:content
+
+
+> smartads-sds-docs@0.2.0 prepare:content
+> node scripts/prepare.mjs
+
+Prepared MingCute 3.1.0: 2263 names × 2 styles.
+Prepared 19 documentation pages and the Figma theme.
+
+> smartads-sds-docs@0.2.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.mjs took 60ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 8.4s
+  Running TypeScript ...
+  Finished TypeScript in 3ms ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/32) ...
+  Generating static pages using 7 workers (8/32) 
+  Generating static pages using 7 workers (16/32) 
+  Generating static pages using 7 workers (24/32) 
+✓ Generating static pages using 7 workers (32/32) in 5.0s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├   /[section]/[slug]
+│ ├ ● /foundation/colors
+│ ├ ● /foundation/typography
+│ ├ ● /foundation/spacing
+│ └ ● [+19 more paths]
+├   /introduction/[slug]
+│ ├ ● /introduction/design-system
+│ ├ ● /introduction/principles
+│ ├ ● /introduction/getting-started
+│ └ ● [+3 more paths]
+└ ○ /resource/figma
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+

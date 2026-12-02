@@ -1,0 +1,200 @@
+<!-- get_metadata fileKey=cRZ5kIi4kD6j9lh1dbh5mh nodeId=11666:23704, đọc 01/12/2026, tài khoản info@smartads.tech. Bản sao nguyên văn (lược các label icon/componet). -->
+<frame id="11666:23704" name="body" x="0" y="406" width="2576" height="3140">
+  <frame id="6507:177807" name="_actions Button Group" x="64" y="95" width="1068" height="2532">
+    <symbol id="6507:177806" name="State=Default, Size=lg, Only icon=false, Icon Position=None, Type=Group, Border=true" x="20" y="20" width="112" height="40" />
+    <symbol id="6538:37645" name="State=Default, Size=xs, Only icon=false, Icon Position=None, Type=Group, Border=true" x="37" y="1443" width="106" height="28" />
+    <symbol id="6827:100148" name="State=Default, Size=sm, Only icon=false, Icon Position=None, Type=Group, Border=true" x="22" y="925" width="106" height="32" />
+    <symbol id="6827:100510" name="State=Default, Size=md, Only icon=false, Icon Position=None, Type=Group, Border=true" x="22" y="455" width="106" height="36" />
+    <symbol id="6532:145128" name="State=Default, Size=lg, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="180" y="20" width="136" height="40" />
+    <symbol id="6538:37649" name="State=Default, Size=xs, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="197" y="1443" width="118" height="28" />
+    <symbol id="6827:100152" name="State=Default, Size=sm, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="182" y="925" width="126" height="32" />
+    <symbol id="6827:100514" name="State=Default, Size=md, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="182" y="455" width="126" height="36" />
+    <symbol id="6532:145270" name="State=Default, Size=lg, Only icon=false, Icon Position=Default, Type=Group, Border=true" x="364" y="20" width="136" height="40" />
+    <symbol id="6538:37654" name="State=Default, Size=xs, Only icon=false, Icon Position=Icon right, Type=Group, Border=true" x="381" y="1443" width="118" height="28" />
+    <symbol id="6827:100157" name="State=Default, Size=sm, Only icon=false, Icon Position=Icon right, Type=Group, Border=true" x="366" y="925" width="126" height="32" />
+    <symbol id="6827:100519" name="State=Default, Size=md, Only icon=false, Icon Position=Icon right, Type=Group, Border=true" x="366" y="455" width="126" height="36" />
+    <symbol id="6532:145362" name="State=Default, Size=lg, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="548" y="20" width="160" height="40" />
+    <symbol id="8717:29301" name="State=Hover, Size=lg, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="548" y="80" width="160" height="40" />
+    <symbol id="13707:213622" name="State=Press, Size=lg, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="548" y="136" width="160" height="40" />
+    <symbol id="6538:37659" name="State=Default, Size=xs, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="565" y="1443" width="138" height="28" />
+    <symbol id="6827:100162" name="State=Default, Size=sm, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="550" y="925" width="146" height="32" />
+    <symbol id="6827:100524" name="State=Default, Size=md, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="550" y="455" width="146" height="36" />
+    <symbol id="6532:145546" name="State=Default, Size=lg, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="756" y="20" width="40" height="40" />
+    <symbol id="12959:237167" name="State=Default, Size=lg, Only icon=true, Icon Position=Default, Type=Action Single, Border=false" x="827" y="20" width="40" height="40" />
+    <symbol id="6538:37665" name="State=Default, Size=xs, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="773" y="1443" width="28" height="28" />
+    <symbol id="12960:237371" name="State=Default, Size=xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="832" y="1443" width="28" height="28" />
+    <symbol id="14926:567950" name="State=Default, Size=2xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="832" y="1853" width="16" height="16" />
+    <symbol id="6827:100168" name="State=Default, Size=sm, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="758" y="925" width="32" height="32" />
+    <symbol id="12960:237303" name="State=Default, Size=sm, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="848" y="925" width="32" height="32" />
+    <symbol id="6827:100530" name="State=Default, Size=md, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="758" y="455" width="36" height="36" />
+    <symbol id="12960:237235" name="State=Default, Size=md, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="839" y="455" width="36" height="36" />
+    <symbol id="6507:177808" name="State=Hover, Size=lg, Only icon=false, Icon Position=None, Type=Group, Border=true" x="20" y="80" width="112" height="40" />
+    <symbol id="13707:213628" name="State=Press, Size=lg, Only icon=false, Icon Position=None, Type=Group, Border=true" x="20" y="136" width="112" height="40" />
+    <symbol id="6538:37669" name="State=Hover, Size=xs, Only icon=false, Icon Position=None, Type=Group, Border=true" x="37" y="1503" width="106" height="28" />
+    <symbol id="13707:216552" name="State=Press, Size=xs, Only icon=false, Icon Position=None, Type=Group, Border=true" x="37" y="1551" width="106" height="28" />
+    <symbol id="6827:100171" name="State=Hover, Size=sm, Only icon=false, Icon Position=None, Type=Group, Border=true" x="22" y="985" width="106" height="32" />
+    <symbol id="13707:216477" name="State=Press, Size=sm, Only icon=false, Icon Position=None, Type=Group, Border=true" x="22" y="1039" width="106" height="32" />
+    <symbol id="6827:100533" name="State=Hover, Size=md, Only icon=false, Icon Position=None, Type=Group, Border=true" x="22" y="515" width="106" height="36" />
+    <symbol id="13707:215097" name="State=Press, Size=md, Only icon=false, Icon Position=None, Type=Group, Border=true" x="22" y="569" width="106" height="36" />
+    <symbol id="6532:145132" name="State=Hover, Size=lg, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="180" y="80" width="136" height="40" />
+    <symbol id="13707:213631" name="State=Press, Size=lg, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="180" y="136" width="136" height="40" />
+    <symbol id="6538:37672" name="State=Hover, Size=xs, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="197" y="1503" width="118" height="28" />
+    <symbol id="13707:216555" name="State=Press, Size=xs, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="197" y="1551" width="118" height="28" />
+    <symbol id="6827:100174" name="State=Hover, Size=sm, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="182" y="985" width="126" height="32" />
+    <symbol id="13707:216480" name="State=Press, Size=sm, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="182" y="1039" width="126" height="32" />
+    <symbol id="6827:100536" name="State=Hover, Size=md, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="182" y="515" width="126" height="36" />
+    <symbol id="13707:215100" name="State=Press, Size=md, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="182" y="569" width="126" height="36" />
+    <symbol id="6532:145275" name="State=Hover, Size=lg, Only icon=false, Icon Position=Default, Type=Group, Border=true" x="364" y="80" width="136" height="40" />
+    <symbol id="13707:213635" name="State=Press, Size=lg, Only icon=false, Icon Position=Default, Type=Group, Border=true" x="364" y="136" width="136" height="40" />
+    <symbol id="6538:37676" name="State=Hover, Size=xs, Only icon=false, Icon Position=Icon right, Type=Group, Border=true" x="381" y="1503" width="118" height="28" />
+    <symbol id="13707:216559" name="State=Press, Size=xs, Only icon=false, Icon Position=Icon right, Type=Group, Border=true" x="381" y="1551" width="118" height="28" />
+    <symbol id="6827:100178" name="State=Hover, Size=sm, Only icon=false, Icon Position=Icon right, Type=Group, Border=true" x="366" y="985" width="126" height="32" />
+    <symbol id="13707:216484" name="State=Press, Size=sm, Only icon=false, Icon Position=Icon right, Type=Group, Border=true" x="366" y="1039" width="126" height="32" />
+    <symbol id="6827:100540" name="State=Hover, Size=md, Only icon=false, Icon Position=Icon right, Type=Group, Border=true" x="366" y="515" width="126" height="36" />
+    <symbol id="13707:215104" name="State=Press, Size=md, Only icon=false, Icon Position=Icon right, Type=Group, Border=true" x="366" y="569" width="126" height="36" />
+    <symbol id="6538:37680" name="State=Hover, Size=xs, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="565" y="1503" width="138" height="28" />
+    <symbol id="13707:216563" name="State=Press, Size=xs, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="565" y="1551" width="138" height="28" />
+    <symbol id="6827:100182" name="State=Hover, Size=sm, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="550" y="985" width="146" height="32" />
+    <symbol id="13707:216488" name="State=Press, Size=sm, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="550" y="1039" width="146" height="32" />
+    <symbol id="6827:100544" name="State=Hover, Size=md, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="550" y="515" width="146" height="36" />
+    <symbol id="13707:215108" name="State=Press, Size=md, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="550" y="569" width="146" height="36" />
+    <symbol id="6532:145552" name="State=Hover, Size=lg, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="756" y="80" width="40" height="40" />
+    <symbol id="13707:212231" name="State=Press, Size=lg, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="756" y="136" width="40" height="40" />
+    <symbol id="12959:237171" name="State=Hover, Size=lg, Only icon=true, Icon Position=Default, Type=Action Single, Border=false" x="827" y="80" width="40" height="40" />
+    <symbol id="13707:212234" name="State=Press, Size=lg, Only icon=true, Icon Position=Default, Type=Action Single, Border=false" x="827" y="136" width="40" height="40" />
+    <symbol id="6538:37685" name="State=Hover, Size=xs, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="773" y="1503" width="28" height="28" />
+    <symbol id="13707:212265" name="State=Press, Size=xs, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="773" y="1555" width="28" height="28" />
+    <symbol id="12960:237374" name="State=Hover, Size=xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="832" y="1503" width="28" height="28" />
+    <symbol id="14926:567953" name="State=Hover, Size=2xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="832" y="1913" width="16" height="16" />
+    <symbol id="13707:212269" name="State=Press, Size=xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="832" y="1555" width="28" height="28" />
+    <symbol id="14926:567957" name="State=Press, Size=2xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="832" y="1965" width="16" height="16" />
+    <symbol id="6827:100187" name="State=Hover, Size=sm, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="758" y="985" width="32" height="32" />
+    <symbol id="13628:174042" name="State=Press, Size=sm, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="758" y="1036" width="32" height="32" />
+    <symbol id="12960:237306" name="State=Hover, Size=sm, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="848" y="985" width="32" height="32" />
+    <symbol id="13628:185666" name="State=Press, Size=sm, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="848" y="1036" width="32" height="32" />
+    <symbol id="6827:100549" name="State=Hover, Size=md, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="758" y="515" width="36" height="36" />
+    <symbol id="13707:165650" name="State=Press, Size=md, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="758" y="565" width="36" height="36" />
+    <symbol id="12960:237238" name="State=Hover, Size=md, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="839" y="515" width="36" height="36" />
+    <symbol id="13707:165654" name="State=Press, Size=md, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="839" y="565" width="36" height="36" />
+    <symbol id="6507:177815" name="State=Focus, Size=lg, Only icon=false, Icon Position=None, Type=Group, Border=true" x="20" y="191" width="112" height="40" />
+    <symbol id="6538:37688" name="State=Focus, Size=xs, Only icon=false, Icon Position=None, Type=Group, Border=true" x="37" y="1614" width="106" height="28" />
+    <symbol id="6827:100191" name="State=Focus, Size=sm, Only icon=false, Icon Position=None, Type=Group, Border=true" x="22" y="1096" width="106" height="32" />
+    <symbol id="6827:100553" name="State=Focus, Size=md, Only icon=false, Icon Position=None, Type=Group, Border=true" x="22" y="626" width="106" height="36" />
+    <symbol id="6532:145135" name="State=Focus, Size=lg, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="180" y="191" width="136" height="40" />
+    <symbol id="6538:37691" name="State=Focus, Size=xs, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="197" y="1614" width="118" height="28" />
+    <symbol id="6827:100194" name="State=Focus, Size=sm, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="182" y="1096" width="126" height="32" />
+    <symbol id="6827:100556" name="State=Focus, Size=md, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="182" y="626" width="126" height="36" />
+    <symbol id="6532:145279" name="State=Focus, Size=lg, Only icon=false, Icon Position=Default, Type=Group, Border=true" x="364" y="191" width="136" height="40" />
+    <symbol id="6538:37695" name="State=Focus, Size=xs, Only icon=false, Icon Position=Icon right, Type=Group, Border=true" x="381" y="1614" width="118" height="28" />
+    <symbol id="6827:100198" name="State=Focus, Size=sm, Only icon=false, Icon Position=Icon right, Type=Group, Border=true" x="366" y="1096" width="126" height="32" />
+    <symbol id="6827:100560" name="State=Focus, Size=md, Only icon=false, Icon Position=Icon right, Type=Group, Border=true" x="366" y="626" width="126" height="36" />
+    <symbol id="6532:145371" name="State=Focus, Size=lg, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="548" y="191" width="160" height="40" />
+    <symbol id="6538:37699" name="State=Focus, Size=xs, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="565" y="1614" width="138" height="28" />
+    <symbol id="6827:100202" name="State=Focus, Size=sm, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="550" y="1096" width="146" height="32" />
+    <symbol id="6827:100564" name="State=Focus, Size=md, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="550" y="626" width="146" height="36" />
+    <symbol id="6532:145557" name="State=Focus, Size=lg, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="756" y="191" width="40" height="40" />
+    <symbol id="12959:237174" name="State=Focus, Size=lg, Only icon=true, Icon Position=Default, Type=Action Single, Border=false" x="827" y="191" width="40" height="40" />
+    <symbol id="6538:37704" name="State=Focus, Size=xs, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="773" y="1614" width="28" height="28" />
+    <symbol id="12960:237378" name="State=Focus, Size=xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="832" y="1614" width="28" height="28" />
+    <symbol id="14926:567961" name="State=Focus, Size=2xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="832" y="2024" width="16" height="16" />
+    <symbol id="6827:100207" name="State=Focus, Size=sm, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="758" y="1096" width="32" height="32" />
+    <symbol id="12960:237310" name="State=Focus, Size=sm, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="848" y="1096" width="32" height="32" />
+    <symbol id="6827:100569" name="State=Focus, Size=md, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="758" y="626" width="36" height="36" />
+    <symbol id="12960:237242" name="State=Focus, Size=md, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="839" y="626" width="36" height="36" />
+    <symbol id="6507:177819" name="State=Disable, Size=lg, Only icon=false, Icon Position=None, Type=Group, Border=true" x="20" y="251" width="112" height="40" />
+    <symbol id="6538:37707" name="State=Disable, Size=xs, Only icon=false, Icon Position=None, Type=Group, Border=true" x="37" y="1674" width="106" height="28" />
+    <symbol id="6827:100210" name="State=Disable, Size=sm, Only icon=false, Icon Position=None, Type=Group, Border=true" x="22" y="1156" width="106" height="32" />
+    <symbol id="6827:100572" name="State=Disable, Size=md, Only icon=false, Icon Position=None, Type=Group, Border=true" x="22" y="686" width="106" height="36" />
+    <symbol id="6532:145138" name="State=Disable, Size=lg, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="180" y="251" width="136" height="40" />
+    <symbol id="6538:37710" name="State=Disable, Size=xs, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="197" y="1674" width="118" height="28" />
+    <symbol id="6827:100213" name="State=Disable, Size=sm, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="182" y="1156" width="126" height="32" />
+    <symbol id="6827:100575" name="State=Disable, Size=md, Only icon=false, Icon Position=Icon left, Type=Group, Border=true" x="182" y="686" width="126" height="36" />
+    <symbol id="6532:145283" name="State=Disable, Size=lg, Only icon=false, Icon Position=Default, Type=Group, Border=true" x="364" y="251" width="136" height="40" />
+    <symbol id="6538:37714" name="State=Disable, Size=xs, Only icon=false, Icon Position=Icon right, Type=Group, Border=true" x="381" y="1674" width="118" height="28" />
+    <symbol id="6827:100217" name="State=Disable, Size=sm, Only icon=false, Icon Position=Icon right, Type=Group, Border=true" x="366" y="1156" width="126" height="32" />
+    <symbol id="6827:100579" name="State=Disable, Size=md, Only icon=false, Icon Position=Icon right, Type=Group, Border=true" x="366" y="686" width="126" height="36" />
+    <symbol id="6532:145375" name="State=Disable, Size=lg, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="548" y="251" width="160" height="40" />
+    <symbol id="6538:37718" name="State=Disable, Size=xs, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="565" y="1674" width="138" height="28" />
+    <symbol id="6827:100221" name="State=Disable, Size=sm, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="550" y="1156" width="146" height="32" />
+    <symbol id="6827:100583" name="State=Disable, Size=md, Only icon=false, Icon Position=left &amp; right, Type=Group, Border=true" x="550" y="686" width="146" height="36" />
+    <symbol id="6532:145562" name="State=Disable, Size=lg, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="756" y="251" width="40" height="40" />
+    <symbol id="12959:237178" name="State=Disable, Size=lg, Only icon=true, Icon Position=Default, Type=Action Single, Border=false" x="827" y="251" width="40" height="40" />
+    <symbol id="6538:37723" name="State=Disable, Size=xs, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="773" y="1674" width="28" height="28" />
+    <symbol id="12960:237382" name="State=Disable, Size=xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="832" y="1674" width="28" height="28" />
+    <symbol id="14926:567965" name="State=Disable, Size=2xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="832" y="2084" width="16" height="16" />
+    <symbol id="6827:100226" name="State=Disable, Size=sm, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="758" y="1156" width="32" height="32" />
+    <symbol id="12960:237314" name="State=Disable, Size=sm, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="848" y="1156" width="32" height="32" />
+    <symbol id="6827:100588" name="State=Disable, Size=md, Only icon=true, Icon Position=Default, Type=Group, Border=true" x="758" y="686" width="36" height="36" />
+    <symbol id="12960:237246" name="State=Disable, Size=md, Only icon=true, Icon Position=Default, Type=Action Single, Border=true" x="839" y="686" width="36" height="36" />
+  </frame>
+  <frame id="9001:26812" name="_primitives-single-button-delete " x="1288" y="91" width="831" height="1040">
+    <symbol id="9001:26813" name="State=Default, Tooltip=false, Size=lg, backgroud=false, Nuance=Strong" x="66" y="126" width="40" height="40" />
+    <symbol id="14202:410994" name="State=Default, Tooltip=false, Size=lg, backgroud=false, Nuance=Weak" x="66" y="742" width="40" height="40" />
+    <symbol id="14202:388673" name="State=Default, Tooltip=false, Size=lg, backgroud=true, Nuance=Strong" x="564" y="126" width="40" height="40" />
+    <symbol id="14202:410880" name="State=Default, Tooltip=false, Size=lg, backgroud=true, Nuance=Weak" x="564" y="736" width="40" height="40" />
+    <symbol id="12361:98103" name="State=Default, Tooltip=false, Size=sm, backgroud=false, Nuance=Strong" x="70" y="302" width="32" height="32" />
+    <symbol id="15365:140048" name="State=Default, Tooltip=false, Size=xs, backgroud=false, Nuance=Strong" x="70" y="373" width="28" height="28" />
+    <symbol id="14202:410996" name="State=Default, Tooltip=false, Size=sm, backgroud=false, Nuance=Weak" x="70" y="916" width="32" height="32" />
+    <symbol id="15365:132258" name="State=Default, Tooltip=false, Size=xs, backgroud=false, Nuance=Weak" x="70" y="990" width="28" height="28" />
+    <symbol id="14202:388675" name="State=Default, Tooltip=false, Size=sm, backgroud=true, Nuance=Strong" x="568" y="302" width="32" height="32" />
+    <symbol id="15365:140050" name="State=Default, Tooltip=false, Size=xs, backgroud=true, Nuance=Strong" x="568" y="373" width="28" height="28" />
+    <symbol id="14202:410882" name="State=Default, Tooltip=false, Size=sm, backgroud=true, Nuance=Weak" x="568" y="910" width="32" height="32" />
+    <symbol id="15365:132260" name="State=Default, Tooltip=false, Size=xs, backgroud=true, Nuance=Weak" x="568" y="984" width="28" height="28" />
+    <symbol id="14127:663311" name="State=Default, Tooltip=false, Size=md, backgroud=false, Nuance=Strong" x="70" y="218" width="36" height="36" />
+    <symbol id="14202:410998" name="State=Default, Tooltip=false, Size=md, backgroud=false, Nuance=Weak" x="70" y="829" width="36" height="36" />
+    <symbol id="14202:388677" name="State=Default, Tooltip=false, Size=md, backgroud=true, Nuance=Strong" x="568" y="218" width="36" height="36" />
+    <symbol id="14202:410884" name="State=Default, Tooltip=false, Size=md, backgroud=true, Nuance=Weak" x="568" y="823" width="36" height="36" />
+    <symbol id="9001:26818" name="State=Hover, Tooltip=false, Size=lg, backgroud=false, Nuance=Strong" x="133" y="126" width="40" height="40" />
+    <symbol id="14202:411000" name="State=Hover, Tooltip=false, Size=lg, backgroud=false, Nuance=Weak" x="133" y="742" width="40" height="40" />
+    <symbol id="14202:388679" name="State=Hover, Tooltip=false, Size=lg, backgroud=true, Nuance=Strong" x="631" y="126" width="40" height="40" />
+    <symbol id="14202:410886" name="State=Hover, Tooltip=false, Size=lg, backgroud=true, Nuance=Weak" x="631" y="736" width="40" height="40" />
+    <symbol id="12361:98105" name="State=Hover, Tooltip=false, Size=sm, backgroud=false, Nuance=Strong" x="137" y="302" width="32" height="32" />
+    <symbol id="15365:140052" name="State=Hover, Tooltip=false, Size=xs, backgroud=false, Nuance=Strong" x="137" y="373" width="28" height="28" />
+    <symbol id="14202:411002" name="State=Hover, Tooltip=false, Size=sm, backgroud=false, Nuance=Weak" x="137" y="916" width="32" height="32" />
+    <symbol id="15365:132262" name="State=Hover, Tooltip=false, Size=xs, backgroud=false, Nuance=Weak" x="137" y="990" width="28" height="28" />
+    <symbol id="14202:388681" name="State=Hover, Tooltip=false, Size=sm, backgroud=true, Nuance=Strong" x="635" y="302" width="32" height="32" />
+    <symbol id="15365:140055" name="State=Hover, Tooltip=false, Size=xs, backgroud=true, Nuance=Strong" x="635" y="373" width="28" height="28" />
+    <symbol id="14202:410888" name="State=Hover, Tooltip=false, Size=sm, backgroud=true, Nuance=Weak" x="635" y="910" width="32" height="32" />
+    <symbol id="15365:132265" name="State=Hover, Tooltip=false, Size=xs, backgroud=true, Nuance=Weak" x="635" y="984" width="28" height="28" />
+    <symbol id="14127:663313" name="State=Hover, Tooltip=false, Size=md, backgroud=false, Nuance=Strong" x="137" y="218" width="36" height="36" />
+    <symbol id="14202:411004" name="State=Hover, Tooltip=false, Size=md, backgroud=false, Nuance=Weak" x="137" y="829" width="36" height="36" />
+    <symbol id="14202:388683" name="State=Hover, Tooltip=false, Size=md, backgroud=true, Nuance=Strong" x="635" y="218" width="36" height="36" />
+    <symbol id="14202:410890" name="State=Hover, Tooltip=false, Size=md, backgroud=true, Nuance=Weak" x="635" y="823" width="36" height="36" />
+    <symbol id="9001:26820" name="State=press, Tooltip=false, Size=lg, backgroud=false, Nuance=Strong" x="200" y="126" width="40" height="40" />
+    <symbol id="14202:411006" name="State=press, Tooltip=false, Size=lg, backgroud=false, Nuance=Weak" x="200" y="742" width="40" height="40" />
+    <symbol id="14202:388685" name="State=press, Tooltip=false, Size=lg, backgroud=true, Nuance=Strong" x="698" y="126" width="40" height="40" />
+    <symbol id="14202:410892" name="State=press, Tooltip=false, Size=lg, backgroud=true, Nuance=Weak" x="698" y="736" width="40" height="40" />
+    <symbol id="12361:98107" name="State=press, Tooltip=false, Size=sm, backgroud=false, Nuance=Strong" x="204" y="302" width="32" height="32" />
+    <symbol id="15365:140058" name="State=press, Tooltip=false, Size=xs, backgroud=false, Nuance=Strong" x="204" y="373" width="28" height="28" />
+    <symbol id="14202:411008" name="State=press, Tooltip=false, Size=sm, backgroud=false, Nuance=Weak" x="204" y="916" width="32" height="32" />
+    <symbol id="15365:132268" name="State=press, Tooltip=false, Size=xs, backgroud=false, Nuance=Weak" x="204" y="990" width="28" height="28" />
+    <symbol id="14202:388687" name="State=press, Tooltip=false, Size=sm, backgroud=true, Nuance=Strong" x="702" y="302" width="32" height="32" />
+    <symbol id="15365:140060" name="State=press, Tooltip=false, Size=xs, backgroud=true, Nuance=Strong" x="702" y="373" width="28" height="28" />
+    <symbol id="14202:410894" name="State=press, Tooltip=false, Size=sm, backgroud=true, Nuance=Weak" x="702" y="910" width="32" height="32" />
+    <symbol id="15365:132270" name="State=press, Tooltip=false, Size=xs, backgroud=true, Nuance=Weak" x="702" y="984" width="28" height="28" />
+    <symbol id="14127:663315" name="State=press, Tooltip=false, Size=md, backgroud=false, Nuance=Strong" x="204" y="218" width="36" height="36" />
+    <symbol id="14202:411010" name="State=press, Tooltip=false, Size=md, backgroud=false, Nuance=Weak" x="204" y="829" width="36" height="36" />
+    <symbol id="14202:388689" name="State=press, Tooltip=false, Size=md, backgroud=true, Nuance=Strong" x="702" y="218" width="36" height="36" />
+    <symbol id="14202:410896" name="State=press, Tooltip=false, Size=md, backgroud=true, Nuance=Weak" x="702" y="823" width="36" height="36" />
+    <symbol id="9249:38839" name="State=Disable, Tooltip=false, Size=lg, backgroud=false, Nuance=Strong" x="257" y="126" width="40" height="40" />
+    <symbol id="14202:411021" name="State=Disable, Tooltip=false, Size=lg, backgroud=false, Nuance=Weak" x="271" y="742" width="40" height="40" />
+    <symbol id="14202:388700" name="State=Disable, Tooltip=false, Size=lg, backgroud=true, Nuance=Strong" x="758" y="126" width="40" height="40" />
+    <symbol id="14202:410907" name="State=Disable, Tooltip=false, Size=lg, backgroud=true, Nuance=Weak" x="754" y="736" width="40" height="40" />
+    <symbol id="12361:98112" name="State=Disable, Tooltip=false, Size=sm, backgroud=false, Nuance=Strong" x="261" y="302" width="32" height="32" />
+    <symbol id="15365:140062" name="State=Disable, Tooltip=false, Size=xs, backgroud=false, Nuance=Strong" x="261" y="373" width="28" height="28" />
+    <symbol id="14202:411023" name="State=Disable, Tooltip=false, Size=sm, backgroud=false, Nuance=Weak" x="275" y="916" width="32" height="32" />
+    <symbol id="15365:132272" name="State=Disable, Tooltip=false, Size=xs, backgroud=false, Nuance=Weak" x="275" y="990" width="28" height="28" />
+    <symbol id="14202:388702" name="State=Disable, Tooltip=false, Size=sm, backgroud=true, Nuance=Strong" x="762" y="302" width="32" height="32" />
+    <symbol id="15365:140064" name="State=Disable, Tooltip=false, Size=xs, backgroud=true, Nuance=Strong" x="762" y="373" width="28" height="28" />
+    <symbol id="14202:410909" name="State=Disable, Tooltip=false, Size=sm, backgroud=true, Nuance=Weak" x="758" y="910" width="32" height="32" />
+    <symbol id="15365:132274" name="State=Disable, Tooltip=false, Size=xs, backgroud=true, Nuance=Weak" x="758" y="984" width="28" height="28" />
+    <symbol id="14127:663320" name="State=Disable, Tooltip=false, Size=md, backgroud=false, Nuance=Strong" x="261" y="218" width="36" height="36" />
+    <symbol id="14202:411025" name="State=Disable, Tooltip=false, Size=md, backgroud=false, Nuance=Weak" x="275" y="829" width="36" height="36" />
+    <symbol id="14202:388704" name="State=Disable, Tooltip=false, Size=md, backgroud=true, Nuance=Strong" x="762" y="218" width="36" height="36" />
+    <symbol id="14202:410911" name="State=Disable, Tooltip=false, Size=md, backgroud=true, Nuance=Weak" x="758" y="823" width="36" height="36" />
+  </frame>
+  <frame id="14200:294065" name="_border-on-surface" x="1293" y="1206" width="137" height="140">
+    <symbol id="14200:294064" name="Position=Left" x="20" y="20" width="97" height="40" />
+    <symbol id="14200:294066" name="Position=Right" x="20" y="80" width="97" height="40" />
+  </frame>
+</frame>

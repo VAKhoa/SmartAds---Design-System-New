@@ -1,0 +1,425 @@
+{
+  "at": "2026-12-02T07:16:48.671Z",
+  "verdict": "PASS",
+  "counts": {
+    "protectedFiles": 4979,
+    "changed": 0,
+    "presentationOnlyExceptions": 1,
+    "pages": 18,
+    "fences": 16,
+    "figmaHrefs": 43,
+    "tableRows": 1044,
+    "newButtonGroupFiles": 34,
+    "newButtonGroupArticles": 1
+  },
+  "changedFiles": [],
+  "acceptedPresentationExceptions": [
+    {
+      "path": "SDS-docs/website/src/lib/radio-component.js",
+      "pass": true,
+      "presentationOnlyException": true,
+      "reason": "Only legacy preview catalog caption drops visible variant ID. Restoring that one substring reproduces exact baseline SHA; native CSS/JS/renderRadio and every other byte stay unchanged."
+    }
+  ],
+  "pages": [
+    {
+      "file": "index.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/index.md"
+    },
+    {
+      "file": "introduction/design-system.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/introduction/design-system.md"
+    },
+    {
+      "file": "introduction/principles.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/introduction/principles.md"
+    },
+    {
+      "file": "introduction/getting-started.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/introduction/getting-started.md"
+    },
+    {
+      "file": "introduction/ai-agents.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/introduction/ai-agents.md"
+    },
+    {
+      "file": "introduction/faq.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/introduction/faq.md"
+    },
+    {
+      "file": "introduction/glossary.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/introduction/glossary.md"
+    },
+    {
+      "file": "foundation/sds-color.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/foundation/sds-color.md"
+    },
+    {
+      "file": "foundation/typography.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/foundation/typography.md"
+    },
+    {
+      "file": "foundation/spacing.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/foundation/spacing.md"
+    },
+    {
+      "file": "foundation/layout.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/foundation/layout.md"
+    },
+    {
+      "file": "foundation/icons.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/foundation/icons.md"
+    },
+    {
+      "file": "foundation/logo.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/foundation/logo.md"
+    },
+    {
+      "file": "components/button.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/components/button.md"
+    },
+    {
+      "file": "components/checkbox.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/components/checkbox.md"
+    },
+    {
+      "file": "components/radio-button.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/components/radio-button.md"
+    },
+    {
+      "file": "components/avatar.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/components/avatar.md"
+    },
+    {
+      "file": "resource/figma.md",
+      "fences": true,
+      "figmaHrefs": true,
+      "sourceHref": "/source/docs/resource/figma.md"
+    }
+  ],
+  "tables": [
+    {
+      "file": "SDS-docs/content/pages/components/avatar.md",
+      "rows": 144,
+      "expected": 144,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/components/button.md",
+      "rows": 126,
+      "expected": 126,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/components/checkbox.md",
+      "rows": 116,
+      "expected": 116,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/components/radio-button.md",
+      "rows": 71,
+      "expected": 71,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/icons.md",
+      "rows": 8,
+      "expected": 8,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/layout.md",
+      "rows": 56,
+      "expected": 56,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/logo.md",
+      "rows": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/sds-color.md",
+      "rows": 334,
+      "expected": 334,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/spacing.md",
+      "rows": 30,
+      "expected": 30,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/typography.md",
+      "rows": 51,
+      "expected": 51,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/index.md",
+      "rows": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/ai-agents.md",
+      "rows": 12,
+      "expected": 12,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/design-system.md",
+      "rows": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/faq.md",
+      "rows": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/getting-started.md",
+      "rows": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/glossary.md",
+      "rows": 90,
+      "expected": 90,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/principles.md",
+      "rows": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "file": "SDS-docs/content/pages/resource/figma.md",
+      "rows": 0,
+      "expected": 0,
+      "pass": true
+    }
+  ],
+  "additions": [
+    {
+      "path": "SDS-docs/website/src/lib/button-group/native/button-group.css",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/src/lib/button-group/native/button-group.html",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/src/lib/button-group/native/button-group.js",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/src/lib/button-group/native/button-slot.css",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/src/lib/button-group/native/button-slot.html",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/add-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/add-white-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/arrow-left-16.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/arrow-left-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/arrow-right-16.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/arrow-right-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/check-white-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/chevron-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/crawl-data-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/delete-16.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/delete-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/filter-light-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/grid-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/grid-card-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/info-14.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/list-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/loading-circle-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/minus-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/more-16.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/more-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/plus-10.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/plus-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/plus-white-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/refresh-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/save-16.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/save-20.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/public/button-group/assets/union-chevron.svg",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/src/lib/button-group/inventory.json",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/website/src/lib/button-group/verification-status.json",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/components/button-group.md",
+      "pass": true,
+      "firstSeenRawSource": true
+    }
+  ],
+  "rules": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "0c538b5fba751aef8dbb715848893b4675ca647dfdd330a1ea5bccb7ae1f448c",
+      "canonicalPolicyReference": true
+    },
+    {
+      "path": "SDS-docs/content/rules/SDS-rules.md",
+      "sha256": "aac129cbd189f9d6577813d662c0f05916f77e8a86c2b377afc4c3690fb4d55c",
+      "canonicalPolicyReference": true
+    },
+    {
+      "path": "SDS-docs/content/rules/website-ui-rules.md",
+      "sha256": "7c5ccbc48f2986100bc2cc50df1ac1d6c92384b399bae247f382e23e0a90bf34",
+      "canonicalPolicyReference": true
+    },
+    {
+      "path": "SDS-docs/content/rules/component-code-rules.md",
+      "sha256": "550e70cbf6a79f294f768152b43b4313c65b30aab369766c4a947d6419f3db7d",
+      "canonicalPolicyReference": true
+    },
+    {
+      "path": "skills-source/sds-fe-website-builder/SKILL.md",
+      "sha256": "3648aafc1bc61c8a76310c14faf7edc92dc6744700bfd10187faf401f41be8b3",
+      "canonicalPolicyReference": true
+    },
+    {
+      "path": "SDS-docs/content/guides/content-guide.md",
+      "sha256": "85546ffd04e8310aec53f63ef3b911b1e0040ec1820242fd7aeb4ac6d313acb7",
+      "canonicalPolicyReference": true
+    },
+    {
+      "path": "SDS-docs/content/guides/workspace-guide.md",
+      "sha256": "927adc1666fe17603b586f1118866d90ff9655a3028c7fe51a8359ba21a21f1e",
+      "canonicalPolicyReference": true
+    }
+  ],
+  "scope": "Exact protected hashes and raw MD fence/href parity; independently recomputed table hashes from Source-owned before snapshot; new ButtonGroup files measured from first-seen snapshot; semantic rule wording reviewed separately"
+}

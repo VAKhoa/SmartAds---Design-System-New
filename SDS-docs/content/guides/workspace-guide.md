@@ -1,7 +1,7 @@
 ---
 title: Hướng dẫn thư mục và vận hành SDS Docs
 section: Introduction
-updated: 17/11/2026
+updated: 02/12/2026
 status: beta
 ---
 
@@ -9,11 +9,17 @@ status: beta
 
 Website SDS đã triển khai: [smart-ads-design-system-new.vercel.app](https://smart-ads-design-system-new.vercel.app/). Dùng URL này khi cần cho AI agent tham khảo tài liệu trực tuyến; vẫn gửi node Figma cụ thể cho task UI.
 
-Tài liệu này giải thích **các file trong thư mục xây SDS và cách vận hành chúng**. Để hiểu SmartAds là sản phẩm gì, ai dùng và vì sao xây SDS, đọc [SmartAds và SDS là gì?](about-smartads.md) trước. Website hiện có 7 trang Introduction, trang Resource / Figma và sáu bài [Colors](/foundation/colors/), [Typography](/foundation/typography/), [Spacing](/foundation/spacing/), [Layout](/foundation/layout/), [Icons](/foundation/icons/) và [Logo](/foundation/logo/) trong Foundation; 14 route Foundation/Components/Patterns còn lại đang chờ bài Markdown. Layout là bản nháp theo snapshot viewport/grid và node Figma, chưa duyệt breakpoint sản phẩm. Icons là catalog MingCute public, chưa xác minh subset đang dùng trong từng frame SmartAds. `Foundation / Overview` đã bỏ vì trang chủ `Introduction / Overview` đảm nhiệm phần giới thiệu chung. SDS chưa có gói CSS token phát hành hoặc thư viện component code dành cho sản phẩm. [Bảng tên file cho từng mục sidebar](content-guide.md) chỉ rõ nơi tạo bài. Nguồn thiết kế: [SmartAds - Design System](https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System).
+Tài liệu này giải thích **các file trong thư mục xây SDS và cách vận hành chúng**. Để hiểu SmartAds là sản phẩm gì, ai dùng và vì sao xây SDS, đọc [SmartAds và SDS là gì?](about-smartads.md) trước. Website hiện có 7 trang Introduction, trang Resource / Figma và sáu bài [Colors](/foundation/colors/), [Typography](/foundation/typography/), [Spacing](/foundation/spacing/), [Layout](/foundation/layout/), [Icons](/foundation/icons/) và [Logo](/foundation/logo/) trong Foundation, cùng bài [Avatar](/components/avatar/) ở Components (bản nháp; nguồn `content/pages/components/avatar.md`, code HTML/CSS/JS thuần nằm trong bài và viewer Preview/Code trực tiếp tại `/components/avatar/` đọc lại đúng các khối đó), cùng [Checkbox](/components/checkbox/) (bản nháp; nguồn `content/pages/components/checkbox.md`, viewer Preview/Code tại `/components/checkbox/` hiển thị đủ 64 + 96 variant của frame Figma `11728:182184` từ đúng các khối code trong bài), cùng [Radio Button](/components/radio-button/) (in-review, 80 variant từ node `11700:7676`, nguồn live 25/11/2026; Preview/HTML/CSS/JS dùng source vanilla `website/src/lib/radio-component.js` và SVG nguyên bản trong `website/src/data/radio-figma.json`); cùng [Button](/components/button/) (in-review, 3.045 variant từ hai subtree được giao, dữ liệu chính 27/11/2026 và bổ sung 30/11/2026; renderer native canonical `website/src/lib/button-component.js`, input bền `website/src/data/button-source.json`); cùng [Button Group](/components/button-group/) (bản nháp; nguồn `content/pages/components/button-group.md`); 11 route Foundation/Components/Patterns còn lại đang chờ bài Markdown. Layout là bản nháp theo snapshot viewport/grid và node Figma, chưa duyệt breakpoint sản phẩm. Icons là catalog MingCute public, chưa xác minh subset đang dùng trong từng frame SmartAds. `Foundation / Overview` đã bỏ vì trang chủ `Introduction / Overview` đảm nhiệm phần giới thiệu chung. SDS chưa có gói CSS token phát hành hoặc thư viện component code dành cho sản phẩm. [Bảng tên file cho từng mục sidebar](content-guide.md) chỉ rõ nơi tạo bài. Nguồn thiết kế: [SmartAds - Design System](https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System).
 
 ## Bắt đầu một task như thế nào?
 
+Khi viết hoặc build tài liệu, định danh Figma chỉ giữ trong source truy vết không hiển thị; FE dùng tên token/style/thuộc tính và link thiết kế. Đọc quy tắc chuẩn tại `website-ui-rules.md`, mục “Định danh Figma và bản hiển thị” (01/12/2026): áp dụng cả details/code/tooltip/accessible names, giữ parser/native source, Figma href và link Markdown gốc. Không xóa hàng loạt source tables/code fences để che IDs.
+
+Khi sửa website docs, tái sử dụng các pattern đã duyệt ngày 20/11/2026: `TokenCatalog` cho tìm/lọc/số kết quả; `CodeSnippetTabs` cho Preview và mã HTML/CSS/JS; `ComponentReference` / `ComponentWorkbench` cùng adapter `lib/component-docs.js` cho các trang Components theo cấu trúc duyệt 26/11/2026; `DocsTableControls` cho bảng dài; `DocsPrimitives` cho Token badge/chi tiết nguồn. Các component thuộc `website/src/components/`, adapter thuộc `website/src/lib/`; quy tắc cụ thể ở `content/rules/website-ui-rules.md`. Theo yêu cầu mới nhất cùng ngày, thanh tab “Tra cứu Foundation theo nhiệm vụ” đã được bỏ toàn website; không thêm lại thanh tab này. Mục lục trang “On this page” (cột phải, tự sinh, duyệt 27/11/2026) dùng `PageToc` theo mục “Mục lục trang (On this page)” trong `website-ui-rules.md`; không đặt TOC trong body. Preview component dùng cùng source vanilla với mã copy; không kéo file từ thư mục demo ngoài repo vào runtime. Demo chỉ được dọn sau khi Agent Core xác nhận triển khai và kiểm định hoàn tất.
+
 Mở thư mục gốc repo trong AI agent (Codex, Claude Code…). File `AGENTS.md` ở gốc là điểm vào tự động và dẫn tới `SDS-docs/content/rules/SDS-rules.md`, nơi chứa quy tắc chi tiết. Khi giao task, bạn chỉ cần nhắc **`SDS-docs/content/rules/SDS-rules.md`**; không cần gọi `AGENTS.md` như tên một agent. Giao việc cho **AI agent chính**, mô tả kết quả mong muốn và gửi link Figma đúng node nếu task liên quan UI. Skill là hướng dẫn theo chuyên môn mà AI agent đọc khi task phù hợp; nó không phải một agent chạy độc lập và không tự sinh ra nội dung được duyệt.
+
+Theo cập nhật02/12/2026, Core được dùng worker chạy ngầm và vẫn tự mirror phân công/trạng thái/kết quả vào đúng existing role chat, tối thiểu hai tin phân công và kết quả; người dùng không cần nhắc lại. Gom cập nhật có ý nghĩa, không tạo chat hay worker trùng; đối chiếu tên chuẩn/legacy lúc chạy theo `docs/_audit/agents/SESSIONS.md` và quy trình chuẩn `agent-core.md` §2.
 
 Với nguồn Figma SmartAds, AI agent ưu tiên **`figma-local@figma-local-workspace`**: gọi `whoami` để xác minh **`info@smartads.tech`**, sau đó dùng công cụ đọc của plugin ở chế độ chỉ đọc để lấy metadata, design context hoặc asset từ đúng file mà không điều khiển máy. Nếu plugin chưa có, được dùng Figma MCP connector chỉ khi `whoami` trả đúng `info@smartads.tech`; nếu thiếu công cụ, sai tài khoản hoặc thiếu quyền Inspect, ghi rõ giới hạn; không tự chuyển sang plugin marketplace, app desktop hoặc Chrome. Khi bạn giao dùng app desktop riêng, AI agent chuyển sang **Dev Mode** và xác nhận panel Inspect trước khi lấy thông số handoff.
 
@@ -36,7 +42,7 @@ Tài liệu bạn đang đọc là **quy trình làm việc chung**, còn websit
 
 | Bạn muốn làm | Gọi AI agent và skill nào | Nguồn và file thường sửa | Điều kiện hoàn tất |
 | --- | --- | --- | --- |
-| Sửa layout, màu, nút, icon website | AI agent chính hoặc chat SDS — FE Website Builder; đọc `skills-source/sds-fe-website-builder/SKILL.md` ở gốc repo và `content/rules/website-ui-rules.md`; với link Figma dùng skill Figma design-to-code của môi trường. Nếu cần định nghĩa trạng thái component, đọc thêm `external-design-system` như tài liệu tham khảo. | Node Figma được gửi, `website/src/components/`, `website/src/styles/`, `website/public/brand/`. | Đối chiếu screenshot Figma, light/dark, hover/active/focus, desktop/mobile; build và kiểm tra route/asset. |
+| Sửa layout, màu, nút, icon website | Agent Core giao sub agent `website-builder` (chỉ khi người dùng giao rõ việc website); đọc `skills-source/sds-fe-website-builder/SKILL.md` ở gốc repo và `content/rules/website-ui-rules.md`; với link Figma dùng skill Figma design-to-code của môi trường. Nếu cần định nghĩa trạng thái component, đọc thêm `external-design-system` như tài liệu tham khảo. | Node Figma được gửi, `website/src/components/`, `website/src/styles/`, `website/public/brand/`. | Đối chiếu screenshot Figma, light/dark, hover/active/focus, desktop/mobile; build và kiểm tra route/asset. |
 | Build component sản phẩm từ Figma | Đọc `SDS-docs/content/rules/component-code-rules.md`; dùng hướng dẫn token/component/spec liên quan. | Node, state và token đã kiểm chứng; thư mục sản phẩm được giao. | HTML/CSS/JavaScript thuần chạy độc lập; preview cùng source; kiểm tra state, responsive, keyboard và nguồn. |
 | Viết hoặc sửa bài cho sidebar | AI agent chính; đọc `SDS-rules.md`, `content/guides/content-guide.md`, thêm `ds-conventions` nếu bài nêu quy tắc token; với Spacing đọc `sds-spacing-foundation`. | File chính trong `content/pages/` theo mục sidebar, Figma/snapshot hoặc nguồn SmartAds được dẫn. | Frontmatter, nguồn, trạng thái, route và link `.md` đúng; build, xem trang. |
 | Cập nhật thư viện Icons | AI agent chính; đọc `foundation/icons.md`, quy tắc component và FE website. | Gói public `@mingcute/svg` đã khóa trong `website/package-lock.json`, `website/scripts/generate-mingcute-catalog.mjs`, snapshot `icon/*` và `component/icon/common/*`. | Hai style cùng danh sách tên; search/filter, copy SVG/HTML, tải file và license hoạt động; không nhận alias đề xuất là token đã duyệt hoặc tự suy subset Figma. |
@@ -50,13 +56,13 @@ Tài liệu bạn đang đọc là **quy trình làm việc chung**, còn websit
 
 ### Prompt mẫu để AI agent làm đúng ngay từ đầu
 
-**Component sản phẩm từ Figma:** “Đọc `SDS-docs/content/rules/SDS-rules.md` và `SDS-docs/content/rules/component-code-rules.md`. Triển khai component [tên] từ node [URL] bằng HTML/CSS/JavaScript thuần trong [thư mục đích]. Giao markup, CSS, JS khi có tương tác, token/asset phụ thuộc và hướng dẫn chạy độc lập. Kiểm tra [state/viewport], keyboard, focus và nhiều instance. Ghi nguồn và phần chưa xác minh; snippet, preview và code bàn giao dùng cùng source. Website docs giữ Next.js/React và cách trình bày hiện tại.”
+**Component sản phẩm từ Figma:** “Đọc `SDS-docs/content/rules/SDS-rules.md` và `SDS-docs/content/rules/component-code-rules.md`. Triển khai component [tên] từ node [URL] bằng HTML/CSS/JavaScript thuần trong [thư mục đích]. Giao markup, CSS, JS khi có tương tác, token/asset phụ thuộc và hướng dẫn chạy độc lập. Kiểm tra [state/viewport], keyboard, focus và nhiều instance. Ghi nguồn và phần chưa xác minh; snippet, preview và code bàn giao dùng cùng source. Website docs giữ Next.js/React và cấu trúc đã duyệt theo website-ui-rules.md.”
 
 **UI website tài liệu từ Figma:** “Trong `SDS-docs/website` (từ thư mục gốc repo), đọc `skills-source/sds-fe-website-builder/SKILL.md` ở gốc repo, `SDS-docs/content/rules/SDS-rules.md` và `SDS-docs/content/rules/website-ui-rules.md`. Dùng node Figma [URL] để sửa [trang/component] trong cấu trúc Next.js, JavaScript và CSS hiện tại. Giữ Public Sans, line-height 200% cho body content và 120% cho header/sidebar, Tabler cho chức năng của docs shell, prefix `sa`; triển khai light/dark, hover/active/focus và responsive [các độ rộng]. Với icon sản phẩm, đối chiếu catalog MingCute và node Figma thay vì dùng Tabler. Dùng token/asset có nguồn; ghi phần Figma chưa xác định. Rà các trang docs bị ảnh hưởng, build, kiểm tra trên trình duyệt và báo file đã sửa.”
 
 **Cập nhật Icons:** “Đọc `content/pages/foundation/icons.md`, `component-code-rules.md` và metadata của gói public `@mingcute/svg` được khóa. Tạo lại catalog bằng `npm run prepare:content`, giữ Regular/Filled, tên nguồn, SVG và license. Sơ đồ kết nối ba bước phải giữ đúng luồng GitHub → gói SVG → asset SmartAds; nút GitHub MingCute cùng kiểu với header và dẫn tới repository chính thức. Hướng dẫn cần chỉ rõ phiên bản cài đặt và cách đưa SVG vào dự án HTML/CSS/JS thuần. Đối chiếu các variable `icon/*` và `component/icon/common/*` theo ID snapshot; nếu muốn khẳng định icon đang dùng trong SmartAds, gửi node Figma cụ thể. Kiểm tra search/filter, copy/download, keyboard, light/dark và responsive; không đổi tên variable Figma khi chưa duyệt.”
 
-**Tài liệu Foundation:** “Đọc `SDS-docs/content/rules/SDS-rules.md`, `content/guides/content-guide.md`, `$ds-conventions` (hoặc file `SKILL.md` tương ứng) và snapshot/Figma mới nhất. Chọn đúng file cho mục sidebar [tên], viết bài dựa trên [node/variable ID]; ghi nguồn, ngày, trạng thái `draft`/`in-review`. Không biến đề xuất D2–D8 thành quy tắc đã duyệt. Chạy build, kiểm tra route và URL `.md` gốc.”
+**Tài liệu Foundation:** “Đọc `SDS-docs/content/rules/SDS-rules.md`, `content/guides/content-guide.md`, `$ds-conventions` (hoặc file `SKILL.md` tương ứng) và snapshot/Figma mới nhất. Chọn đúng file cho mục sidebar [tên], viết bài dựa trên [node/variable ID]; ghi nguồn, ngày, trạng thái `draft`/`in-review`. Đối chiếu quyết định hiện tại tại `AGENTS.md` §5, không tự biến đề xuất còn mở thành quy tắc đã duyệt; D4 đã chọn tên size theo số px nhưng chưa áp dụng Figma. Chạy build, kiểm tra route và URL `.md` gốc.”
 
 **Audit token:** “Đọc `SDS-docs/content/rules/SDS-rules.md`, `$figma-token-workflow` và `$ds-conventions`; kiểm kê collection [tên] từ Figma, đối chiếu `variable-figma-export/`, chạy lint/suggest, ghi báo cáo có ID và mức độ chắc chắn. Giữ rename ở trạng thái đề xuất; không sửa Figma khi chưa có yêu cầu áp dụng.”
 
@@ -98,9 +104,9 @@ Sau khi sửa hành vi điều hướng, theme, layout có nhiều breakpoint ho
 ├─ AGENTS.md
 ├─ skills-source/   (NGUỒN THẬT của mọi skill: mỗi thư mục con = một skill, có SKILL.md)
 │  ├─ ds-conventions/ (+ references/{naming,color,typography,spacing-radius,effects,open-decisions}.md)
-│  ├─ figma-token-workflow/ · sds-spacing-foundation/ · sds-fe-website-builder/ · ui-qa-figma-vs-code/ · sds-ui-ux-board-designer/
+│  ├─ figma-token-workflow/ · sds-spacing-foundation/ · sds-fe-website-builder/ · ui-qa-figma-vs-code/ · sds-ui-ux-board-designer/ · sma-design-handoff/
 │  ├─ external-design-system/skill-design-system.md   (con trỏ tới thư mục ngoài repo)
-│  └─ _packages/sds-ui-ux-board-designer.skill        (gói dẫn xuất, đóng lại khi sửa skill)
+│  └─ _packages/{sds-ui-ux-board-designer,sma-design-handoff}.skill   (gói dẫn xuất, đóng lại khi sửa skill)
 ├─ .claude/{agents/*.md,skills/,settings.json}   (agents = bản cài cho Claude Code; skills/ = lối tắt tới skills-source/; nguồn vai trò ở docs/_audit/agents/)
 ├─ SDS-workspace/   (việc hằng ngày: ad-formats/ · ui-builds/ · qa-reports/ · _template/ · _scratch/; tách khỏi SDS-docs, không đồng bộ sang website; luật ở SDS-workspace/README.md)
 ├─ .agents/skills/   (lối tắt tới skills-source/ cho Codex; không chứa file thật)
@@ -115,15 +121,15 @@ Sau khi sửa hành vi điều hướng, theme, layout có nhiều breakpoint ho
    ├─ tests/{run-tests.mjs,fixtures/observed-sample.json}
    ├─ tokens/{rename-map.json,generated/}   (generated/ sinh bằng build-tokens.mjs, không commit)
    ├─ variable-figma-export/{overview.json,styles.json,usage.json,variables.*.json}
-   ├─ website/               (Next.js + React, Introduction + Resource / Figma + Colors)
-   ├─ docs/_audit/{SDS-CONTEXT,SDS-AUDIT,SDS-RECONCILIATION,FIGMA-CHANGELOG,NEUTRAL-MERGE,UNUSED-TOKENS}.md + agents/{agent-core,tokens-handler,components-handler,knowledge-keeper}.md
+   ├─ website/               (Next.js + React, 7 Introduction + Resource / Figma + 6 Foundation: Colors, Typography, Spacing, Layout, Icons, Logo)
+   ├─ docs/_audit/{SDS-CONTEXT,SDS-AUDIT,SDS-RECONCILIATION,FIGMA-CHANGELOG,NEUTRAL-MERGE,UNUSED-TOKENS}.md + agents/{agent-core,tokens-handler,components-handler,knowledge-keeper,website-builder,ui-qa-auditor,board-designer,design-handoff,ad-format-builder,rules-verifier}.md + SESSIONS.md, setup-agents.ps1
    └─ docs/_knowledge/{INDEX,decisions,open-questions,glossary,agents,CHANGELOG}.md + topics/   (kho tri thức phái sinh)
 ```
 
 | Nhóm | Ý nghĩa và cách dùng |
 | --- | --- |
 | `README.md` | Trang dẫn nhập ngắn, dẫn tới tài liệu sản phẩm, hướng dẫn vận hành và bản đồ Markdown trong `content/`. |
-| `../AGENTS.md`, `../skills-source/` | Quy tắc vào dự án và nguồn thật của mọi skill (FE, token, QA, board designer, con trỏ ngoài repo). |
+| `../AGENTS.md`, `../skills-source/` | Quy tắc vào dự án và nguồn thật của mọi skill (FE, token, QA, board designer, design handoff, con trỏ ngoài repo). |
 | `content/guides/about-smartads.md` | Giải thích sản phẩm SmartAds, mục tiêu SDS, đối tượng sử dụng và nguồn thông tin. |
 | `content/guides/workspace-guide.md` | Tài liệu bạn đang đọc: cấu trúc thư mục và cách vận hành. |
 | `content/README.md` | Bản đồ duy nhất để tìm quy tắc, hướng dẫn và bài website. |
@@ -139,13 +145,13 @@ Sau khi sửa hành vi điều hướng, theme, layout có nhiều breakpoint ho
 | `scripts/ds-tokens.mjs` | Lệnh `lint` kiểm tra tên và `suggest` gợi ý đổi tên từ JSON export. Không tự sửa Figma. |
 | `tests/run-tests.mjs`, `tests/fixtures/` | Kiểm tra script bằng dữ liệu cố ý có lỗi; không dùng fixture làm token thật. |
 | `tokens/rename-map.json` | Danh sách đề xuất đổi tên (85 mục: 64 `proposed`, 21 `needs-decision`, 0 `approved`), còn chờ duyệt. Gồm cả tên prop/variant component (`kind: component-prop`). |
-| `tokens/generated/tokens.json` | Output sinh bằng `node scripts/build-tokens.mjs` (không commit, không sửa tay): 690 token theo `ds.config.json` `themes` (hiện chỉ Light), mỗi token có `gate` A/B/E, `gateReasons` và tên CSS. |
+| `tokens/generated/tokens.json` | Output sinh bằng `node scripts/build-tokens.mjs` (không commit, không sửa tay): 660 token theo `ds.config.json` `themes` (hiện chỉ Light), mỗi token có `gate` A/B/E, `gateReasons` và tên CSS. |
 | `scripts/css-name.mjs` | Quy tắc duy nhất đổi tên Figma → tên CSS (`--sa-` + slug). `generate-theme.mjs` và `build-tokens.mjs` cùng dùng. |
 | `scripts/build-tokens.mjs` | Đọc `variable-figma-export/` + `usage.json`, ghi `tokens/generated/tokens.json`. Không gọi Figma. |
 | `scripts/dump-usage.figma.js` | Mã chỉ-đọc chạy trong Figma Plugin API để biết variable/style nào được component dùng (ghi vào `usage.json`). |
 | `variable-figma-export/` | Bản chụp toàn bộ tên và giá trị token Figma ngày 02/11/2026 (đối chiếu Figma live 14/11/2026: khớp 100%): `overview.json`, 6 file variables theo collection, `styles.json`, và `usage.json` (token/style nào được component dùng, đọc 14/11/2026). Đây là dữ liệu đầu vào để xử lý tiếp, không phải CSS phát hành. |
 | `docs/_audit/` | Báo cáo audit (số liệu gốc 14/11/2026, đã vá ghi chú đầu file ngày 16/11/2026): `SDS-CONTEXT.md` (nguồn sự thật nén, chỉ nội dung qua gate), `SDS-RECONCILIATION.md` (đối chiếu Figma ↔ repo, nhóm A–E), `SDS-AUDIT.md` (vấn đề, đề xuất, mapping đổi tên, lộ trình, câu hỏi). **Đọc `FIGMA-CHANGELOG.md` trước** để biết Figma đã đổi gì (hiện 660 variable). `NEUTRAL-MERGE.md` ghi việc gộp `color/gray` + `color/secondary dark` thành `color/neutral`; `UNUSED-TOKENS.md` liệt kê token không được component dùng. Số liệu lấy từ snapshot + `usage.json`; cập nhật lại khi Figma đổi. |
-| `docs/_audit/agents/` | Bốn file mô tả vai trò khi chia việc: `agent-core.md` (điều phối: làm rõ prompt bằng brief và câu hỏi xác nhận, bản đồ giao việc, ma trận kiểm chứng chéo người làm ≠ người kiểm, năm vai kỹ năng bổ sung, ranh giới "thiết kế mới không đồng bộ sang website"), `tokens-handler.md`, `components-handler.md`, `knowledge-keeper.md` (phạm vi, quy trình, trạng thái hiện tại, quy tắc thông báo và recap). Bản cài cho Claude Code nằm ở `.claude/agents/` ở gốc repo. Là mô tả công việc, AI nào nhận cũng làm được. Khi đổi các file này hoặc trạng thái Figma, báo các vai bị ảnh hưởng và để Knowledge Keeper recap (xem `AGENTS.md` mục 11). |
+| `docs/_audit/agents/` | Mười file mô tả vai trò khi chia việc (nguồn chung cho mọi công cụ AI; `.claude/agents/` chỉ là vỏ trỏ về đây): `agent-core.md` (điều phối: làm rõ prompt bằng brief và câu hỏi xác nhận, bản đồ giao việc, ma trận kiểm chứng chéo người làm ≠ người kiểm, sáu vai kỹ năng bổ sung, ranh giới "thiết kế mới không đồng bộ sang website"), `tokens-handler.md`, `components-handler.md`, `knowledge-keeper.md` (phạm vi, quy trình, trạng thái hiện tại, quy tắc thông báo và recap), `website-builder.md`, `ui-qa-auditor.md`, `board-designer.md`, `design-handoff.md`, `ad-format-builder.md`, `rules-verifier.md` (điều kiện nhận việc, ranh giới, mẫu báo cáo). `SESSIONS.md` hướng dẫn mở/dựng lại bộ chat. Bản cài cho Claude Code nằm ở `.claude/agents/` ở gốc repo. Là mô tả công việc, AI nào nhận cũng làm được. Khi đổi các file này hoặc trạng thái Figma, báo các vai bị ảnh hưởng và để Knowledge Keeper recap (xem `AGENTS.md` mục 11). |
 | `docs/_knowledge/` | Kho tri thức **phái sinh** (chỉ mục, quyết định, câu hỏi mở, glossary, nhật ký `CHANGELOG.md`). Không phải nguồn: mâu thuẫn với file nguồn thì file nguồn thắng. Bắt đầu từ `INDEX.md`. |
 | `website/` | Mã website hiển thị cho người đọc. Đọc `content/rules/website-ui-rules.md` khi build UI; xem [hướng dẫn website](../../website/README.md) để biết từng file, trang Resource / Figma và cách chạy. |
 
@@ -162,7 +168,7 @@ Các file dưới đây là **quy tắc và ghi chép audit ban đầu**, không
 | `spacing-radius.md` | Xét thang spacing, radius và đề xuất tách collection. Những dòng `needs-value` cũ cần đối chiếu với snapshot mới. |
 | `typography.md` | Xét font, size, text style và các tên cỡ chữ đang ngược ý nghĩa. |
 | `effects.md` | Xét shadow/elevation và vai trò của từng mức. |
-| `open-decisions.md` | Biết quyết định nào đã chốt (D1: `sa`) và D2–D8 còn cần người dùng quyết. |
+| `open-decisions.md` | Tra ghi chép quyết định, rồi đối chiếu hiện trạng tại `AGENTS.md` §5: D1 `sa`, D4 tên size theo số px đã chốt (D4 chưa áp dụng Figma); D2, D5–D8 và phần còn lại của D3 còn mở. |
 
 ### Tám file dữ liệu Figma đã lưu
 
@@ -213,3 +219,8 @@ Hiện lệnh lint đọc 780 mục (660 variables, 77 text và 43 effect styles
 ## Script dump và file export khác nhau thế nào?
 
 `scripts/dump-variables.figma.js` và `scripts/dump-styles.figma.js` là **mã để đọc Figma**, không phải dữ liệu đã xuất. Chúng được chạy trong môi trường Figma Plugin API, không chạy trực tiếp bằng `node`. Các file JSON trong `variable-figma-export/` mới là **kết quả đã lưu**. Snapshot hiện tại có đủ 690 variables (giữ ID, tên, collection, mode, giá trị, alias và giá trị đã giải alias) cùng 77 text, 43 effect, 7 paint và 5 grid styles. Script styles mẫu chỉ xuất text/effect; paint/grid trong snapshot hiện tại được đọc bổ sung trực tiếp qua Figma MCP.
+
+
+## Cấu trúc website đã duyệt — 26/11/2026
+
+Đọc quy tắc chính tại `content/rules/website-ui-rules.md`, mục “Cấu trúc nội dung đã duyệt”, và contract marker trong cùng file. R2/R3 đã được duyệt để áp dụng cả UI website; không hỏi lại phạm vi đã ghi trong brief. Khi sửa content/FE, phối hợp marker và giữ code fences, tài liệu nguồn, catalog Foundation cùng giới hạn đã ghi. Build/test do Website Builder chạy sau khi cả content và FE sẵn sàng; không chạy đồng thời trên cây source đang sửa.

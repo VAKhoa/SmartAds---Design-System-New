@@ -83,7 +83,7 @@ export default function IconExplorer() {
       <button type="button" aria-pressed={style === 'core-regular'} onClick={() => updateStyle('core-regular')}>Core Regular</button>
       <button type="button" aria-pressed={style === 'core-filled'} onClick={() => updateStyle('core-filled')}>Core Filled</button>
     </div>
-    <p className="sa-icon-result-count" id="sa-icon-results">Hiển thị {visible.length} / {filtered.length} tên icon · {style === 'core-regular' ? 'Core Regular' : 'Core Filled'}{category !== 'all' ? ` · ${titleCase(category)}` : ''}</p>
+    <div className="sa-catalog-summary"><p className="sa-icon-result-count" id="sa-icon-results" role="status">Hiển thị {visible.length} / {filtered.length} tên icon · {style === 'core-regular' ? 'Core Regular' : 'Core Filled'}{category !== 'all' ? ` · ${titleCase(category)}` : ''}</p><button type="button" onClick={() => { updateQuery(''); updateCategory('all'); }}>Xóa bộ lọc</button></div>
     {visible.length ? <div className="sa-icon-grid">{visible.map(icon => {
       const name = assetName(style, icon.slug);
       const href = assetPath(style, icon.slug);

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "exitCode": 0,
+  "documentationPages": 20,
+  "staticPages": 32,
+  "sourceFreezeReceived": true,
+  "scope": "npm run build only; no UI/source changes, UI QA, Figma calls or git mutations",
+  "log": "build/website-build.log",
+  "completedAtUtc": "2026-12-02T16:13:11.5840464Z"
+}

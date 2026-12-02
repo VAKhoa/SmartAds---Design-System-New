@@ -1,0 +1,661 @@
+{
+  "generatedFrom": "SDS-docs/tokens/generated/tokens.json (meta.readDate 2026-11-02)",
+  "at": "2026-12-01",
+  "tokens": [
+    {
+      "figma": "component/button group/group-text",
+      "css": "--sa-component-button-group-group-text",
+      "cssRule": "--sa-component-button-group-group-text",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "naming"
+      ],
+      "light": "#3c4043",
+      "aliasOfFigma": "color/base/black-weak",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/button group/group-icon-default",
+      "css": "--sa-component-button-group-group-icon-default",
+      "cssRule": "--sa-component-button-group-group-icon-default",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "naming"
+      ],
+      "light": "#3c3c3c",
+      "aliasOfFigma": "color/neutral/900",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/button group/icon-sub-weak",
+      "css": "--sa-component-button-group-icon-sub-weak",
+      "gate": "[NOT FOUND] in tokens.json",
+      "light": null
+    },
+    {
+      "figma": "surface/neutral-white",
+      "css": "--sa-surface-neutral-white",
+      "cssRule": "--sa-surface-neutral-white",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "value-named"
+      ],
+      "light": "#ffffff",
+      "aliasOfFigma": "color/base/white",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "surface/primary-default",
+      "css": "--sa-surface-primary-default",
+      "cssRule": "--sa-surface-primary-default",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "duplicate:surface/primary-disable",
+        "misleading"
+      ],
+      "light": "#f7f7f8",
+      "aliasOfFigma": "color/neutral/100",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "surface/box",
+      "css": "--sa-surface-box",
+      "cssRule": "--sa-surface-box",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#f4fff4",
+      "aliasOfFigma": "color/green light/50",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "surface/elevation",
+      "css": "--sa-surface-elevation",
+      "cssRule": "--sa-surface-elevation",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#fcfcfd",
+      "aliasOfFigma": "color/neutral/50",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "border/gray-stronger",
+      "css": "--sa-border-gray-stronger",
+      "cssRule": "--sa-border-gray-stronger",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "value-named",
+        "duplicate:border/secondary-disable"
+      ],
+      "light": "#dfe3e8",
+      "aliasOfFigma": "color/neutral/400",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "border/gray",
+      "css": "--sa-border-gray",
+      "cssRule": "--sa-border-gray",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "value-named"
+      ],
+      "light": "#f0f2f4",
+      "aliasOfFigma": "color/neutral/200",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "border/primary",
+      "css": "--sa-border-primary",
+      "cssRule": "--sa-border-primary",
+      "collection": "Alias",
+      "gate": "A",
+      "gateReasons": [],
+      "light": "#048845",
+      "aliasOfFigma": "color/primary/500",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "text/primary-green",
+      "css": "--sa-text-primary-green",
+      "cssRule": "--sa-text-primary-green",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "value-named"
+      ],
+      "light": "#048845",
+      "aliasOfFigma": "color/primary/500",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "text/disable",
+      "css": "--sa-text-disable",
+      "cssRule": "--sa-text-disable",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "duplicate:text/secondary-muted"
+      ],
+      "light": "#cbcfd3",
+      "aliasOfFigma": "color/neutral/500",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "text/on-primary-black-weak",
+      "css": "--sa-text-on-primary-black-weak",
+      "cssRule": "--sa-text-on-primary-black-weak",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "value-named"
+      ],
+      "light": "#3c4043",
+      "aliasOfFigma": "color/base/black-weak",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "text/primary-white",
+      "css": "--sa-text-primary-white",
+      "cssRule": "--sa-text-primary-white",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "value-named"
+      ],
+      "light": "#ffffff",
+      "aliasOfFigma": "color/base/white",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "text/danger",
+      "css": "--sa-text-danger",
+      "cssRule": "--sa-text-danger",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "a11y:4.20"
+      ],
+      "light": "#e33e32",
+      "aliasOfFigma": "color/red light/500",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "text/on-primary-white",
+      "css": "--sa-text-on-primary-white",
+      "cssRule": "--sa-text-on-primary-white",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "value-named",
+        "a11y:4.44"
+      ],
+      "light": "#fcfcfd",
+      "aliasOfFigma": "color/neutral/50",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/icon/common/primary-green",
+      "css": "--sa-component-icon-common-primary-green",
+      "cssRule": "--sa-component-icon-common-primary-green",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#048845",
+      "aliasOfFigma": "color/primary/500",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/icon/common/primary-disable",
+      "css": "--sa-component-icon-common-primary-disable",
+      "cssRule": "--sa-component-icon-common-primary-disable",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#cbcfd3",
+      "aliasOfFigma": "color/neutral/500",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/icon/common/primary",
+      "css": "--sa-component-icon-common-primary",
+      "cssRule": "--sa-component-icon-common-primary",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#9ea1a5",
+      "aliasOfFigma": "color/neutral/600",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/icon/common/danger",
+      "css": "--sa-component-icon-common-danger",
+      "cssRule": "--sa-component-icon-common-danger",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#e33e32",
+      "aliasOfFigma": "color/red light/500",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/button/border/focus/focus",
+      "css": "--sa-component-button-border-focus-focus",
+      "cssRule": "--sa-component-button-border-focus-focus",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#8cc8a9",
+      "aliasOfFigma": "color/primary/200",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/button/surface/primary-accent/default",
+      "css": "--sa-component-button-surface-primary-accent-default",
+      "cssRule": "--sa-component-button-surface-primary-accent-default",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#048845",
+      "aliasOfFigma": "color/primary/500",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/button/split button/opacity-line",
+      "css": "--sa-component-button-split-button-opacity-line",
+      "cssRule": "--sa-component-button-split-button-opacity-line",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "naming"
+      ],
+      "light": "#36a06a",
+      "aliasOfFigma": "color/primary/400",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/button/split button/surface-hover",
+      "css": "--sa-component-button-split-button-surface-hover",
+      "cssRule": "--sa-component-button-split-button-surface-hover",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "naming"
+      ],
+      "light": "#047c3f",
+      "aliasOfFigma": "color/primary/600",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/button/surface/secondary/default",
+      "css": "--sa-component-button-surface-secondary-default",
+      "cssRule": "--sa-component-button-surface-secondary-default",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#ffffff",
+      "aliasOfFigma": "color/base/white",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/button/border/secondary/default",
+      "css": "--sa-component-button-border-secondary-default",
+      "cssRule": "--sa-component-button-border-secondary-default",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#dfe3e8",
+      "aliasOfFigma": "color/neutral/400",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/tooltip/surface-bg-black",
+      "css": "--sa-component-tooltip-surface-bg-black",
+      "cssRule": "--sa-component-tooltip-surface-bg-black",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#1f1f1f",
+      "aliasOfFigma": "color/neutral/950",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/divider/divider-default",
+      "css": "--sa-component-divider-divider-default",
+      "cssRule": "--sa-component-divider-divider-default",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#f0f2f4",
+      "aliasOfFigma": "color/neutral/200",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "color/opacity/black/0",
+      "css": "--sa-color-opacity-black-0",
+      "cssRule": "--sa-color-opacity-black-0",
+      "collection": "Primitives",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#00000000",
+      "aliasOfFigma": null,
+      "mode": "Value",
+      "aliasOf": null
+    },
+    {
+      "figma": "spacing/none",
+      "css": "--sa-spacing-none",
+      "cssRule": "--sa-spacing-none",
+      "collection": "Spacing",
+      "gate": "B",
+      "gateReasons": [],
+      "light": 0,
+      "aliasOfFigma": "space/0",
+      "mode": "sm",
+      "aliasOf": null
+    },
+    {
+      "figma": "spacing/hairline",
+      "css": "--sa-spacing-hairline",
+      "cssRule": "--sa-spacing-hairline",
+      "collection": "Spacing",
+      "gate": "B",
+      "gateReasons": [],
+      "light": 1,
+      "aliasOfFigma": "space/1",
+      "mode": "sm",
+      "aliasOf": null
+    },
+    {
+      "figma": "spacing/xxs",
+      "css": "--sa-spacing-xxs",
+      "cssRule": "--sa-spacing-xxs",
+      "collection": "Spacing",
+      "gate": "B",
+      "gateReasons": [],
+      "light": 2,
+      "aliasOfFigma": "space/2",
+      "mode": "sm",
+      "aliasOf": null
+    },
+    {
+      "figma": "spacing/xs",
+      "css": "--sa-spacing-xs",
+      "cssRule": "--sa-spacing-xs",
+      "collection": "Spacing",
+      "gate": "A",
+      "gateReasons": [],
+      "light": 4,
+      "aliasOfFigma": "space/4",
+      "mode": "sm",
+      "aliasOf": null
+    },
+    {
+      "figma": "spacing/xs-plus",
+      "css": "--sa-spacing-xs-plus",
+      "cssRule": "--sa-spacing-xs-plus",
+      "collection": "Spacing",
+      "gate": "B",
+      "gateReasons": [],
+      "light": 6,
+      "aliasOfFigma": "space/6",
+      "mode": "sm",
+      "aliasOf": null
+    },
+    {
+      "figma": "spacing/sm",
+      "css": "--sa-spacing-sm",
+      "cssRule": "--sa-spacing-sm",
+      "collection": "Spacing",
+      "gate": "A",
+      "gateReasons": [],
+      "light": 8,
+      "aliasOfFigma": "space/8",
+      "mode": "sm",
+      "aliasOf": null
+    },
+    {
+      "figma": "spacing/sm-plus",
+      "css": "--sa-spacing-sm-plus",
+      "cssRule": "--sa-spacing-sm-plus",
+      "collection": "Spacing",
+      "gate": "B",
+      "gateReasons": [],
+      "light": 10,
+      "aliasOfFigma": "space/10",
+      "mode": "sm",
+      "aliasOf": null
+    },
+    {
+      "figma": "spacing/md",
+      "css": "--sa-spacing-md",
+      "cssRule": "--sa-spacing-md",
+      "collection": "Spacing",
+      "gate": "A",
+      "gateReasons": [],
+      "light": 12,
+      "aliasOfFigma": "space/12",
+      "mode": "sm",
+      "aliasOf": null
+    },
+    {
+      "figma": "radius/sm",
+      "css": "--sa-radius-sm",
+      "cssRule": "--sa-radius-sm",
+      "collection": "Spacing",
+      "gate": "A",
+      "gateReasons": [],
+      "light": 4,
+      "aliasOfFigma": "space/4",
+      "mode": "sm",
+      "aliasOf": null
+    },
+    {
+      "figma": "radius/md",
+      "css": "--sa-radius-md",
+      "cssRule": "--sa-radius-md",
+      "collection": "Spacing",
+      "gate": "A",
+      "gateReasons": [],
+      "light": 8,
+      "aliasOfFigma": "space/8",
+      "mode": "sm",
+      "aliasOf": null
+    },
+    {
+      "figma": "radius/md-plus",
+      "css": "--sa-radius-md-plus",
+      "cssRule": "--sa-radius-md-plus",
+      "collection": "Spacing",
+      "gate": "B",
+      "gateReasons": [],
+      "light": 10,
+      "aliasOfFigma": "space/10",
+      "mode": "sm",
+      "aliasOf": null
+    },
+    {
+      "figma": "radius/lg",
+      "css": "--sa-radius-lg",
+      "cssRule": "--sa-radius-lg",
+      "collection": "Spacing",
+      "gate": "A",
+      "gateReasons": [],
+      "light": 12,
+      "aliasOfFigma": "space/12",
+      "mode": "sm",
+      "aliasOf": null
+    },
+    {
+      "figma": "typography/family/display",
+      "css": "--sa-typography-family-display",
+      "cssRule": "--sa-typography-family-display",
+      "collection": "Text",
+      "gate": "A",
+      "gateReasons": [],
+      "light": "Public Sans",
+      "aliasOfFigma": null,
+      "mode": "Mode 1",
+      "aliasOf": null
+    },
+    {
+      "figma": "typography/size/fs-2xl",
+      "css": "--sa-typography-size-fs-2xl",
+      "cssRule": "--sa-typography-size-fs-2xl",
+      "collection": "Text",
+      "gate": "E",
+      "gateReasons": [
+        "scale-order"
+      ],
+      "light": 14,
+      "aliasOfFigma": "typography/text/14 (size 14)",
+      "mode": "Mode 1",
+      "aliasOf": null
+    },
+    {
+      "figma": "typography/size/fs-xl",
+      "css": "--sa-typography-size-fs-xl",
+      "cssRule": "--sa-typography-size-fs-xl",
+      "collection": "Text",
+      "gate": "E",
+      "gateReasons": [
+        "scale-order"
+      ],
+      "light": 13,
+      "aliasOfFigma": "typography/text/13 (size 13)",
+      "mode": "Mode 1",
+      "aliasOf": null
+    },
+    {
+      "figma": "typography/size/fs-lg",
+      "css": "--sa-typography-size-fs-lg",
+      "cssRule": "--sa-typography-size-fs-lg",
+      "collection": "Text",
+      "gate": "E",
+      "gateReasons": [
+        "scale-order"
+      ],
+      "light": 12,
+      "aliasOfFigma": "typography/text/12 (size 12)",
+      "mode": "Mode 1",
+      "aliasOf": null
+    },
+    {
+      "figma": "typography/weight/Medium",
+      "css": "--sa-typography-weight-medium",
+      "cssRule": "--sa-typography-weight-medium",
+      "collection": "Text",
+      "gate": "E",
+      "gateReasons": [
+        "naming"
+      ],
+      "light": "Medium",
+      "aliasOfFigma": null,
+      "mode": "Mode 1",
+      "aliasOf": null
+    },
+    {
+      "figma": "typography/weight/Semi",
+      "css": "--sa-typography-weight-semi",
+      "cssRule": "--sa-typography-weight-semi",
+      "collection": "Text",
+      "gate": "E",
+      "gateReasons": [
+        "naming"
+      ],
+      "light": "Semi",
+      "aliasOfFigma": null,
+      "mode": "Mode 1",
+      "aliasOf": null
+    },
+    {
+      "figma": "color/opacity/black/10",
+      "css": "--sa-color-opacity-black-10",
+      "cssRule": "--sa-color-opacity-black-10",
+      "collection": "Primitives",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#0000001a",
+      "aliasOfFigma": null,
+      "mode": "Value",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/icon/common/secondary-black (main)",
+      "css": "--sa-component-icon-common-secondary-black",
+      "cssRule": "--sa-component-icon-common-secondary-black",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "naming"
+      ],
+      "light": "#1f1f1f",
+      "aliasOfFigma": "color/neutral/950",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "component/icon/common/on-primary",
+      "css": "--sa-component-icon-common-on-primary",
+      "cssRule": "--sa-component-icon-common-on-primary",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#7b7d80",
+      "aliasOfFigma": "color/neutral/700",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    },
+    {
+      "figma": "Text/text-white-on-color",
+      "css": "--sa-text-text-white-on-color",
+      "gate": "[NOT FOUND] in tokens.json",
+      "light": null
+    },
+    {
+      "figma": "component/icon/common/primary-neutral",
+      "css": "--sa-component-icon-common-primary-neutral",
+      "cssRule": "--sa-component-icon-common-primary-neutral",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#ffffff",
+      "aliasOfFigma": "color/base/white",
+      "mode": "Accessible (Light Mode)",
+      "aliasOf": null
+    }
+  ]
+}

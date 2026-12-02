@@ -1,0 +1,409 @@
+{
+  "checkedAt": "2026-11-30T02:14:37.055Z",
+  "verdict": "PASS",
+  "scope": "Source/input drawing-boundary and delivered font-file checks; renderer Boolean behavior/stroke count and standalone font loading remain separate tests",
+  "slotCount": 3800,
+  "controlCounts": {
+    "rootReferenceNodes": 2430,
+    "descendantReferenceNodes": 0,
+    "droppedDescendantReferences": 0
+  },
+  "wrapperCases": [
+    {
+      "sourceRootId": "12929:15964",
+      "renderTargetNodeId": "I12929:15964;1:8226",
+      "nativeObligation": "Render wrapper stroke and visibility exactly once; asset replaces descendant GROUP only."
+    }
+  ],
+  "fonts": [
+    {
+      "family": "Public Sans",
+      "weight": 600,
+      "format": "truetype",
+      "sha256": "b463fd85acc683d2bb5066f222c0a56152ceab1301e80051bcc65755db6872f0",
+      "byteLength": 56244,
+      "licensePresent": true,
+      "pass": true
+    }
+  ],
+  "groups": [
+    {
+      "groupId": "asset-0",
+      "sourceProofId": "f7118fe8da92a01369e5b7c6a963023651453f719ecc2274313102c1bcd4ae1b",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 125,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-1",
+      "sourceProofId": "6a62a82556e71ea8772e86e4dbc9c2b78caf73cf791419271461780e1d2f42af",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 125,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-2",
+      "sourceProofId": "9beea4a267340f7448216b33d57b54ed00517c3efa2789e8b5dd7b8d19378fa7",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 168,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-3",
+      "sourceProofId": "c4a315ae937e670f6ebb4208fc5d4b4b9aba3ef740b2a44ade403edfe62abc32",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 168,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-4",
+      "sourceProofId": "bc51bfeaafa30cb55470f9d26f72cb5b0ff2002550350a39f46efa22a440ab58",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 85,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-5",
+      "sourceProofId": "41d5a16b162ad40ca9e1e8ab88305e21fcf7505563b69d6d7e81502443e6a477",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 85,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-6",
+      "sourceProofId": "456bedcf492f2522fbf21cf509d6149b8805ef5f4eba92994aa176d4677559d6",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 234,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-7",
+      "sourceProofId": "9f9965897deee59a8ef4fc7623747b9fd7f834bb3b303e1b3a9e888290f25c30",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 347,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-8",
+      "sourceProofId": "fc88f837aba89f177cd3adb8496f4578d1cb5d0f2a1f248757b40becc90cb3ba",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 314,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-9",
+      "sourceProofId": "8ab6e596b6fb32b930ee33c77ae7de1daa3ba3b303223b8acfc4e3ec38b519c8",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 462,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-10",
+      "sourceProofId": "cdfeea40ff33583a194c4d4dba65983667f652af83b5885d010f1897743c8d28",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 146,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-11",
+      "sourceProofId": "2538d70feb53f1275775a24523508c4f8462afa08a66161a45882f91a37ffd4b",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 190,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-12",
+      "sourceProofId": "8c7667ea05570f4fe306794a48a6f164c8ea6403ef31b58227042dc5ddb3ac9a",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 352,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-13",
+      "sourceProofId": "616bc9d7fae0be76952d8ea2685d074cfb92656ebd15ff80bbf11ccd34909c44",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 454,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-14",
+      "sourceProofId": "f8951b481cab58497a65aabf0ef2280b28b01818eb33e36517d623b682a6034e",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 244,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-15",
+      "sourceProofId": "b5447d86fda17cab25098ef4078847f9f893f7c5ef23ad4ac2f9cc0294f52656",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 7,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-16",
+      "sourceProofId": "a5e1eb91a5b5e2b4483df64a876f532d7b3f24e7892d7c705e75a0de65cc3047",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 21,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-17",
+      "sourceProofId": "b640833cfb8a2c16ab8375e2c1679b62989687c2017cfa7323ea182c98c624e0",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 14,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-18",
+      "sourceProofId": "b0ebc4a69cd6c09128a9f68c65e992dc2b9f2ac6960379c7d6dfbc12eb009ffd",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 42,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-19",
+      "sourceProofId": "8ef2acf6ac69d46f9d613b5f59288b0a0aa5d89c0cb665af1a21436c90ae63b2",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 7,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-20",
+      "sourceProofId": "99133c8323c3fb34ef05228f7da99baf4003479fe7b1c2a7b6a03996ca710b41",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 21,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-21",
+      "sourceProofId": "2068d04ef09dca670e9feb3d4922602510fa12708a7571fc2b837027a7421830",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 28,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-22",
+      "sourceProofId": "422bf390369b229e73b66b2a2ea7cd581c24778f8eee2ba214dc1bfdf87d5794",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 56,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-23",
+      "sourceProofId": "213bc3444579477f101b39c2cc8f4c2f0d6fa4c9621d36876b1714e7e2401fba",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 28,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-24",
+      "sourceProofId": "532d37f3293e1ec95adf449c619e160fc3b3f3595ccfb974a642863a051274de",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 2,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-25",
+      "sourceProofId": "febf3aa006612ce293a81ab2f662dd6abd33d836305504b44e9096f58afab38b",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 2,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-26",
+      "sourceProofId": "0de37262cbd3d5216bc3ecc3d0834dae8f536f5dc452201a723fc8ae94158de3",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 12,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-27",
+      "sourceProofId": "a53c93b5981991683daee9cdb9bedc5f76f25211044b6e91c606f48c8bd0a3d1",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 2,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-28",
+      "sourceProofId": "554f97e9c629a4c38daf90cbd6c6775ef273796b967705fe32aabfe2bd37a393",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 1,
+      "nativeObligation": "Render wrapper stroke and visibility exactly once; asset replaces descendant GROUP only."
+    },
+    {
+      "groupId": "asset-29",
+      "sourceProofId": "0ee2b26c0b39f899f7d36dd82b5067c6d57d0080d426609f3839f30fa9abf341",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 3,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-30",
+      "sourceProofId": "88d85bbd642f88fb1c3ae9c331c2a08265e307065f75200c1404613936c7d8bc",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 7,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-31",
+      "sourceProofId": "b988f2372a89e479b7e89bf0e02b3b3a61ab21f058680202f158645ca0bfd4eb",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 28,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-32",
+      "sourceProofId": "5e7360eb2108a6797c5cacad9bf35487a9f92b4c24cad6d863a03df8cc879a1d",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 4,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-33",
+      "sourceProofId": "5e7360eb2108a6797c5cacad9bf35487a9f92b4c24cad6d863a03df8cc879a1d",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 1,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-34",
+      "sourceProofId": "5e7360eb2108a6797c5cacad9bf35487a9f92b4c24cad6d863a03df8cc879a1d",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 1,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-35",
+      "sourceProofId": "e5f8a20984ac7fe8619efc31e683c21b10bcb3e357104519ab98c5713c6be580",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 6,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-36",
+      "sourceProofId": "b98e638af1c8719180d5ac1e32c13234fa48bb2e8463dbbe51097234a4c650fa",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 4,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    },
+    {
+      "groupId": "asset-37",
+      "sourceProofId": "5cfeedc720e4d3c34fc4d3c0308a372f3c1b8f7f81b6f1af108651d8529dc4c2",
+      "drawingBoundaryVerified": true,
+      "browserVerified": true,
+      "sourceSlotCount": 4,
+      "nativeObligation": "Keep each render-target node control wrapper; replace its drawing only."
+    }
+  ],
+  "checks": [
+    {
+      "name": "main raw source dictionaries preserved",
+      "pass": true
+    },
+    {
+      "name": "state raw source dictionaries preserved",
+      "pass": true
+    },
+    {
+      "name": "all actual slots mapped exactly once",
+      "pass": true
+    },
+    {
+      "name": "rare outer wrapper retains stroke and Boolean visibility",
+      "pass": true,
+      "detail": {
+        "nativeRootKept": true,
+        "sourceRootId": "12929:15964",
+        "imageTarget": "I12929:15964;1:8226",
+        "visibility": "Icon right ->#12934:2452",
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "strokes": [
+          {
+            "blendMode": "NORMAL",
+            "boundVariables": {
+              "color": {
+                "id": "VariableID:44:90",
+                "type": "VARIABLE_ALIAS"
+              }
+            },
+            "color": {
+              "b": 0.9411764740943909,
+              "g": 0.38823530077934265,
+              "r": 0.239215686917305
+            },
+            "opacity": 1,
+            "type": "SOLID",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "all drawing boundaries preserve raw control references",
+      "pass": true,
+      "detail": {
+        "failures": [],
+        "rootReferenceNodes": 2430,
+        "descendantReferenceNodes": 0,
+        "droppedDescendantReferences": 0
+      }
+    },
+    {
+      "name": "maker summary matches independent counts",
+      "pass": true
+    },
+    {
+      "name": "standalone font files/provenance/license are delivered unchanged",
+      "pass": true,
+      "detail": [
+        {
+          "family": "Public Sans",
+          "weight": 600,
+          "format": "truetype",
+          "sha256": "b463fd85acc683d2bb5066f222c0a56152ceab1301e80051bcc65755db6872f0",
+          "byteLength": 56244,
+          "licensePresent": true,
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1001 @@
+{
+ "summary": {
+  "snapshot": "2026-11-02",
+  "outDirs": [
+   "SDS-workspace\\ui-builds\\2026-12-alert\\out"
+  ],
+  "files": 7,
+  "findings": 87,
+  "allowed": 0,
+  "skippedRelativeSizes": 0
+ },
+ "findings": [
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 28,
+   "kind": "HARDCODED",
+   "detail": "font-size: 14px = 14px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-2xl)",
+   "value": 14,
+   "suggest": "--sa-typography-size-fs-2xl"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 64,
+   "kind": "HARDCODED",
+   "detail": "box-shadow: #8cc8a9 trùng token border/primary-muted → var(--sa-border-primary-muted) | var(--sa-chart-heatmap-level-3) | var(--sa-sematic-dina-border-mess) (chọn token đúng ý nghĩa)",
+   "value": "#8cc8a9",
+   "suggest": "--sa-border-primary-muted",
+   "alternatives": [
+    "--sa-border-primary-muted",
+    "--sa-chart-heatmap-level-3",
+    "--sa-sematic-dina-border-mess"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 77,
+   "kind": "HARDCODED",
+   "detail": "color: #385ada trùng token text/accent-hover → var(--sa-text-accent-hover) | var(--sa-text-info-on-surface) | var(--sa-color-blue-600) (chọn token đúng ý nghĩa)",
+   "value": "#385ada",
+   "suggest": "--sa-text-accent-hover",
+   "alternatives": [
+    "--sa-text-accent-hover",
+    "--sa-text-info-on-surface",
+    "--sa-color-blue-600"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 86,
+   "kind": "HARDCODED",
+   "detail": "color: #385ada trùng token text/accent-hover → var(--sa-text-accent-hover) | var(--sa-text-info-on-surface) | var(--sa-color-blue-600) (chọn token đúng ý nghĩa)",
+   "value": "#385ada",
+   "suggest": "--sa-text-accent-hover",
+   "alternatives": [
+    "--sa-text-accent-hover",
+    "--sa-text-info-on-surface",
+    "--sa-color-blue-600"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 87,
+   "kind": "HARDCODED",
+   "detail": "color: #1f8c14 trùng token text/success-on-surface → var(--sa-text-success-on-surface) | var(--sa-color-green-600) (chọn token đúng ý nghĩa)",
+   "value": "#1f8c14",
+   "suggest": "--sa-text-success-on-surface",
+   "alternatives": [
+    "--sa-text-success-on-surface",
+    "--sa-color-green-600"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 89,
+   "kind": "HARDCODED",
+   "detail": "color: #e49d12 trùng token text/warning-on-surface → var(--sa-text-warning-on-surface) | var(--sa-color-yellow-600) (chọn token đúng ý nghĩa)",
+   "value": "#e49d12",
+   "suggest": "--sa-text-warning-on-surface",
+   "alternatives": [
+    "--sa-text-warning-on-surface",
+    "--sa-color-yellow-600"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 91,
+   "kind": "HARDCODED",
+   "detail": "color: #1f1f1f trùng token background/secondary-inverse → var(--sa-background-secondary-inverse) | var(--sa-text-secondary-black) | var(--sa-text-secondary-hover) (chọn token đúng ý nghĩa)",
+   "value": "#1f1f1f",
+   "suggest": "--sa-background-secondary-inverse",
+   "alternatives": [
+    "--sa-background-secondary-inverse",
+    "--sa-text-secondary-black",
+    "--sa-text-secondary-hover"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 92,
+   "kind": "HARDCODED",
+   "detail": "color: #7b7d80 trùng token foreground/on-bg-press → var(--sa-foreground-on-bg-press) | var(--sa-text-gray-on-surface) | var(--sa-text-secondary) (chọn token đúng ý nghĩa)",
+   "value": "#7b7d80",
+   "suggest": "--sa-foreground-on-bg-press",
+   "alternatives": [
+    "--sa-foreground-on-bg-press",
+    "--sa-text-gray-on-surface",
+    "--sa-text-secondary"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 130,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "box-shadow: rgba(16, 24, 40, 0.05) (#1018280d) không có trong token nào",
+   "value": "#1018280d"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 130,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "box-shadow: rgba(16, 24, 40, 0.1) (#1018281a) không có trong token nào",
+   "value": "#1018281a"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 206,
+   "kind": "HARDCODED",
+   "detail": "color: #1f1f1f trùng token background/secondary-inverse → var(--sa-background-secondary-inverse) | var(--sa-text-secondary-black) | var(--sa-text-secondary-hover) (chọn token đúng ý nghĩa)",
+   "value": "#1f1f1f",
+   "suggest": "--sa-background-secondary-inverse",
+   "alternatives": [
+    "--sa-background-secondary-inverse",
+    "--sa-text-secondary-black",
+    "--sa-text-secondary-hover"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 231,
+   "kind": "HARDCODED",
+   "detail": "box-shadow: #dfe3e8 trùng token border/secondary-disable → var(--sa-border-secondary-disable) | var(--sa-border-gray-stronger) | var(--sa-border-primary-disable) (chọn token đúng ý nghĩa)",
+   "value": "#dfe3e8",
+   "suggest": "--sa-border-secondary-disable",
+   "alternatives": [
+    "--sa-border-secondary-disable",
+    "--sa-border-gray-stronger",
+    "--sa-border-primary-disable"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 257,
+   "kind": "HARDCODED",
+   "detail": "background: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 258,
+   "kind": "HARDCODED",
+   "detail": "color: #1f1f1f trùng token background/secondary-inverse → var(--sa-background-secondary-inverse) | var(--sa-text-secondary-black) | var(--sa-text-secondary-hover) (chọn token đúng ý nghĩa)",
+   "value": "#1f1f1f",
+   "suggest": "--sa-background-secondary-inverse",
+   "alternatives": [
+    "--sa-background-secondary-inverse",
+    "--sa-text-secondary-black",
+    "--sa-text-secondary-hover"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 263,
+   "kind": "HARDCODED",
+   "detail": "box-shadow: #8cc8a9 trùng token border/primary-muted → var(--sa-border-primary-muted) | var(--sa-chart-heatmap-level-3) | var(--sa-sematic-dina-border-mess) (chọn token đúng ý nghĩa)",
+   "value": "#8cc8a9",
+   "suggest": "--sa-border-primary-muted",
+   "alternatives": [
+    "--sa-border-primary-muted",
+    "--sa-chart-heatmap-level-3",
+    "--sa-sematic-dina-border-mess"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 272,
+   "kind": "HARDCODED",
+   "detail": "color: #7b7d80 trùng token foreground/on-bg-press → var(--sa-foreground-on-bg-press) | var(--sa-text-gray-on-surface) | var(--sa-text-secondary) (chọn token đúng ý nghĩa)",
+   "value": "#7b7d80",
+   "suggest": "--sa-foreground-on-bg-press",
+   "alternatives": [
+    "--sa-foreground-on-bg-press",
+    "--sa-text-gray-on-surface",
+    "--sa-text-secondary"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 288,
+   "kind": "HARDCODED",
+   "detail": "background: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 291,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "box-shadow: rgba(16, 24, 40, 0.05) (#1018280d) không có trong token nào",
+   "value": "#1018280d"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 291,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "box-shadow: rgba(16, 24, 40, 0.1) (#1018281a) không có trong token nào",
+   "value": "#1018281a"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 294,
+   "kind": "HARDCODED",
+   "detail": "color: #1f1f1f trùng token background/secondary-inverse → var(--sa-background-secondary-inverse) | var(--sa-text-secondary-black) | var(--sa-text-secondary-hover) (chọn token đúng ý nghĩa)",
+   "value": "#1f1f1f",
+   "suggest": "--sa-background-secondary-inverse",
+   "alternatives": [
+    "--sa-background-secondary-inverse",
+    "--sa-text-secondary-black",
+    "--sa-text-secondary-hover"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\alert.css",
+   "line": 298,
+   "kind": "HARDCODED",
+   "detail": "color: #048845 trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+   "value": "#048845",
+   "suggest": "--sa-border-primary",
+   "alternatives": [
+    "--sa-border-primary",
+    "--sa-surface-primary",
+    "--sa-text-primary-green"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 69,
+   "kind": "HARDCODED",
+   "detail": "font-size: 13px = 13px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-xl)",
+   "value": 13,
+   "suggest": "--sa-typography-size-fs-xl"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 79,
+   "kind": "HARDCODED",
+   "detail": "color: #048845 trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+   "value": "#048845",
+   "suggest": "--sa-border-primary",
+   "alternatives": [
+    "--sa-border-primary",
+    "--sa-surface-primary",
+    "--sa-text-primary-green"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 82,
+   "kind": "HARDCODED",
+   "detail": "background-color: rgba(255, 255, 255, 0) trùng token color/opacity/white/0 → var(--sa-color-opacity-white-0) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff00",
+   "suggest": "--sa-color-opacity-white-0",
+   "alternatives": [
+    "--sa-color-opacity-white-0"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 90,
+   "kind": "HARDCODED",
+   "detail": "color: #048845 trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+   "value": "#048845",
+   "suggest": "--sa-border-primary",
+   "alternatives": [
+    "--sa-border-primary",
+    "--sa-surface-primary",
+    "--sa-text-primary-green"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 101,
+   "kind": "HARDCODED",
+   "detail": "color: #048845 trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+   "value": "#048845",
+   "suggest": "--sa-border-primary",
+   "alternatives": [
+    "--sa-border-primary",
+    "--sa-surface-primary",
+    "--sa-text-primary-green"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 118,
+   "kind": "HARDCODED",
+   "detail": "color: #048845 trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+   "value": "#048845",
+   "suggest": "--sa-border-primary",
+   "alternatives": [
+    "--sa-border-primary",
+    "--sa-surface-primary",
+    "--sa-text-primary-green"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 130,
+   "kind": "HARDCODED",
+   "detail": "color: #7b7d80 trùng token foreground/on-bg-press → var(--sa-foreground-on-bg-press) | var(--sa-text-gray-on-surface) | var(--sa-text-secondary) (chọn token đúng ý nghĩa)",
+   "value": "#7b7d80",
+   "suggest": "--sa-foreground-on-bg-press",
+   "alternatives": [
+    "--sa-foreground-on-bg-press",
+    "--sa-text-gray-on-surface",
+    "--sa-text-secondary"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 143,
+   "kind": "HARDCODED",
+   "detail": "font-size: 13px = 13px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-xl)",
+   "value": 13,
+   "suggest": "--sa-typography-size-fs-xl"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 153,
+   "kind": "HARDCODED",
+   "detail": "color: #e33e32 trùng token border/error → var(--sa-border-error) | var(--sa-surface-danger) | var(--sa-text-danger) (chọn token đúng ý nghĩa)",
+   "value": "#e33e32",
+   "suggest": "--sa-border-error",
+   "alternatives": [
+    "--sa-border-error",
+    "--sa-surface-danger",
+    "--sa-text-danger"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 156,
+   "kind": "HARDCODED",
+   "detail": "background-color: rgba(255, 255, 255, 0) trùng token color/opacity/white/0 → var(--sa-color-opacity-white-0) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff00",
+   "suggest": "--sa-color-opacity-white-0",
+   "alternatives": [
+    "--sa-color-opacity-white-0"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 164,
+   "kind": "HARDCODED",
+   "detail": "color: #e33e32 trùng token border/error → var(--sa-border-error) | var(--sa-surface-danger) | var(--sa-text-danger) (chọn token đúng ý nghĩa)",
+   "value": "#e33e32",
+   "suggest": "--sa-border-error",
+   "alternatives": [
+    "--sa-border-error",
+    "--sa-surface-danger",
+    "--sa-text-danger"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 175,
+   "kind": "HARDCODED",
+   "detail": "color: #e33e32 trùng token border/error → var(--sa-border-error) | var(--sa-surface-danger) | var(--sa-text-danger) (chọn token đúng ý nghĩa)",
+   "value": "#e33e32",
+   "suggest": "--sa-border-error",
+   "alternatives": [
+    "--sa-border-error",
+    "--sa-surface-danger",
+    "--sa-text-danger"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 192,
+   "kind": "HARDCODED",
+   "detail": "color: #e33e32 trùng token border/error → var(--sa-border-error) | var(--sa-surface-danger) | var(--sa-text-danger) (chọn token đúng ý nghĩa)",
+   "value": "#e33e32",
+   "suggest": "--sa-border-error",
+   "alternatives": [
+    "--sa-border-error",
+    "--sa-surface-danger",
+    "--sa-text-danger"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 204,
+   "kind": "HARDCODED",
+   "detail": "color: #e33e32 trùng token border/error → var(--sa-border-error) | var(--sa-surface-danger) | var(--sa-text-danger) (chọn token đúng ý nghĩa)",
+   "value": "#e33e32",
+   "suggest": "--sa-border-error",
+   "alternatives": [
+    "--sa-border-error",
+    "--sa-surface-danger",
+    "--sa-text-danger"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 217,
+   "kind": "HARDCODED",
+   "detail": "font-size: 13px = 13px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-xl)",
+   "value": 13,
+   "suggest": "--sa-typography-size-fs-xl"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 227,
+   "kind": "HARDCODED",
+   "detail": "color: #faad14 trùng token border/warning → var(--sa-border-warning) | var(--sa-surface-warning) | var(--sa-text-warning) (chọn token đúng ý nghĩa)",
+   "value": "#faad14",
+   "suggest": "--sa-border-warning",
+   "alternatives": [
+    "--sa-border-warning",
+    "--sa-surface-warning",
+    "--sa-text-warning"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 230,
+   "kind": "HARDCODED",
+   "detail": "background-color: rgba(255, 255, 255, 0) trùng token color/opacity/white/0 → var(--sa-color-opacity-white-0) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff00",
+   "suggest": "--sa-color-opacity-white-0",
+   "alternatives": [
+    "--sa-color-opacity-white-0"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 238,
+   "kind": "HARDCODED",
+   "detail": "color: #faad14 trùng token border/warning → var(--sa-border-warning) | var(--sa-surface-warning) | var(--sa-text-warning) (chọn token đúng ý nghĩa)",
+   "value": "#faad14",
+   "suggest": "--sa-border-warning",
+   "alternatives": [
+    "--sa-border-warning",
+    "--sa-surface-warning",
+    "--sa-text-warning"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 249,
+   "kind": "HARDCODED",
+   "detail": "color: #faad14 trùng token border/warning → var(--sa-border-warning) | var(--sa-surface-warning) | var(--sa-text-warning) (chọn token đúng ý nghĩa)",
+   "value": "#faad14",
+   "suggest": "--sa-border-warning",
+   "alternatives": [
+    "--sa-border-warning",
+    "--sa-surface-warning",
+    "--sa-text-warning"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 266,
+   "kind": "HARDCODED",
+   "detail": "color: #faad14 trùng token border/warning → var(--sa-border-warning) | var(--sa-surface-warning) | var(--sa-text-warning) (chọn token đúng ý nghĩa)",
+   "value": "#faad14",
+   "suggest": "--sa-border-warning",
+   "alternatives": [
+    "--sa-border-warning",
+    "--sa-surface-warning",
+    "--sa-text-warning"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 278,
+   "kind": "HARDCODED",
+   "detail": "color: #faad14 trùng token border/warning → var(--sa-border-warning) | var(--sa-surface-warning) | var(--sa-text-warning) (chọn token đúng ý nghĩa)",
+   "value": "#faad14",
+   "suggest": "--sa-border-warning",
+   "alternatives": [
+    "--sa-border-warning",
+    "--sa-surface-warning",
+    "--sa-text-warning"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 291,
+   "kind": "HARDCODED",
+   "detail": "font-size: 13px = 13px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-xl)",
+   "value": 13,
+   "suggest": "--sa-typography-size-fs-xl"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 304,
+   "kind": "HARDCODED",
+   "detail": "background-color: rgba(255, 255, 255, 0) trùng token color/opacity/white/0 → var(--sa-color-opacity-white-0) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff00",
+   "suggest": "--sa-color-opacity-white-0",
+   "alternatives": [
+    "--sa-color-opacity-white-0"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 365,
+   "kind": "HARDCODED",
+   "detail": "font-size: 13px = 13px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-xl)",
+   "value": 13,
+   "suggest": "--sa-typography-size-fs-xl"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 372,
+   "kind": "HARDCODED",
+   "detail": "background-color: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 373,
+   "kind": "HARDCODED",
+   "detail": "box-shadow: #dfe3e8 trùng token border/secondary-disable → var(--sa-border-secondary-disable) | var(--sa-border-gray-stronger) | var(--sa-border-primary-disable) (chọn token đúng ý nghĩa)",
+   "value": "#dfe3e8",
+   "suggest": "--sa-border-secondary-disable",
+   "alternatives": [
+    "--sa-border-secondary-disable",
+    "--sa-border-gray-stronger",
+    "--sa-border-primary-disable"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 376,
+   "kind": "HARDCODED",
+   "detail": "color: #3c4043 trùng token text/on-primary-black-weak → var(--sa-text-on-primary-black-weak) | var(--sa-color-base-black-weak) | var(--sa-component-button-group-group-text) (chọn token đúng ý nghĩa)",
+   "value": "#3c4043",
+   "suggest": "--sa-text-on-primary-black-weak",
+   "alternatives": [
+    "--sa-text-on-primary-black-weak",
+    "--sa-color-base-black-weak",
+    "--sa-component-button-group-group-text"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 379,
+   "kind": "HARDCODED",
+   "detail": "background-color: rgba(255, 255, 255, 0) trùng token color/opacity/white/0 → var(--sa-color-opacity-white-0) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff00",
+   "suggest": "--sa-color-opacity-white-0",
+   "alternatives": [
+    "--sa-color-opacity-white-0"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 384,
+   "kind": "HARDCODED",
+   "detail": "background-color: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 385,
+   "kind": "HARDCODED",
+   "detail": "box-shadow: #dfe3e8 trùng token border/secondary-disable → var(--sa-border-secondary-disable) | var(--sa-border-gray-stronger) | var(--sa-border-primary-disable) (chọn token đúng ý nghĩa)",
+   "value": "#dfe3e8",
+   "suggest": "--sa-border-secondary-disable",
+   "alternatives": [
+    "--sa-border-secondary-disable",
+    "--sa-border-gray-stronger",
+    "--sa-border-primary-disable"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 388,
+   "kind": "HARDCODED",
+   "detail": "color: #3c4043 trùng token text/on-primary-black-weak → var(--sa-text-on-primary-black-weak) | var(--sa-color-base-black-weak) | var(--sa-component-button-group-group-text) (chọn token đúng ý nghĩa)",
+   "value": "#3c4043",
+   "suggest": "--sa-text-on-primary-black-weak",
+   "alternatives": [
+    "--sa-text-on-primary-black-weak",
+    "--sa-color-base-black-weak",
+    "--sa-component-button-group-group-text"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 396,
+   "kind": "HARDCODED",
+   "detail": "background-color: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 397,
+   "kind": "HARDCODED",
+   "detail": "box-shadow: #dfe3e8 trùng token border/secondary-disable → var(--sa-border-secondary-disable) | var(--sa-border-gray-stronger) | var(--sa-border-primary-disable) (chọn token đúng ý nghĩa)",
+   "value": "#dfe3e8",
+   "suggest": "--sa-border-secondary-disable",
+   "alternatives": [
+    "--sa-border-secondary-disable",
+    "--sa-border-gray-stronger",
+    "--sa-border-primary-disable"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 400,
+   "kind": "HARDCODED",
+   "detail": "color: #3c4043 trùng token text/on-primary-black-weak → var(--sa-text-on-primary-black-weak) | var(--sa-color-base-black-weak) | var(--sa-component-button-group-group-text) (chọn token đúng ý nghĩa)",
+   "value": "#3c4043",
+   "suggest": "--sa-text-on-primary-black-weak",
+   "alternatives": [
+    "--sa-text-on-primary-black-weak",
+    "--sa-color-base-black-weak",
+    "--sa-component-button-group-group-text"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 418,
+   "kind": "HARDCODED",
+   "detail": "color: #048845 trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+   "value": "#048845",
+   "suggest": "--sa-border-primary",
+   "alternatives": [
+    "--sa-border-primary",
+    "--sa-surface-primary",
+    "--sa-text-primary-green"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 427,
+   "kind": "HARDCODED",
+   "detail": "background-color: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 428,
+   "kind": "HARDCODED",
+   "detail": "box-shadow: #dfe3e8 trùng token border/secondary-disable → var(--sa-border-secondary-disable) | var(--sa-border-gray-stronger) | var(--sa-border-primary-disable) (chọn token đúng ý nghĩa)",
+   "value": "#dfe3e8",
+   "suggest": "--sa-border-secondary-disable",
+   "alternatives": [
+    "--sa-border-secondary-disable",
+    "--sa-border-gray-stronger",
+    "--sa-border-primary-disable"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 431,
+   "kind": "HARDCODED",
+   "detail": "color: #3c4043 trùng token text/on-primary-black-weak → var(--sa-text-on-primary-black-weak) | var(--sa-color-base-black-weak) | var(--sa-component-button-group-group-text) (chọn token đúng ý nghĩa)",
+   "value": "#3c4043",
+   "suggest": "--sa-text-on-primary-black-weak",
+   "alternatives": [
+    "--sa-text-on-primary-black-weak",
+    "--sa-color-base-black-weak",
+    "--sa-component-button-group-group-text"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 444,
+   "kind": "HARDCODED",
+   "detail": "font-size: 13px = 13px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-xl)",
+   "value": 13,
+   "suggest": "--sa-typography-size-fs-xl"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 455,
+   "kind": "HARDCODED",
+   "detail": "color: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 458,
+   "kind": "HARDCODED",
+   "detail": "background-color: rgba(255, 255, 255, 0) trùng token color/opacity/white/0 → var(--sa-color-opacity-white-0) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff00",
+   "suggest": "--sa-color-opacity-white-0",
+   "alternatives": [
+    "--sa-color-opacity-white-0"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 467,
+   "kind": "HARDCODED",
+   "detail": "color: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 479,
+   "kind": "HARDCODED",
+   "detail": "color: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 497,
+   "kind": "HARDCODED",
+   "detail": "color: #048845 trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+   "value": "#048845",
+   "suggest": "--sa-border-primary",
+   "alternatives": [
+    "--sa-border-primary",
+    "--sa-surface-primary",
+    "--sa-text-primary-green"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\button-slot.css",
+   "line": 510,
+   "kind": "HARDCODED",
+   "detail": "color: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 2,
+   "kind": "HARDCODED",
+   "detail": "background: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 2,
+   "kind": "HARDCODED",
+   "detail": "color: #1f1f1f trùng token background/secondary-inverse → var(--sa-background-secondary-inverse) | var(--sa-text-secondary-black) | var(--sa-text-secondary-hover) (chọn token đúng ý nghĩa)",
+   "value": "#1f1f1f",
+   "suggest": "--sa-background-secondary-inverse",
+   "alternatives": [
+    "--sa-background-secondary-inverse",
+    "--sa-text-secondary-black",
+    "--sa-text-secondary-hover"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 2,
+   "kind": "HARDCODED",
+   "detail": "font: 14px = 14px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-2xl)",
+   "value": 14,
+   "suggest": "--sa-typography-size-fs-2xl"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 3,
+   "kind": "HARDCODED",
+   "detail": "font-size: 20px = 20px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-base-1)",
+   "value": 20,
+   "suggest": "--sa-typography-size-fs-base-1"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 4,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "font-size: 15px = 15px không có trong thang cỡ chữ SDS (gần nhất 14px)",
+   "value": 15
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 5,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "color: #5f6368 (#5f6368) không có trong token nào",
+   "value": "#5f6368"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 5,
+   "kind": "HARDCODED",
+   "detail": "font-size: 12px = 12px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-lg)",
+   "value": 12,
+   "suggest": "--sa-typography-size-fs-lg"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 7,
+   "kind": "HARDCODED",
+   "detail": "border: #cbcfd3 trùng token border/gray-hover → var(--sa-border-gray-hover) | var(--sa-foreground-on-bg) | var(--sa-text-disable) (chọn token đúng ý nghĩa)",
+   "value": "#cbcfd3",
+   "suggest": "--sa-border-gray-hover",
+   "alternatives": [
+    "--sa-border-gray-hover",
+    "--sa-foreground-on-bg",
+    "--sa-text-disable"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 7,
+   "kind": "HARDCODED",
+   "detail": "background: #ffffff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+   "value": "#ffffff",
+   "suggest": "--sa-background-neutral",
+   "alternatives": [
+    "--sa-background-neutral",
+    "--sa-border-white",
+    "--sa-surface-neutral-white"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 7,
+   "kind": "HARDCODED",
+   "detail": "font-size: 12px = 12px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-lg)",
+   "value": 12,
+   "suggest": "--sa-typography-size-fs-lg"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 10,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "color: #5f6368 (#5f6368) không có trong token nào",
+   "value": "#5f6368"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 10,
+   "kind": "HARDCODED",
+   "detail": "font-size: 11px = 11px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-md)",
+   "value": 11,
+   "suggest": "--sa-typography-size-fs-md"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 12,
+   "kind": "HARDCODED",
+   "detail": "font-size: 10px = 10px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-sm)",
+   "value": 10,
+   "suggest": "--sa-typography-size-fs-sm"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 13,
+   "kind": "HARDCODED",
+   "detail": "background: #fff7e8 trùng token surface/warning-muted → var(--sa-surface-warning-muted) | var(--sa-text-warning-muted) | var(--sa-color-yellow-50) (chọn token đúng ý nghĩa)",
+   "value": "#fff7e8",
+   "suggest": "--sa-surface-warning-muted",
+   "alternatives": [
+    "--sa-surface-warning-muted",
+    "--sa-text-warning-muted",
+    "--sa-color-yellow-50"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 13,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "color: #8a5a00 (#8a5a00) không có trong token nào",
+   "value": "#8a5a00"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 14,
+   "kind": "HARDCODED",
+   "detail": "background: #fceceb trùng token surface/danger-muted → var(--sa-surface-danger-muted) | var(--sa-color-red-light-50) | var(--sa-component-button-surface-danger-subtle) (chọn token đúng ý nghĩa)",
+   "value": "#fceceb",
+   "suggest": "--sa-surface-danger-muted",
+   "alternatives": [
+    "--sa-surface-danger-muted",
+    "--sa-color-red-light-50",
+    "--sa-component-button-surface-danger-subtle"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 14,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "color: #a1281f (#a1281f) không có trong token nào",
+   "value": "#a1281f"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 15,
+   "kind": "HARDCODED",
+   "detail": "border: #cbcfd3 trùng token border/gray-hover → var(--sa-border-gray-hover) | var(--sa-foreground-on-bg) | var(--sa-text-disable) (chọn token đúng ý nghĩa)",
+   "value": "#cbcfd3",
+   "suggest": "--sa-border-gray-hover",
+   "alternatives": [
+    "--sa-border-gray-hover",
+    "--sa-foreground-on-bg",
+    "--sa-text-disable"
+   ]
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 15,
+   "kind": "NOT-IN-TOKEN",
+   "detail": "color: #5f6368 (#5f6368) không có trong token nào",
+   "value": "#5f6368"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 15,
+   "kind": "HARDCODED",
+   "detail": "font-size: 12px = 12px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-lg)",
+   "value": 12,
+   "suggest": "--sa-typography-size-fs-lg"
+  },
+  {
+   "file": "SDS-workspace\\ui-builds\\2026-12-alert\\out\\native\\demo.css",
+   "line": 20,
+   "kind": "HARDCODED",
+   "detail": "outline: #cbcfd3 trùng token border/gray-hover → var(--sa-border-gray-hover) | var(--sa-foreground-on-bg) | var(--sa-text-disable) (chọn token đúng ý nghĩa)",
+   "value": "#cbcfd3",
+   "suggest": "--sa-border-gray-hover",
+   "alternatives": [
+    "--sa-border-gray-hover",
+    "--sa-foreground-on-bg",
+    "--sa-text-disable"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{
+  "status": "disabled",
+  "reason": "Bulk per-variant resume is prohibited. Use remaining-ids.json as coverage only; plan at most 8 family-based reads after quota access is confirmed.",
+  "calls": []
+}

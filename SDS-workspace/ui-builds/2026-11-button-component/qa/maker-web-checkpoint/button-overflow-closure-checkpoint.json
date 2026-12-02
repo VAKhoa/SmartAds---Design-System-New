@@ -1,0 +1,30 @@
+{
+  "scope": "Expanded example HTML at 320px Light/Dark; code remains internally scrollable; CSS copy bounds and recipe parity.",
+  "build": {
+    "exitCode": 0,
+    "docs": 18,
+    "staticPages": 31,
+    "compileSeconds": 21.7,
+    "staticGenerationSeconds": 12.6
+  },
+  "stats": {
+    "startTime": "2026-12-01T01:59:28.534Z",
+    "duration": 17014.365,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "officialReport": "test-results/button-overflow-closure-result.json",
+  "fix": {
+    "file": "src/styles/component-reference.css",
+    "rules": [
+      ".sa-component-examples grid-template-columns:minmax(0,1fr)",
+      ".sa-component-examples > section min-width:0"
+    ],
+    "nativeSourceChanged": false
+  },
+  "sourceSha256": "a489e225f4ed212b41c8e7021ff5ee9fccd3e2d1414ff61f8a35ce5589341580",
+  "rendererSha256": "b0b58df97b6b2e445cfdfe36aea6ea9dd588319bbbca480a813bec178f55156d",
+  "preview": "http://127.0.0.1:4321/components/button/"
+}

@@ -1,0 +1,182 @@
+{
+  "time": "2026-11-26T08:50:03.340Z",
+  "base": "http://127.0.0.1:4321",
+  "results": [
+    {
+      "name": "Avatar: full source matrix and schema",
+      "status": "PASS",
+      "details": {
+        "total": 130,
+        "setCounts": {
+          "primitive-avatar": 54,
+          "primitive-avatar-online-indicator": 12,
+          "_generic-avatar": 60,
+          "_avatar-group": 4
+        },
+        "fields": [
+          "Bộ componentprimitive-avatarprimitive-avatar-online-indicator_generic-avatar_avatar-group",
+          "Avatar4xs3xs2xsxssmmdlgxl2xl",
+          "StateEnableFocusDisable",
+          "Onlinefalsetrue"
+        ]
+      }
+    },
+    {
+      "name": "Avatar: Playground HTML CSS JS copy, tabs and examples parity",
+      "status": "PASS",
+      "details": {
+        "cssLength": 11070,
+        "jsLength": 3714,
+        "examples": 2
+      }
+    },
+    {
+      "name": "Avatar: Do Don't boxes and plain accessibility",
+      "status": "FAIL"
+    },
+    {
+      "name": "Checkbox: full source matrix and schema",
+      "status": "PASS",
+      "details": {
+        "total": 160,
+        "setCounts": {
+          "primitive-checkbox": 64,
+          "_input-checkbox": 96
+        },
+        "fields": [
+          "Bộ componentprimitive-checkbox_input-checkbox",
+          "StateDefaultHoverFocusDisable",
+          "Sizemdlg",
+          "Checkedfalsetrue",
+          "Flip CheckboxLeftRightNull",
+          "Checbox Onlyfalse"
+        ]
+      }
+    },
+    {
+      "name": "Checkbox: Playground HTML CSS JS copy, tabs and examples parity",
+      "status": "PASS",
+      "details": {
+        "cssLength": 8902,
+        "jsLength": 1668,
+        "examples": 2
+      }
+    },
+    {
+      "name": "Checkbox: Do Don't boxes and plain accessibility",
+      "status": "FAIL"
+    },
+    {
+      "name": "Radio Button: full source matrix and schema",
+      "status": "PASS",
+      "details": {
+        "total": 80,
+        "setCounts": {
+          "primitive-radio-button": 32,
+          "_input-radio-button": 48
+        },
+        "fields": [
+          "Bộ componentprimitive-radio-button_input-radio-button",
+          "Sizemdlg",
+          "StateDefaultHoverFocusDisable",
+          "Checkedfalsetrue",
+          "Radio Onlyfalsetrue",
+          "Flip RadioLeftRight"
+        ]
+      }
+    },
+    {
+      "name": "Radio Button: Playground HTML CSS JS copy, tabs and examples parity",
+      "status": "PASS",
+      "details": {
+        "cssLength": 56367,
+        "jsLength": 532,
+        "examples": 2
+      }
+    },
+    {
+      "name": "Radio Button: Do Don't boxes and plain accessibility",
+      "status": "FAIL"
+    },
+    {
+      "name": "Radio native examples: label/keyboard/single selection/disabled",
+      "status": "PASS",
+      "details": {
+        "radios": 3
+      }
+    },
+    {
+      "name": "Checkbox examples native independent selection",
+      "status": "FAIL"
+    },
+    {
+      "name": "Foundation Colors preserves 161 ramps, 293 aliases and keyboard scroll",
+      "status": "PASS",
+      "details": {
+        "tiles": 161,
+        "ramps": 20,
+        "aliasTables": 9
+      }
+    },
+    {
+      "name": "Foundation Spacing scale/exceptions/binding illustration/copy",
+      "status": "PASS",
+      "details": {
+        "scale": 13,
+        "exceptions": 7
+      }
+    },
+    {
+      "name": "Foundation Typography keeps 77 specimens and 21 variables",
+      "status": "PASS",
+      "details": {
+        "specimens": 77,
+        "variables": 21
+      }
+    },
+    {
+      "name": "Foundation Icons source search/filter/clipboard/download",
+      "status": "FAIL"
+    },
+    {
+      "name": "Foundation Logo source filter and SVG/PNG downloads",
+      "status": "PASS",
+      "details": {
+        "results": 3,
+        "downloads": [
+          "publisher-vnego-brand.svg",
+          "publisher-vnego-brand.png"
+        ]
+      }
+    },
+    {
+      "name": "Foundation Layout captures and annotation controls",
+      "status": "PASS",
+      "details": {
+        "captures": 3
+      }
+    }
+  ],
+  "failures": [
+    {
+      "name": "Avatar: Do Don't boxes and plain accessibility",
+      "message": "expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.sa-guideline')\nExpected: 2\nReceived: 0\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" locator('.sa-guideline') with timeout 5000ms\n  - waiting for locator('.sa-guideline')\n    14 × locator resolved to 0 elements\n       - unexpected value \"0\"\n"
+    },
+    {
+      "name": "Checkbox: Do Don't boxes and plain accessibility",
+      "message": "expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.sa-guideline')\nExpected: 2\nReceived: 0\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" locator('.sa-guideline') with timeout 5000ms\n  - waiting for locator('.sa-guideline')\n    14 × locator resolved to 0 elements\n       - unexpected value \"0\"\n"
+    },
+    {
+      "name": "Radio Button: Do Don't boxes and plain accessibility",
+      "message": "expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.sa-guideline')\nExpected: 2\nReceived: 0\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" locator('.sa-guideline') with timeout 5000ms\n  - waiting for locator('.sa-guideline')\n    14 × locator resolved to 0 elements\n       - unexpected value \"0\"\n"
+    },
+    {
+      "name": "Checkbox examples native independent selection",
+      "message": "locator.check: Timeout 7000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.sa-component-examples .sa-code-viewer').first().locator('iframe').contentFrame().locator('input[type=checkbox]').first()\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"checkbox\" class=\"sa-checkbox__input\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span aria-hidden=\"true\" class=\"sa-checkbox__box\">…</span> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span aria-hidden=\"true\" class=\"sa-checkbox__box\">…</span> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    12 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <span aria-hidden=\"true\" class=\"sa-checkbox__box\">…</span> intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n"
+    },
+    {
+      "name": "Foundation Icons source search/filter/clipboard/download",
+      "message": "locator.selectOption: Timeout 7000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Nhóm', { exact: true })\u001b[22m\n"
+    }
+  ]
+}

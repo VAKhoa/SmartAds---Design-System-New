@@ -1,0 +1,31 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "const imgLeadingIcon = \"https://www.figma.com/api/mcp/asset/a3fc0386-2e4b-4eaf-a550-d4936a1315aa.svg\";\nconst imgTrailingIcon = \"https://www.figma.com/api/mcp/asset/f3fe4981-0f60-4e5c-b38c-bcc2f23f2349.svg\";\n\ntype ButtonMainSystemProps = {\n  className?: string;\n  iconLeft?: boolean;\n  iconPosition?: \"default\";\n  iconRight?: boolean;\n  size?: \"lg\";\n  state?: \"Default\";\n  type?: \"Tertiary\";\n};\n\nfunction ButtonMainSystem({ className, iconLeft = true, iconPosition = \"default\", iconRight = true, size = \"lg\", state = \"Default\", type = \"Tertiary\" }: ButtonMainSystemProps) {\n  return (\n    <div className={className || \"content-stretch flex h-[48px] isolate items-center justify-center min-h-[48px] overflow-clip p-[var(--spacing\\\\/md,12px)] relative rounded-[var(--radius\\\\/md,8px)]\"} data-node-id=\"4925:53686\">\n      {iconLeft && (\n        <div className=\"relative shrink-0 size-[24px] z-[4]\" data-node-id=\"4925:53687\" data-name=\"⇄ Leading Icon\">\n          <img alt=\"\" className=\"absolute block inset-0 max-w-none size-full\" src={imgLeadingIcon} />\n        </div>\n      )}\n      <div className=\"content-stretch flex gap-[var(--spacing\\/none,0px)] items-center justify-center px-[var(--spacing\\/sm,8px)] py-[var(--spacing\\/none,0px)] relative shrink-0 z-[3]\" data-node-id=\"4925:53688\" data-name=\"Label\">\n        <div className=\"[word-break:break-word] flex flex-col font-[family-name:var(--typography\\/family\\/display,'Public_Sans:SemiBold')] font-semibold justify-center leading-[0] relative shrink-0 text-[color:var(--text\\/gray-on-surface,#7b7d80)] text-[length:var(--typography\\/size\\/fs-xs,16px)] whitespace-nowrap\" data-node-id=\"4925:53689\">\n          <p className=\"leading-[1.2]\">Label</p>\n        </div>\n      </div>\n      {iconRight && (\n        <div className=\"relative shrink-0 size-[24px] z-[2]\" data-node-id=\"4925:53690\" data-name=\"⇄ Trailing Icon\">\n          <img alt=\"\" className=\"absolute block inset-0 max-w-none size-full\" src={imgTrailingIcon} />\n        </div>\n      )}\n      <div className=\"absolute bg-[rgba(255,255,255,0)] inset-0 z-[1]\" data-node-id=\"4925:53691\" data-name=\"state-layer\" />\n    </div>\n  );\n}"
+    },
+    {
+      "type": "text",
+      "text": "SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.\n1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens\n2. Convert React syntax to the target framework/library\n3. Transform all Tailwind classes to the target styling system while preserving exact visual design\n4. Follow the project's existing patterns and conventions\nDO NOT install any Tailwind as a dependency unless the user instructs you to do so.\n"
+    },
+    {
+      "type": "text",
+      "text": "Node ids have been added to the code as data attributes, e.g. `data-node-id=\"1:2\"`."
+    },
+    {
+      "type": "text",
+      "text": "These styles are contained in the design: Brand/Body-sm/Semi: Font(family: \"typography/family/display\", style: typography/weight/Semi, size: typography/size/fs-xs, weight: 600, lineHeight: 1.2000000476837158, letterSpacing: 0)."
+    },
+    {
+      "type": "text",
+      "text": "Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.\n\n## State=Default, Size=lg, Icon Position=default, Type=Tertiary\n**Node ID:** 4925:53686\n\nDùng cho các hành động ít quan trọng, không ảnh hưởng đến luồng chính, hoặc dùng để giảm bớt sự lộn xộn (de-clutter) khi có quá nhiều nút."
+    },
+    {
+      "type": "text",
+      "text": "The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources."
+    }
+  ],
+  "_meta": {
+    "mcpRequestId": "1b592c1d-c261-44e2-be79-37f7d7c52179"
+  }
+}

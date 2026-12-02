@@ -5103,7 +5103,7 @@
     {
       "id": "VariableID:6047:6816",
       "collection": "Alias",
-      "name": "text/secondary-black (700)",
+      "name": "text/secondary-black-weak",
       "type": "COLOR",
       "description": "",
       "scopes": [

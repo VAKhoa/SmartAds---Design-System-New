@@ -1,8 +1,8 @@
 ---
 title: FAQ
-description: Những câu hỏi thường gặp khi bắt đầu sử dụng tài liệu SmartAds Design System.
+description: Trả lời nhanh các câu hỏi khi dùng SDS.
 section: Introduction
-updated: 13/11/2026
+updated: 27/11/2026
 status: draft
 sources:
   - label: SmartAds
@@ -13,44 +13,60 @@ sources:
 
 ## SmartAds và SDS có quan hệ như thế nào?
 
-SmartAds là nền tảng quảng cáo. SDS là hệ thống thiết kế được xây dựng để đội ngũ tạo và duy trì giao diện cho nền tảng đó.
+SmartAds là nền tảng quảng cáo. SDS là design system để đội ngũ sản phẩm tạo và duy trì giao diện cho nền tảng đó.
 
-## Website này đã có thư viện component chưa?
+## Đã có thư viện code chưa?
 
-Chưa có thư viện component code dành cho sản phẩm. Website hiện có 7 trang Introduction, trang Resource / Figma, [Colors](/foundation/colors/), [Typography](/foundation/typography/), [Spacing](/foundation/spacing/), [Layout](/foundation/layout/), [Icons](/foundation/icons/) và [Logo](/foundation/logo/) trong Foundation; 14 mục Foundation, Components, Patterns còn lại đang chờ bài. `Foundation / Overview` đã được bỏ; trang chủ [Overview](/) tiếp tục giới thiệu SDS.
+Chưa. Phần đã có và chưa có, gồm các bài Components có mẫu và mã, được liệt kê ở [Overview](/).
 
-## Component từ Figma dùng công nghệ nào?
+## Code component dùng gì?
 
-Code component thực tế, snippet để Dev copy và code handoff dùng **HTML/CSS/JavaScript thuần**, chạy độc lập với framework theo `SDS-docs/content/rules/component-code-rules.md`. Website tài liệu giữ Next.js/React và cách trình bày hiện tại. JSX của shell/viewer không phải code bàn giao sản phẩm; preview cần chạy cùng source component thuần. Quy tắc này chưa đồng nghĩa SDS đã phát hành thư viện component.
+- Code component, snippet để copy và code handoff dùng **HTML/CSS/JavaScript thuần**, chạy độc lập với framework.
+- Preview trên website và mã copy dùng cùng một source.
+- Website tài liệu dùng Next.js/React; phần đó không phải code bàn giao.
+
+Quy tắc đầy đủ: `SDS-docs/content/rules/component-code-rules.md`.
 
 ## Thêm bài cho một mục sidebar như thế nào?
 
-Tra `SDS-docs/content/guides/content-guide.md` để biết file chính của từng mục. **Colors** dùng `content/pages/foundation/sds-color.md`; **Typography** dùng `content/pages/foundation/typography.md`; **Spacing** dùng `content/pages/foundation/spacing.md`; **Layout** dùng `content/pages/foundation/layout.md` (draft, breakpoint sản phẩm chưa duyệt); **Icons** dùng `content/pages/foundation/icons.md` (draft, catalog MingCute public và token snapshot); **Logo** dùng `content/pages/foundation/logo.md` (draft, có 177 SVG xuất từ node Figma và PNG render tương ứng; email nguồn chưa xác minh qua `whoami`). Mọi trang đã có nội dung, gồm Resource / Figma, hiển thị khối “Tài liệu nguồn” ngay dưới title/subtitle để mở Markdown chính. Danh sách thẻ Figma của Resource vẫn lấy từ `website/src/data/figma-files.json`. Mục chưa có bài tiếp tục để trống.
+1. Tra tên file chính và frontmatter của mục trong `SDS-docs/content/guides/content-guide.md`.
+2. Viết bài từ nguồn thật, không dùng khung mẫu để lấp chỗ trống.
+3. Chạy `npm run build` trong `SDS-docs/website/`, rồi mở route để kiểm tra. Khối “Tài liệu nguồn” tự hiện ngay dưới title/subtitle.
 
-## Tra giá trị thiết kế ở đâu?
+## Tra giá trị ở đâu?
 
-Mở mục [Resource / Figma file](/resource/figma/) để vào các file thiết kế SmartAds. Trong bộ mã nguồn SDS, `variable-figma-export/` lưu bản chụp variables và styles để đối chiếu; bản chụp không tự cập nhật mỗi khi Figma thay đổi.
+- **Trên website:** bài Foundation tương ứng, ví dụ [Colors](/foundation/colors/), [Typography](/foundation/typography/), [Spacing](/foundation/spacing/).
+- **Trong Figma:** mở file thiết kế từ [Resource / Figma file](/resource/figma/).
+- **Trong repo:** `SDS-docs/variable-figma-export/` lưu bản chụp variables và styles. Bản chụp không tự cập nhật khi Figma thay đổi.
 
 ## Tìm và dùng icon SmartAds ở đâu?
 
-Mở [Foundation / Icons](/foundation/icons/) để tìm, lọc nhóm, đổi Regular/Filled, sao chép SVG hoặc HTML thuần và tải SVG từ gói MingCute public đã khóa phiên bản. Sơ đồ ba bước “Kết nối thư viện từ GitHub” cho thấy luồng từ repository tới gói SVG và asset SmartAds; nút **GitHub MingCute** trong sơ đồ dẫn tới repository chính thức. Phần bên dưới hướng dẫn cài `@mingcute/svg@3.1.0` và đưa SVG vào dự án HTML/CSS/JS. Tên asset `sa-icon-*` và CSS alias trong bài còn là đề xuất; trang chưa xác nhận icon nào đang được dùng ở từng node Figma. Icon chức năng của website tài liệu vẫn dùng Tabler.
+Mở [Icons](/foundation/icons/) để tìm, lọc, sao chép hoặc tải SVG. Icon chức năng của website tài liệu dùng Tabler, không phải icon sản phẩm.
 
 ## Tên viết tắt và tiền tố CSS là gì?
 
-Tên viết tắt là **SDS**. Tiền tố CSS đã được chọn là **`sa`**; biến CSS mang dạng `--sa-…`.
+Tên viết tắt là **SDS**. Tiền tố CSS đã chốt là **`sa`**; biến CSS có dạng `--sa-…`.
 
 ## Bản nháp có nghĩa là gì?
 
-Nội dung đang được biên tập và cần review. Một trang có thể mô tả dữ liệu đã đọc được, đồng thời chứa hướng dẫn đề xuất. Chỉ coi phần đã được duyệt là quy tắc chính thức.
+Nội dung đang được biên tập và cần review. Một trang nháp có thể vừa mô tả dữ liệu đã đọc được, vừa chứa hướng dẫn đề xuất. Chỉ phần đã được duyệt mới là quy tắc chính thức.
 
 ## Khi Figma và tài liệu khác nhau thì làm gì?
 
-Ghi lại liên kết Figma, tên variable hoặc thành phần, mode và điểm khác biệt. Đối chiếu ngày cập nhật rồi review cùng người phụ trách trước khi sửa.
+Figma là nguồn gốc khi có mâu thuẫn.
+
+1. Ghi lại link Figma, tên variable hoặc component, mode và điểm khác biệt.
+2. So ngày cập nhật của bài hoặc snapshot với Figma.
+3. Review cùng người phụ trách trước khi sửa tài liệu.
 
 ## Có cần gọi nhiều agent để sử dụng SDS không?
 
-Bạn có thể giao việc cho một AI agent chính với phạm vi cụ thể, hoặc giao phần FE website cho chat SDS — FE Website Builder. Skill được chọn theo loại task; xem [AI Agents](/introduction/ai-agents/) và `SDS-docs/content/guides/workspace-guide.md` để biết cách dùng.
+Không. Bạn chỉ giao việc cho Agent Core; Agent Core tự chia việc cho sub agent và chọn skill phù hợp. Xem [AI Agents](/introduction/ai-agents/).
 
 ## Khi quy tắc hoặc file trong dự án thay đổi, website docs có tự cập nhật không?
 
-Không. Build chỉ sinh lại trang từ Markdown đang có. AI agent phải kiểm tra những trang bị ảnh hưởng, sửa nội dung, ví dụ và prompt đã cũ, rồi build và xem route liên quan. Khi sửa UI website, đọc `skills-source/sds-fe-website-builder/SKILL.md` ở gốc repo và `SDS-docs/content/rules/website-ui-rules.md`; file thứ hai là quy tắc website. Xem quy trình và bảng tác động trên trang [AI Agents](/introduction/ai-agents/).
+Không. Build chỉ chuyển Markdown hiện có thành trang web. Người sửa hoặc AI agent cần:
+
+1. Tìm các trang bị ảnh hưởng theo bảng tác động trong `SDS-docs/content/guides/workspace-guide.md`.
+2. Sửa nội dung, ví dụ và prompt đã cũ, rồi cập nhật `updated` trong frontmatter.
+3. Build và xem lại các route liên quan.

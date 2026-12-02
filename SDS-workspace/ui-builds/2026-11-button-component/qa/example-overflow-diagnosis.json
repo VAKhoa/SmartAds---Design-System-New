@@ -1,0 +1,262 @@
+[
+  {
+    "name": "fresh preview",
+    "viewport": 320,
+    "documentWidth": 320,
+    "overflow": []
+  },
+  {
+    "name": "first example HTML",
+    "viewport": 320,
+    "documentWidth": 22253,
+    "overflow": [
+      {
+        "tag": "DIV",
+        "className": "sa-code-viewer",
+        "left": 18,
+        "width": 22234.640625,
+        "right": 22252.640625,
+        "overflowX": "hidden",
+        "minWidth": "0px",
+        "parentClass": ""
+      },
+      {
+        "tag": "DIV",
+        "className": "sa-code-viewer-heading",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "visible",
+        "minWidth": "0px",
+        "parentClass": "sa-code-viewer"
+      },
+      {
+        "tag": "BUTTON",
+        "className": "",
+        "left": 22128.15625,
+        "width": 107.484375,
+        "right": 22235.640625,
+        "overflowX": "visible",
+        "minWidth": "auto",
+        "parentClass": "sa-code-viewer-heading"
+      },
+      {
+        "tag": "DIV",
+        "className": "sa-code-viewer-toolbar",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "visible",
+        "minWidth": "0px",
+        "parentClass": "sa-code-viewer"
+      },
+      {
+        "tag": "BUTTON",
+        "className": "",
+        "left": 11080.875,
+        "width": 110.125,
+        "right": 11191,
+        "overflowX": "visible",
+        "minWidth": "auto",
+        "parentClass": "sa-code-viewer-toolbar"
+      },
+      {
+        "tag": "BUTTON",
+        "className": "",
+        "left": 22138.96875,
+        "width": 100.671875,
+        "right": 22239.640625,
+        "overflowX": "visible",
+        "minWidth": "auto",
+        "parentClass": "sa-code-viewer-toolbar"
+      },
+      {
+        "tag": "DIV",
+        "className": "sa-code-viewer-body",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "visible",
+        "minWidth": "0px",
+        "parentClass": "sa-code-viewer"
+      },
+      {
+        "tag": "DIV",
+        "className": "sa-code-source",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "visible",
+        "minWidth": "0px",
+        "parentClass": "sa-code-viewer-body"
+      },
+      {
+        "tag": "DIV",
+        "className": "sa-code-filename",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "visible",
+        "minWidth": "0px",
+        "parentClass": "sa-code-source"
+      },
+      {
+        "tag": "PRE",
+        "className": "",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "auto",
+        "minWidth": "0px",
+        "parentClass": "sa-code-source"
+      },
+      {
+        "tag": "CODE",
+        "className": "",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "visible",
+        "minWidth": "100%",
+        "parentClass": ""
+      },
+      {
+        "tag": "SPAN",
+        "className": "sa-code-line",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "visible",
+        "minWidth": "0px",
+        "parentClass": ""
+      }
+    ]
+  },
+  {
+    "name": "both examples HTML",
+    "viewport": 320,
+    "documentWidth": 22253,
+    "overflow": [
+      {
+        "tag": "DIV",
+        "className": "sa-code-viewer",
+        "left": 18,
+        "width": 22234.640625,
+        "right": 22252.640625,
+        "overflowX": "hidden",
+        "minWidth": "0px",
+        "parentClass": ""
+      },
+      {
+        "tag": "DIV",
+        "className": "sa-code-viewer-heading",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "visible",
+        "minWidth": "0px",
+        "parentClass": "sa-code-viewer"
+      },
+      {
+        "tag": "BUTTON",
+        "className": "",
+        "left": 22128.15625,
+        "width": 107.484375,
+        "right": 22235.640625,
+        "overflowX": "visible",
+        "minWidth": "auto",
+        "parentClass": "sa-code-viewer-heading"
+      },
+      {
+        "tag": "DIV",
+        "className": "sa-code-viewer-toolbar",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "visible",
+        "minWidth": "0px",
+        "parentClass": "sa-code-viewer"
+      },
+      {
+        "tag": "BUTTON",
+        "className": "",
+        "left": 11080.875,
+        "width": 110.125,
+        "right": 11191,
+        "overflowX": "visible",
+        "minWidth": "auto",
+        "parentClass": "sa-code-viewer-toolbar"
+      },
+      {
+        "tag": "BUTTON",
+        "className": "",
+        "left": 22138.96875,
+        "width": 100.671875,
+        "right": 22239.640625,
+        "overflowX": "visible",
+        "minWidth": "auto",
+        "parentClass": "sa-code-viewer-toolbar"
+      },
+      {
+        "tag": "DIV",
+        "className": "sa-code-viewer-body",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "visible",
+        "minWidth": "0px",
+        "parentClass": "sa-code-viewer"
+      },
+      {
+        "tag": "DIV",
+        "className": "sa-code-source",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "visible",
+        "minWidth": "0px",
+        "parentClass": "sa-code-viewer-body"
+      },
+      {
+        "tag": "DIV",
+        "className": "sa-code-filename",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "visible",
+        "minWidth": "0px",
+        "parentClass": "sa-code-source"
+      },
+      {
+        "tag": "PRE",
+        "className": "",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "auto",
+        "minWidth": "0px",
+        "parentClass": "sa-code-source"
+      },
+      {
+        "tag": "CODE",
+        "className": "",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "visible",
+        "minWidth": "100%",
+        "parentClass": ""
+      },
+      {
+        "tag": "SPAN",
+        "className": "sa-code-line",
+        "left": 19,
+        "width": 22232.640625,
+        "right": 22251.640625,
+        "overflowX": "visible",
+        "minWidth": "0px",
+        "parentClass": ""
+      }
+    ]
+  }
+]

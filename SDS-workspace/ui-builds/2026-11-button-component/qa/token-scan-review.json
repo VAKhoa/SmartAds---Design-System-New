@@ -1,0 +1,1005 @@
+{
+  "checkedAt": "2026-11-30T07:33:44.822Z",
+  "verdict": "ACCEPTED_WITH_DISCLOSED_FINDINGS",
+  "scannerSummary": {
+    "snapshot": "2026-11-02",
+    "outDirs": [
+      "SDS-workspace\\ui-builds\\2026-11-button-component\\out"
+    ],
+    "files": 5,
+    "findings": 50,
+    "allowed": 0,
+    "skippedRelativeSizes": 1
+  },
+  "scannerKinds": {
+    "HARDCODED": 49,
+    "NOT-IN-TOKEN": 1
+  },
+  "counts": {
+    "Định nghĩa token A/B": 26,
+    "Giá trị node quan sát được": 18,
+    "Host demo riêng": 5,
+    "Parser false positive": 1
+  },
+  "fallbackGates": {
+    "NOT_FOUND": 3,
+    "E": 12,
+    "UNBOUND": 3
+  },
+  "demoHost": {
+    "sha256": "c7ba75128013dbf4e459585e65c60a2c937c98c7508a82c1613679bd1564e468",
+    "expectedHashMatches": true,
+    "hasExistingBorder": true,
+    "oldBorderRemoved": true
+  },
+  "limitations": [
+    "Đây không phải scanner zero-findings PASS; vẫn có đủ 50 findings, không allowlist.",
+    "Snapshot scanner 02/11 không thay dữ liệu Figma 27/11 và supplement 30/11 đã kiểm.",
+    "21 binding E và ba NOT_FOUND trong source vẫn là debt/giới hạn nguồn, không được phát hành như token chuẩn."
+  ],
+  "decisions": [
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 2,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-surface-primary-accent-default: rgba(4.000000236555934,136.00000709295273,69.00000348687172,1) trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+      "value": "#048845",
+      "suggest": "--sa-border-primary",
+      "alternatives": [
+        "--sa-border-primary",
+        "--sa-surface-primary",
+        "--sa-text-primary-green"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4865:59700",
+        "name": "component/button/surface/primary-accent/default",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 2,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-icon-common-primary-neutral: rgba(255,255,255,1) trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+      "value": "#ffffff",
+      "suggest": "--sa-background-neutral",
+      "alternatives": [
+        "--sa-background-neutral",
+        "--sa-border-white",
+        "--sa-surface-neutral-white"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:44:51",
+        "name": "component/icon/common/primary-neutral",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 2,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-border-focus-focus: rgba(140.00000685453415,200.00000327825546,169.00000512599945,1) trùng token border/primary-muted → var(--sa-border-primary-muted) | var(--sa-chart-heatmap-level-3) | var(--sa-sematic-dina-border-mess) (chọn token đúng ý nghĩa)",
+      "value": "#8cc8a9",
+      "suggest": "--sa-border-primary-muted",
+      "alternatives": [
+        "--sa-border-primary-muted",
+        "--sa-chart-heatmap-level-3",
+        "--sa-sematic-dina-border-mess"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:11074:26278",
+        "name": "component/button/border/focus/focus",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 2,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-surface-primary-subdued-select: rgba(244.0000006556511,255,244.0000006556511,1) trùng token surface/box → var(--sa-surface-box) | var(--sa-color-green-light-50) | var(--sa-component-button-surface-primary-subdued-select) (chọn token đúng ý nghĩa)",
+      "value": "#f4fff4",
+      "suggest": "--sa-surface-box",
+      "alternatives": [
+        "--sa-surface-box",
+        "--sa-color-green-light-50",
+        "--sa-component-button-surface-primary-subdued-select"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4865:59707",
+        "name": "component/button/surface/primary-subdued/select",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 2,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-border-primary-default: rgba(4.000000236555934,136.00000709295273,69.00000348687172,1) trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+      "value": "#048845",
+      "suggest": "--sa-border-primary",
+      "alternatives": [
+        "--sa-border-primary",
+        "--sa-surface-primary",
+        "--sa-text-primary-green"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4925:54294",
+        "name": "component/button/border/primary/default",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 2,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-icon-common-primary-green: rgba(4.000000236555934,136.00000709295273,69.00000348687172,1) trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+      "value": "#048845",
+      "suggest": "--sa-border-primary",
+      "alternatives": [
+        "--sa-border-primary",
+        "--sa-surface-primary",
+        "--sa-text-primary-green"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:150:707",
+        "name": "component/icon/common/primary-green",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 2,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-surface-info-default: rgba(61.00000016391277,99.00000169873238,240.00000089406967,1) trùng token border/info → var(--sa-border-info) | var(--sa-surface-accent) | var(--sa-text-info) (chọn token đúng ý nghĩa)",
+      "value": "#3d63f0",
+      "suggest": "--sa-border-info",
+      "alternatives": [
+        "--sa-border-info",
+        "--sa-surface-accent",
+        "--sa-text-info"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4957:6792",
+        "name": "component/button/surface/info/default",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 2,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-surface-info-subtle: rgba(236.00000113248825,239.00000095367432,254.00000005960464,1) trùng token surface/info-muted → var(--sa-surface-info-muted) | var(--sa-text-info-muted) | var(--sa-color-blue-50) (chọn token đúng ý nghĩa)",
+      "value": "#eceffe",
+      "suggest": "--sa-surface-info-muted",
+      "alternatives": [
+        "--sa-surface-info-muted",
+        "--sa-text-info-muted",
+        "--sa-color-blue-50"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4957:7246",
+        "name": "component/button/surface/info/subtle",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 2,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-border-info-default: rgba(61.00000016391277,99.00000169873238,240.00000089406967,1) trùng token border/info → var(--sa-border-info) | var(--sa-surface-accent) | var(--sa-text-info) (chọn token đúng ý nghĩa)",
+      "value": "#3d63f0",
+      "suggest": "--sa-border-info",
+      "alternatives": [
+        "--sa-border-info",
+        "--sa-surface-accent",
+        "--sa-text-info"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4957:7244",
+        "name": "component/button/border/info/default",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 2,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-icon-common-info: rgba(61.00000016391277,99.00000169873238,240.00000089406967,1) trùng token border/info → var(--sa-border-info) | var(--sa-surface-accent) | var(--sa-text-info) (chọn token đúng ý nghĩa)",
+      "value": "#3d63f0",
+      "suggest": "--sa-border-info",
+      "alternatives": [
+        "--sa-border-info",
+        "--sa-surface-accent",
+        "--sa-text-info"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:44:90",
+        "name": "component/icon/common/info",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 2,
+      "kind": "HARDCODED",
+      "detail": "--sa-text-info: rgba(61.00000016391277,99.00000169873238,240.00000089406967,1) trùng token border/info → var(--sa-border-info) | var(--sa-surface-accent) | var(--sa-text-info) (chọn token đúng ý nghĩa)",
+      "value": "#3d63f0",
+      "suggest": "--sa-border-info",
+      "alternatives": [
+        "--sa-border-info",
+        "--sa-surface-accent",
+        "--sa-text-info"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:43:39",
+        "name": "text/info",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 7,
+      "kind": "HARDCODED",
+      "detail": "color: rgba(255,255,255,1) trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+      "value": "#ffffff",
+      "suggest": "--sa-background-neutral",
+      "alternatives": [
+        "--sa-background-neutral",
+        "--sa-border-white",
+        "--sa-surface-neutral-white"
+      ],
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "id": "VariableID:33af805db07802bd30a1e53fff341697925f05d6/9700:83",
+        "name": "Text/text-white-on-color",
+        "gate": "NOT_FOUND"
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 7,
+      "kind": "HARDCODED",
+      "detail": "font-size: 16px = 16px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-xs)",
+      "value": 16,
+      "suggest": "--sa-typography-size-fs-xs",
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "id": "VariableID:939:397",
+        "name": "typography/size/fs-xs",
+        "gate": "E"
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 10,
+      "kind": "HARDCODED",
+      "detail": "background-color: rgba(255,255,255,0) trùng token color/opacity/white/0 → var(--sa-color-opacity-white-0) (chọn token đúng ý nghĩa)",
+      "value": "#ffffff00",
+      "suggest": "--sa-color-opacity-white-0",
+      "alternatives": [
+        "--sa-color-opacity-white-0"
+      ],
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "gate": "UNBOUND",
+        "family": "main",
+        "styleIndex": 11
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 26,
+      "kind": "HARDCODED",
+      "detail": "color: rgba(4.000000236555934,136.00000709295273,69.00000348687172,1) trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+      "value": "#048845",
+      "suggest": "--sa-border-primary",
+      "alternatives": [
+        "--sa-border-primary",
+        "--sa-surface-primary",
+        "--sa-text-primary-green"
+      ],
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "id": "VariableID:150:706",
+        "name": "text/primary-green",
+        "gate": "E"
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 26,
+      "kind": "HARDCODED",
+      "detail": "font-size: 16px = 16px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-xs)",
+      "value": 16,
+      "suggest": "--sa-typography-size-fs-xs",
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "id": "VariableID:939:397",
+        "name": "typography/size/fs-xs",
+        "gate": "E"
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 34,
+      "kind": "HARDCODED",
+      "detail": "color: rgba(255,255,255,1) trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+      "value": "#ffffff",
+      "suggest": "--sa-background-neutral",
+      "alternatives": [
+        "--sa-background-neutral",
+        "--sa-border-white",
+        "--sa-surface-neutral-white"
+      ],
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "id": "VariableID:12:853",
+        "name": "text/primary-white",
+        "gate": "E"
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 34,
+      "kind": "HARDCODED",
+      "detail": "font-size: 16px = 16px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-xs)",
+      "value": 16,
+      "suggest": "--sa-typography-size-fs-xs",
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "id": "VariableID:939:397",
+        "name": "typography/size/fs-xs",
+        "gate": "E"
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 41,
+      "kind": "HARDCODED",
+      "detail": "background-color: rgba(255,255,255,0) trùng token color/opacity/white/0 → var(--sa-color-opacity-white-0) (chọn token đúng ý nghĩa)",
+      "value": "#ffffff00",
+      "suggest": "--sa-color-opacity-white-0",
+      "alternatives": [
+        "--sa-color-opacity-white-0"
+      ],
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "gate": "UNBOUND",
+        "family": "main",
+        "styleIndex": 419
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 51,
+      "kind": "HARDCODED",
+      "detail": "background-color: rgba(4.000000236555934,136.00000709295273,69.00000348687172,1) trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+      "value": "#048845",
+      "suggest": "--sa-border-primary",
+      "alternatives": [
+        "--sa-border-primary",
+        "--sa-surface-primary",
+        "--sa-text-primary-green"
+      ],
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "id": "VariableID:9cc60f902feddd6d3a7b156ac0ca62b2f0197288/15669:265",
+        "name": "component/icon/common/primary-green",
+        "gate": "NOT_FOUND"
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 61,
+      "kind": "HARDCODED",
+      "detail": "color: rgba(255,255,255,1) trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+      "value": "#ffffff",
+      "suggest": "--sa-background-neutral",
+      "alternatives": [
+        "--sa-background-neutral",
+        "--sa-border-white",
+        "--sa-surface-neutral-white"
+      ],
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "id": "VariableID:33af805db07802bd30a1e53fff341697925f05d6/9700:83",
+        "name": "Text/text-white-on-color",
+        "gate": "NOT_FOUND"
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 61,
+      "kind": "HARDCODED",
+      "detail": "font-size: 16px = 16px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-xs)",
+      "value": 16,
+      "suggest": "--sa-typography-size-fs-xs",
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "id": "VariableID:939:397",
+        "name": "typography/size/fs-xs",
+        "gate": "E"
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 80,
+      "kind": "HARDCODED",
+      "detail": "font-size: 16px = 16px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-xs)",
+      "value": 16,
+      "suggest": "--sa-typography-size-fs-xs",
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "id": "VariableID:939:397",
+        "name": "typography/size/fs-xs",
+        "gate": "E"
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 88,
+      "kind": "HARDCODED",
+      "detail": "color: rgba(255,255,255,1) trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+      "value": "#ffffff",
+      "suggest": "--sa-background-neutral",
+      "alternatives": [
+        "--sa-background-neutral",
+        "--sa-border-white",
+        "--sa-surface-neutral-white"
+      ],
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "id": "VariableID:12:853",
+        "name": "text/primary-white",
+        "gate": "E"
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 88,
+      "kind": "HARDCODED",
+      "detail": "font-size: 16px = 16px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-xs)",
+      "value": 16,
+      "suggest": "--sa-typography-size-fs-xs",
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "id": "VariableID:939:397",
+        "name": "typography/size/fs-xs",
+        "gate": "E"
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 95,
+      "kind": "HARDCODED",
+      "detail": "box-shadow: rgba(223.00000190734863,227.00000166893005,232.00000137090683,1) trùng token border/secondary-disable → var(--sa-border-secondary-disable) | var(--sa-border-gray-stronger) | var(--sa-border-primary-disable) (chọn token đúng ý nghĩa)",
+      "value": "#dfe3e8",
+      "suggest": "--sa-border-secondary-disable",
+      "alternatives": [
+        "--sa-border-secondary-disable",
+        "--sa-border-gray-stronger",
+        "--sa-border-primary-disable"
+      ],
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "id": "VariableID:2176:2111",
+        "name": "border/gray-stronger",
+        "gate": "E"
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 106,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-surface-primary-accent-default: rgba(4.000000236555934,136.00000709295273,69.00000348687172,1) trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+      "value": "#048845",
+      "suggest": "--sa-border-primary",
+      "alternatives": [
+        "--sa-border-primary",
+        "--sa-surface-primary",
+        "--sa-text-primary-green"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4865:59700",
+        "name": "component/button/surface/primary-accent/default",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 106,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-border-focus-focus: rgba(140.00000685453415,200.00000327825546,169.00000512599945,1) trùng token border/primary-muted → var(--sa-border-primary-muted) | var(--sa-chart-heatmap-level-3) | var(--sa-sematic-dina-border-mess) (chọn token đúng ý nghĩa)",
+      "value": "#8cc8a9",
+      "suggest": "--sa-border-primary-muted",
+      "alternatives": [
+        "--sa-border-primary-muted",
+        "--sa-chart-heatmap-level-3",
+        "--sa-sematic-dina-border-mess"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:11074:26278",
+        "name": "component/button/border/focus/focus",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 106,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-surface-primary-subdued-select: rgba(244.0000006556511,255,244.0000006556511,1) trùng token surface/box → var(--sa-surface-box) | var(--sa-color-green-light-50) | var(--sa-component-button-surface-primary-subdued-select) (chọn token đúng ý nghĩa)",
+      "value": "#f4fff4",
+      "suggest": "--sa-surface-box",
+      "alternatives": [
+        "--sa-surface-box",
+        "--sa-color-green-light-50",
+        "--sa-component-button-surface-primary-subdued-select"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4865:59707",
+        "name": "component/button/surface/primary-subdued/select",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 106,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-border-primary-default: rgba(4.000000236555934,136.00000709295273,69.00000348687172,1) trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+      "value": "#048845",
+      "suggest": "--sa-border-primary",
+      "alternatives": [
+        "--sa-border-primary",
+        "--sa-surface-primary",
+        "--sa-text-primary-green"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4925:54294",
+        "name": "component/button/border/primary/default",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 107,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-surface-secondary-default: rgba(255,255,255,1) trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+      "value": "#ffffff",
+      "suggest": "--sa-background-neutral",
+      "alternatives": [
+        "--sa-background-neutral",
+        "--sa-border-white",
+        "--sa-surface-neutral-white"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4921:8802",
+        "name": "component/button/surface/secondary/default",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 107,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-border-secondary-default: rgba(223.00000190734863,227.00000166893005,232.00000137090683,1) trùng token border/secondary-disable → var(--sa-border-secondary-disable) | var(--sa-border-gray-stronger) | var(--sa-border-primary-disable) (chọn token đúng ý nghĩa)",
+      "value": "#dfe3e8",
+      "suggest": "--sa-border-secondary-disable",
+      "alternatives": [
+        "--sa-border-secondary-disable",
+        "--sa-border-gray-stronger",
+        "--sa-border-primary-disable"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4925:8850",
+        "name": "component/button/border/secondary/default",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 107,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-border-focus-focus: rgba(140.00000685453415,200.00000327825546,169.00000512599945,1) trùng token border/primary-muted → var(--sa-border-primary-muted) | var(--sa-chart-heatmap-level-3) | var(--sa-sematic-dina-border-mess) (chọn token đúng ý nghĩa)",
+      "value": "#8cc8a9",
+      "suggest": "--sa-border-primary-muted",
+      "alternatives": [
+        "--sa-border-primary-muted",
+        "--sa-chart-heatmap-level-3",
+        "--sa-sematic-dina-border-mess"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:11074:26278",
+        "name": "component/button/border/focus/focus",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 107,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-surface-primary-subdued-select: rgba(244.0000006556511,255,244.0000006556511,1) trùng token surface/box → var(--sa-surface-box) | var(--sa-color-green-light-50) | var(--sa-component-button-surface-primary-subdued-select) (chọn token đúng ý nghĩa)",
+      "value": "#f4fff4",
+      "suggest": "--sa-surface-box",
+      "alternatives": [
+        "--sa-surface-box",
+        "--sa-color-green-light-50",
+        "--sa-component-button-surface-primary-subdued-select"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4865:59707",
+        "name": "component/button/surface/primary-subdued/select",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 107,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-border-primary-default: rgba(4.000000236555934,136.00000709295273,69.00000348687172,1) trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+      "value": "#048845",
+      "suggest": "--sa-border-primary",
+      "alternatives": [
+        "--sa-border-primary",
+        "--sa-surface-primary",
+        "--sa-text-primary-green"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4925:54294",
+        "name": "component/button/border/primary/default",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 107,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-border-secondary-sub: rgba(203.00000309944153,207.00000286102295,211.00000262260437,1) trùng token border/gray-hover → var(--sa-border-gray-hover) | var(--sa-foreground-on-bg) | var(--sa-text-disable) (chọn token đúng ý nghĩa)",
+      "value": "#cbcfd3",
+      "suggest": "--sa-border-gray-hover",
+      "alternatives": [
+        "--sa-border-gray-hover",
+        "--sa-foreground-on-bg",
+        "--sa-text-disable"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4949:69162",
+        "name": "component/button/border/secondary/sub",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 110,
+      "kind": "HARDCODED",
+      "detail": "color: rgba(123.0000002682209,125.00000014901161,128.0000075697899,1) trùng token foreground/on-bg-press → var(--sa-foreground-on-bg-press) | var(--sa-text-gray-on-surface) | var(--sa-text-secondary) (chọn token đúng ý nghĩa)",
+      "value": "#7b7d80",
+      "suggest": "--sa-foreground-on-bg-press",
+      "alternatives": [
+        "--sa-foreground-on-bg-press",
+        "--sa-text-gray-on-surface",
+        "--sa-text-secondary"
+      ],
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "id": "VariableID:15:24",
+        "name": "text/gray-on-surface",
+        "gate": "E"
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 110,
+      "kind": "HARDCODED",
+      "detail": "font-size: 16px = 16px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-xs)",
+      "value": 16,
+      "suggest": "--sa-typography-size-fs-xs",
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "id": "VariableID:939:397",
+        "name": "typography/size/fs-xs",
+        "gate": "E"
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 111,
+      "kind": "HARDCODED",
+      "detail": "background-color: rgba(255,255,255,0) trùng token color/opacity/white/0 → var(--sa-color-opacity-white-0) (chọn token đúng ý nghĩa)",
+      "value": "#ffffff00",
+      "suggest": "--sa-color-opacity-white-0",
+      "alternatives": [
+        "--sa-color-opacity-white-0"
+      ],
+      "accepted": true,
+      "category": "Giá trị node quan sát được",
+      "sourceBinding": {
+        "gate": "UNBOUND",
+        "family": "main",
+        "styleIndex": 11
+      },
+      "reason": "Giữ đúng giá trị Figma đã đo cho binding gate E/remote chưa có snapshot hoặc paint chưa bind; raw ID/gate/observed trace vẫn giữ. Không công bố đây là token chuẩn hoặc tự phê duyệt/mapping sang token gợi ý."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 121,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-surface-primary-accent-default: rgba(4.000000236555934,136.00000709295273,69.00000348687172,1) trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+      "value": "#048845",
+      "suggest": "--sa-border-primary",
+      "alternatives": [
+        "--sa-border-primary",
+        "--sa-surface-primary",
+        "--sa-text-primary-green"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4865:59700",
+        "name": "component/button/surface/primary-accent/default",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 121,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-icon-common-primary-neutral: rgba(255,255,255,1) trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+      "value": "#ffffff",
+      "suggest": "--sa-background-neutral",
+      "alternatives": [
+        "--sa-background-neutral",
+        "--sa-border-white",
+        "--sa-surface-neutral-white"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:44:51",
+        "name": "component/icon/common/primary-neutral",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 121,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-border-focus-focus: rgba(140.00000685453415,200.00000327825546,169.00000512599945,1) trùng token border/primary-muted → var(--sa-border-primary-muted) | var(--sa-chart-heatmap-level-3) | var(--sa-sematic-dina-border-mess) (chọn token đúng ý nghĩa)",
+      "value": "#8cc8a9",
+      "suggest": "--sa-border-primary-muted",
+      "alternatives": [
+        "--sa-border-primary-muted",
+        "--sa-chart-heatmap-level-3",
+        "--sa-sematic-dina-border-mess"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:11074:26278",
+        "name": "component/button/border/focus/focus",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 121,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-surface-primary-subdued-select: rgba(244.0000006556511,255,244.0000006556511,1) trùng token surface/box → var(--sa-surface-box) | var(--sa-color-green-light-50) | var(--sa-component-button-surface-primary-subdued-select) (chọn token đúng ý nghĩa)",
+      "value": "#f4fff4",
+      "suggest": "--sa-surface-box",
+      "alternatives": [
+        "--sa-surface-box",
+        "--sa-color-green-light-50",
+        "--sa-component-button-surface-primary-subdued-select"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4865:59707",
+        "name": "component/button/surface/primary-subdued/select",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button.css",
+      "line": 121,
+      "kind": "HARDCODED",
+      "detail": "--sa-component-button-border-primary-default: rgba(4.000000236555934,136.00000709295273,69.00000348687172,1) trùng token border/primary → var(--sa-border-primary) | var(--sa-surface-primary) | var(--sa-text-primary-green) (chọn token đúng ý nghĩa)",
+      "value": "#048845",
+      "suggest": "--sa-border-primary",
+      "alternatives": [
+        "--sa-border-primary",
+        "--sa-surface-primary",
+        "--sa-text-primary-green"
+      ],
+      "accepted": true,
+      "category": "Định nghĩa token A/B",
+      "sourceBinding": {
+        "id": "VariableID:4925:54294",
+        "name": "component/button/border/primary/default",
+        "gate": "B"
+      },
+      "reason": "Giá trị Light nằm tại nơi khai báo CSS variable để component chạy độc lập; các property sử dụng var() đúng tên nguồn. Không đổi sang token khác chỉ vì trùng màu."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\demo.css",
+      "line": 1,
+      "kind": "HARDCODED",
+      "detail": "background: #fff trùng token background/neutral → var(--sa-background-neutral) | var(--sa-border-white) | var(--sa-surface-neutral-white) (chọn token đúng ý nghĩa)",
+      "value": "#ffffff",
+      "suggest": "--sa-background-neutral",
+      "alternatives": [
+        "--sa-background-neutral",
+        "--sa-border-white",
+        "--sa-surface-neutral-white"
+      ],
+      "accepted": true,
+      "category": "Host demo riêng",
+      "reason": "Chỉ là trang bao kiểm/handoff, tách khỏi button.css và CSS native/copy. Border hiện dùng #EAECF0 = color/neutral/300 gate B; các giá trị nền/chữ/cỡ chữ của host không trở thành token sản phẩm."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\demo.css",
+      "line": 1,
+      "kind": "HARDCODED",
+      "detail": "color: #1f1f1f trùng token background/secondary-inverse → var(--sa-background-secondary-inverse) | var(--sa-text-secondary-black) | var(--sa-text-secondary-hover) (chọn token đúng ý nghĩa)",
+      "value": "#1f1f1f",
+      "suggest": "--sa-background-secondary-inverse",
+      "alternatives": [
+        "--sa-background-secondary-inverse",
+        "--sa-text-secondary-black",
+        "--sa-text-secondary-hover"
+      ],
+      "accepted": true,
+      "category": "Host demo riêng",
+      "reason": "Chỉ là trang bao kiểm/handoff, tách khỏi button.css và CSS native/copy. Border hiện dùng #EAECF0 = color/neutral/300 gate B; các giá trị nền/chữ/cỡ chữ của host không trở thành token sản phẩm."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\demo.css",
+      "line": 1,
+      "kind": "HARDCODED",
+      "detail": "font: 16px = 16px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-xs)",
+      "value": 16,
+      "suggest": "--sa-typography-size-fs-xs",
+      "accepted": true,
+      "category": "Host demo riêng",
+      "reason": "Chỉ là trang bao kiểm/handoff, tách khỏi button.css và CSS native/copy. Border hiện dùng #EAECF0 = color/neutral/300 gate B; các giá trị nền/chữ/cỡ chữ của host không trở thành token sản phẩm."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\demo.css",
+      "line": 1,
+      "kind": "HARDCODED",
+      "detail": "border: #EAECF0 trùng token border/gray-muted → var(--sa-border-gray-muted) | var(--sa-border-secondary-muted) | var(--sa-surface-gray-disable) (chọn token đúng ý nghĩa)",
+      "value": "#eaecf0",
+      "suggest": "--sa-border-gray-muted",
+      "alternatives": [
+        "--sa-border-gray-muted",
+        "--sa-border-secondary-muted",
+        "--sa-surface-gray-disable"
+      ],
+      "accepted": true,
+      "category": "Host demo riêng",
+      "reason": "Chỉ là trang bao kiểm/handoff, tách khỏi button.css và CSS native/copy. Border hiện dùng #EAECF0 = color/neutral/300 gate B; các giá trị nền/chữ/cỡ chữ của host không trở thành token sản phẩm."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\demo.css",
+      "line": 1,
+      "kind": "HARDCODED",
+      "detail": "font-size: 24px = 24px trùng thang cỡ chữ SDS → dùng var(--sa-typography-size-fs-base-2)",
+      "value": 24,
+      "suggest": "--sa-typography-size-fs-base-2",
+      "accepted": true,
+      "category": "Host demo riêng",
+      "reason": "Chỉ là trang bao kiểm/handoff, tách khỏi button.css và CSS native/copy. Border hiện dùng #EAECF0 = color/neutral/300 gate B; các giá trị nền/chữ/cỡ chữ của host không trở thành token sản phẩm."
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\native\\button-component.js",
+      "line": 6,
+      "kind": "NOT-IN-TOKEN",
+      "detail": "chuỗi rgba(${number(value.r * 255) (#NaNNaNff) không có trong token nào",
+      "value": "#NaNNaNff",
+      "accepted": true,
+      "category": "Parser false positive",
+      "reason": "Scanner đọc template rgba(${number(...)}) như literal màu nên tạo #NaNNaNff giả; output thực được number() kiểm hữu hạn và đã compile/render đủ 3.045 cảnh, không phát sinh NaN."
+    }
+  ]
+}

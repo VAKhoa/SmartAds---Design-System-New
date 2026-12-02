@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmartAds Button Group — native handoff</title>
+<link rel="stylesheet" href="button-group.css">
+<link rel="stylesheet" href="button-slot.css"><!-- chỉ cho recipe 6 (Button có sẵn) -->
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<h1>Button Group — bản bàn giao HTML/CSS/JS (Light)</h1>
+<p class="demo-note">Rê chuột, nhấn giữ, Tab để xem Hover / Press / Focus. Ô cuối mỗi hàng là trạng thái disabled. Nguồn Figma đọc 01/12/2026.</p>
+<h2>Kích thước lg / md / sm / xs</h2>
+<div class="demo-row"><strong style="width:24px">lg</strong>
+<div class="sa-button-group sa-button-group--segmented" role="group" aria-label="Mẫu lg – không icon"><button type="button" class="sa-button-group__item"><span class="sa-button-group__label">Button Group</span></button><button type="button" class="sa-button-group__item"><span class="sa-button-group__label">Button Group</span></button><button type="button" class="sa-button-group__item" disabled><span class="sa-button-group__label">Button Group</span></button></div>
+<div class="sa-button-group sa-button-group--segmented" role="group" aria-label="Mẫu lg – có icon"><button type="button" class="sa-button-group__item sa-button-group__item--icon-start"><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span><span class="sa-button-group__label">Button Group</span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-end"><span class="sa-button-group__label">Button Group</span><span class="sa-button-group__icon sa-button-group__icon--arrow-right" aria-hidden="true"></span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-both"><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span><span class="sa-button-group__label">Button Group</span><span class="sa-button-group__icon sa-button-group__icon--arrow-right" aria-hidden="true"></span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="Quay lại (mẫu)"><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="Quay lại (mẫu, tắt)" disabled><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span></button></div>
+</div>
+<div class="demo-row"><strong style="width:24px">md</strong>
+<div class="sa-button-group sa-button-group--segmented sa-button-group--md" role="group" aria-label="Mẫu md – không icon"><button type="button" class="sa-button-group__item"><span class="sa-button-group__label">Button Group</span></button><button type="button" class="sa-button-group__item"><span class="sa-button-group__label">Button Group</span></button><button type="button" class="sa-button-group__item" disabled><span class="sa-button-group__label">Button Group</span></button></div>
+<div class="sa-button-group sa-button-group--segmented sa-button-group--md" role="group" aria-label="Mẫu md – có icon"><button type="button" class="sa-button-group__item sa-button-group__item--icon-start"><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span><span class="sa-button-group__label">Button Group</span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-end"><span class="sa-button-group__label">Button Group</span><span class="sa-button-group__icon sa-button-group__icon--arrow-right" aria-hidden="true"></span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-both"><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span><span class="sa-button-group__label">Button Group</span><span class="sa-button-group__icon sa-button-group__icon--arrow-right" aria-hidden="true"></span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="Quay lại (mẫu)"><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="Quay lại (mẫu, tắt)" disabled><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span></button></div>
+</div>
+<div class="demo-row"><strong style="width:24px">sm</strong>
+<div class="sa-button-group sa-button-group--segmented sa-button-group--sm" role="group" aria-label="Mẫu sm – không icon"><button type="button" class="sa-button-group__item"><span class="sa-button-group__label">Button Group</span></button><button type="button" class="sa-button-group__item"><span class="sa-button-group__label">Button Group</span></button><button type="button" class="sa-button-group__item" disabled><span class="sa-button-group__label">Button Group</span></button></div>
+<div class="sa-button-group sa-button-group--segmented sa-button-group--sm" role="group" aria-label="Mẫu sm – có icon"><button type="button" class="sa-button-group__item sa-button-group__item--icon-start"><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span><span class="sa-button-group__label">Button Group</span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-end"><span class="sa-button-group__label">Button Group</span><span class="sa-button-group__icon sa-button-group__icon--arrow-right" aria-hidden="true"></span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-both"><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span><span class="sa-button-group__label">Button Group</span><span class="sa-button-group__icon sa-button-group__icon--arrow-right" aria-hidden="true"></span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="Quay lại (mẫu)"><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="Quay lại (mẫu, tắt)" disabled><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span></button></div>
+</div>
+<div class="demo-row"><strong style="width:24px">xs</strong>
+<div class="sa-button-group sa-button-group--segmented sa-button-group--xs" role="group" aria-label="Mẫu xs – không icon"><button type="button" class="sa-button-group__item"><span class="sa-button-group__label">Button Group</span></button><button type="button" class="sa-button-group__item"><span class="sa-button-group__label">Button Group</span></button><button type="button" class="sa-button-group__item" disabled><span class="sa-button-group__label">Button Group</span></button></div>
+<div class="sa-button-group sa-button-group--segmented sa-button-group--xs" role="group" aria-label="Mẫu xs – có icon"><button type="button" class="sa-button-group__item sa-button-group__item--icon-start"><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span><span class="sa-button-group__label">Button Group</span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-end"><span class="sa-button-group__label">Button Group</span><span class="sa-button-group__icon sa-button-group__icon--arrow-right" aria-hidden="true"></span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-both"><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span><span class="sa-button-group__label">Button Group</span><span class="sa-button-group__icon sa-button-group__icon--arrow-right" aria-hidden="true"></span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="Quay lại (mẫu)"><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span></button><button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="Quay lại (mẫu, tắt)" disabled><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span></button></div>
+</div>
+<h2>Công thức theo bộ Figma</h2>
+<div class="demo-row" style="flex-direction:column;align-items:flex-start;gap:16px">
+<!-- SmartAds Button Group — markup bàn giao (Light, D9). CSS: button-group.css · JS (chỉ khi có nút mở rộng): button-group.js
+     Nhãn trong ngoặc vuông là chỗ cần thay bằng hành động thật trước khi tích hợp. Truy vết Figma (node-id) nằm ở ../../source/native-id-trace.json. -->
+
+<!-- 1. Segmented, Text Only, lg -->
+<div class="sa-button-group sa-button-group--segmented" role="group" aria-label="[Tên nhóm hành động]">
+  <button type="button" class="sa-button-group__item"><span class="sa-button-group__label">Button Group</span></button>
+  <button type="button" class="sa-button-group__item"><span class="sa-button-group__label">Button Group</span></button>
+  <button type="button" class="sa-button-group__item"><span class="sa-button-group__label">Button Group</span></button>
+  <button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="[Thêm]">
+    <span class="sa-button-group__icon sa-button-group__icon--add" aria-hidden="true"></span>
+  </button>
+</div>
+
+<!-- 2. Segmented, Icon + Text, lg -->
+<div class="sa-button-group sa-button-group--segmented" role="group" aria-label="Kiểu hiển thị">
+  <button type="button" class="sa-button-group__item sa-button-group__item--icon-start">
+    <span class="sa-button-group__icon sa-button-group__icon--grid" aria-hidden="true"></span><span class="sa-button-group__label">Grid</span>
+  </button>
+  <button type="button" class="sa-button-group__item sa-button-group__item--icon-start">
+    <span class="sa-button-group__icon sa-button-group__icon--list" aria-hidden="true"></span><span class="sa-button-group__label">List</span>
+  </button>
+  <button type="button" class="sa-button-group__item sa-button-group__item--icon-start">
+    <span class="sa-button-group__icon sa-button-group__icon--card" aria-hidden="true"></span><span class="sa-button-group__label">Card</span>
+  </button>
+</div>
+
+<!-- 3. Orientation Horizontal / Vertical, lg -->
+<div class="sa-button-group sa-button-group--orientation" role="group" aria-label="[Tên nhóm tăng giảm]">
+  <button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="[Tăng]"><span class="sa-button-group__icon sa-button-group__icon--plus" aria-hidden="true"></span></button>
+  <button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="[Giảm]"><span class="sa-button-group__icon sa-button-group__icon--minus" aria-hidden="true"></span></button>
+</div>
+<div class="sa-button-group sa-button-group--orientation sa-button-group--vertical" role="group" aria-label="[Tên nhóm tăng giảm]">
+  <button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="[Tăng]"><span class="sa-button-group__icon sa-button-group__icon--plus" aria-hidden="true"></span></button>
+  <button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="[Giảm]"><span class="sa-button-group__icon sa-button-group__icon--minus" aria-hidden="true"></span></button>
+</div>
+
+<!-- 4. Split, Default, lg (nút "…" mở menu Dropdown do ứng dụng gắn) -->
+<div class="sa-button-group sa-button-group--split" role="group" aria-label="Lưu trữ">
+  <button type="button" class="sa-button-group__item sa-button-group__item--icon-start">
+    <span class="sa-button-group__icon sa-button-group__icon--save" aria-hidden="true"></span><span class="sa-button-group__label">Archive</span>
+  </button>
+  <button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="[Thêm tùy chọn lưu trữ]"
+          data-sa-button-group-toggle aria-haspopup="menu" aria-expanded="false">
+    <span class="sa-button-group__icon sa-button-group__icon--more" aria-hidden="true"></span>
+  </button>
+</div>
+
+<!-- 5. Split, Filter, lg (chevron là asset 2 màu, giữ <img> nguyên bản) -->
+<div class="sa-button-group sa-button-group--split" role="group" aria-label="Bộ lọc">
+  <button type="button" class="sa-button-group__item sa-button-group__item--icon-start">
+    <span class="sa-button-group__icon sa-button-group__icon--filter" aria-hidden="true"></span><span class="sa-button-group__label">Filter</span>
+  </button>
+  <button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="[Mở danh sách bộ lọc]"
+          data-sa-button-group-toggle aria-haspopup="menu" aria-expanded="false">
+    <img class="sa-button-group__img" src="../assets/chevron-20.svg" width="20" height="20" alt="">
+  </button>
+</div>
+
+<!-- 6. Split, Type=Group, sm: Button có sẵn + hai cụm split sm.
+     Nút đầu là component Button: một <button class="sa-button sa-button--ghost-border sa-button--xs sa-button--icon-only">, trạng thái bằng CSS; cần native/button-slot.css + ../figma/button/. CSS Button Group không định kiểu nút này. -->
+<div class="sa-button-group-toolbar">
+  <button type="button" class="sa-button sa-button--ghost-border sa-button--xs sa-button--icon-only" aria-label="[Quay lại]"><span class="sa-button__icon" aria-hidden="true"></span></button>
+  <div class="sa-button-group sa-button-group--split sa-button-group--sm" role="group" aria-label="[Tên nhóm 1]">
+    <button type="button" class="sa-button-group__item"><span class="sa-button-group__label">Archive</span></button>
+    <button type="button" class="sa-button-group__item"><span class="sa-button-group__label">Report</span></button>
+  </div>
+  <div class="sa-button-group sa-button-group--split sa-button-group--sm" role="group" aria-label="[Tên nhóm 2]">
+    <button type="button" class="sa-button-group__item"><span class="sa-button-group__label">Snooze</span></button>
+    <button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="[Thêm tùy chọn]"
+            data-sa-button-group-toggle aria-haspopup="menu" aria-expanded="false">
+      <span class="sa-button-group__icon sa-button-group__icon--more" aria-hidden="true"></span>
+    </button>
+  </div>
+</div>
+
+<!-- 7. Split primary, Add Product -->
+<div class="sa-button-group sa-button-group--split-primary" role="group" aria-label="Thêm sản phẩm">
+  <button type="button" class="sa-button-group__item sa-button-group__item--primary-main">
+    <img class="sa-button-group__img sa-button-group__img--rest" src="../assets/plus-white-20.svg" width="20" height="20" alt="">
+    <img class="sa-button-group__img sa-button-group__img--hover" src="../assets/add-white-20.svg" width="20" height="20" alt="">
+    <span class="sa-button-group__label">Add products</span>
+  </button>
+  <button type="button" class="sa-button-group__item sa-button-group__item--primary-toggle" aria-label="[Cách thêm sản phẩm khác]"
+          data-sa-button-group-toggle aria-haspopup="menu" aria-expanded="false">
+    <img class="sa-button-group__img" src="../assets/union-chevron.svg" width="10" height="5.71429" alt="">
+  </button>
+</div>
+
+<!-- 7b. Split primary, Published (trình đơn chứa các trạng thái thay thế) -->
+<div class="sa-button-group sa-button-group--split-primary" role="group" aria-label="Trạng thái xuất bản">
+  <button type="button" class="sa-button-group__item sa-button-group__item--primary-main">
+    <img class="sa-button-group__img" src="../assets/check-white-20.svg" width="20" height="20" alt=""><span class="sa-button-group__label">Published</span>
+  </button>
+  <button type="button" class="sa-button-group__item sa-button-group__item--primary-toggle" aria-label="[Đổi trạng thái xuất bản]"
+          data-sa-button-group-toggle aria-haspopup="menu" aria-expanded="false">
+    <img class="sa-button-group__img" src="../assets/union-chevron.svg" width="10" height="5.71429" alt="">
+  </button>
+</div>
+
+<!-- 7c. Split primary, Disable (cả hai ô disabled → khối mờ 0.3) -->
+<div class="sa-button-group sa-button-group--split-primary" role="group" aria-label="Thêm sản phẩm">
+  <button type="button" class="sa-button-group__item sa-button-group__item--primary-main" disabled>
+    <img class="sa-button-group__img sa-button-group__img--rest" src="../assets/plus-white-20.svg" width="20" height="20" alt="">
+    <img class="sa-button-group__img sa-button-group__img--hover" src="../assets/add-white-20.svg" width="20" height="20" alt="">
+    <span class="sa-button-group__label">Add products</span>
+  </button>
+  <button type="button" class="sa-button-group__item sa-button-group__item--primary-toggle" aria-label="[Cách thêm sản phẩm khác]" disabled>
+    <img class="sa-button-group__img" src="../assets/union-chevron.svg" width="10" height="5.71429" alt="">
+  </button>
+</div>
+
+<!-- 8. Sync / Fetch, Short, Default: split group + nút xóa đơn -->
+<div class="sa-button-group-toolbar">
+  <div class="sa-button-group sa-button-group--split" role="group" aria-label="Đồng bộ dữ liệu">
+    <button type="button" class="sa-button-group__item sa-button-group__item--icon-both">
+      <span class="sa-button-group__icon sa-button-group__icon--refresh" aria-hidden="true"></span><span class="sa-button-group__label">Sync</span>
+      <span class="sa-button-group__info" aria-hidden="true"><img class="sa-button-group__img" src="../assets/info-14.svg" width="14" height="14.001" alt=""></span>
+    </button>
+    <button type="button" class="sa-button-group__item sa-button-group__item--icon-only" aria-label="[Lấy dữ liệu]">
+      <span class="sa-button-group__icon sa-button-group__icon--crawl" aria-hidden="true"></span>
+    </button>
+  </div>
+  <button type="button" class="sa-button-group__item sa-button-group__item--delete" aria-label="[Xóa dữ liệu]">
+    <span class="sa-button-group__icon sa-button-group__icon--delete" aria-hidden="true"></span>
+  </button>
+</div>
+
+<!-- 8b. Sync / Fetch, Full, Fetch Loading (ô đang tải: aria-busy, viền _border-on-surface) -->
+<div class="sa-button-group-toolbar">
+  <div class="sa-button-group sa-button-group--split" role="group" aria-label="Đồng bộ dữ liệu">
+    <button type="button" class="sa-button-group__item sa-button-group__item--icon-both">
+      <span class="sa-button-group__icon sa-button-group__icon--refresh" aria-hidden="true"></span><span class="sa-button-group__label">Sync</span>
+      <span class="sa-button-group__info" aria-hidden="true"><img class="sa-button-group__img" src="../assets/info-14.svg" width="14" height="14.001" alt=""></span>
+    </button>
+    <button type="button" class="sa-button-group__item sa-button-group__item--icon-start" aria-busy="true">
+      <img class="sa-button-group__img" src="../assets/loading-circle-20.svg" width="20" height="20" alt=""><span class="sa-button-group__label">Fetch data</span>
+    </button>
+  </div>
+  <button type="button" class="sa-button-group__item sa-button-group__item--delete" aria-label="[Xóa dữ liệu]">
+    <span class="sa-button-group__icon sa-button-group__icon--delete" aria-hidden="true"></span>
+  </button>
+</div>
+
+<!-- 8c. Nút xóa đơn: Strong · Weak · không nền · Disable -->
+<div class="sa-button-group-toolbar">
+  <button type="button" class="sa-button-group__item sa-button-group__item--delete" aria-label="[Xóa dữ liệu]"><span class="sa-button-group__icon sa-button-group__icon--delete" aria-hidden="true"></span></button>
+  <button type="button" class="sa-button-group__item sa-button-group__item--delete sa-button-group__item--delete-weak" aria-label="[Xóa dữ liệu]"><span class="sa-button-group__icon sa-button-group__icon--delete" aria-hidden="true"></span></button>
+  <button type="button" class="sa-button-group__item sa-button-group__item--delete sa-button-group__item--delete-plain" aria-label="[Xóa dữ liệu]"><span class="sa-button-group__icon sa-button-group__icon--delete" aria-hidden="true"></span></button>
+  <button type="button" class="sa-button-group__item sa-button-group__item--delete" aria-label="[Xóa dữ liệu]" disabled><span class="sa-button-group__icon sa-button-group__icon--delete" aria-hidden="true"></span></button>
+</div>
+
+<!-- 9. Action Single (ô đứng riêng) (lg, xs, 2xs) -->
+<button type="button" class="sa-button-group__item sa-button-group__item--single sa-button-group__item--lg" aria-label="[Quay lại]"><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span></button>
+<button type="button" class="sa-button-group__item sa-button-group__item--single sa-button-group__item--xs" aria-label="[Quay lại]"><span class="sa-button-group__icon sa-button-group__icon--arrow-left" aria-hidden="true"></span></button>
+<button type="button" class="sa-button-group__item sa-button-group__item--single sa-button-group__item--2xs" aria-label="[Thêm]"><span class="sa-button-group__icon sa-button-group__icon--plus" aria-hidden="true"></span></button>
+
+</div>
+<script type="module">
+import { initButtonGroups } from './button-group.js';
+initButtonGroups(document);
+initButtonGroups(document); // gọi lại không gắn listener trùng
+document.addEventListener('sa-button-group-toggle', (e) => console.log('toggle', e.detail.expanded));
+</script>
+</body>
+</html>

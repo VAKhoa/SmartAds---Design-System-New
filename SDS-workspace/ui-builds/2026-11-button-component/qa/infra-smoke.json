@@ -1,0 +1,67 @@
+{
+  "checkedAt": "2026-11-27T02:31:39.566Z",
+  "scope": "Lightweight infrastructure smoke; Button product UI absent, no Button visual/state/token verification",
+  "verdict": "PASS",
+  "routes": [
+    {
+      "slug": "button",
+      "status": 200,
+      "mainLabel": "Button",
+      "mainText": "",
+      "sourceHref": null,
+      "sourceCount": 0,
+      "sourceOrder": false,
+      "playgrounds": 0,
+      "matrices": 0,
+      "iframeCount": 0,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "slug": "avatar",
+      "status": 200,
+      "title": "Avatar",
+      "mainLabel": null,
+      "mainText": "ComponentsAvatarSao chép trangAvatarBản nhápĐại diện người dùng hoặc tài khoản bằng ảnh, chữ hoặc biểu tượng.Tài liệu nguồnMở file MarkdownChọn file để mở nội dung Markdown gốc.components/avatar.mdMở file Markdown gốc của trang này.PlaygroundAvatar · Mẫu đang xemXem song songPreviewHTMLCSSJavaScriptSao chép HTMLexample.html1<span class=\"sa-avatar sa-avatar--md\">2  <img class=\"sa-avatar__image\" src",
+      "sourceHref": "/source/docs/components/avatar.md",
+      "sourceCount": 1,
+      "sourceOrder": true,
+      "playgrounds": 1,
+      "matrices": 1,
+      "iframeCount": 6,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "slug": "checkbox",
+      "status": 200,
+      "title": "Checkbox",
+      "mainLabel": null,
+      "mainText": "ComponentsCheckboxSao chép trangCheckboxBản nhápChọn nhiều mục hoặc bật/tắt một lựa chọn độc lập.Tài liệu nguồnMở file MarkdownChọn file để mở nội dung Markdown gốc.components/checkbox.mdMở file Markdown gốc của trang này.PlaygroundCheckbox · Mẫu đang xemXem song songPreviewHTMLCSSJavaScriptSao chép HTMLexample.html1<label class=\"sa-checkbox\">2  <input class=\"sa-checkbox__input\" type=\"checkbox\">3 ",
+      "sourceHref": "/source/docs/components/checkbox.md",
+      "sourceCount": 1,
+      "sourceOrder": true,
+      "playgrounds": 1,
+      "matrices": 1,
+      "iframeCount": 6,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "slug": "radio-button",
+      "status": 200,
+      "title": "Radio Button",
+      "mainLabel": null,
+      "mainText": "ComponentsRadio ButtonSao chép trangRadio ButtonChờ duyệtChọn một tùy chọn trong nhóm.Tài liệu nguồnMở file MarkdownChọn file để mở nội dung Markdown gốc.components/radio-button.mdMở file Markdown gốc của trang này.PlaygroundRadio Button · Mẫu đang xemXem song songPreviewHTMLCSSJavaScriptSao chép HTMLexample.html1<label class=\"sa-radio sa-radio--md\" data-sa-source=\"479:1596\">2  <span class=\"sa-rad",
+      "sourceHref": "/source/docs/components/radio-button.md",
+      "sourceCount": 1,
+      "sourceOrder": true,
+      "playgrounds": 1,
+      "matrices": 1,
+      "iframeCount": 6,
+      "overflow": false,
+      "pass": true
+    }
+  ],
+  "errors": []
+}

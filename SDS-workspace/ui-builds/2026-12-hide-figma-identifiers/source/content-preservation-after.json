@@ -1,0 +1,139 @@
+{
+  "at": "2026-12-01T06:50:58.885Z",
+  "scope": "Source-handler prose edits only; independent FE/runtime QA separate",
+  "pass": true,
+  "pages": 18,
+  "baselineCounts": {
+    "fences": 16,
+    "tableRows": 1044,
+    "figmaHrefs": 43
+  },
+  "results": [
+    {
+      "file": "SDS-docs/content/pages/components/avatar.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/components/button.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/components/checkbox.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/components/radio-button.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/icons.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/layout.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/logo.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/sds-color.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/spacing.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/typography.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/index.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/ai-agents.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/design-system.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/faq.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/getting-started.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/glossary.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/principles.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/resource/figma.md",
+      "codeFencesUnchanged": true,
+      "tablesUnchanged": true,
+      "figmaHrefsUnchanged": true,
+      "markersUnchanged": true
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "rules": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "97875fa58188f8275f513d316c570c4c7e28c860897037c78f7fe885ff217a15",
+      "unchanged": true
+    },
+    {
+      "file": "SDS-docs/docs/_audit/agents/agent-core.md",
+      "sha256": "5aadd8e1812b27a47dfb61f9d7abcad6d99e295075af833c16d051173b1d34a1",
+      "unchanged": true
+    },
+    {
+      "file": "SDS-docs/docs/_audit/agents/SESSIONS.md",
+      "sha256": "832a85498451571e110f841caa7d8d2b45ff2b1dae9af16288b30605763158ee",
+      "unchanged": true
+    },
+    {
+      "file": ".claude/agents/agent-core.md",
+      "sha256": "a0c32468dad8479b742580c73b9a086124e07086b81587fcadb949632e266ae3",
+      "unchanged": true
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/ai-agents.md",
+      "sha256": "471414d8041885cf80e1e72d27a476891839469f7746c09b81b1adc8221709af",
+      "unchanged": true
+    },
+    {
+      "file": "SDS-docs/content/guides/workspace-guide.md",
+      "sha256": "45895b0c05ca33bb3e42f3ce621e37104603a07aa94f169fdc31ed8b75aea6e1",
+      "unchanged": true
+    },
+    {
+      "file": "SDS-docs/docs/_knowledge/agents.md",
+      "sha256": "140bb7d0809f73bf3d9d134e9cc0abbbd75279bab007cc86d1568f1cf4c3821c",
+      "unchanged": true
+    },
+    {
+      "file": "SDS-docs/docs/_knowledge/CHANGELOG.md",
+      "sha256": "0ef0d68159cb638e1daa8c26dbbb6401a728e22491f36bb8c6e6b003606634fc",
+      "unchanged": true
+    }
+  ],
+  "aliases": [
+    {
+      "alias": ".agents/skills/external-design-system/skill-design-system.md",
+      "canonical": "skills-source/external-design-system/skill-design-system.md",
+      "localAliasExists": true,
+      "canonicalExists": true,
+      "canonicalTracked": true,
+      "sameFileBytes": true
+    },
+    {
+      "alias": ".agents/skills/sds-fe-website-builder/SKILL.md",
+      "canonical": "skills-source/sds-fe-website-builder/SKILL.md",
+      "localAliasExists": true,
+      "canonicalExists": true,
+      "canonicalTracked": true,
+      "sameFileBytes": true
+    }
+  ],
+  "credentialCachedScan": "git grep --cached -IlE completed exit1/no matching filenames; no values printed",
+  "rulesDiffCheck": "exit0",
+  "buildEvidence": "build/website-build-result.json passed exit0 20 documentation/32 static pages"
+}

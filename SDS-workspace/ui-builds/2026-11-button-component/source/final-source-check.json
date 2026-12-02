@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "file": "out/button-source.json",
+  "sha256": "a489e225f4ed212b41c8e7021ff5ee9fccd3e2d1414ff61f8a35ce5589341580",
+  "bytes": 7339142,
+  "sourceDate": "2026-11-27",
+  "supplementDate": "2026-11-30",
+  "variantCount": 3045,
+  "nodeCount": 34824,
+  "directBindingCount": 81,
+  "lightAliasRecordCount": 122,
+  "layoutSupplementCount": 5935,
+  "assetSlotCount": 3800,
+  "assetCount": 38,
+  "evidence": [
+    "qa/node-export-check.json",
+    "qa/variables-check.json",
+    "qa/layout-supplement-check.json",
+    "qa/asset-browser-certificates.json",
+    "qa/asset-boundary-certificates.json"
+  ],
+  "limits": [
+    "Source gate only; native runtime/Boolean/font/stroke and documentation UI verification remain separate",
+    "Zero-area blue fills preserved in source metadata; they do not contribute glyph pixels",
+    "Rejected opaque PNG experiments remain source evidence and are not shipped"
+  ],
+  "proofs": 38,
+  "approvedProofs": 38,
+  "recipeIds": {
+    "primary": "4772:61266",
+    "secondary": "4919:8352",
+    "iconOnly": "4900:2858"
+  }
+}

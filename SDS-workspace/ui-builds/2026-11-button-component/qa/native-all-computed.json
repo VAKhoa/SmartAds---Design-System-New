@@ -1,0 +1,1134 @@
+{
+  "checkedAt": "2026-11-30T02:31:11.431Z",
+  "sourceSha256": "a489e225f4ed212b41c8e7021ff5ee9fccd3e2d1414ff61f8a35ce5589341580",
+  "rendererSha256": "b0b58df97b6b2e445cfdfe36aea6ea9dd588319bbbca480a813bec178f55156d",
+  "scope": "All static source scenes and delivered standalone dependencies outside docs; native dynamic states/Boolean/keyboard and docs UI are separate gates",
+  "handoff": {
+    "buttons": 3,
+    "artifacts": 2,
+    "fontFaces": [
+      {
+        "family": "Public Sans",
+        "weight": "600",
+        "status": "loaded"
+      }
+    ],
+    "overflow": false
+  },
+  "counts": {
+    "roots": 3045,
+    "nodes": 15060,
+    "text": 2280,
+    "paints": 7824
+  },
+  "mismatches": [],
+  "requestFailures": [],
+  "errors": [],
+  "batches": [
+    {
+      "batch": 0,
+      "counts": {
+        "roots": 60,
+        "nodes": 360,
+        "text": 60,
+        "paints": 151
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "counts": {
+        "roots": 60,
+        "nodes": 312,
+        "text": 60,
+        "paints": 159
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "counts": {
+        "roots": 60,
+        "nodes": 228,
+        "text": 24,
+        "paints": 114
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "counts": {
+        "roots": 60,
+        "nodes": 228,
+        "text": 24,
+        "paints": 115
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 4,
+      "counts": {
+        "roots": 60,
+        "nodes": 312,
+        "text": 60,
+        "paints": 161
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "counts": {
+        "roots": 60,
+        "nodes": 360,
+        "text": 60,
+        "paints": 180
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 6,
+      "counts": {
+        "roots": 60,
+        "nodes": 300,
+        "text": 60,
+        "paints": 180
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 7,
+      "counts": {
+        "roots": 60,
+        "nodes": 300,
+        "text": 60,
+        "paints": 180
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 8,
+      "counts": {
+        "roots": 60,
+        "nodes": 228,
+        "text": 24,
+        "paints": 144
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 9,
+      "counts": {
+        "roots": 60,
+        "nodes": 276,
+        "text": 24,
+        "paints": 140
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 10,
+      "counts": {
+        "roots": 60,
+        "nodes": 408,
+        "text": 60,
+        "paints": 174
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 11,
+      "counts": {
+        "roots": 60,
+        "nodes": 360,
+        "text": 60,
+        "paints": 174
+      },
+      "max": {
+        "width": 0.0077362060546875,
+        "height": 0.0086822509765625,
+        "x": 0.003865957260131836,
+        "y": 0.012152791023254395
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 12,
+      "counts": {
+        "roots": 60,
+        "nodes": 360,
+        "text": 60,
+        "paints": 172
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 13,
+      "counts": {
+        "roots": 60,
+        "nodes": 264,
+        "text": 12,
+        "paints": 126
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 14,
+      "counts": {
+        "roots": 60,
+        "nodes": 312,
+        "text": 36,
+        "paints": 154
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 15,
+      "counts": {
+        "roots": 60,
+        "nodes": 336,
+        "text": 60,
+        "paints": 180
+      },
+      "max": {
+        "width": 0,
+        "height": 0.004261016845703125,
+        "x": 0,
+        "y": 0.015569567680358887
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 16,
+      "counts": {
+        "roots": 60,
+        "nodes": 300,
+        "text": 60,
+        "paints": 180
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 17,
+      "counts": {
+        "roots": 60,
+        "nodes": 300,
+        "text": 60,
+        "paints": 180
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 18,
+      "counts": {
+        "roots": 60,
+        "nodes": 180,
+        "text": 0,
+        "paints": 120
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": []
+    },
+    {
+      "batch": 19,
+      "counts": {
+        "roots": 60,
+        "nodes": 324,
+        "text": 48,
+        "paints": 148
+      },
+      "max": {
+        "width": 0,
+        "height": 0.0086822509765625,
+        "x": 0,
+        "y": 0.012152791023254395
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 20,
+      "counts": {
+        "roots": 60,
+        "nodes": 324,
+        "text": 60,
+        "paints": 149
+      },
+      "max": {
+        "width": 0,
+        "height": 0.0086822509765625,
+        "x": 0,
+        "y": 0.012152791023254395
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 21,
+      "counts": {
+        "roots": 60,
+        "nodes": 300,
+        "text": 60,
+        "paints": 149
+      },
+      "max": {
+        "width": 0,
+        "height": 0.0086822509765625,
+        "x": 0,
+        "y": 0.012152791023254395
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 22,
+      "counts": {
+        "roots": 60,
+        "nodes": 276,
+        "text": 48,
+        "paints": 145
+      },
+      "max": {
+        "width": 0,
+        "height": 0.0086822509765625,
+        "x": 0,
+        "y": 0.012152791023254395
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 23,
+      "counts": {
+        "roots": 60,
+        "nodes": 180,
+        "text": 0,
+        "paints": 89
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": []
+    },
+    {
+      "batch": 24,
+      "counts": {
+        "roots": 60,
+        "nodes": 341,
+        "text": 55,
+        "paints": 159
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 25,
+      "counts": {
+        "roots": 60,
+        "nodes": 325,
+        "text": 60,
+        "paints": 171
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 26,
+      "counts": {
+        "roots": 60,
+        "nodes": 270,
+        "text": 45,
+        "paints": 156
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 27,
+      "counts": {
+        "roots": 60,
+        "nodes": 180,
+        "text": 0,
+        "paints": 112
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": []
+    },
+    {
+      "batch": 28,
+      "counts": {
+        "roots": 60,
+        "nodes": 289,
+        "text": 54,
+        "paints": 164
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 29,
+      "counts": {
+        "roots": 60,
+        "nodes": 332,
+        "text": 60,
+        "paints": 174
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 30,
+      "counts": {
+        "roots": 60,
+        "nodes": 300,
+        "text": 60,
+        "paints": 180
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 31,
+      "counts": {
+        "roots": 60,
+        "nodes": 300,
+        "text": 31,
+        "paints": 151
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 32,
+      "counts": {
+        "roots": 60,
+        "nodes": 387,
+        "text": 60,
+        "paints": 180
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 33,
+      "counts": {
+        "roots": 60,
+        "nodes": 360,
+        "text": 60,
+        "paints": 180
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 34,
+      "counts": {
+        "roots": 60,
+        "nodes": 278,
+        "text": 19,
+        "paints": 139
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 35,
+      "counts": {
+        "roots": 60,
+        "nodes": 332,
+        "text": 46,
+        "paints": 164
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 36,
+      "counts": {
+        "roots": 60,
+        "nodes": 310,
+        "text": 60,
+        "paints": 176
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 37,
+      "counts": {
+        "roots": 60,
+        "nodes": 300,
+        "text": 60,
+        "paints": 176
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 38,
+      "counts": {
+        "roots": 60,
+        "nodes": 193,
+        "text": 5,
+        "paints": 119
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 39,
+      "counts": {
+        "roots": 60,
+        "nodes": 353,
+        "text": 60,
+        "paints": 168
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 40,
+      "counts": {
+        "roots": 60,
+        "nodes": 300,
+        "text": 60,
+        "paints": 168
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 41,
+      "counts": {
+        "roots": 60,
+        "nodes": 270,
+        "text": 45,
+        "paints": 153
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 42,
+      "counts": {
+        "roots": 60,
+        "nodes": 236,
+        "text": 20,
+        "paints": 120
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 43,
+      "counts": {
+        "roots": 60,
+        "nodes": 284,
+        "text": 44,
+        "paints": 140
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 44,
+      "counts": {
+        "roots": 60,
+        "nodes": 292,
+        "text": 44,
+        "paints": 164
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 45,
+      "counts": {
+        "roots": 60,
+        "nodes": 332,
+        "text": 44,
+        "paints": 164
+      },
+      "max": {
+        "width": 0.0077362060546875,
+        "height": 0,
+        "x": 0.003865957260131836,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 46,
+      "counts": {
+        "roots": 60,
+        "nodes": 280,
+        "text": 44,
+        "paints": 164
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 47,
+      "counts": {
+        "roots": 60,
+        "nodes": 280,
+        "text": 44,
+        "paints": 132
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 48,
+      "counts": {
+        "roots": 60,
+        "nodes": 292,
+        "text": 48,
+        "paints": 136
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 49,
+      "counts": {
+        "roots": 60,
+        "nodes": 319,
+        "text": 45,
+        "paints": 165
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "batch": 50,
+      "counts": {
+        "roots": 45,
+        "nodes": 197,
+        "text": 27,
+        "paints": 85
+      },
+      "max": {
+        "width": 0,
+        "height": 0,
+        "x": 0,
+        "y": 0
+      },
+      "fontFaces": [
+        {
+          "family": "Public Sans",
+          "weight": "600",
+          "status": "loaded"
+        }
+      ]
+    }
+  ],
+  "verdict": "PASS"
+}

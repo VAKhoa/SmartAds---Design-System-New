@@ -25,6 +25,12 @@ Gate (tính lại bằng `node scripts/build-tokens.mjs`): **A 17 · B 219 · E 
 | Màu hard-code | Khoảng 1.080 fill/stroke dùng hex xám không gắn variable (`#e8e8e8` 688) | Nhiệm vụ CP-07 |
 | D4, D12 | Thang cỡ chữ số px; ẩn mode Dark — đã chốt, chưa làm | Người dùng cho phép từng hành động |
 
+## 25/11/2026 — Người dùng đổi tên `text/secondary-black (700)`
+- **Ai làm:** người dùng, trực tiếp trong Figma (báo qua Agent Core).
+- **Thay đổi:** `text/secondary-black (700)` → `text/secondary-black-weak` (Alias, `VariableID:6047:6816`, ID giữ nguyên; giá trị không đổi `#3c3c3c`, alias `color/neutral/900`). Tên CSS: `--sa-text-secondary-black` (trùng với `(main)`) → `--sa-text-secondary-black-weak`; hết trùng tên CSS.
+- **Kiểm:** `[UNVERIFIED]` chưa đọc lại Figma; tên mới theo lời người dùng. Snapshot `variables.alias.json` mới chỉ sửa trường `name`; cần đồng bộ lại bằng dump khi được phép.
+- **Repo đã cập nhật:** `variables.alias.json` (name), `rename-map.json` (`approved`, `appliedInFigma`), `content/pages/components/avatar.md`, `content/pages/foundation/sds-color.md`; `tokens/generated/tokens.json` sinh lại.
+
 ## 16/11/2026 — Người dùng xóa ba họ màu không dùng
 - **Ai làm:** người dùng, trực tiếp trong Figma.
 - **Thay đổi:** xóa 30 primitive: `color/secondary light/{50…900}` (10), `color/red dark/{50…900}` (10), `color/orange/{50…900}` (10). Primitives 256 → 226; tổng 690 → 660.

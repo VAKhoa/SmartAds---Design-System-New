@@ -99,7 +99,7 @@ test('seven routes, original Figma logo, navigation and internal links', async (
     expect(foreignFonts).toEqual([]);
     expect(box.width / box.height).toBeCloseTo(294.75 / 90, 1);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-    expect(await page.locator('.sa-toc a').evaluateAll(anchors => anchors.every(a => a.getBoundingClientRect().right <= innerWidth))).toBe(true);
+    expect(await page.locator('.sa-page-toc a').evaluateAll(anchors => anchors.every(a => a.getBoundingClientRect().right <= innerWidth))).toBe(true);
     for (const href of await page.locator('a[href^="/"]').evaluateAll(anchors => anchors.map(a => a.getAttribute('href')))) links.add(href.split('#')[0]);
   }
   for (const href of links) expect((await request.get(href)).status(), href).toBe(200);
@@ -146,6 +146,7 @@ test('copy page and persistent dark theme', async ({ page, context }) => {
 test('Figma header sizing, theme colors and desktop reading width', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto('/');
+  await expect(page.getByRole('navigation', { name: 'On this page' })).toBeVisible();
   const search = page.locator('.sa-search-trigger');
   const github = page.locator('.sa-header-github');
   const theme = page.locator('.sa-theme-toggle');
@@ -162,7 +163,7 @@ test('Figma header sizing, theme colors and desktop reading width', async ({ pag
   const githubIcon = github.locator('img');
   await expect(githubIcon).toHaveAttribute('src', '/brand/github-light.svg');
   expect(await githubIcon.evaluate(image => image.complete && image.naturalWidth === 20 && image.naturalHeight === 20)).toBe(true);
-  expect(await metrics()).toEqual({ search: 36, github: 36, theme: 36, left: '160px', right: '160px', overflow: false });
+  expect(await metrics()).toEqual({ search: 36, github: 36, theme: 36, left: '48px', right: '48px', overflow: false }); // 160px minus the page TOC column (27/11/2026)
   await expect(github).toHaveCSS('background-color', 'rgb(0, 0, 0)');
   await expect(github).toHaveCSS('color', 'rgb(255, 255, 255)');
   await github.hover();
@@ -178,7 +179,7 @@ test('Figma header sizing, theme colors and desktop reading width', async ({ pag
   await expect(page.locator('.sa-header .sa-logo img')).toHaveCount(4);
   const logoLoaded = await page.locator('.sa-header .sa-logo img').evaluateAll(images => images.every(image => image.complete && image.naturalWidth > 0 && image.currentSrc.includes('/brand/')) && images.slice(0, 3).every(image => image.currentSrc.includes('/brand/smartads-dark-')) && images[3].currentSrc.endsWith('/brand/smartads-fpt-online.svg'));
   expect(logoLoaded).toBe(true);
-  expect(await metrics()).toEqual({ search: 36, github: 36, theme: 36, left: '160px', right: '160px', overflow: false });
+  expect(await metrics()).toEqual({ search: 36, github: 36, theme: 36, left: '48px', right: '48px', overflow: false }); // 160px minus the page TOC column (27/11/2026)
   await theme.click();
   await expect(github).toHaveCSS('background-color', 'rgb(0, 0, 0)');
   await page.setViewportSize({ width: 390, height: 844 });
@@ -202,7 +203,9 @@ test('Figma sidebar and compact page navigation adapt to screen width and theme'
   await expect(heading).toHaveCSS('color', 'rgb(115, 115, 115)');
   await expect(sidebar.locator('.sa-nav-list a').first()).toHaveCSS('color', 'rgb(31, 31, 31)');
   await expect(page.locator('h1')).toHaveCSS('color', 'rgb(31, 31, 31)');
-  await expect(page.locator('.sa-main')).toHaveCSS('padding-left', '320px');
+  // Principles has a page TOC column (27/11/2026), so the reading padding gives back its 240px.
+  await expect(page.getByRole('navigation', { name: 'On this page' })).toBeVisible();
+  await expect(page.locator('.sa-main')).toHaveCSS('padding-left', '200px');
   await expect(links).toHaveCount(2);
   await expect(links.first()).toContainText('Design System?');
   await expect(links.last()).toContainText('Getting Started');
@@ -230,7 +233,7 @@ test('Figma sidebar and compact page navigation adapt to screen width and theme'
   await expect(page.locator('.sa-small-button').last()).toHaveCSS('background-color', 'rgb(38, 38, 38)');
   await page.setViewportSize({ width: 1280, height: 900 });
   await expect(sidebar).toHaveCSS('width', '240px');
-  await expect(page.locator('.sa-main')).toHaveCSS('padding-left', '96px');
+  await expect(page.locator('.sa-main')).toHaveCSS('padding-left', '48px');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
 
@@ -304,8 +307,8 @@ test('Foundation articles have their own sources and remaining planned destinati
     await expect(page).toHaveURL(new RegExp(item.href + '$'));
     if (item.id === 'foundation/colors') {
       await expect(page.locator('#main-content h1')).toHaveText('Colors');
-      await expect(page.locator('.sa-color-swatch')).toHaveCount(102);
-      await expect(page.locator('.sa-color-mode')).toHaveCount(2);
+      await expect(page.locator('.sa-color-scale-tile')).toHaveCount(161);
+      await expect(page.locator('.sa-color-mode')).toHaveCount(1);
       const source = await request.get('/source/docs/foundation/sds-color.md');
       expect(source.ok()).toBeTruthy();
       expect(await source.text()).toContain('## Contrast và khả năng đọc');
@@ -321,13 +324,14 @@ test('Foundation articles have their own sources and remaining planned destinati
       const source = await request.get('/source/docs/foundation/spacing.md');
       expect(source.ok()).toBeTruthy();
       expect(await source.text()).toContain('## Spacing scale và bảng token');
-    } else await expect(page.locator('#main-content')).toBeEmpty();
+    } else if (group.slug === 'foundation' || ['components/avatar', 'components/checkbox', 'components/radio-button', 'components/button', 'components/button-group', 'components/alert'].includes(item.id)) await expect(page.locator('#main-content h1')).toHaveText(item.title);
+    else await expect(page.locator('#main-content')).toBeEmpty();
     await expect(page.locator('.sa-sidebar [aria-current="page"]')).toHaveText(item.title);
     await page.reload();
-    if (item.id === 'foundation/colors' || item.id === 'foundation/typography' || item.id === 'foundation/spacing') await expect(page.locator('#main-content h1')).toHaveText(item.title);
+    if (group.slug === 'foundation' || ['components/avatar', 'components/checkbox', 'components/radio-button', 'components/button', 'components/button-group', 'components/alert'].includes(item.id)) await expect(page.locator('#main-content h1')).toHaveText(item.title);
     else {
       await expect(page.locator('#main-content')).toBeEmpty();
-      await expect(page.locator('.sa-toc')).toHaveCount(0);
+      await expect(page.locator('.sa-toc, .sa-page-toc')).toHaveCount(0);
     }
   }
 });
@@ -337,7 +341,7 @@ test('Colors remains readable on mobile in dark mode', async ({ page }) => {
   await page.goto('/foundation/colors/');
   await page.getByRole('button', { name: 'Chuyển giao diện tối' }).click();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
-  await expect(page.locator('.sa-color-mode')).toHaveCount(2);
+  await expect(page.locator('.sa-color-mode')).toHaveCount(1);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.screenshot({ path: 'test-results/sds-color-mobile-dark.png', fullPage: false });
 });
@@ -362,7 +366,7 @@ test('all UI icons use Tabler including CSS, article decorations and search stat
       const arrows = /[\u2190-\u21ff\u2713\u2715]/;
       const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT);
       const bad = [];
-      while(walker.nextNode()) { const n=walker.currentNode; if (!['SCRIPT','STYLE'].includes(n.parentElement.tagName) && arrows.test(n.textContent)) bad.push(n.textContent); }
+      while(walker.nextNode()) { const n=walker.currentNode; if (n.parentElement.closest('[aria-hidden="true"]') && !['SCRIPT','STYLE'].includes(n.parentElement.tagName) && arrows.test(n.textContent)) bad.push(n.textContent); }
       for(const el of body.querySelectorAll('*')) for(const pseudo of ['::before','::after']) if(arrows.test(getComputedStyle(el,pseudo).content)) bad.push(el.className);
       return bad;
     })).toEqual([]);

@@ -1,0 +1,32 @@
+{
+  "status": "DATA-READY-ASSETS-PENDING",
+  "family": "state",
+  "setIds": [
+    "5680:61221"
+  ],
+  "sourceDate": "2026-11-27",
+  "chunks": 8,
+  "jsonChars": 1502781,
+  "jsonBytes": 1502785,
+  "packedChars": 296484,
+  "checksum": 1996679036,
+  "sha256": "01e2d6c966f004653a6c9ef216bf5ef6bb1b624d8d31bebb450917551e4e5841",
+  "nodeCount": 18320,
+  "variantCount": 1600,
+  "styleCount": 1264,
+  "valueCount": 2286,
+  "assetCandidateCount": 3920,
+  "verified": [
+    "all chunks metadata/checksum stable",
+    "DEFLATE decoded exactly",
+    "complete actual variant membership matches inventory",
+    "every node ID unique and parent index valid",
+    "every dictionary reference valid",
+    "every variant root width/height matches actual inventory"
+  ],
+  "limitations": [
+    "Vector paths intentionally excluded: exact assets must use download_assets",
+    "Asset candidate list includes instances pending exact asset-slot classification",
+    "Canvas root position omitted; inner local positions and transforms retained"
+  ]
+}

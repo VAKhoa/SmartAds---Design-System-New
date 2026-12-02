@@ -1,0 +1,70 @@
+/* Shared docs-only patterns. Source: existing SDS table/token/metadata patterns,
+   consolidated 19/11/2026. Width and specimen geometry stay page-specific. */
+.sa-table-scroll, .sa-wf-table-wrap, .sa-spacing-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--sa-docs-border);
+  border-radius: 8px;
+}
+.sa-table-scroll { margin: 20px 0; }
+.sa-prose table { min-width: 560px; }
+:is(.sa-table-scroll, .sa-wf-table-wrap, .sa-spacing-table-wrap):focus-visible {
+  outline: 2px solid var(--sa-docs-primary);
+  outline-offset: 3px;
+}
+.sa-prose table, .sa-wf-table-wrap table, .sa-spacing-table {
+  width: 100%; border-collapse: collapse; text-align: left;
+  color: var(--sa-docs-text); font-size: 13px; line-height: 2;
+}
+:is(.sa-prose table, .sa-wf-table-wrap table, .sa-spacing-table) :is(th, td) {
+  padding: 12px 16px; border-bottom: 1px solid var(--sa-docs-border); vertical-align: top;
+}
+:is(.sa-prose table, .sa-wf-table-wrap table, .sa-spacing-table) th {
+  background: var(--sa-docs-panel); color: var(--sa-docs-muted);
+  font-size: 12px; font-weight: 600; white-space: nowrap;
+}
+:is(.sa-prose table, .sa-wf-table-wrap table, .sa-spacing-table) tr:last-child td { border-bottom: 0; }
+:is(.sa-prose table, .sa-wf-table-wrap table, .sa-spacing-table) tbody tr:hover { background: var(--sa-docs-panel); }
+.sa-source-details { min-width: 0; font-size: 12px; }
+.sa-source-details > summary {
+  width: max-content; max-width: 100%; cursor: pointer; color: var(--sa-docs-link);
+  font-size: 12px; font-weight: 600; line-height: 1.5; list-style-position: inside;
+}
+.sa-source-details > summary:hover { color: var(--sa-docs-heading); }
+.sa-source-details > summary:focus-visible { outline: 2px solid var(--sa-docs-primary); outline-offset: 3px; border-radius: 2px; }
+.sa-source-details-panel {
+  display: grid; min-width: 0; margin-top: 8px; padding: 12px;
+  border-left: 2px solid var(--sa-docs-primary); background: var(--sa-docs-panel);
+  color: var(--sa-docs-muted); font-size: 11px; line-height: 2; overflow-wrap: anywhere;
+}
+.sa-source-details-panel code { color: inherit; font-size: 11px; overflow-wrap: anywhere; }
+.sa-source-details-label { font-size: 11px; font-weight: 600; }
+.sa-token-badge {
+  display: inline-grid; max-width: 100%; padding: 6px 8px;
+  border: 1px solid var(--sa-docs-border); border-radius: 6px;
+  background: var(--sa-docs-panel); line-height: 1.5;
+}
+.sa-token-badge > code, .sa-token-catalog .sa-token-badge > code { color: var(--sa-docs-heading); font-size: 13px; font-weight: 600; overflow-wrap: anywhere; }
+.sa-token-badge > span { color: var(--sa-docs-muted); font-size: 11px; overflow-wrap: anywhere; }
+.sa-docs-section-head { margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--sa-docs-border); }
+.sa-docs-section-head h2 { margin: 0 0 4px; font-size: 24px; font-weight: 600; line-height: 2; }
+.sa-docs-section-head p { margin: 0; color: var(--sa-docs-muted); font-size: 14px; line-height: 2; }
+@media (max-width: 767px) { .sa-docs-section-head h2 { font-size: 20px; } }
+.sa-icon-controls :is(input, select), .sa-logo-control-row :is(input, select) {
+  min-height: 42px; min-width: 0; padding: 0 12px;
+  border: 1px solid var(--sa-docs-border); border-radius: 8px;
+  color: var(--sa-docs-text); background: var(--sa-docs-bg);
+  font: inherit; font-size: 13px; font-weight: 400;
+}
+.sa-icon-load-more, .sa-logo-more {
+  display: block; min-height: 40px; margin: 24px auto 0; padding: 0 20px;
+  border: 1px solid var(--sa-docs-border); border-radius: 8px;
+  color: var(--sa-docs-primary); background: var(--sa-docs-bg);
+  font: inherit; font-size: 12px; font-weight: 600; cursor: pointer;
+}
+:is(.sa-icon-load-more, .sa-logo-more):hover { border-color: var(--sa-docs-primary); background: var(--sa-docs-panel); }
+:is(.sa-icon-load-more, .sa-logo-more):focus-visible { outline: 2px solid var(--sa-docs-primary); outline-offset: 3px; }
+.sa-icon-empty, .sa-logo-no-results {
+  margin: 20px 0; padding: 32px; border: 1px dashed var(--sa-docs-border);
+  border-radius: 8px; color: var(--sa-docs-muted); font-size: 13px; line-height: 2; text-align: center;
+}

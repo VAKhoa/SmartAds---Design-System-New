@@ -1,0 +1,133 @@
+{
+  "protectedTotal": 4962,
+  "missing": [],
+  "changed": [
+    "SDS-docs/website/public/source/AGENTS.md",
+    "SDS-docs/website/public/source/docs/index.md",
+    "SDS-docs/website/public/source/docs/components/avatar.md",
+    "SDS-docs/website/public/source/docs/components/checkbox.md",
+    "SDS-docs/website/public/source/docs/components/radio-button.md",
+    "SDS-docs/website/public/source/docs/foundation/icons.md",
+    "SDS-docs/website/public/source/docs/foundation/layout.md",
+    "SDS-docs/website/public/source/docs/foundation/logo.md",
+    "SDS-docs/website/public/source/docs/foundation/sds-color.md",
+    "SDS-docs/website/public/source/docs/foundation/spacing.md",
+    "SDS-docs/website/public/source/docs/foundation/typography.md",
+    "SDS-docs/website/public/source/docs/introduction/ai-agents.md",
+    "SDS-docs/website/public/source/docs/introduction/design-system.md",
+    "SDS-docs/website/public/source/docs/introduction/faq.md",
+    "SDS-docs/website/public/source/docs/introduction/getting-started.md",
+    "SDS-docs/website/public/source/docs/introduction/glossary.md",
+    "SDS-docs/website/public/source/docs/introduction/principles.md",
+    "SDS-docs/website/public/source/docs/resource/figma.md",
+    "SDS-docs/website/public/source/SDS-docs/content/guides/workspace-guide.md",
+    "SDS-docs/website/public/source/SDS-docs/content/rules/SDS-rules.md"
+  ],
+  "fenceChanges": [],
+  "approvedMirrorChanges": [
+    {
+      "mirror": "SDS-docs/website/public/source/AGENTS.md",
+      "canonical": "AGENTS.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/index.md",
+      "canonical": "SDS-docs/content/pages/index.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/components/avatar.md",
+      "canonical": "SDS-docs/content/pages/components/avatar.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/components/checkbox.md",
+      "canonical": "SDS-docs/content/pages/components/checkbox.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/components/radio-button.md",
+      "canonical": "SDS-docs/content/pages/components/radio-button.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/foundation/icons.md",
+      "canonical": "SDS-docs/content/pages/foundation/icons.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/foundation/layout.md",
+      "canonical": "SDS-docs/content/pages/foundation/layout.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/foundation/logo.md",
+      "canonical": "SDS-docs/content/pages/foundation/logo.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/foundation/sds-color.md",
+      "canonical": "SDS-docs/content/pages/foundation/sds-color.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/foundation/spacing.md",
+      "canonical": "SDS-docs/content/pages/foundation/spacing.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/foundation/typography.md",
+      "canonical": "SDS-docs/content/pages/foundation/typography.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/introduction/ai-agents.md",
+      "canonical": "SDS-docs/content/pages/introduction/ai-agents.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/introduction/design-system.md",
+      "canonical": "SDS-docs/content/pages/introduction/design-system.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/introduction/faq.md",
+      "canonical": "SDS-docs/content/pages/introduction/faq.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/introduction/getting-started.md",
+      "canonical": "SDS-docs/content/pages/introduction/getting-started.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/introduction/glossary.md",
+      "canonical": "SDS-docs/content/pages/introduction/glossary.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/introduction/principles.md",
+      "canonical": "SDS-docs/content/pages/introduction/principles.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/docs/resource/figma.md",
+      "canonical": "SDS-docs/content/pages/resource/figma.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/SDS-docs/content/guides/workspace-guide.md",
+      "canonical": "SDS-docs/content/guides/workspace-guide.md",
+      "exactBytes": true
+    },
+    {
+      "mirror": "SDS-docs/website/public/source/SDS-docs/content/rules/SDS-rules.md",
+      "canonical": "SDS-docs/content/rules/SDS-rules.md",
+      "exactBytes": true
+    }
+  ],
+  "unexpectedProtectedChanges": [],
+  "mirrorMismatches": [],
+  "sourceCssExact": true,
+  "catalogChanges": []
+}

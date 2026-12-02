@@ -1,0 +1,1190 @@
+{
+  "checkedAt": "2026-12-01T02:02:37.243Z",
+  "verdict": "PASS",
+  "checks": [
+    {
+      "name": "Example 1: keyboard CSS copy, native HTML pair, preview parity and handoff class coverage",
+      "pass": true,
+      "classes": 29
+    },
+    {
+      "name": "Example 2: keyboard CSS copy, native HTML pair, preview parity and handoff class coverage",
+      "pass": true,
+      "classes": 19
+    },
+    {
+      "name": "320px/light: both new CSS actions remain reachable without overflow",
+      "pass": true
+    },
+    {
+      "name": "320px/dark: both new CSS actions remain reachable without overflow",
+      "pass": true
+    },
+    {
+      "name": "1440px/light: both new CSS actions remain reachable without overflow",
+      "pass": true
+    },
+    {
+      "name": "1440px/dark: both new CSS actions remain reachable without overflow",
+      "pass": true
+    },
+    {
+      "name": "Recipe 1/copied CSS runs outside docs with real font/assets and native keyboard activation",
+      "pass": true,
+      "actual": {
+        "buttons": [
+          {
+            "name": "Lưu",
+            "width": 82,
+            "height": 48
+          },
+          {
+            "name": "Hủy",
+            "width": 82,
+            "height": 48
+          }
+        ],
+        "fontLoaded": true,
+        "sourceClassCount": 42,
+        "nodeAppearance": [
+          {
+            "width": 82,
+            "height": 48,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 58,
+            "height": 19,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 42,
+            "height": 19,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "border": "0px none rgb(255, 255, 255)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 82,
+            "height": 48,
+            "background": "rgba(255, 255, 255, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "border": "0px none rgb(255, 255, 255)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0.1)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "border": "0px none rgb(255, 255, 255)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(244, 255, 244)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(4, 136, 69)",
+            "border": "0px none rgb(4, 136, 69)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "border": "0px none rgb(255, 255, 255)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 82,
+            "height": 48,
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 58,
+            "height": 19,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 42,
+            "height": 19,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(123, 125, 128)",
+            "border": "0px none rgb(123, 125, 128)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 82,
+            "height": 48,
+            "background": "rgba(255, 255, 255, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(123, 125, 128)",
+            "border": "0px none rgb(123, 125, 128)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0.02)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(123, 125, 128)",
+            "border": "0px none rgb(123, 125, 128)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(244, 255, 244)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(4, 136, 69)",
+            "border": "0px none rgb(4, 136, 69)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(123, 125, 128)",
+            "border": "0px none rgb(123, 125, 128)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Recipe 1/handoff CSS runs outside docs with real font/assets and native keyboard activation",
+      "pass": true,
+      "actual": {
+        "buttons": [
+          {
+            "name": "Lưu",
+            "width": 82,
+            "height": 48
+          },
+          {
+            "name": "Hủy",
+            "width": 82,
+            "height": 48
+          }
+        ],
+        "fontLoaded": true,
+        "sourceClassCount": 42,
+        "nodeAppearance": [
+          {
+            "width": 82,
+            "height": 48,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 58,
+            "height": 19,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 42,
+            "height": 19,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "border": "0px none rgb(255, 255, 255)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 82,
+            "height": 48,
+            "background": "rgba(255, 255, 255, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "border": "0px none rgb(255, 255, 255)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0.1)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "border": "0px none rgb(255, 255, 255)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(244, 255, 244)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(4, 136, 69)",
+            "border": "0px none rgb(4, 136, 69)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "border": "0px none rgb(255, 255, 255)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 82,
+            "height": 48,
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 58,
+            "height": 19,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 42,
+            "height": 19,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(123, 125, 128)",
+            "border": "0px none rgb(123, 125, 128)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 82,
+            "height": 48,
+            "background": "rgba(255, 255, 255, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(123, 125, 128)",
+            "border": "0px none rgb(123, 125, 128)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0.02)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(123, 125, 128)",
+            "border": "0px none rgb(123, 125, 128)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(244, 255, 244)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(4, 136, 69)",
+            "border": "0px none rgb(4, 136, 69)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(123, 125, 128)",
+            "border": "0px none rgb(123, 125, 128)",
+            "font": "600 16px / 19.2px \"Public Sans\", sans-serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Recipe 2/copied CSS runs outside docs with real font/assets and native keyboard activation",
+      "pass": true,
+      "actual": {
+        "buttons": [
+          {
+            "name": "Quay lại (ví dụ minh họa)",
+            "width": 40,
+            "height": 40
+          }
+        ],
+        "fontLoaded": false,
+        "sourceClassCount": 16,
+        "nodeAppearance": [
+          {
+            "width": 40,
+            "height": 40,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 20,
+            "height": 20,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 40,
+            "height": 40,
+            "background": "rgba(255, 255, 255, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0.1)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(244, 255, 244)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Recipe 2/handoff CSS runs outside docs with real font/assets and native keyboard activation",
+      "pass": true,
+      "actual": {
+        "buttons": [
+          {
+            "name": "Quay lại (ví dụ minh họa)",
+            "width": 40,
+            "height": 40
+          }
+        ],
+        "fontLoaded": false,
+        "sourceClassCount": 16,
+        "nodeAppearance": [
+          {
+            "width": 40,
+            "height": 40,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 20,
+            "height": 20,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 40,
+            "height": 40,
+            "background": "rgba(255, 255, 255, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0.1)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(244, 255, 244)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgb(4, 136, 69)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          },
+          {
+            "width": 0,
+            "height": 0,
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "border": "0px none rgb(0, 0, 0)",
+            "font": "31px / 93px serif",
+            "mask": "none"
+          }
+        ]
+      }
+    }
+  ],
+  "requests": [
+    {
+      "path": "/fonts/public-sans/public-sans-600-normal.ttf",
+      "status": 200
+    },
+    {
+      "path": "/fonts/public-sans/public-sans-600-normal.ttf",
+      "status": 200
+    },
+    {
+      "path": "/figma/button/asset-8.svg",
+      "status": 200
+    },
+    {
+      "path": "/figma/button/asset-22.svg",
+      "status": 200
+    },
+    {
+      "path": "/figma/button/asset-13.svg",
+      "status": 200
+    },
+    {
+      "path": "/figma/button/asset-8.svg",
+      "status": 200
+    },
+    {
+      "path": "/figma/button/asset-13.svg",
+      "status": 200
+    },
+    {
+      "path": "/figma/button/asset-22.svg",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "scope": "Targeted closure of example CSS copy and standalone dependency coverage; previous complete native/UI checks retained"
+}

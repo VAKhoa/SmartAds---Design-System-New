@@ -1,8 +1,8 @@
 ---
 title: Typography
-description: Font, thang chữ, text styles và hướng dẫn bàn giao typography của SmartAds Design System.
+description: Xem font, thang chữ và text styles của SmartAds.
 section: Foundation
-updated: 05/11/2026
+updated: 01/12/2026
 status: draft
 sources:
   - label: Figma SmartAds Design System — Typography
@@ -13,11 +13,18 @@ sources:
 
 ## Phạm vi và nguồn dữ liệu
 
-Đây là bản **draft** cho typography của giao diện sản phẩm SmartAds. Trang [Typography trong Figma](https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=68-1746&m=dev) có các frame `Introduction Typography`, `Typography Term`, `Typography` và `New Update Text Warp Style`; cấu trúc bốn frame và bảng Brand trong [frame Typography](https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=11898-84498&m=dev) được kiểm tra ở chế độ chỉ xem ngày 05/11/2026. Các con số và ID bên dưới lấy từ `variable-figma-export/styles.json` và `variables.text.json` ngày **02/11/2026**; chưa đối chiếu lại từng giá trị của 77 styles trên Figma hiện tại. Bản export không tự đồng bộ; cần đọc lại Figma trước khi coi đây là thông số mới nhất.
+<details>
+<summary>Chi tiết nguồn</summary>
 
-Bản chụp có **77 text styles**: 62 `Brand/*`, 1 `Code/*` và 14 `Ads/*`; collection `Text` có **21 variables**, một mode tên `Mode 1`. Trang Typography trên website trình bày toàn bộ specimen, thông số, Style ID và variable binding từ cùng bản chụp; đây vẫn là dữ liệu draft, không phải gói typography SDS đã phát hành.
+Đây là bản **draft** cho typography của giao diện sản phẩm SmartAds. Trang [Typography trong Figma](https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=68-1746&m=dev) có các frame `Introduction Typography`, `Typography Term`, `Typography` và `New Update Text Warp Style`; cấu trúc bốn frame và bảng Brand trong [frame Typography](https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=11898-84498&m=dev) được kiểm tra ở chế độ chỉ xem ngày 05/11/2026. Các thông số nguồn bên dưới lấy từ `variable-figma-export/styles.json` và `variables.text.json` ngày **02/11/2026**; chưa đối chiếu lại từng giá trị của 77 styles trên Figma hiện tại. Bản export không tự đồng bộ; cần đọc lại Figma trước khi coi đây là thông số mới nhất.
 
-## Font family và phạm vi sử dụng
+Bản chụp có **77 text styles**: 62 `Brand/*`, 1 `Code/*` và 14 `Ads/*`; collection `Text` có **21 variables**, một mode tên `Mode 1`. Trang Typography trên website trình bày toàn bộ specimen và thông số từ cùng bản chụp; tên style, thông số và ngữ cảnh binding giúp tra cứu; định danh audit chỉ giữ trong source không hiển thị. Đây vẫn là dữ liệu draft, không phải gói typography SDS đã phát hành.
+
+</details>
+
+## Font
+
+Catalog Text variables cho phép tìm kiếm, lọc và xem số kết quả trong 21 variable của snapshot. Mỗi **Token badge (nhãn token)** nền xám đặt tên Figma và CSS custom property cạnh nhau để tra cứu, có thao tác copy. Tên CSS theo rule không đồng nghĩa API typography đã được phát hành. Bảng dài hỗ trợ mật độ Thoáng/Gọn và header cố định trong vùng cuộn; các lựa chọn này chỉ đổi cách đọc tài liệu, không thay thông số specimen.
 
 | Nhóm style Figma | Font trong snapshot | Phạm vi có bằng chứng | Ghi chú bàn giao |
 | --- | --- | --- | --- |
@@ -70,7 +77,7 @@ Hai style bổ sung `Brand/Microscope/Semi Balance` (13px, 600, 120%) và `Brand
 
 Các style Ads trong snapshot không có `boundVariables`. Không suy ra nhóm Ads đã có token family, size hay weight tương ứng trong collection `Text`.
 
-## Text variables và CSS handover
+## Text variables và CSS
 
 Các biến cỡ chữ bên dưới là tên **đang có trong Figma**. Tất cả nằm trong collection `Text`, mode `Mode 1` và alias tới biến `typography/text/<số> (size <số>)`; giá trị px ở bảng là giá trị đã giải alias. Tên `fs-xs = 16` lớn hơn `fs-lg = 12`, vì vậy không dùng tên như một thang T-shirt đã được duyệt.
 
@@ -119,7 +126,7 @@ Website tài liệu dùng `line-height: 200%` cho nội dung bài và `120%` ở
 ## Cần phê duyệt hoặc xác nhận
 
 - **D2 — `Tini` hay `Tiny`:** giữ tên Figma hiện tại cho tới khi có quyết định đổi tên và mapping theo ID.
-- **D4 — thang cỡ chữ:** chọn thang T-shirt tăng dần hoặc thang tên theo px trước khi phát hành CSS variables; các tên `fs-*` hiện tại không nhất quán.
+- **D4 — thang cỡ chữ:** đã chọn thang tên theo số px nhưng chưa áp dụng vào Figma; giữ tên `fs-*` hiện có khi đối chiếu snapshot. Quyết định này chưa đồng nghĩa đã phát hành CSS variables hoặc gói typography sản phẩm.
 - **D8 — line-height cho đoạn văn dài:** chưa có quyết định thay 1.2 bằng mức khác; không tự thay trong Figma hoặc code sản phẩm.
 - **Sai khác style:** `Brand/Body-xl/Semi` bind weight `Semi` nhưng lưu `fontName.style = Bold` và weight 700; `Brand/Display-xs/Bold` dùng `AUTO`; `Brand/Tini/Medium` thiếu binding `fontSize`; hai style `Balance` thiếu binding `fontStyle`; hai style Ads/Arial mang tên `bold` lưu `Regular`. Snapshot không ghi binding `lineHeight` cho cả 77 styles.
 - **Nguồn hiện tại:** cần đối chiếu lại toàn bộ 77 style và 21 variable qua Figma Local trước khi nâng trang từ `draft` hoặc phát hành mapping token. Việc xem trang Typography chỉ xác nhận cấu trúc trang, chưa xác nhận từng giá trị trong bản export vẫn còn mới.

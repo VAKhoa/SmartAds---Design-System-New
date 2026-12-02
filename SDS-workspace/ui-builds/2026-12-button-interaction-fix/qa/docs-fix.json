@@ -1,0 +1,2661 @@
+{
+  "at": "2026-12-01T05:53:18.808Z",
+  "verdict": "PASS",
+  "checks": [
+    {
+      "name": "748/light",
+      "pass": true,
+      "metrics": {
+        "width": 748,
+        "documentWidth": 748,
+        "source": true,
+        "sourceHref": "/source/docs/components/button.md",
+        "catalogCount": "3045",
+        "toc": {
+          "visible": false,
+          "inBody": false
+        },
+        "frames": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          }
+        ]
+      },
+      "dynamics": [
+        {
+          "label": "Playground",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Lưu/Hủy",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Icon-only",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "748/dark",
+      "pass": true,
+      "metrics": {
+        "width": 748,
+        "documentWidth": 748,
+        "source": true,
+        "sourceHref": "/source/docs/components/button.md",
+        "catalogCount": "3045",
+        "toc": {
+          "visible": false,
+          "inBody": false
+        },
+        "frames": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          }
+        ]
+      },
+      "dynamics": [
+        {
+          "label": "Playground",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Lưu/Hủy",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Icon-only",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "320/light",
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "source": true,
+        "sourceHref": "/source/docs/components/button.md",
+        "catalogCount": "3045",
+        "toc": {
+          "visible": false,
+          "inBody": false
+        },
+        "frames": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          }
+        ]
+      },
+      "dynamics": [
+        {
+          "label": "Playground",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Lưu/Hủy",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Icon-only",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "320/dark",
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "documentWidth": 320,
+        "source": true,
+        "sourceHref": "/source/docs/components/button.md",
+        "catalogCount": "3045",
+        "toc": {
+          "visible": false,
+          "inBody": false
+        },
+        "frames": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          }
+        ]
+      },
+      "dynamics": [
+        {
+          "label": "Playground",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Lưu/Hủy",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Icon-only",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "390/light",
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "source": true,
+        "sourceHref": "/source/docs/components/button.md",
+        "catalogCount": "3045",
+        "toc": {
+          "visible": false,
+          "inBody": false
+        },
+        "frames": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          }
+        ]
+      },
+      "dynamics": [
+        {
+          "label": "Playground",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Lưu/Hủy",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Icon-only",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "390/dark",
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "documentWidth": 390,
+        "source": true,
+        "sourceHref": "/source/docs/components/button.md",
+        "catalogCount": "3045",
+        "toc": {
+          "visible": false,
+          "inBody": false
+        },
+        "frames": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          }
+        ]
+      },
+      "dynamics": [
+        {
+          "label": "Playground",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Lưu/Hủy",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Icon-only",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1440/light",
+      "pass": true,
+      "metrics": {
+        "width": 1440,
+        "documentWidth": 1440,
+        "source": true,
+        "sourceHref": "/source/docs/components/button.md",
+        "catalogCount": "3045",
+        "toc": {
+          "visible": true,
+          "inBody": false
+        },
+        "frames": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          }
+        ]
+      },
+      "dynamics": [
+        {
+          "label": "Playground",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Lưu/Hủy",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Icon-only",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1440/dark",
+      "pass": true,
+      "metrics": {
+        "width": 1440,
+        "documentWidth": 1440,
+        "source": true,
+        "sourceHref": "/source/docs/components/button.md",
+        "catalogCount": "3045",
+        "toc": {
+          "visible": true,
+          "inBody": false
+        },
+        "frames": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          },
+          {
+            "background": "rgb(255, 255, 255)",
+            "scheme": "light"
+          }
+        ]
+      },
+      "dynamics": [
+        {
+          "label": "Playground",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 130,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 8,
+              "texts": [
+                "Label"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Lưu/Hủy",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 69.703125,
+              "height": 48,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [
+                "Lưu"
+              ],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        },
+        {
+          "label": "Icon-only",
+          "steps": [
+            {
+              "action": "rest",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "hover",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "leave",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "focus+hover+Space-down",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(244, 255, 244)"
+            },
+            {
+              "action": "Space-up",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            },
+            {
+              "action": "Enter",
+              "width": 40,
+              "height": 40,
+              "content": 1,
+              "frames": 0,
+              "domNodes": 6,
+              "texts": [],
+              "background": "rgb(4, 136, 69)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "example1 actual clipboard/preview canonical parity",
+      "pass": true
+    },
+    {
+      "name": "example2 actual clipboard/preview canonical parity",
+      "pass": true
+    },
+    {
+      "name": "Source catalog inert representative remains static at pointer bounds;3045 source count/paging24 preserved",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "scope": "Eight feedback/mobile/desktop Light/Dark cases; actual mouse/key content-count regression; contextual examples/guidelines; source catalog sample and clipboard parity"
+}

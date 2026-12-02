@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-02T07:20:34.631Z",
+  "verdict": "PASS",
+  "scope": "Current rendered callers only; source code read, no app code edited",
+  "findings": [],
+  "review": [
+    {
+      "caller": "prepare.mjs",
+      "conclusion": "Metadata table cells and provenance use explicit referencesHtml; ordinary text excludes bare numeric/hash identity. Independent19HTML scan verifies all unknown typed ID candidates and actual1:1 source values."
+    },
+    {
+      "caller": "DocsPrimitives.js",
+      "conclusion": "Pure identifier dumps are omitted; code children carrying typed known references use reference(). Useful names/values/attrs remain projected; data-figma-source kept unrendered."
+    },
+    {
+      "caller": "ComponentCatalogMatrix.js",
+      "conclusion": "Human variant labels pass ordinary text; raw row.id stays in data attributes only; source dimensions remain. Group/Radio bounded controls and iframe captions checked."
+    },
+    {
+      "caller": "LayoutCapture.js and LayoutExplorer.js",
+      "conclusion": "Raw frame/source node IDs no longer have visible JSX slots; meaningful dimensions/token names and Figma href are retained. No dependency on the removed bare-number lookup."
+    },
+    {
+      "caller": "CodeSnippetTabs.js / ComponentWorkbench.js",
+      "conclusion": "Only displayed snippets get code projection/sourceScope. Preview/raw clipboard keep native source; exact32 Group comment mappings are scoped, not global numeric edits."
+    },
+    {
+      "caller": "AvatarPreview.js / CheckboxPreview.js legacy files",
+      "conclusion": "Their composed panel.figma strings are not active current routes; AvatarReference/CheckboxReference render ComponentReference. This review does not certify future reuse of legacy renderers."
+    }
+  ]
+}

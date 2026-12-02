@@ -1,0 +1,40 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"whoami\":{\"user_id\":\"1563047808900914231\",\"handle\":\"SmartAds\",\"email\":\"info@smartads.tech\",\"code_layers_enabled\":true,\"plans\":[{\"name\":\"SmartAds PJ & vnExpress\",\"seat\":\"Full\",\"tier\":\"pro\",\"key\":\"team::1563047810841432998\",\"role\":\"admin\",\"specs_enabled\":true,\"code_layers_enabled\":true},{\"name\":\"SmartAds\",\"seat\":\"Full\",\"tier\":\"student\",\"key\":\"team::1414816482202961786\",\"role\":\"admin\",\"specs_enabled\":true,\"code_layers_enabled\":true}]},\"instructions\":\"For more details on rate limits and access, refer to https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/\"}"
+    }
+  ],
+  "structuredContent": {
+    "whoami": {
+      "user_id": "1563047808900914231",
+      "handle": "SmartAds",
+      "email": "info@smartads.tech",
+      "code_layers_enabled": true,
+      "plans": [
+        {
+          "name": "SmartAds PJ & vnExpress",
+          "seat": "Full",
+          "tier": "pro",
+          "key": "team::1563047810841432998",
+          "role": "admin",
+          "specs_enabled": true,
+          "code_layers_enabled": true
+        },
+        {
+          "name": "SmartAds",
+          "seat": "Full",
+          "tier": "student",
+          "key": "team::1414816482202961786",
+          "role": "admin",
+          "specs_enabled": true,
+          "code_layers_enabled": true
+        }
+      ]
+    },
+    "instructions": "For more details on rate limits and access, refer to https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/"
+  },
+  "_meta": {
+    "mcpRequestId": "75c121c1-5387-4342-bc92-587511a4c6f4"
+  }
+}

@@ -1,0 +1,515 @@
+/*
+ * Nút Button có sẵn nhúng trong component khác — CSS của COMPONENT BUTTON (không phải CSS của component chứa nó).
+ * Mỗi nút là MỘT <button>; trạng thái viết bằng :hover / :focus-visible / :active / :disabled / [aria-disabled="true"].
+ * Giá trị lấy từ dữ liệu Button đã đọc từ Figma (renderer + button-source.json của task Button, chỉ đọc), sinh bằng tools/build-button-slot.mjs.
+ * Token qua gate A/B: var(--sa-…, giá trị Light); gate E / không có trong snapshot: giữ giá trị + comment tên Figma.
+ */
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/public-sans/public-sans-600-normal.ttf") format("truetype"); }
+.sa-button {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  margin: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  vertical-align: middle;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+}
+.sa-button:focus { outline: none; }
+.sa-button:disabled,
+.sa-button[aria-disabled="true"] { cursor: default; }
+/* Lớp trạng thái (state-layer trong Figma) */
+.sa-button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  pointer-events: none;
+}
+/* Vòng focus (chỉ có ở trạng thái Focus của Figma) */
+.sa-button::after {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+}
+.sa-button__label {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+.sa-button__icon {
+  position: relative;
+  z-index: 2;
+  display: block;
+  flex-shrink: 0;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: 0 0;
+  mask-position: 0 0;
+}
+
+/* button-main-system · Secondary Tinted · xs (toast Sucess) — dữ liệu Button đã đọc từ Figma (truy vết: source/button-slot.json) */
+.sa-button.sa-button--secondary-tinted.sa-button--xs .sa-button__label {
+  padding: var(--sa-spacing-none, 0px) var(--sa-spacing-xs, 4px);
+}
+.sa-button.sa-button--secondary-tinted.sa-button--xs .sa-button__label {
+  font-family: var(--sa-typography-family-display, "Public Sans"),sans-serif;
+  font-weight: 600;
+  font-size: 13px; /* typography/size/fs-xl (gate E: scale-order) */
+  line-height: 1.2;
+  min-height: 16px; /* khung chữ Figma cao 16px */
+}
+.sa-button.sa-button--secondary-tinted.sa-button--xs {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: transparent;
+  box-shadow: none;
+  opacity: 1;
+  color: #048845; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--secondary-tinted.sa-button--xs::before {
+  background-color: rgba(255, 255, 255, 0); /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--secondary-tinted.sa-button--xs:hover:where(:not(:disabled):not([aria-disabled="true"])) {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-primary-subdued-select, #f4fff4);
+  box-shadow: inset 0 0 0 1px var(--sa-component-button-border-primary-select, #b1dac5);
+  opacity: 1;
+  color: #048845; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--secondary-tinted.sa-button--xs:hover:where(:not(:disabled):not([aria-disabled="true"]))::before {
+  background-color: var(--sa-color-opacity-black-4, rgba(0, 0, 0, 0.04));
+}
+.sa-button.sa-button--secondary-tinted.sa-button--xs:focus-visible {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-secondary-default, #ffffff);
+  box-shadow: none;
+  opacity: 1;
+  color: #048845; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--secondary-tinted.sa-button--xs:focus-visible::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--secondary-tinted.sa-button--xs:focus-visible::after {
+  content: "";
+  inset: -2px;
+  border-radius: var(--sa-radius-md, 8px);
+  box-shadow: 0 0 0 3px var(--sa-component-button-border-focus-focus, #8cc8a9);
+}
+.sa-button.sa-button--secondary-tinted.sa-button--xs:active:where(:not(:disabled):not([aria-disabled="true"])) {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-primary-subdued-select, #f4fff4);
+  box-shadow: inset 0 0 0 1px var(--sa-component-button-border-primary-default, #048845);
+  opacity: 1;
+  color: #048845; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--secondary-tinted.sa-button--xs:active:where(:not(:disabled):not([aria-disabled="true"]))::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--secondary-tinted.sa-button--xs:disabled,
+.sa-button.sa-button--secondary-tinted.sa-button--xs[aria-disabled="true"] {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: transparent;
+  box-shadow: inset 0 0 0 1px var(--sa-component-button-border-secondary-sub, #cbcfd3);
+  opacity: 0.3;
+  color: #7b7d80; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--secondary-tinted.sa-button--xs:disabled::before,
+.sa-button.sa-button--secondary-tinted.sa-button--xs[aria-disabled="true"]::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+/* button-state · Error Tint · xs (toast Error) — dữ liệu Button đã đọc từ Figma (truy vết: source/button-slot.json) */
+.sa-button.sa-button--error-tint.sa-button--xs .sa-button__label {
+  padding: var(--sa-spacing-none, 0px) var(--sa-spacing-xs, 4px);
+}
+.sa-button.sa-button--error-tint.sa-button--xs .sa-button__label {
+  font-family: var(--sa-typography-family-display, "Public Sans"),sans-serif;
+  font-weight: 600;
+  font-size: 13px; /* typography/size/fs-xl (gate E: scale-order) */
+  line-height: 1.2;
+  min-height: 16px; /* khung chữ Figma cao 16px */
+}
+.sa-button.sa-button--error-tint.sa-button--xs {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: transparent;
+  box-shadow: none;
+  opacity: 1;
+  color: #e33e32; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--error-tint.sa-button--xs::before {
+  background-color: rgba(255, 255, 255, 0); /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--error-tint.sa-button--xs:hover:where(:not(:disabled):not([aria-disabled="true"])) {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-danger-subtle, #fceceb);
+  box-shadow: inset 0 0 0 1px var(--sa-component-button-border-danger-subtle, #f6c3bf);
+  opacity: 1;
+  color: #e33e32; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--error-tint.sa-button--xs:hover:where(:not(:disabled):not([aria-disabled="true"]))::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--error-tint.sa-button--xs:focus-visible {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-danger-subtle, #fceceb);
+  box-shadow: none;
+  opacity: 1;
+  color: #e33e32; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--error-tint.sa-button--xs:focus-visible::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--error-tint.sa-button--xs:focus-visible::after {
+  content: "";
+  inset: -2px;
+  border-radius: var(--sa-radius-md, 8px);
+  box-shadow: 0 0 0 3px var(--sa-component-button-border-focus-focus, #8cc8a9);
+}
+.sa-button.sa-button--error-tint.sa-button--xs:active:where(:not(:disabled):not([aria-disabled="true"])) {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-danger-subtle, #fceceb);
+  box-shadow: inset 0 0 0 1px var(--sa-component-button-border-danger-default, #e33e32);
+  opacity: 1;
+  color: #e33e32; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--error-tint.sa-button--xs:active:where(:not(:disabled):not([aria-disabled="true"]))::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--error-tint.sa-button--xs:disabled,
+.sa-button.sa-button--error-tint.sa-button--xs[aria-disabled="true"] {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: transparent;
+  box-shadow: none;
+  opacity: 0.3;
+  color: #e33e32; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--error-tint.sa-button--xs:disabled::before,
+.sa-button.sa-button--error-tint.sa-button--xs[aria-disabled="true"]::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+/* button-state · Warning Tint · xs (toast Warning) — dữ liệu Button đã đọc từ Figma (truy vết: source/button-slot.json) */
+.sa-button.sa-button--warning-tint.sa-button--xs .sa-button__label {
+  padding: var(--sa-spacing-none, 0px) var(--sa-spacing-xs, 4px);
+}
+.sa-button.sa-button--warning-tint.sa-button--xs .sa-button__label {
+  font-family: var(--sa-typography-family-display, "Public Sans"),sans-serif;
+  font-weight: 600;
+  font-size: 13px; /* typography/size/fs-xl (gate E: scale-order) */
+  line-height: 1.2;
+  min-height: 16px; /* khung chữ Figma cao 16px */
+}
+.sa-button.sa-button--warning-tint.sa-button--xs {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: transparent;
+  box-shadow: none;
+  opacity: 1;
+  color: #faad14; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--warning-tint.sa-button--xs::before {
+  background-color: rgba(255, 255, 255, 0); /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--warning-tint.sa-button--xs:hover:where(:not(:disabled):not([aria-disabled="true"])) {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-warning-subtle, #fff7e8);
+  box-shadow: inset 0 0 0 1px var(--sa-component-button-border-warning-subtle, #fde6b6);
+  opacity: 1;
+  color: #faad14; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--warning-tint.sa-button--xs:hover:where(:not(:disabled):not([aria-disabled="true"]))::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--warning-tint.sa-button--xs:focus-visible {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-warning-subtle, #fff7e8);
+  box-shadow: none;
+  opacity: 1;
+  color: #faad14; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--warning-tint.sa-button--xs:focus-visible::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--warning-tint.sa-button--xs:focus-visible::after {
+  content: "";
+  inset: -2px;
+  border-radius: var(--sa-radius-md, 8px);
+  box-shadow: 0 0 0 3px var(--sa-component-button-border-focus-focus, #8cc8a9);
+}
+.sa-button.sa-button--warning-tint.sa-button--xs:active:where(:not(:disabled):not([aria-disabled="true"])) {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-warning-subtle, #fff7e8);
+  box-shadow: inset 0 0 0 1px var(--sa-component-button-border-warning-default, #faad14);
+  opacity: 1;
+  color: #faad14; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--warning-tint.sa-button--xs:active:where(:not(:disabled):not([aria-disabled="true"]))::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--warning-tint.sa-button--xs:disabled,
+.sa-button.sa-button--warning-tint.sa-button--xs[aria-disabled="true"] {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: transparent;
+  box-shadow: none;
+  opacity: 0.3;
+  color: #faad14; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--warning-tint.sa-button--xs:disabled::before,
+.sa-button.sa-button--warning-tint.sa-button--xs[aria-disabled="true"]::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+/* button-state · Info Tint · xs (toast Info) — dữ liệu Button đã đọc từ Figma (truy vết: source/button-slot.json) */
+.sa-button.sa-button--info-tint.sa-button--xs .sa-button__label {
+  padding: var(--sa-spacing-none, 0px) var(--sa-spacing-xs, 4px);
+}
+.sa-button.sa-button--info-tint.sa-button--xs .sa-button__label {
+  font-family: var(--sa-typography-family-display, "Public Sans"),sans-serif;
+  font-weight: 600;
+  font-size: 13px; /* typography/size/fs-xl (gate E: scale-order) */
+  line-height: 1.2;
+  min-height: 16px; /* khung chữ Figma cao 16px */
+}
+.sa-button.sa-button--info-tint.sa-button--xs {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: transparent;
+  box-shadow: none;
+  opacity: 1;
+  color: var(--sa-text-info, #3d63f0);
+}
+.sa-button.sa-button--info-tint.sa-button--xs::before {
+  background-color: rgba(255, 255, 255, 0); /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--info-tint.sa-button--xs:hover:where(:not(:disabled):not([aria-disabled="true"])) {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-info-subtle, #eceffe);
+  box-shadow: inset 0 0 0 1px var(--sa-component-button-border-info-subtle, #c3cffa);
+  opacity: 1;
+  color: var(--sa-text-info, #3d63f0);
+}
+.sa-button.sa-button--info-tint.sa-button--xs:hover:where(:not(:disabled):not([aria-disabled="true"]))::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--info-tint.sa-button--xs:focus-visible {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-info-subtle, #eceffe);
+  box-shadow: none;
+  opacity: 1;
+  color: var(--sa-text-info, #3d63f0);
+}
+.sa-button.sa-button--info-tint.sa-button--xs:focus-visible::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--info-tint.sa-button--xs:focus-visible::after {
+  content: "";
+  inset: -2px;
+  border-radius: var(--sa-radius-md, 8px);
+  box-shadow: 0 0 0 3px var(--sa-component-button-border-focus-focus, #8cc8a9);
+}
+.sa-button.sa-button--info-tint.sa-button--xs:active:where(:not(:disabled):not([aria-disabled="true"])) {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-info-subtle, #eceffe);
+  box-shadow: inset 0 0 0 1px var(--sa-component-button-border-info-default, #3d63f0);
+  opacity: 1;
+  color: var(--sa-text-info, #3d63f0);
+}
+.sa-button.sa-button--info-tint.sa-button--xs:active:where(:not(:disabled):not([aria-disabled="true"]))::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--info-tint.sa-button--xs:disabled,
+.sa-button.sa-button--info-tint.sa-button--xs[aria-disabled="true"] {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: transparent;
+  box-shadow: none;
+  opacity: 0.3;
+  color: var(--sa-text-info, #3d63f0);
+}
+.sa-button.sa-button--info-tint.sa-button--xs:disabled::before,
+.sa-button.sa-button--info-tint.sa-button--xs[aria-disabled="true"]::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+/* button-main-system · Secondary Gray · xs (inline-alert Button Action) — dữ liệu Button đã đọc từ Figma (truy vết: source/button-slot.json) */
+.sa-button.sa-button--secondary-gray.sa-button--xs .sa-button__label {
+  padding: var(--sa-spacing-none, 0px) var(--sa-spacing-xs, 4px);
+}
+.sa-button.sa-button--secondary-gray.sa-button--xs .sa-button__label {
+  font-family: var(--sa-typography-family-display, "Public Sans"),sans-serif;
+  font-weight: 600;
+  font-size: 13px; /* typography/size/fs-xl (gate E: scale-order) */
+  line-height: 1.2;
+  min-height: 16px; /* khung chữ Figma cao 16px */
+}
+.sa-button.sa-button--secondary-gray.sa-button--xs {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: #ffffff; /* literal Figma, không bind variable */
+  box-shadow: inset 0 0 0 1px #dfe3e8; /* literal Figma, không bind variable */
+  min-height: 32px;
+  opacity: 1;
+  color: #3c4043; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--secondary-gray.sa-button--xs::before {
+  background-color: rgba(255, 255, 255, 0); /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--secondary-gray.sa-button--xs:hover:where(:not(:disabled):not([aria-disabled="true"])) {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: #ffffff; /* literal Figma, không bind variable */
+  box-shadow: inset 0 0 0 1px #dfe3e8; /* literal Figma, không bind variable */
+  min-height: 32px;
+  opacity: 1;
+  color: #3c4043; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--secondary-gray.sa-button--xs:hover:where(:not(:disabled):not([aria-disabled="true"]))::before {
+  background-color: var(--sa-color-opacity-black-2, rgba(0, 0, 0, 0.02));
+}
+.sa-button.sa-button--secondary-gray.sa-button--xs:focus-visible {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: #ffffff; /* literal Figma, không bind variable */
+  box-shadow: inset 0 0 0 1px #dfe3e8; /* literal Figma, không bind variable */
+  min-height: 32px;
+  opacity: 1;
+  color: #3c4043; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--secondary-gray.sa-button--xs:focus-visible::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--secondary-gray.sa-button--xs:focus-visible::after {
+  content: "";
+  inset: -2px;
+  border-radius: var(--sa-radius-md, 8px);
+  box-shadow: 0 0 0 3px var(--sa-component-button-border-focus-focus, #8cc8a9);
+}
+.sa-button.sa-button--secondary-gray.sa-button--xs:active:where(:not(:disabled):not([aria-disabled="true"])) {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-primary-subdued-select, #f4fff4);
+  box-shadow: inset 0 0 0 1px var(--sa-border-primary, #048845);
+  min-height: 32px;
+  opacity: 1;
+  color: #048845; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--secondary-gray.sa-button--xs:active:where(:not(:disabled):not([aria-disabled="true"]))::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--secondary-gray.sa-button--xs:disabled,
+.sa-button.sa-button--secondary-gray.sa-button--xs[aria-disabled="true"] {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: #ffffff; /* literal Figma, không bind variable */
+  box-shadow: inset 0 0 0 1px #dfe3e8; /* literal Figma, không bind variable */
+  min-height: 32px;
+  opacity: 0.3;
+  color: #3c4043; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--secondary-gray.sa-button--xs:disabled::before,
+.sa-button.sa-button--secondary-gray.sa-button--xs[aria-disabled="true"]::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+/* button-main-system · Primary · xs (inline-alert Button Action) — dữ liệu Button đã đọc từ Figma (truy vết: source/button-slot.json) */
+.sa-button.sa-button--primary.sa-button--xs .sa-button__label {
+  padding: var(--sa-spacing-none, 0px) var(--sa-spacing-xs, 4px);
+}
+.sa-button.sa-button--primary.sa-button--xs .sa-button__label {
+  font-family: var(--sa-typography-family-display, "Public Sans"),sans-serif;
+  font-weight: 600;
+  font-size: 13px; /* typography/size/fs-xl (gate E: scale-order) */
+  line-height: 1.2;
+  min-height: 16px; /* khung chữ Figma cao 16px */
+}
+.sa-button.sa-button--primary.sa-button--xs {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-primary-accent-default, #048845);
+  box-shadow: none;
+  min-height: 32px;
+  opacity: 1;
+  color: #ffffff; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--primary.sa-button--xs::before {
+  background-color: rgba(255, 255, 255, 0); /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--primary.sa-button--xs:hover:where(:not(:disabled):not([aria-disabled="true"])) {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-primary-accent-default, #048845);
+  box-shadow: none;
+  min-height: 32px;
+  opacity: 1;
+  color: #ffffff; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--primary.sa-button--xs:hover:where(:not(:disabled):not([aria-disabled="true"]))::before {
+  background-color: var(--sa-color-opacity-black-10, rgba(0, 0, 0, 0.1));
+}
+.sa-button.sa-button--primary.sa-button--xs:focus-visible {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-primary-accent-default, #048845);
+  box-shadow: none;
+  min-height: 32px;
+  opacity: 1;
+  color: #ffffff; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--primary.sa-button--xs:focus-visible::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--primary.sa-button--xs:focus-visible::after {
+  content: "";
+  inset: -2px;
+  border-radius: var(--sa-radius-md, 8px);
+  box-shadow: 0 0 0 3px var(--sa-component-button-border-focus-focus, #8cc8a9);
+}
+.sa-button.sa-button--primary.sa-button--xs:active:where(:not(:disabled):not([aria-disabled="true"])) {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-primary-subdued-select, #f4fff4);
+  box-shadow: inset 0 0 0 1px var(--sa-component-button-border-primary-default, #048845);
+  min-height: 32px;
+  opacity: 1;
+  color: #048845; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--primary.sa-button--xs:active:where(:not(:disabled):not([aria-disabled="true"]))::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--primary.sa-button--xs:disabled,
+.sa-button.sa-button--primary.sa-button--xs[aria-disabled="true"] {
+  padding: var(--sa-spacing-sm, 8px) var(--sa-spacing-sm-plus, 10px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-primary-accent-default, #048845);
+  box-shadow: none;
+  min-height: 32px;
+  opacity: 0.3;
+  color: #ffffff; /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--primary.sa-button--xs:disabled::before,
+.sa-button.sa-button--primary.sa-button--xs[aria-disabled="true"]::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}

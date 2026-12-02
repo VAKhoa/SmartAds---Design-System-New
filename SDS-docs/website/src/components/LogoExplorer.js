@@ -62,11 +62,11 @@ export default function LogoExplorer() {
 
   return <div className="sa-logo-explorer">
     <section className="sa-logo-feature" aria-label="Bản xuất trực tiếp logo SmartAds">
-      <div className="sa-logo-feature-preview"><img src="/brand/logo-library/smartads-full-light.svg" alt="Logo SmartAds đầy đủ, bản xuất trực tiếp từ Figma node 123:497" width="295" height="90" /></div>
+      <div className="sa-logo-feature-preview"><img src="/brand/logo-library/smartads-full-light.svg" alt="Logo SmartAds đầy đủ, bản xuất trực tiếp từ Figma" width="295" height="90" /></div>
       <div className="sa-logo-feature-detail">
-        <p className="sa-logo-kicker">BẢN XUẤT TRỰC TIẾP · 123:497</p>
+        <p className="sa-logo-kicker">BẢN XUẤT TRỰC TIẾP</p>
         <h3>SmartAds · bản đối chiếu Figma</h3>
-        <p>SVG và PNG xuất trực tiếp, giữ nền tím nhạt của node 123:497. Đây là bản đối chiếu 295 × 90 px, không phải file logo tách nền.</p>
+        <p>SVG và PNG xuất trực tiếp, giữ nền tím nhạt của thiết kế gốc. Đây là bản đối chiếu 295 × 90 px, không phải file logo tách nền.</p>
         <div className="sa-logo-download-row">
           <Download href="/brand/logo-library/smartads-full-light.svg" label="Tải SVG" filename="smartads-full-light.svg" />
           <Download href="/brand/logo-library/smartads-full-light.png" label="Tải PNG" filename="smartads-full-light.png" />
@@ -90,7 +90,7 @@ export default function LogoExplorer() {
       {categories.map(name => <button key={name} type="button" aria-pressed={category === name} onClick={() => selectCategory(name)}>{name} <span>{counts.get(name)}</span></button>)}
     </div>
     <p className="sa-logo-contrast-guidance">Tag Light/Dark chỉ nền xem trước có độ tương phản tốt hơn theo phép đo 3:1 trên phần lớn nét logo; đây không phải quy tắc sử dụng thương hiệu trong Figma. Các bản gắn “Cần rà soát” chưa đạt ngưỡng kiểm tra trên cả hai nền.</p>
-    <p className="sa-logo-result-count" role="status">Hiển thị {visible.length} / {filtered.length} tài sản{category !== 'all' ? ` · ${category}` : ''}{query ? ` · “${query}”` : ''}</p>
+    <div className="sa-catalog-summary"><p className="sa-logo-result-count" role="status">Hiển thị {visible.length} / {filtered.length} tài sản{category !== 'all' ? ` · ${category}` : ''}{query ? ` · “${query}”` : ''}</p><button type="button" onClick={() => { search(''); selectCategory('all'); }}>Xóa bộ lọc</button></div>
     {visible.length ? <div className="sa-logo-asset-grid">{visible.map(asset => <AssetCard key={asset.svg} asset={asset} previewMode={previewMode} />)}</div>
       : <p className="sa-logo-no-results">Không tìm thấy biến thể phù hợp. Thử tên hoặc mã nhóm khác.</p>}
     {filtered.length > visible.length && <button className="sa-logo-more" type="button" onClick={() => setLimit(value => value + 24)}>Xem thêm {Math.min(24, filtered.length - visible.length)} tài sản</button>}

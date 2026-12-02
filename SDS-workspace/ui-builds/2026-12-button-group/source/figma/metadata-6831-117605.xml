@@ -1,0 +1,90 @@
+<!-- get_metadata fileKey=cRZ5kIi4kD6j9lh1dbh5mh nodeId=6831:117605, đọc 01/12/2026, tài khoản info@smartads.tech. Bản sao nguyên văn (lược các label icon/componet; text mô tả giữ nguyên tên layer). -->
+<frame id="6831:117605" name="Color" x="0" y="406" width="2209" height="4280">
+  <frame id="6833:123323" name="text" x="40" y="40" width="2129" height="83">
+    <text id="6831:118460" name="Title" x="0" y="0" width="2129" height="58" />
+    <text id="6832:118462" name="Button Group gồm 3 phần tử: Button Group, Button Group Separator, Button Group Tex" x="0" y="66" width="2129" height="17" />
+  </frame>
+  <frame id="6880:9205" name="Frame 2" x="40" y="147" width="2129" height="59">
+    <text id="6833:123324" name="Slots" x="0" y="0" width="2129" height="17" />
+    <text id="6880:9204" name="Slots là một thành phần rỗng (placeholder) đóng vai trò giữ chỗ về mặt cấu trúc và không gian trong Button Group. Thay vì tạo hàng trăm tổ hợp nút thủ công, Slot cho phép bạn &quot;nhồi&quot; bất kỳ nội dung nào vào mà không làm vỡ bố cục Layout." x="0" y="25" width="803" height="34" />
+  </frame>
+  <frame id="6879:8055" name="_Internal/Slot" x="40" y="230" width="441" height="96">
+    <symbol id="6879:6629" name="Slot Content=Empty Slot" x="20" y="28" width="401" height="40" />
+  </frame>
+  <frame id="6836:5134" name="_segmented-button-group" x="40" y="407" width="1609" height="248">
+    <symbol id="6836:5133" name="Type=Text Only, Size=lg, Slots=false" x="20" y="20" width="376" height="40" />
+    <symbol id="15767:361523" name="Type=Text Only, Size=lg, Slots=true" x="1111" y="20" width="193" height="40" />
+    <symbol id="6836:5132" name="Type=Text Only, Size=md, Slots=false" x="20" y="84" width="354" height="36" />
+    <symbol id="6836:5131" name="Type=Text Only, Size=sm, Slots=false" x="20" y="144" width="350" height="32" />
+    <symbol id="6836:5130" name="Type=Text Only, Size=xs, Slots=false" x="20" y="200" width="346" height="28" />
+    <symbol id="6837:5135" name="Type=Icon + Text, Size=lg, Slots=false" x="484" y="20" width="229" height="40" />
+    <symbol id="15767:361528" name="Type=Icon + Text, Size=lg, Slots=true" x="1327" y="20" width="225" height="40" />
+    <symbol id="6837:5188" name="Type=Icon + Text, Size=md, Slots=false" x="484" y="84" width="211" height="36" />
+    <symbol id="6837:5292" name="Type=Icon + Text, Size=sm, Slots=false" x="484" y="144" width="211" height="32" />
+    <symbol id="6837:5396" name="Type=Icon + Text, Size=xs, Slots=false" x="484" y="200" width="187" height="28" />
+  </frame>
+  <frame id="6860:19804" name="_orientation-button-group" x="40" y="736" width="495" height="411">
+    <symbol id="6860:19803" name="Size=lg, Position=Horizontal" x="20" y="20" width="81" height="40" />
+    <symbol id="6862:19860" name="Size=lg, Position=Vertical" x="125" y="20" width="40" height="80" />
+    <symbol id="6860:19802" name="Size=md, Position=Horizontal" x="20" y="120" width="73" height="36" />
+    <symbol id="6862:19863" name="Size=md, Position=Vertical" x="125" y="120" width="36" height="72" />
+    <symbol id="6860:19800" name="Size=sm, Position=Horizontal" x="20" y="216" width="65" height="32" />
+    <symbol id="6862:19866" name="Size=sm, Position=Vertical" x="129" y="216" width="32" height="64" />
+    <symbol id="6860:19801" name="Size=xs, Position=Horizontal" x="20" y="308" width="57" height="28" />
+    <symbol id="6862:19869" name="Size=xs, Position=Vertical" x="129" y="308" width="28" height="56" />
+  </frame>
+  <frame id="6864:20051" name="_split-button-group" x="40" y="1228" width="1895" height="1003">
+    <symbol id="6864:20050" name="Size=lg, Open=false, Type=Default" x="242" y="20" width="138" height="40" />
+    <symbol id="6864:20049" name="Size=md, Open=false, Type=Default" x="667" y="20" width="127" height="36" />
+    <symbol id="6864:20048" name="Size=sm, Open=false, Type=Default" x="1068" y="17" width="123" height="32" />
+    <symbol id="6864:20047" name="Size=xs, Open=false, Type=Default" x="1384" y="17" width="111" height="28" />
+    <symbol id="6870:804" name="Size=lg, Open=true, Type=Default" x="239" y="76" width="138" height="40" />
+    <symbol id="6870:1164" name="Size=md, Open=true, Type=Default" x="668" y="82" width="127" height="36" />
+    <symbol id="6870:1517" name="Size=sm, Open=true, Type=Default" x="1069" y="83" width="123" height="32" />
+    <symbol id="6870:1695" name="Size=xs, Open=true, Type=Default" x="1384" y="80" width="112" height="28" />
+    <symbol id="6879:4948" name="Size=lg, Open=false, Type=Filter" x="269" y="343" width="123" height="40" />
+    <symbol id="6879:4947" name="Size=sm, Open=false, Type=Filter" x="1090" y="343" width="109" height="32" />
+    <symbol id="6879:4946" name="Size=xs, Open=false, Type=Filter" x="1399" y="346" width="97" height="28" />
+    <symbol id="6879:4945" name="Size=md, Open=false, Type=Filter" x="682" y="345" width="113" height="36" />
+    <symbol id="6879:5361" name="Size=lg, Open=true, Type=Filter" x="268" y="390" width="120" height="40" />
+    <symbol id="6879:5618" name="Size=md, Open=true, Type=Filter" x="681" y="397" width="113" height="36" />
+    <symbol id="6879:6113" name="Size=sm, Open=true, Type=Filter" x="1086" y="396" width="110" height="32" />
+    <symbol id="6879:6279" name="Size=sm, Open=true, Type=Filter" x="1398" y="398" width="97" height="28" />
+    <symbol id="12959:179672" name="Size=sm, Open=false, Type=Group" x="910" y="684" width="286" height="32" />
+    <symbol id="12963:266644" name="Size=sm, Open=true, Type=Group" x="910" y="740" width="286" height="32" />
+  </frame>
+  <frame id="6214:149265" name="_split-button-group-primary" x="40" y="2312" width="1103" height="532">
+    <symbol id="6214:149266" name="State=Enable, Dropdown=false, Type=Add Product" x="20" y="116" width="179" height="40" />
+    <symbol id="14206:418340" name="State=Enable, Dropdown=false, Type=Published" x="20" y="378" width="156" height="40" />
+    <symbol id="6214:149287" name="State=Hover Icon right, Dropdown=false, Type=Add Product" x="241" y="116" width="179" height="40" />
+    <symbol id="14206:418552" name="State=Hover Icon right, Dropdown=false, Type=Published" x="241" y="378" width="156" height="40" />
+    <symbol id="6214:149280" name="State=Hover, Dropdown=false, Type=Add Product" x="462" y="116" width="179" height="40" />
+    <symbol id="14206:418597" name="State=Hover, Dropdown=false, Type=Published" x="462" y="378" width="156" height="40" />
+    <symbol id="6214:149294" name="State=Hover Icon right, Dropdown=true, Type=Add Product" x="683" y="116" width="179" height="40" />
+    <symbol id="14206:418659" name="State=Hover Icon right, Dropdown=true, Type=Published" x="698" y="378" width="156" height="40" />
+    <symbol id="6214:149273" name="State=Disable, Dropdown=false, Type=Add Product" x="904" y="116" width="179" height="40" />
+    <symbol id="14206:419041" name="State=Disable, Dropdown=false, Type=Published" x="902" y="378" width="156" height="40" />
+  </frame>
+  <frame id="14200:348555" name="_button-group-sync-fetch" x="40" y="2925" width="2129" height="981">
+    <symbol id="14200:348554" name="Open=false, Type=Short, State=Default" x="465" y="45" width="189" height="40" />
+    <symbol id="14202:413937" name="Open=false, Type=Short, State=Delete Hover" x="690" y="167" width="189" height="40" />
+    <symbol id="14202:414007" name="Open=false, Type=Short, State=Delete Press" x="690" y="247" width="189" height="40" />
+    <symbol id="14202:414064" name="Open=false, Type=Short, State=Delete Disabled" x="690" y="327" width="189" height="40" />
+    <symbol id="14201:349278" name="Open=false, Type=Short, State=Disabled" x="240" y="327" width="189" height="40" />
+    <symbol id="14200:348550" name="Open=false, Type=Short, State=Fetch Hover" x="465" y="167" width="189" height="40" />
+    <symbol id="14200:348551" name="Open=false, Type=Short, State=Fetch Press" x="465" y="247" width="189" height="40" />
+    <symbol id="14201:349054" name="Open=false, Type=Short, State=Fetch Loading" x="465" y="327" width="189" height="40" />
+    <symbol id="14200:348553" name="Open=false, Type=Short, State=Sync Hover" x="240" y="167" width="189" height="40" />
+    <symbol id="14200:348549" name="Open=false, Type=Short, State=Sync Press" x="240" y="247" width="189" height="40" />
+    <symbol id="14200:348548" name="Open=true, Type=Short, State=Default" x="240" y="407" width="185" height="40" />
+    <symbol id="14200:348930" name="Open=false, Type=Full, State=Default" x="1503" y="45" width="267" height="40" />
+    <symbol id="14204:415198" name="Open=false, Type=Full, State=Disabled" x="1349" y="327" width="267" height="40" />
+    <symbol id="14204:415047" name="Open=false, Type=Full, State=Sync Hover" x="1349" y="167" width="267" height="40" />
+    <symbol id="14204:415125" name="Open=false, Type=Full, State=Sync Press" x="1349" y="247" width="267" height="40" />
+    <symbol id="14202:413690" name="Open=false, Type=Full, State=Fetch Hover" x="1662" y="167" width="267" height="40" />
+    <symbol id="14202:413740" name="Open=false, Type=Full, State=Fetch Press" x="1662" y="247" width="267" height="40" />
+    <symbol id="14204:414919" name="Open=false, Type=Full, State=Fetch Loading" x="1662" y="327" width="267" height="40" />
+    <symbol id="14200:348929" name="Open=true, Type=Full, State=Default" x="1352" y="407" width="259" height="40" />
+  </frame>
+  <text id="6870:1729" name="Input Group" x="40" y="3930" width="2129" height="17" />
+</frame>

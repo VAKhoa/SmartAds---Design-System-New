@@ -1,0 +1,325 @@
+{
+  "at": "2026-12-02T01:57:33.181Z",
+  "verdict": "FAIL",
+  "checks": [
+    {
+      "name": "Button1440/light:7states, raw Boolean wires/copy and clean display projection",
+      "pass": true,
+      "steps": [
+        {
+          "action": "hover",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "down",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "up",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "leave",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "focus+hover+Space",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "Space-up",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "Enter",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        }
+      ],
+      "labels": [
+        "Bộ componentbutton-main-systemInteraction_focus-ringbutton-state",
+        "StateDefaultHoverFocusPressDisable",
+        "Sizelgmdsmxs",
+        "Icon Positiondefaultleft & rightcenter leftfair rightonly (rounded)only (circle)center rightfair left",
+        "TypePrimaryOutline PrimaryGhost BorderTertiarySecondary GrayLink TintedLink GraySecondary SubduedSecondary Tinted",
+        "<- Icon lefttruefalse",
+        "Icon right ->truefalse"
+      ]
+    },
+    {
+      "name": "Button1440/dark:7states, raw Boolean wires/copy and clean display projection",
+      "pass": true,
+      "steps": [
+        {
+          "action": "hover",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "down",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "up",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "leave",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "focus+hover+Space",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "Space-up",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "Enter",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        }
+      ],
+      "labels": [
+        "Bộ componentbutton-main-systemInteraction_focus-ringbutton-state",
+        "StateDefaultHoverFocusPressDisable",
+        "Sizelgmdsmxs",
+        "Icon Positiondefaultleft & rightcenter leftfair rightonly (rounded)only (circle)center rightfair left",
+        "TypePrimaryOutline PrimaryGhost BorderTertiarySecondary GrayLink TintedLink GraySecondary SubduedSecondary Tinted",
+        "<- Icon lefttruefalse",
+        "Icon right ->truefalse"
+      ]
+    },
+    {
+      "name": "Button390/light:7states, raw Boolean wires/copy and clean display projection",
+      "pass": true,
+      "steps": [
+        {
+          "action": "hover",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "down",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "up",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "leave",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "focus+hover+Space",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "Space-up",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "Enter",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        }
+      ],
+      "labels": [
+        "Bộ componentbutton-main-systemInteraction_focus-ringbutton-state",
+        "StateDefaultHoverFocusPressDisable",
+        "Sizelgmdsmxs",
+        "Icon Positiondefaultleft & rightcenter leftfair rightonly (rounded)only (circle)center rightfair left",
+        "TypePrimaryOutline PrimaryGhost BorderTertiarySecondary GrayLink TintedLink GraySecondary SubduedSecondary Tinted",
+        "<- Icon lefttruefalse",
+        "Icon right ->truefalse"
+      ]
+    },
+    {
+      "name": "Button390/dark:7states, raw Boolean wires/copy and clean display projection",
+      "pass": true,
+      "steps": [
+        {
+          "action": "hover",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "down",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "up",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "leave",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "focus+hover+Space",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "Space-up",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        },
+        {
+          "action": "Enter",
+          "width": 130,
+          "height": 48,
+          "contents": 1,
+          "frames": 0,
+          "nodes": 8,
+          "text": "Label"
+        }
+      ],
+      "labels": [
+        "Bộ componentbutton-main-systemInteraction_focus-ringbutton-state",
+        "StateDefaultHoverFocusPressDisable",
+        "Sizelgmdsmxs",
+        "Icon Positiondefaultleft & rightcenter leftfair rightonly (rounded)only (circle)center rightfair left",
+        "TypePrimaryOutline PrimaryGhost BorderTertiarySecondary GrayLink TintedLink GraySecondary SubduedSecondary Tinted",
+        "<- Icon lefttruefalse",
+        "Icon right ->truefalse"
+      ]
+    },
+    {
+      "name": "Projection/native regression assertion",
+      "pass": false,
+      "error": "locator.click: Timeout 7000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.sa-component-examples .sa-code-viewer').first().locator('iframe').contentFrame().getByRole('checkbox').first()\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"checkbox\" class=\"sa-checkbox__input\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span aria-hidden=\"true\" class=\"sa-checkbox__box\">…</span> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span aria-hidden=\"true\" class=\"sa-checkbox__box\">…</span> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    12 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <span aria-hidden=\"true\" class=\"sa-checkbox__box\">…</span> intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-workspace\\ui-builds\\2026-12-hide-figma-identifiers\\qa\\regression.mjs:24:274"
+    }
+  ],
+  "errors": [],
+  "scope": "Current build regression only: Button66b2 actual mouse/key, raw Boolean keys and canonical clipboard retained while readable pane hides metadata; Checkbox/Radio native examples"
+}

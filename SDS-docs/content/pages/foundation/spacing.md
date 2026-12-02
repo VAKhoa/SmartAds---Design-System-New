@@ -1,8 +1,8 @@
 ---
 title: Spacing
-description: Thang khoảng cách, đối chiếu Figma và hướng dẫn triển khai Foundation / Spacing của SmartAds.
+description: Tra khoảng cách, giá trị px/rem và cách dùng trong SDS Docs.
 section: Foundation
-updated: 12/11/2026
+updated: 01/12/2026
 status: beta
 sources:
   - label: SmartAds Design System — bản export variables ngày 02/11/2026
@@ -11,7 +11,12 @@ sources:
 
 ## Trạng thái và nguồn
 
-**Trang beta của website docs; chưa phải token package sản phẩm đã phát hành.** Bảng giá trị Figma bên dưới lấy từ `SDS-docs/variable-figma-export/variables.spacing.json`, collection `Spacing`, mode `sm`, chụp ngày 02/11/2026. Chưa đọc lại thuộc tính node Figma hiện tại trong task này. Bạn đã duyệt tên numeric `--sa-space-*` cho trang docs; các tên này không phải variable gốc của Figma. Ví dụ Table Cell chỉ dựa trên ba binding có ID trong bản export và được ghi rõ là sơ đồ, không phải ảnh chụp UI.
+<details>
+<summary>Chi tiết nguồn</summary>
+
+**Trang beta của website docs; chưa phải token package sản phẩm đã phát hành.** Bảng giá trị Figma bên dưới lấy từ `SDS-docs/variable-figma-export/variables.spacing.json`, collection `Spacing`, mode `sm`, chụp ngày 02/11/2026. Chưa đọc lại thuộc tính node Figma hiện tại trong task này. Bạn đã duyệt tên numeric `--sa-space-*` cho trang docs; các tên này không phải variable gốc của Figma. Ví dụ Table Cell chỉ dựa trên ba binding được ghi trong bản export và được ghi rõ là sơ đồ, không phải ảnh chụp UI.
+
+</details>
 
 ## Tổng quan
 
@@ -30,6 +35,8 @@ Mọi **giá trị kích thước cụ thể** trên trang, gồm highlight card
 **Quy tắc component:** `<SpacingValue px={number} mode="inline|stacked" copy="rem|token" />` tính `px / 16`, định dạng gọn không có số 0 thừa. `inline` hiện giá trị chính như **16px** và phụ như `(1rem)` sát cạnh; `stacked` hiện **16px** ở dòng trên, `1rem` ở dòng dưới. Text phụ dùng màu semantic phụ của theme và kiểu chữ code của website; không hardcode class màu Tailwind. Click vào cụm giá trị copy `rem` mặc định; nút riêng có thể copy `var(...)` của API docs đã duyệt. Hover gợi ý thao tác; nút click/focus dùng được trên touch và bàn phím; thông báo “Copied!” bằng tooltip/toast có `aria-live`. Nếu Clipboard API không khả dụng, hiện thông báo lỗi, không báo đã copy.
 
 ## Spacing scale và bảng token
+
+Catalog token ở đầu vùng tra cứu có tìm kiếm, bộ lọc và số kết quả cho **20 variable `spacing/*`** từ cùng snapshot. Mỗi **Token badge (nhãn token)** nền xám chứa tên Figma và tên CSS suy ra theo rule; có thể sao chép để đối chiếu. Tên dạng `--sa-spacing-*` là CSS custom property, khác với CSS class và khác bộ numeric `--sa-space-*` riêng của website docs. `spacing/lg (Base)` và `spacing/lg` tạo cùng tên CSS theo rule bỏ ngoặc; vì vậy vẫn phải đối chiếu tên, giá trị và ngữ cảnh nguồn, không tự hợp nhất hai giá trị.
 
 Thang 13 mức sau dùng **numeric API `--sa-space-*` đã được bạn duyệt cho website docs**. Các tên này không phải variable gốc của Figma và chưa tạo thành token package sản phẩm. `spacing/*` và ID là dữ liệu Figma từ snapshot. Giá trị `rem` do `px / 16` tính ra. Với hàng chưa có component binding được xác minh, cột Usage nói rõ là gợi ý hoặc chưa xác minh.
 
@@ -55,6 +62,8 @@ Thang 13 mức sau dùng **numeric API `--sa-space-*` đã được bạn duyệ
 
 **Tương tác bảng:** click badge token copy `var(--sa-space-*)`; click cột Pixels copy chuỗi `Npx`; click REM copy chuỗi `Nrem`; cột preview dùng chiều rộng CSS chính xác theo số px của hàng, có min-height để 0px (0rem) vẫn thấy điểm gốc. Mọi ô có hành động copy dùng nút thực, focus ring, nhãn truy cập và “Copied!” sau khi copy thành công. Trên màn hình nhỏ, bảng cuộn ngang có nhãn cột còn đọc được; không ép 6 cột vào viewport.
 
+Bảng dài có nút chọn mật độ **Thoáng/Gọn** và header cố định khi cuộn trong khung bảng. Đây là lựa chọn đọc của website, không thay thông số spacing. Tra token theo tên; “Chi tiết nguồn” bổ sung ngữ cảnh và ngoại lệ hữu ích, còn định danh audit được giữ trong source không hiển thị.
+
 ## Minh họa ứng dụng trên UI SmartAds
 
 Chỉ minh họa **Table Cell**, component có ba spacing variable binding trong bản export Figma. Đây là sơ đồ cấu tạo của component, không phải ảnh chụp một màn hình sản phẩm. Không đưa badge, card thống kê, filter tag hoặc dashboard widget vào ví dụ khi chưa có node và binding chứng minh cách dùng.
@@ -69,9 +78,16 @@ Vùng “Content” trong sơ đồ là placeholder để chỉ vị trí gap, k
 
 Nút “Show Spacing Specs” có `aria-pressed`, nhãn đổi thành “Hide Spacing Specs” khi bật, thao tác được bằng chuột, touch, Enter và Space. Tránh dùng lớp phủ chặn click vào nội dung bên dưới.
 
-## Developer implementation — đặc tả cho giai đoạn build
+## Dùng trong code
+
+Dùng tên numeric `--sa-space-*` cho website docs; bộ tên này chưa phải token package sản phẩm.
+
+<details>
+<summary>Ghi chú triển khai website</summary>
 
 Các code tab sau dùng **numeric API đã được duyệt cho website docs**. Đây chưa phải token package sản phẩm; không copy sang package sản phẩm hay `figma.generated.css` khi chưa có yêu cầu phát hành và đối chiếu lại Figma. Website giữ Next.js + React JavaScript + CSS thuần. Helper để Dev copy dùng JavaScript thuần theo `SDS-docs/content/rules/component-code-rules.md`; `SpacingValue` là helper React nội bộ của website, không phải component bàn giao cho sản phẩm.
+
+</details>
 
 ### Tab 1 — CSS Variables (`tokens.css`, API website docs)
 

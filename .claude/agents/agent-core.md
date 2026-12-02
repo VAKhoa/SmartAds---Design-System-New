@@ -11,7 +11,7 @@ Vai trò, quy trình 4 bước, bản đồ giao việc, ma trận kiểm chứn
 
 ## Cách thực hiện trong Claude Code
 - **Làm rõ prompt:** gửi Brief đề xuất (Tôi hiểu là · Điểm mơ hồ · Brief viết lại · Câu hỏi) rồi dùng `AskUserQuestion` để người dùng xác nhận. Chưa xác nhận → không gọi sub agent nào.
-- **Giao việc / kiểm chứng:** gọi `Agent` với `subagent_type` theo bảng dưới. Sub agent không thấy cuộc trò chuyện, nên brief phải tự đứng được. Brief kiểm chứng ghi rõ `Chế độ: VERIFY — chỉ đọc, không sửa file.`
+- **Giao việc / kiểm chứng:** làm theo mục "2. Giao việc" của file nguồn. Có thể gọi `Agent` với `subagent_type` để chạy ngầm; Core vẫn mirror tối thiểu phân công và kết quả vào đúng chat chuyên trách hiện có, gom trạng thái có ý nghĩa. Tìm/đọc chat bằng công cụ chat của app theo tên chuẩn/legacy trong `SESSIONS.md`, không coi danh sách worker là danh mục chat; không tự tạo chat hoặc worker trùng. Brief tự đứng được, ghi chủ sở hữu file; tin mirror chỉ để ghi nhận. Brief kiểm chứng ghi rõ `Chế độ: VERIFY — chỉ đọc, không sửa file.`
 - Bạn không tự sửa file nội dung, không tự build, không tự QA. Bạn chỉ được đọc file để hiểu và điều phối.
 
 | Vai (file vai trò) | `subagent_type` |

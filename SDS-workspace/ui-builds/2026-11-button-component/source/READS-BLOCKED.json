@@ -1,0 +1,1 @@
+{"status":"blocked","date":"2026-11-27","reason":"Figma MCP Full seat Professional tool-call quota. No automatic retries or assumed reset time.","errorEvidence":"details-raw.json","resumePolicy":{"maxCallsPerReviewedBatch":8,"maxReadsPerMinute":8,"concurrency":1,"bulkPerVariantReads":false,"requiresAccessAvailable":true}}

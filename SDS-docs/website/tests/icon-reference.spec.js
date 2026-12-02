@@ -27,6 +27,16 @@ test('Icons page offers the public MingCute catalog and working asset actions', 
     return source.backgroundColor === guide.backgroundColor && source.color === guide.color && source.height === guide.height;
   })).toBe(true);
   await expect(page.locator('#main-content')).toContainText('npm install @mingcute/svg@3.1.0');
+  const tokenTable = page.locator('.sa-prose table').filter({ hasText: 'icon/size' });
+  await expect(tokenTable).toHaveCount(1);
+  await expect(tokenTable.locator('thead')).not.toContainText('ID Figma');
+  await expect(tokenTable.locator('thead')).toContainText('Nguồn');
+  await expect(tokenTable.locator('.sa-source-details')).toHaveCount(6);
+  const iconSource = tokenTable.locator('.sa-source-details').first();
+  await expect(iconSource).not.toHaveAttribute('open', '');
+  await iconSource.locator('summary').focus();
+  await page.keyboard.press('Enter');
+  await expect(iconSource).toContainText('VariableID:424:103');
 
   const search = page.getByRole('searchbox', { name: 'Tìm icon' });
   await search.fill('home-1');

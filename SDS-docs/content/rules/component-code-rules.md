@@ -13,7 +13,7 @@ Xuất website Next.js thành HTML tĩnh không biến source JSX thành compone
 
 ## Nguồn thiết kế và token
 
-- Xác định node, variant, state, mode và responsive trong Figma được giao. Ghi file key, node/variable/style ID, ngày kiểm chứng hoặc ngày snapshot trong tài liệu component.
+- Xác định node, variant, state, mode và responsive trong Figma được giao. Lưu file key, node/variable/style ID, ngày kiểm chứng hoặc ngày snapshot trong source audit/manifest để truy vết. FE dùng tên/giá trị/link dễ đọc và projection theo [website-ui-rules.md](website-ui-rules.md), mục “Định danh Figma và bản hiển thị”; không render IDs trong details hoặc code pane. Clipboard/download/native source có thể giữ audit attributes/wire keys; không ép strip thuộc tính native hoặc buộc display pane giống raw clipboard từng byte, đồng thời giữ DOM references/mã chức năng thật.
 - Dùng semantic token đã xác minh qua CSS custom properties khi có; giữ prefix `sa`. Ghi rõ ánh xạ từ tên CSS tới ID/tên Figma, không tự coi tên đề xuất là tên đã duyệt.
 - Quy tắc typography, màu dark, icon Tabler React và biến `--sa-docs-*` của website chỉ phục vụ lớp tài liệu. Component sản phẩm theo thiết kế/token của chính component; không kế thừa chúng chỉ vì preview được đặt trong website.
 - Asset/font/icon phải có nguồn và đi kèm hướng dẫn tải. Không đưa `@tabler/icons-react` vào code component thuần. Với icon sản phẩm từ MingCute, dùng SVG public đã khóa phiên bản và dán inline khi cần màu `currentColor`; không sửa path theo token stroke/radius chưa được xác nhận. Logo và asset thương hiệu vẫn lấy từ Figma, không thay bằng icon cùng tên trong MingCute.
@@ -33,3 +33,8 @@ Xuất website Next.js thành HTML tĩnh không biến source JSX thành compone
 2. Preview component phải dùng cùng source HTML/CSS/JS được bàn giao, có thể nhúng qua wrapper hoặc iframe trong website React. Wrapper của tài liệu không nằm trong code Dev copy; không duy trì bản React mô phỏng rồi gọi đó là component thuần.
 3. Kiểm tra component độc lập ngoài docs shell: render đúng khi nạp đủ file/token/asset, nhiều instance, keyboard/focus, state và viewport được giao. Đối chiếu giá trị thực tế với Figma, ghi phần chưa xác minh và cách sửa đề xuất.
 4. Khi thêm preview vào website, kiểm tra thêm route và build website. Bàn giao danh sách file, nguồn, cách dùng, state/responsive đã kiểm và giới hạn; không tự publish package hoặc sửa Figma.
+
+
+## Trình bày trên website docs
+
+Cấu trúc trang và contract marker theo [website-ui-rules.md](website-ui-rules.md), mục “Cấu trúc nội dung đã duyệt” (26/11/2026). Quy tắc đó điều khiển viewer/copy và cách giấu chi tiết; không thay đổi nguồn HTML/CSS/JS bàn giao hoặc biến bảng Thuộc tính Figma thành API.

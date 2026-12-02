@@ -1,0 +1,1027 @@
+{
+  "status": "CONTEXT-URL-MAPPING-PARTIAL",
+  "selected": [
+    {
+      "groupId": "asset-0",
+      "mode": "mask-candidate",
+      "width": 24,
+      "height": 24,
+      "nodeId": "4772:61161",
+      "imageNodeId": "4772:61161",
+      "sourceImageNodeId": "4772:61161",
+      "url": "https://www.figma.com/api/mcp/asset/28e3790c-4c57-4aed-839d-6176b2b116a9.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/4772-61266.json",
+      "mappingProof": {
+        "kind": "exact-root-asset",
+        "wholeNodeEquivalent": true
+      }
+    },
+    {
+      "groupId": "asset-1",
+      "mode": "mask-candidate",
+      "width": 24,
+      "height": 24,
+      "nodeId": "4772:61164",
+      "imageNodeId": "4772:61164",
+      "sourceImageNodeId": "4772:61164",
+      "url": "https://www.figma.com/api/mcp/asset/abb26369-256e-4a30-b958-0ea6271ac719.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/4772-61266.json",
+      "mappingProof": {
+        "kind": "exact-root-asset",
+        "wholeNodeEquivalent": true
+      }
+    },
+    {
+      "groupId": "asset-2",
+      "mode": "mask-candidate",
+      "width": 20,
+      "height": 20,
+      "nodeId": "4900:2837",
+      "imageNodeId": "4900:2837",
+      "sourceImageNodeId": "4900:2837",
+      "url": "https://www.figma.com/api/mcp/asset/21b3a2de-7126-4ec3-ada7-cf28eb355a21.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/4900-2836.json",
+      "mappingProof": {
+        "kind": "exact-root-asset",
+        "wholeNodeEquivalent": true
+      }
+    },
+    {
+      "groupId": "asset-3",
+      "mode": "mask-candidate",
+      "width": 20,
+      "height": 20,
+      "nodeId": "4900:2840",
+      "imageNodeId": "4900:2840",
+      "sourceImageNodeId": "4900:2840",
+      "url": "https://www.figma.com/api/mcp/asset/1fcd452f-bbb8-4406-9b38-c9114d3a4366.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/4900-2836.json",
+      "mappingProof": {
+        "kind": "exact-root-asset",
+        "wholeNodeEquivalent": true
+      }
+    },
+    {
+      "groupId": "asset-4",
+      "mode": "mask-candidate",
+      "width": 16,
+      "height": 16,
+      "nodeId": "4900:4661",
+      "imageNodeId": "4900:4661",
+      "sourceImageNodeId": "4900:4661",
+      "url": "https://www.figma.com/api/mcp/asset/74d557e1-4c01-4aab-a2ed-f7ca130d4d33.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/4900-4660.json",
+      "mappingProof": {
+        "kind": "exact-root-asset",
+        "wholeNodeEquivalent": true
+      }
+    },
+    {
+      "groupId": "asset-5",
+      "mode": "mask-candidate",
+      "width": 16,
+      "height": 16,
+      "nodeId": "4900:4664",
+      "imageNodeId": "4900:4664",
+      "sourceImageNodeId": "4900:4664",
+      "url": "https://www.figma.com/api/mcp/asset/1b1a28fa-d642-4d30-b1f5-4c8d481b854f.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/4900-4660.json",
+      "mappingProof": {
+        "kind": "exact-root-asset",
+        "wholeNodeEquivalent": true
+      }
+    },
+    {
+      "groupId": "asset-6",
+      "mode": "mask-candidate",
+      "width": 24,
+      "height": 24,
+      "nodeId": "4880:64277",
+      "imageNodeId": "I4880:64277;1:8189",
+      "sourceImageNodeId": "I4880:64277;1:8189",
+      "url": "https://www.figma.com/api/mcp/asset/045458e8-5109-45ad-8cb8-d685fb417a4b.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/4880-64276.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I4880:64277;1:8189",
+            "parentId": "4880:64277",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-7",
+      "mode": "mask-candidate",
+      "width": 24,
+      "height": 24,
+      "nodeId": "4880:64280",
+      "imageNodeId": "I4880:64280;1:8226",
+      "sourceImageNodeId": "I4880:64280;1:8226",
+      "url": "https://www.figma.com/api/mcp/asset/e81d8e39-f844-45cd-89c8-4992dde91fd0.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/4880-64276.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I4880:64280;1:8226",
+            "parentId": "4880:64280",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-8",
+      "mode": "mask-candidate",
+      "width": 20,
+      "height": 20,
+      "nodeId": "4900:2843",
+      "imageNodeId": "I4900:2843;1:8189",
+      "sourceImageNodeId": "I4900:2843;1:8189",
+      "url": "https://www.figma.com/api/mcp/asset/d10e4ded-ccff-429f-8937-7acbe82ae4ca.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/4900-2842.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I4900:2843;1:8189",
+            "parentId": "4900:2843",
+            "x": 0,
+            "y": 0,
+            "width": 20,
+            "height": 20,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-9",
+      "mode": "mask-candidate",
+      "width": 20,
+      "height": 20,
+      "nodeId": "4900:2846",
+      "imageNodeId": "I4900:2846;1:8226",
+      "sourceImageNodeId": "I4900:2846;1:8226",
+      "url": "https://www.figma.com/api/mcp/asset/69fb44bb-c3b5-489d-a8d5-2f2d767ecd51.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/4900-2842.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I4900:2846;1:8226",
+            "parentId": "4900:2846",
+            "x": 0,
+            "y": 0,
+            "width": 20,
+            "height": 20,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-10",
+      "mode": "mask-candidate",
+      "width": 16,
+      "height": 16,
+      "nodeId": "4900:4667",
+      "imageNodeId": "I4900:4667;1:8189",
+      "sourceImageNodeId": "I4900:4667;1:8189",
+      "url": "https://www.figma.com/api/mcp/asset/a8a1929b-4679-4ef7-93a5-33ad339717c9.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/4900-4666.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I4900:4667;1:8189",
+            "parentId": "4900:4667",
+            "x": 0,
+            "y": 0,
+            "width": 16,
+            "height": 16,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-11",
+      "mode": "mask-candidate",
+      "width": 16,
+      "height": 16,
+      "nodeId": "4900:4670",
+      "imageNodeId": "I4900:4670;1:8226",
+      "sourceImageNodeId": "I4900:4670;1:8226",
+      "url": "https://www.figma.com/api/mcp/asset/91e2da5c-2327-4516-893c-f1d57e31d1b9.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/4900-4666.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I4900:4670;1:8226",
+            "parentId": "4900:4670",
+            "x": 0,
+            "y": 0,
+            "width": 16,
+            "height": 16,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-12",
+      "mode": "mask-candidate",
+      "width": 24,
+      "height": 24,
+      "nodeId": "4925:53785",
+      "imageNodeId": "I4925:53785;1:8189",
+      "sourceImageNodeId": "I4925:53785;1:8189",
+      "url": "https://www.figma.com/api/mcp/asset/6b4aca36-7d73-48bf-8a53-020499cf27b3.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/4925-53784.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I4925:53785;1:8189",
+            "parentId": "4925:53785",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-13",
+      "mode": "mask-candidate",
+      "width": 20,
+      "height": 20,
+      "nodeId": "4912:6623",
+      "imageNodeId": "I4912:6623;1:8189",
+      "sourceImageNodeId": "I4912:6623;1:8189",
+      "url": "https://www.figma.com/api/mcp/asset/6e2b93fe-5e69-415c-b9e8-e2443f254025.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/4912-6622.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I4912:6623;1:8189",
+            "parentId": "4912:6623",
+            "x": 0,
+            "y": 0,
+            "width": 20,
+            "height": 20,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-14",
+      "mode": "mask-candidate",
+      "width": 16,
+      "height": 16,
+      "nodeId": "4957:12274",
+      "imageNodeId": "I4957:12274;1:8189",
+      "sourceImageNodeId": "I4957:12274;1:8189",
+      "url": "https://www.figma.com/api/mcp/asset/f8cf6a16-f886-4cbb-a90e-0977abb3c62f.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/4957-12273.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I4957:12274;1:8189",
+            "parentId": "4957:12274",
+            "x": 0,
+            "y": 0,
+            "width": 16,
+            "height": 16,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-15",
+      "mode": "mask-candidate",
+      "width": 24,
+      "height": 24,
+      "nodeId": "4886:64744",
+      "imageNodeId": "I4886:64744;1:8189",
+      "sourceImageNodeId": "16133:59741",
+      "url": "https://www.figma.com/api/mcp/asset/8b11aae7-7ade-40c0-a237-264a7df828c3.svg",
+      "masterReferenceProof": {
+        "requestedInstanceId": "4886:64744",
+        "returnedMasterId": "16133:59735",
+        "returnedMasterKey": "2d0209271dff89c26938f08e61f3473af97c63f0",
+        "sourceImageNodeId": "16133:59741",
+        "localImageNodeId": "I4886:64744;1:8189",
+        "noPathOverrides": true
+      },
+      "sourcePayload": "icon-design/asset-15.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I4886:64744;1:8189",
+            "parentId": "4886:64744",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-16",
+      "mode": "mask-candidate",
+      "width": 24,
+      "height": 24,
+      "nodeId": "4886:64747",
+      "imageNodeId": "I4886:64747;1:8226",
+      "sourceImageNodeId": "16133:47505",
+      "url": "https://www.figma.com/api/mcp/asset/26e52bc4-2d21-4470-9d07-86a96729d3a1.svg",
+      "masterReferenceProof": {
+        "requestedInstanceId": "4886:64747",
+        "returnedMasterId": "16133:47499",
+        "returnedMasterKey": "cf24a1c1063c4bf0d5ab604054d8a35bacee9895",
+        "sourceImageNodeId": "16133:47505",
+        "localImageNodeId": "I4886:64747;1:8226",
+        "noPathOverrides": true
+      },
+      "sourcePayload": "icon-design/asset-16.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I4886:64747;1:8226",
+            "parentId": "4886:64747",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-17",
+      "mode": "mask-candidate",
+      "width": 20,
+      "height": 20,
+      "nodeId": "5061:8618",
+      "imageNodeId": "I5061:8618;1:8189",
+      "sourceImageNodeId": "I5061:8618;1:8189",
+      "url": "https://www.figma.com/api/mcp/asset/10f182f5-f302-4e64-aca3-f2c0c79d2f1f.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-17.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I5061:8618;1:8189",
+            "parentId": "5061:8618",
+            "x": 0,
+            "y": 0,
+            "width": 20,
+            "height": 20,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-18",
+      "mode": "mask-candidate",
+      "width": 20,
+      "height": 20,
+      "nodeId": "6237:22033",
+      "imageNodeId": "I6237:22033;1:8226",
+      "sourceImageNodeId": "I6237:22033;1:8226",
+      "url": "https://www.figma.com/api/mcp/asset/d805536a-9ebf-41ae-8ed3-9bcfd234efb9.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "design/6237-22030.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I6237:22033;1:8226",
+            "parentId": "6237:22033",
+            "x": 0,
+            "y": 0,
+            "width": 20,
+            "height": 20,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-19",
+      "mode": "mask-candidate",
+      "width": 16,
+      "height": 16,
+      "nodeId": "5128:7986",
+      "imageNodeId": "I5128:7986;1:8189",
+      "sourceImageNodeId": "I5128:7986;1:8189",
+      "url": "https://www.figma.com/api/mcp/asset/6b43a939-84f5-4c08-be8b-ee9ef424b34b.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-19.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I5128:7986;1:8189",
+            "parentId": "5128:7986",
+            "x": 0,
+            "y": 0,
+            "width": 16,
+            "height": 16,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-20",
+      "mode": "mask-candidate",
+      "width": 16,
+      "height": 16,
+      "nodeId": "5128:7989",
+      "imageNodeId": "I5128:7989;1:8226",
+      "sourceImageNodeId": "I5128:7989;1:8226",
+      "url": "https://www.figma.com/api/mcp/asset/6b4b6a75-7367-4cd2-ab9c-137d1c137395.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-20.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I5128:7989;1:8226",
+            "parentId": "5128:7989",
+            "x": 0,
+            "y": 0,
+            "width": 16,
+            "height": 16,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-21",
+      "mode": "mask-candidate",
+      "width": 24,
+      "height": 24,
+      "nodeId": "4888:1883",
+      "imageNodeId": "I4888:1883;1:8189",
+      "sourceImageNodeId": "16133:59741",
+      "url": "https://www.figma.com/api/mcp/asset/5eb29b74-5a82-42cf-b7db-29a5c93f277b.svg",
+      "masterReferenceProof": {
+        "requestedInstanceId": "4888:1883",
+        "returnedMasterId": "16133:59735",
+        "returnedMasterKey": "2d0209271dff89c26938f08e61f3473af97c63f0",
+        "sourceImageNodeId": "16133:59741",
+        "localImageNodeId": "I4888:1883;1:8189",
+        "noPathOverrides": true
+      },
+      "sourcePayload": "icon-design/asset-21.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I4888:1883;1:8189",
+            "parentId": "4888:1883",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-22",
+      "mode": "mask-candidate",
+      "width": 20,
+      "height": 20,
+      "nodeId": "5061:8634",
+      "imageNodeId": "I5061:8634;1:8189",
+      "sourceImageNodeId": "I5061:8634;1:8189",
+      "url": "https://www.figma.com/api/mcp/asset/6485f44d-cee6-43b1-b887-eedb336f17a6.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-22.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I5061:8634;1:8189",
+            "parentId": "5061:8634",
+            "x": 0,
+            "y": 0,
+            "width": 20,
+            "height": 20,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-23",
+      "mode": "mask-candidate",
+      "width": 16,
+      "height": 16,
+      "nodeId": "5128:8002",
+      "imageNodeId": "I5128:8002;1:8189",
+      "sourceImageNodeId": "I5128:8002;1:8189",
+      "url": "https://www.figma.com/api/mcp/asset/e33b5138-a3e6-421a-969f-9fa4b7cf42b0.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-23.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I5128:8002;1:8189",
+            "parentId": "5128:8002",
+            "x": 0,
+            "y": 0,
+            "width": 16,
+            "height": 16,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-24",
+      "mode": "mask-candidate",
+      "width": 20,
+      "height": 20,
+      "nodeId": "12929:15906",
+      "imageNodeId": "12929:15906",
+      "sourceImageNodeId": "12929:15906",
+      "url": "https://www.figma.com/api/mcp/asset/6a1ca10d-0562-437a-9eb3-55b8eefff371.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-24.json",
+      "mappingProof": {
+        "kind": "exact-root-asset",
+        "wholeNodeEquivalent": true
+      }
+    },
+    {
+      "groupId": "asset-25",
+      "mode": "mask-candidate",
+      "width": 20,
+      "height": 20,
+      "nodeId": "12929:15909",
+      "imageNodeId": "12929:15909",
+      "sourceImageNodeId": "12929:15909",
+      "url": "https://www.figma.com/api/mcp/asset/23916565-25a0-471e-8e53-3783048afd2c.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-25.json",
+      "mappingProof": {
+        "kind": "exact-root-asset",
+        "wholeNodeEquivalent": true
+      }
+    },
+    {
+      "groupId": "asset-26",
+      "mode": "mask-candidate",
+      "width": 20,
+      "height": 20,
+      "nodeId": "12929:15918",
+      "imageNodeId": "I12929:15918;1:8189",
+      "sourceImageNodeId": "I12929:15918;1:8189",
+      "url": "https://www.figma.com/api/mcp/asset/fab4a8a0-4bba-4e68-9827-ecdd7785862b.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-26.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I12929:15918;1:8189",
+            "parentId": "12929:15918",
+            "x": 0,
+            "y": 0,
+            "width": 20,
+            "height": 20,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-27",
+      "mode": "mask-candidate",
+      "width": 20,
+      "height": 20,
+      "nodeId": "12929:15921",
+      "imageNodeId": "I12929:15921;1:8226",
+      "sourceImageNodeId": "I12929:15921;1:8226",
+      "url": "https://www.figma.com/api/mcp/asset/1f9d3401-835b-4ccf-912d-87cce8a670cb.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-27.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I12929:15921;1:8226",
+            "parentId": "12929:15921",
+            "x": 0,
+            "y": 0,
+            "width": 20,
+            "height": 20,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-28",
+      "mode": "mask-candidate",
+      "width": 20,
+      "height": 20,
+      "nodeId": "12929:15964",
+      "imageNodeId": "I12929:15964;1:8226",
+      "sourceImageNodeId": "I12929:15964;1:8226",
+      "url": "https://www.figma.com/api/mcp/asset/36da0dd9-4ff6-47c4-99ef-d7b0992fe8cb.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-28.json",
+      "mappingProof": {
+        "kind": "same-size-glyph-with-native-wrapper-paint",
+        "wholeNodeEquivalent": false,
+        "chain": [
+          {
+            "nodeId": "I12929:15964;1:8226",
+            "parentId": "12929:15964",
+            "x": 0,
+            "y": 0,
+            "width": 20,
+            "height": 20,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": "12929:15964"
+      }
+    },
+    {
+      "groupId": "asset-29",
+      "mode": "mask-candidate",
+      "width": 20,
+      "height": 20,
+      "nodeId": "12936:39599",
+      "imageNodeId": "I12936:39599;1:8226",
+      "sourceImageNodeId": "I12936:39599;1:8226",
+      "url": "https://www.figma.com/api/mcp/asset/25c9a33f-abc8-48ee-8072-d2abf2186c74.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-29.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I12936:39599;1:8226",
+            "parentId": "12936:39599",
+            "x": 0,
+            "y": 0,
+            "width": 20,
+            "height": 20,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-30",
+      "mode": "mask-candidate",
+      "width": 24,
+      "height": 24,
+      "nodeId": "12932:597021",
+      "imageNodeId": "I12932:597021;1:8226",
+      "sourceImageNodeId": "I12932:597021;1:8226",
+      "url": "https://www.figma.com/api/mcp/asset/b365d318-fda7-4b46-9a77-5a57d81b0a88.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-30.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I12932:597021;1:8226",
+            "parentId": "12932:597021",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-31",
+      "mode": "mask-candidate",
+      "width": 16,
+      "height": 16,
+      "nodeId": "12930:16832",
+      "imageNodeId": "I12930:16832;1:8226",
+      "sourceImageNodeId": "I12930:16832;1:8226",
+      "url": "https://www.figma.com/api/mcp/asset/fa472273-ad24-4a17-9735-08c51459755e.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-31.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I12930:16832;1:8226",
+            "parentId": "12930:16832",
+            "x": 0,
+            "y": 0,
+            "width": 16,
+            "height": 16,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-32",
+      "mode": "mask-candidate",
+      "width": 16,
+      "height": 16,
+      "nodeId": "12230:524316",
+      "imageNodeId": "I12230:524316;1:8226",
+      "sourceImageNodeId": "I12230:524316;1:8226",
+      "url": "https://www.figma.com/api/mcp/asset/b4fb10b5-9427-4d10-a246-c5d7ee400069.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-32.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I12230:524316;1:8226",
+            "parentId": "12230:524316",
+            "x": 0,
+            "y": 0,
+            "width": 16,
+            "height": 16,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-33",
+      "mode": "mask-candidate",
+      "width": 16,
+      "height": 16,
+      "nodeId": "12932:598077",
+      "imageNodeId": "I12932:598077;1:8226",
+      "sourceImageNodeId": "I12932:598077;1:8226",
+      "url": "https://www.figma.com/api/mcp/asset/6f260985-c321-49bd-a3f5-864f119a890b.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-33.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I12932:598077;1:8226",
+            "parentId": "12932:598077",
+            "x": 0,
+            "y": 0,
+            "width": 16,
+            "height": 16,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-34",
+      "mode": "mask-candidate",
+      "width": 16,
+      "height": 16,
+      "nodeId": "12936:38091",
+      "imageNodeId": "I12936:38091;1:8226",
+      "sourceImageNodeId": "I12936:38091;1:8226",
+      "url": "https://www.figma.com/api/mcp/asset/f5445366-388c-491c-9ca0-7d535ef8d4ef.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-34.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I12936:38091;1:8226",
+            "parentId": "12936:38091",
+            "x": 0,
+            "y": 0,
+            "width": 16,
+            "height": 16,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-35",
+      "mode": "mask-candidate",
+      "width": 16,
+      "height": 16,
+      "nodeId": "12936:35466",
+      "imageNodeId": "I12936:35466;1:8226",
+      "sourceImageNodeId": "I12936:35466;1:8226",
+      "url": "https://www.figma.com/api/mcp/asset/802b5728-0fb0-4409-b3bf-1406fd3de81f.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-35.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I12936:35466;1:8226",
+            "parentId": "12936:35466",
+            "x": 0,
+            "y": 0,
+            "width": 16,
+            "height": 16,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-36",
+      "mode": "mask-candidate",
+      "width": 16,
+      "height": 16,
+      "nodeId": "12932:586390",
+      "imageNodeId": "I12932:586390;1:8226",
+      "sourceImageNodeId": "I12932:586390;1:8226",
+      "url": "https://www.figma.com/api/mcp/asset/69fad8d9-875a-4e51-bb3d-618b0bb83c99.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-36.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I12932:586390;1:8226",
+            "parentId": "12932:586390",
+            "x": 0,
+            "y": 0,
+            "width": 16,
+            "height": 16,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    },
+    {
+      "groupId": "asset-37",
+      "mode": "mask-candidate",
+      "width": 24,
+      "height": 24,
+      "nodeId": "12932:17926",
+      "imageNodeId": "I12932:17926;1:8189",
+      "sourceImageNodeId": "I12932:17926;1:8189",
+      "url": "https://www.figma.com/api/mcp/asset/2361d94f-d642-4ce7-84de-abc02523b8ab.svg",
+      "masterReferenceProof": null,
+      "sourcePayload": "icon-design/asset-37.json",
+      "mappingProof": {
+        "kind": "same-size-zero-offset-sole-transparent-chain",
+        "wholeNodeEquivalent": true,
+        "chain": [
+          {
+            "nodeId": "I12932:17926;1:8189",
+            "parentId": "12932:17926",
+            "x": 0,
+            "y": 0,
+            "width": 24,
+            "height": 24,
+            "rotation": 0,
+            "opacity": 1
+          }
+        ],
+        "wrapperPaintOwner": null
+      }
+    }
+  ],
+  "missing": [],
+  "totalGroups": 38,
+  "mappedGroups": 38
+}

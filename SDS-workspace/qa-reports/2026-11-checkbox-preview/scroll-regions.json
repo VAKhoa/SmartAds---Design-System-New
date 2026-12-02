@@ -1,0 +1,321 @@
+{
+ "1440 primitive-checkbox": {
+  "docExtra": 0,
+  "scrollers": [],
+  "regions": [],
+  "tabbables": 0,
+  "inputsNotInert": 0,
+  "pageExtra": 0
+ },
+ "1440 _input-checkbox": {
+  "docExtra": 0,
+  "scrollers": [],
+  "regions": [
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=md · Flip Checkbox=Left · khung 324 × 36 · class sa-checkbox (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 0
+   },
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=md · Flip Checkbox=Right · khung 324 × 36 · class sa-checkbox sa-checkbox--flip (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 0
+   },
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=lg · Flip Checkbox=Left · khung 328 × 38 · class sa-checkbox sa-checkbox--xl (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 0
+   },
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=lg · Flip Checkbox=Right · khung 328 × 38 · class sa-checkbox sa-checkbox--xl sa-checkbox--flip (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 0
+   }
+  ],
+  "tabbables": 4,
+  "inputsNotInert": 0,
+  "pageExtra": 0
+ },
+ "1440 Ví dụ trong bài": {
+  "docExtra": 0,
+  "scrollers": [],
+  "regions": [
+   {
+    "cls": "pv-example",
+    "tabindex": "0",
+    "name": "Ví dụ trong bài, cuộn ngang nếu rộng hơn khung xem",
+    "extra": 0
+   }
+  ],
+  "tabbables": 1,
+  "inputsNotInert": 0,
+  "pageExtra": 0
+ },
+ "768 primitive-checkbox": {
+  "docExtra": 0,
+  "scrollers": [],
+  "regions": [],
+  "tabbables": 0,
+  "inputsNotInert": 0,
+  "pageExtra": 0
+ },
+ "768 _input-checkbox": {
+  "docExtra": 0,
+  "scrollers": [],
+  "regions": [
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=md · Flip Checkbox=Left · khung 324 × 36 · class sa-checkbox (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 0
+   },
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=md · Flip Checkbox=Right · khung 324 × 36 · class sa-checkbox sa-checkbox--flip (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 0
+   },
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=lg · Flip Checkbox=Left · khung 328 × 38 · class sa-checkbox sa-checkbox--xl (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 0
+   },
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=lg · Flip Checkbox=Right · khung 328 × 38 · class sa-checkbox sa-checkbox--xl sa-checkbox--flip (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 0
+   }
+  ],
+  "tabbables": 4,
+  "inputsNotInert": 0,
+  "pageExtra": 0
+ },
+ "768 Ví dụ trong bài": {
+  "docExtra": 0,
+  "scrollers": [],
+  "regions": [
+   {
+    "cls": "pv-example",
+    "tabindex": "0",
+    "name": "Ví dụ trong bài, cuộn ngang nếu rộng hơn khung xem",
+    "extra": 0
+   }
+  ],
+  "tabbables": 1,
+  "inputsNotInert": 0,
+  "pageExtra": 0
+ },
+ "390 primitive-checkbox": {
+  "docExtra": 0,
+  "scrollers": [],
+  "regions": [],
+  "tabbables": 0,
+  "inputsNotInert": 0,
+  "pageExtra": 0
+ },
+ "390 _input-checkbox": {
+  "docExtra": 0,
+  "scrollers": [
+   {
+    "cls": "pv-labeled",
+    "extra": 6,
+    "role": "region",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=md · Flip Checkbox=Left · khung 324 × 36 · class sa-checkbox (cuộn ngang nếu rộng hơn khung xem)",
+    "ox": "auto"
+   },
+   {
+    "cls": "pv-labeled",
+    "extra": 6,
+    "role": "region",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=md · Flip Checkbox=Right · khung 324 × 36 · class sa-checkbox sa-checkbox--flip (cuộn ngang nếu rộng hơn khung xem)",
+    "ox": "auto"
+   },
+   {
+    "cls": "pv-labeled",
+    "extra": 6,
+    "role": "region",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=lg · Flip Checkbox=Left · khung 328 × 38 · class sa-checkbox sa-checkbox--xl (cuộn ngang nếu rộng hơn khung xem)",
+    "ox": "auto"
+   },
+   {
+    "cls": "pv-labeled",
+    "extra": 6,
+    "role": "region",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=lg · Flip Checkbox=Right · khung 328 × 38 · class sa-checkbox sa-checkbox--xl sa-checkbox--flip (cuộn ngang nếu rộng hơn khung xem)",
+    "ox": "auto"
+   }
+  ],
+  "regions": [
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=md · Flip Checkbox=Left · khung 324 × 36 · class sa-checkbox (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 6
+   },
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=md · Flip Checkbox=Right · khung 324 × 36 · class sa-checkbox sa-checkbox--flip (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 6
+   },
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=lg · Flip Checkbox=Left · khung 328 × 38 · class sa-checkbox sa-checkbox--xl (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 6
+   },
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=lg · Flip Checkbox=Right · khung 328 × 38 · class sa-checkbox sa-checkbox--xl sa-checkbox--flip (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 6
+   }
+  ],
+  "tabbables": 4,
+  "inputsNotInert": 0,
+  "pageExtra": 0
+ },
+ "390 Ví dụ trong bài": {
+  "docExtra": 0,
+  "scrollers": [],
+  "regions": [
+   {
+    "cls": "pv-example",
+    "tabindex": "0",
+    "name": "Ví dụ trong bài, cuộn ngang nếu rộng hơn khung xem",
+    "extra": 0
+   }
+  ],
+  "tabbables": 1,
+  "inputsNotInert": 0,
+  "pageExtra": 0
+ },
+ "320 primitive-checkbox": {
+  "docExtra": 0,
+  "scrollers": [],
+  "regions": [],
+  "tabbables": 0,
+  "inputsNotInert": 0,
+  "pageExtra": 0
+ },
+ "320 _input-checkbox": {
+  "docExtra": 0,
+  "scrollers": [
+   {
+    "cls": "pv-labeled",
+    "extra": 76,
+    "role": "region",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=md · Flip Checkbox=Left · khung 324 × 36 · class sa-checkbox (cuộn ngang nếu rộng hơn khung xem)",
+    "ox": "auto"
+   },
+   {
+    "cls": "pv-labeled",
+    "extra": 76,
+    "role": "region",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=md · Flip Checkbox=Right · khung 324 × 36 · class sa-checkbox sa-checkbox--flip (cuộn ngang nếu rộng hơn khung xem)",
+    "ox": "auto"
+   },
+   {
+    "cls": "pv-labeled",
+    "extra": 76,
+    "role": "region",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=lg · Flip Checkbox=Left · khung 328 × 38 · class sa-checkbox sa-checkbox--xl (cuộn ngang nếu rộng hơn khung xem)",
+    "ox": "auto"
+   },
+   {
+    "cls": "pv-labeled",
+    "extra": 76,
+    "role": "region",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=lg · Flip Checkbox=Right · khung 328 × 38 · class sa-checkbox sa-checkbox--xl sa-checkbox--flip (cuộn ngang nếu rộng hơn khung xem)",
+    "ox": "auto"
+   }
+  ],
+  "regions": [
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=md · Flip Checkbox=Left · khung 324 × 36 · class sa-checkbox (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 76
+   },
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=md · Flip Checkbox=Right · khung 324 × 36 · class sa-checkbox sa-checkbox--flip (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 76
+   },
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=lg · Flip Checkbox=Left · khung 328 × 38 · class sa-checkbox sa-checkbox--xl (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 76
+   },
+   {
+    "cls": "pv-labeled",
+    "tabindex": "0",
+    "name": "Có nhãn · Size=lg · Flip Checkbox=Right · khung 328 × 38 · class sa-checkbox sa-checkbox--xl sa-checkbox--flip (cuộn ngang nếu rộng hơn khung xem)",
+    "extra": 76
+   }
+  ],
+  "tabbables": 4,
+  "inputsNotInert": 0,
+  "pageExtra": 0
+ },
+ "320 Ví dụ trong bài": {
+  "docExtra": 0,
+  "scrollers": [
+   {
+    "cls": "pv-example",
+    "extra": 70,
+    "role": "region",
+    "tabindex": "0",
+    "name": "Ví dụ trong bài, cuộn ngang nếu rộng hơn khung xem",
+    "ox": "auto"
+   }
+  ],
+  "regions": [
+   {
+    "cls": "pv-example",
+    "tabindex": "0",
+    "name": "Ví dụ trong bài, cuộn ngang nếu rộng hơn khung xem",
+    "extra": 70
+   }
+  ],
+  "tabbables": 1,
+  "inputsNotInert": 0,
+  "pageExtra": 0
+ },
+ "kbd Ví dụ trong bài": {
+  "cls": "pv-example",
+  "name": "Ví dụ trong bài, cuộn ngang nếu rộng hơn khung xem",
+  "outline": "solid 2px rgb(0, 120, 215)",
+  "offset": "2px",
+  "fv": true,
+  "before": 0,
+  "after": 70,
+  "max": 70
+ },
+ "kbd _input-checkbox": {
+  "cls": "pv-labeled",
+  "name": "Có nhãn · Size=md · Flip Checkbox=Left · khung 324 × 36 · class sa-checkbox (cuộn ngang nếu rộng hơn khung xem)",
+  "outline": "solid 2px rgb(0, 120, 215)",
+  "offset": "2px",
+  "fv": true,
+  "before": 0,
+  "after": 76,
+  "max": 76
+ }
+}

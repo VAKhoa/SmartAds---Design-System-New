@@ -1,0 +1,64 @@
+{
+  "largest": [
+    {
+      "file": "SDS-docs\\website\\src\\data\\button-source.json",
+      "Length": 7339142
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\button-source.json",
+      "Length": 7339142
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\out\\button-source.partial.json",
+      "Length": 7337794
+    },
+    {
+      "file": "SDS-docs\\website\\public\\brand\\logo-library\\175-type-zalo.svg",
+      "Length": 7227783
+    },
+    {
+      "file": "SDS-docs\\website\\public\\brand\\logo-library\\177-type-phone-call.svg",
+      "Length": 7023515
+    },
+    {
+      "file": "SDS-docs\\website\\public\\brand\\logo-library\\176-type-messager.svg",
+      "Length": 6296290
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-avatar-preview\\out\\final-page-1440-full.png",
+      "Length": 4878444
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-avatar-preview\\out\\figma11-page-1440-full.png",
+      "Length": 4458327
+    },
+    {
+      "file": "SDS-docs\\website\\public\\brand\\logo-library\\047-logo-logo-phuchung-color-root-false.svg",
+      "Length": 4355448
+    },
+    {
+      "file": "SDS-docs\\website\\public\\brand\\logo-library\\063-logo-logo-phuchung-color-root-true.svg",
+      "Length": 4355418
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-button-component\\source\\asset-slots-proof.json",
+      "Length": 4089798
+    },
+    {
+      "file": "SDS-workspace\\ui-builds\\2026-11-avatar-preview\\out\\fix-page-1440-full.png",
+      "Length": 3978392
+    }
+  ],
+  "localLinks": [
+    {
+      "file": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\.agents\\skills",
+      "target": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\skills-source",
+      "exists": true
+    },
+    {
+      "file": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\.claude\\skills",
+      "target": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\skills-source",
+      "exists": true
+    }
+  ]
+}

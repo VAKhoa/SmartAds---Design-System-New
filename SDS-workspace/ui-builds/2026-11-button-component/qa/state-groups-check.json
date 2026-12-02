@@ -1,0 +1,33 @@
+{
+  "sourceDate": "2026-11-27",
+  "checkedAt": "2026-11-30T01:47:08.598Z",
+  "verdict": "PASS",
+  "groups": 608,
+  "stateVariants": 3040,
+  "helpers": [
+    "11120:388565",
+    "11120:388572",
+    "11074:26282",
+    "11074:26285",
+    "11074:26284"
+  ],
+  "errors": [],
+  "bySet": {
+    "button-main-system": {
+      "variants": 1440,
+      "stateGroups": 288
+    },
+    "Interaction": {
+      "variants": 2,
+      "stateGroups": 0
+    },
+    "_focus-ring": {
+      "variants": 3,
+      "stateGroups": 0
+    },
+    "button-state": {
+      "variants": 1600,
+      "stateGroups": 320
+    }
+  }
+}

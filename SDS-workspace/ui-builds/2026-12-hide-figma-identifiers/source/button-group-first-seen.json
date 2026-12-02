@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-02T01:46:09.915Z",
+  "scope": "First-seen metadata for user-added Button Group after original18-article baseline; no before/after gate or content/source validation claim",
+  "file": "SDS-docs/content/pages/components/button-group.md",
+  "sha256": "dfa4b028395f05a426926f9e47a4183953ba9f9c28695038dd7908e8a38af54d",
+  "fenceCount": 0,
+  "fenceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "tableRowCount": 76,
+  "tableRowsSha256": "e45bd7a6bf738bb3b87a6317ee99a4ffa6fc1516bd44a66097702c783c295639",
+  "figmaHrefs": [
+    "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=11666-23704&m=dev",
+    "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=6831-117605&m=dev"
+  ],
+  "markers": [
+    "<!-- sds-playground -->",
+    "<!-- sds-variants -->",
+    "<!-- sds-examples -->",
+    "<!-- sds-component-source -->"
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "at": "2026-12-02T07:16:42.366Z",
+  "verdict": "PASS",
+  "method": "Independent from display registry: generated HTML text/code/readable attributes plus numeric/property/qualified-ID patterns and raw-Markdown typed hash provenance. href/src/data attrs excluded; no blanket numeric or checksum removal.",
+  "counts": {
+    "documents": 19,
+    "rawOpaqueReferences": 30,
+    "uniqueTypedHashes": 26,
+    "residuals": 0,
+    "unclassifiedOpaque": 0,
+    "preservedValueChecks": 2,
+    "preservedValueFailures": 0
+  },
+  "records": [
+    {
+      "file": "index.md",
+      "href": "/",
+      "htmlSha256": "03535e7005e2c97e16220ca7160718a2a905ac9297909aa3c895b3c3d7ddba0e",
+      "chars": 2345,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "introduction/design-system.md",
+      "href": "/introduction/design-system/",
+      "htmlSha256": "99bd7228a46f3b7b48f7383463b7215d32ceb35357567ee8a4f9c020108bd903",
+      "chars": 1555,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "introduction/principles.md",
+      "href": "/introduction/principles/",
+      "htmlSha256": "ae0cae4ae24efe387f14a29fe3a858b414c50cd8a592b1d8e21a0e337717cf0e",
+      "chars": 1351,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "introduction/getting-started.md",
+      "href": "/introduction/getting-started/",
+      "htmlSha256": "7b89d101b7db0036361216be2a9740cbd70782bba48034bc4478eff0144fc9e9",
+      "chars": 1508,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "introduction/ai-agents.md",
+      "href": "/introduction/ai-agents/",
+      "htmlSha256": "4d3b5b2c32e0c69707d381668405360c58d0ce64ac402fa0e5c730c218c37471",
+      "chars": 5539,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "introduction/faq.md",
+      "href": "/introduction/faq/",
+      "htmlSha256": "716de9528ab7c330cd80d06840416ead317f89ea162256d7afa1ecdf8d7cc239",
+      "chars": 2677,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "introduction/glossary.md",
+      "href": "/introduction/glossary/",
+      "htmlSha256": "1c95d3c369b67437c7b0f4c9e83ba6ca54ae4a84aee5ea7140192c15bf8ca161",
+      "chars": 11162,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "foundation/sds-color.md",
+      "href": "/foundation/colors/",
+      "htmlSha256": "8656e13d1180139b5c574b83d4628399747c85d3d70392bccf82d50f9fdead10",
+      "chars": 49164,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "foundation/typography.md",
+      "href": "/foundation/typography/",
+      "htmlSha256": "7a0954d1542814a48b89380c4b424be9c04b834bed0bf2bd825a8c13b9bc7d8f",
+      "chars": 11059,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "foundation/spacing.md",
+      "href": "/foundation/spacing/",
+      "htmlSha256": "e3ab8c25d09d78d57efec22e35d0fbc60894dff03d5f81216547fc4eade19ab9",
+      "chars": 11028,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "foundation/layout.md",
+      "href": "/foundation/layout/",
+      "htmlSha256": "bb0d0b80fd23db1825acdabbf5f2d94b4639ebdb69d57e787906191bd696c815",
+      "chars": 14763,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "foundation/icons.md",
+      "href": "/foundation/icons/",
+      "htmlSha256": "e17669377c488b9259041ecc018d50e853b7eaf15c365e2b474cd5050bb17e03",
+      "chars": 7159,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "foundation/logo.md",
+      "href": "/foundation/logo/",
+      "htmlSha256": "1f352aac50c8d94a96333dd70a08e77bc159554d5c4fcc55eca033eeee214d15",
+      "chars": 4355,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "components/button.md",
+      "href": "/components/button/",
+      "htmlSha256": "1ce75240b7fb60d4e911f258f1fefd401e15f8e24204591c97f4eeadc7a37c7a",
+      "chars": 21045,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "components/button-group.md",
+      "href": "/components/button-group/",
+      "htmlSha256": "9af4870690ce85406a65906ee276c4ab722c4bb06c9a45eba9cb78d71030ccbc",
+      "chars": 14902,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "components/checkbox.md",
+      "href": "/components/checkbox/",
+      "htmlSha256": "b70a6b7b6c13ddef3617a110cc995a9cdbaf7e267c2ab7f3ebe448b278e485e6",
+      "chars": 58364,
+      "findings": [],
+      "preservedValues": [
+        {
+          "value": "khớp Figma 1:1",
+          "reason": "Meaningful comparison ratio in authored prose",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "file": "components/radio-button.md",
+      "href": "/components/radio-button/",
+      "htmlSha256": "c5e92b98f50594cf748bc0b65c559df83d0d2e1d21f6049d0c3e1800d35ac317",
+      "chars": 11809,
+      "findings": [],
+      "preservedValues": []
+    },
+    {
+      "file": "components/avatar.md",
+      "href": "/components/avatar/",
+      "htmlSha256": "f63c1f2cc9ba4fdcb91e99452b0ca7c7dcf0724540816098a9eae2bb6765a5e6",
+      "chars": 65732,
+      "findings": [],
+      "preservedValues": [
+        {
+          "value": "khớp Figma 1:1",
+          "reason": "Meaningful comparison ratio in authored prose",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "file": "resource/figma.md",
+      "href": "/resource/figma/",
+      "htmlSha256": "297f5a05131c8af2afb57cc3a917f9fb8f022a8202f622dd12bf9756ca9fcac6",
+      "chars": 870,
+      "findings": [],
+      "preservedValues": []
+    }
+  ],
+  "opaqueSource": [
+    {
+      "file": "foundation/typography.md",
+      "value": "5adbb060322ac713b01d0fcc8cd36d42865ec06",
+      "type": "qualified variable/style identifier",
+      "context": "| `Brand/Display-2xl/*` | 80px | 120% | `1.2` | `Brand/Display-2xl/Regular`: `S:5adbb060322ac713b01d0fcc8cd36d42865ec06,` | | `Brand/Display-xl/*` | 60px | 120% | `1.2` | `Brand/Display-xl/Regular`: "
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "513bac6b36418c039b62b0e68d7996c7d84154d9",
+      "type": "qualified variable/style identifier",
+      "context": "| | `Brand/Display-xl/*` | 60px | 120% | `1.2` | `Brand/Display-xl/Regular`: `S:513bac6b36418c039b62b0e68d7996c7d84154d9,` | | `Brand/Display-lg/*` | 48px | 120% | `1.2` | `Brand/Display-lg/Regular`: "
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "5bf96ab2c4acdc89112db491da63013c70c33528",
+      "type": "qualified variable/style identifier",
+      "context": "| | `Brand/Display-lg/*` | 48px | 120% | `1.2` | `Brand/Display-lg/Regular`: `S:5bf96ab2c4acdc89112db491da63013c70c33528,` | | `Brand/Display-md/*` | 40px | 120% | `1.2` | `Brand/Display-md/Regular`: "
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "fb18d5d3689fe0e44fcfe90f35e0b3c5c05ae489",
+      "type": "qualified variable/style identifier",
+      "context": "| | `Brand/Display-md/*` | 40px | 120% | `1.2` | `Brand/Display-md/Regular`: `S:fb18d5d3689fe0e44fcfe90f35e0b3c5c05ae489,` | | `Brand/Display-sm/*` | 32px | 120% | `1.2` | `Brand/Display-sm/Regular`: "
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "ed7816188423dd3fc997f1833e3a1b4519314856",
+      "type": "qualified variable/style identifier",
+      "context": "| | `Brand/Display-sm/*` | 32px | 120% | `1.2` | `Brand/Display-sm/Regular`: `S:ed7816188423dd3fc997f1833e3a1b4519314856,` | | `Brand/Display-xs/*` | 28px | 120%; **Bold = AUTO** | `1.2`; **Bold = `no"
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "167e0ca8b2ed21371d69aeff68d402c43e09df55",
+      "type": "qualified variable/style identifier",
+      "context": "20%; **Bold = AUTO** | `1.2`; **Bold = `normal`** | `Brand/Display-xs/Bold`: `S:167e0ca8b2ed21371d69aeff68d402c43e09df55,` | | `Brand/Body-xl/*` | 24px | AUTO | `normal` | `Brand/Body-xl/Semi`: `S:ddb"
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "ddb784087e360e74426a2c4394d9b80f93e98a76",
+      "type": "qualified variable/style identifier",
+      "context": "f55,` | | `Brand/Body-xl/*` | 24px | AUTO | `normal` | `Brand/Body-xl/Semi`: `S:ddb784087e360e74426a2c4394d9b80f93e98a76,` | | `Brand/Body-lg/*` | 20px | 120% | `1.2` | `Brand/Body-lg/Regular`: `S:155"
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "1559db1735cb8ff601ef54df41ecd15f46388151",
+      "type": "qualified variable/style identifier",
+      "context": "a76,` | | `Brand/Body-lg/*` | 20px | 120% | `1.2` | `Brand/Body-lg/Regular`: `S:1559db1735cb8ff601ef54df41ecd15f46388151,` | | `Brand/Body-md/*` | 18px | 120% | `1.2` | `Brand/Body-md/Regular`: `S:0ed"
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "0ed2258c378f6b602027c49b5ffecfe8893ce99d",
+      "type": "qualified variable/style identifier",
+      "context": "151,` | | `Brand/Body-md/*` | 18px | 120% | `1.2` | `Brand/Body-md/Regular`: `S:0ed2258c378f6b602027c49b5ffecfe8893ce99d,` | | `Brand/Body-sm/*` | 16px | 120% | `1.2` | `Brand/Body-sm/Regular`: `S:939"
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "939a069401f6cadc4f4ee43177ca87c7fe47db03",
+      "type": "qualified variable/style identifier",
+      "context": "99d,` | | `Brand/Body-sm/*` | 16px | 120% | `1.2` | `Brand/Body-sm/Regular`: `S:939a069401f6cadc4f4ee43177ca87c7fe47db03,` | | `Brand/Body-xs/*` | 14px | 120% | `1.2` | `Brand/Body-xs/Regular`: `S:90b"
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "90b40f75ada5c72c48f665ca52b50ffe94a0a4fe",
+      "type": "qualified variable/style identifier",
+      "context": "b03,` | | `Brand/Body-xs/*` | 14px | 120% | `1.2` | `Brand/Body-xs/Regular`: `S:90b40f75ada5c72c48f665ca52b50ffe94a0a4fe,` | | `Brand/Microscope/*` | 13px | 120% | `1.2` | `Brand/Microscope/Regular`: "
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "5fd11227e100608895aa1f982e67b5e4a4ccc19f",
+      "type": "qualified variable/style identifier",
+      "context": "| | `Brand/Microscope/*` | 13px | 120% | `1.2` | `Brand/Microscope/Regular`: `S:5fd11227e100608895aa1f982e67b5e4a4ccc19f,` | | `Brand/Body-caption/*` | 12px | 120% | `1.2` | `Brand/Body-caption/Regula"
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "868ad855b2a11665c24f9a4b409452871d32b07e",
+      "type": "qualified variable/style identifier",
+      "context": "`Brand/Body-caption/*` | 12px | 120% | `1.2` | `Brand/Body-caption/Regular`: `S:868ad855b2a11665c24f9a4b409452871d32b07e,` | | `Brand/Body-caption-sub/*` | 11px | 110% | `1.1` | `Brand/Body-caption-su"
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "cd6f976a7c5a9fd336958c6538084a55cdd28104",
+      "type": "qualified variable/style identifier",
+      "context": "ody-caption-sub/*` | 11px | 110% | `1.1` | `Brand/Body-caption-sub/Regular`: `S:cd6f976a7c5a9fd336958c6538084a55cdd28104,` | | `Brand/Tini/*` | 10px | 120% | `1.2` | `Brand/Tini/Regular`: `S:f61e69195"
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "f61e691953813a3a9420b9ade0bf6ae78094818e",
+      "type": "qualified variable/style identifier",
+      "context": "5cdd28104,` | | `Brand/Tini/*` | 10px | 120% | `1.2` | `Brand/Tini/Regular`: `S:f61e691953813a3a9420b9ade0bf6ae78094818e,` | Hai style bổ sung `Brand/Microscope/Semi Balance` (13px, 600, 120%) và `Br"
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "a2a0463c0c370790334972d0b13a83e162f26071",
+      "type": "qualified variable/style identifier",
+      "context": "heo Figma, chưa tự sửa thành `Tiny`. ## Code và Ads styles `Code/Regular` (`S:a2a0463c0c370790334972d0b13a83e162f26071,`) dùng **DM Mono Regular 12px**, line-height **140% = 1.4**, letter-spacing **"
+    },
+    {
+      "file": "foundation/typography.md",
+      "value": "939a069401f6cadc4f4ee43177ca87c7fe47db03",
+      "type": "qualified variable/style identifier",
+      "context": "ải class hay token CSS chính thức của SDS: ```css /* Brand/Body-sm/Regular · S:939a069401f6cadc4f4ee43177ca87c7fe47db03, */ .example-body-sm { font-family: \"Public Sans\", sans-serif; font-size: 1"
+    },
+    {
+      "file": "foundation/layout.md",
+      "value": "308be77502ea63d1b71dfc40be0a3c6e1d3416be",
+      "type": "qualified variable/style identifier",
+      "context": " nhận ngưỡng chuyển layout. | | Lưới cột | Grid style `Grid/Body Layout`, ID `S:308be77502ea63d1b71dfc40be0a3c6e1d3416be,` | Chưa chứng minh style áp dụng cho mọi màn hoặc mọi mode. | | Sidebar | Hai "
+    },
+    {
+      "file": "foundation/layout.md",
+      "value": "308be77502ea63d1b71dfc40be0a3c6e1d3416be",
+      "type": "qualified variable/style identifier",
+      "context": "ut Style **`Grid/Body Layout`** ở `variable-figma-export/styles.json` có ID `S:308be77502ea63d1b71dfc40be0a3c6e1d3416be,`. Lớp `COLUMNS` chính lưu **12 cột**, alignment **`STRETCH`**, gutter **12px**"
+    },
+    {
+      "file": "foundation/layout.md",
+      "value": "3b2f566bd8fb484a669b8a1a1ed688454893cce9",
+      "type": "qualified variable/style identifier",
+      "context": "Một cột STRETCH offset 20px, gutter 20px; mép cột 20px; mép hàng 12px/20px | `S:3b2f566bd8fb484a669b8a1a1ed688454893cce9,` | | `Grid/Sidebar` | Một cột STRETCH offset 10px, gutter 20px; mép cột 10px; "
+    },
+    {
+      "file": "foundation/layout.md",
+      "value": "2757315024a19343839a9da154d938fbd97acf2c",
+      "type": "qualified variable/style identifier",
+      "context": "r` | Một cột STRETCH offset 10px, gutter 20px; mép cột 10px; mép hàng 16px | `S:2757315024a19343839a9da154d938fbd97acf2c,` | | `Grid/Body Content` | Chỉ có mép hàng trên/dưới 20px; không có lớp cột tr"
+    },
+    {
+      "file": "foundation/layout.md",
+      "value": "5c2c2375d26b094b8be0f53221bae6cc11f776d4",
+      "type": "qualified variable/style identifier",
+      "context": "dy Content` | Chỉ có mép hàng trên/dưới 20px; không có lớp cột trong style | `S:5c2c2375d26b094b8be0f53221bae6cc11f776d4,` | | `Grid/Creative` | Mép hàng trên/dưới 20px và mép cột trái/phải 20px; khôn"
+    },
+    {
+      "file": "foundation/layout.md",
+      "value": "e2dc01ef90d587a7838fedccaa8c25362c30ebf0",
+      "type": "qualified variable/style identifier",
+      "context": "p hàng trên/dưới 20px và mép cột trái/phải 20px; không có lưới cột STRETCH | `S:e2dc01ef90d587a7838fedccaa8c25362c30ebf0,` | **Phạm vi áp dụng:** bảng trên chứng minh một grid style tồn tại trong fil"
+    },
+    {
+      "file": "components/button.md",
+      "value": "33af805db07802bd30a1e53fff341697925f05d6",
+      "type": "qualified variable/style identifier",
+      "context": "riableID:4754:32687` | `spacing/sm` | `--sa-spacing-sm` | A | 8 | | `VariableID:33af805db07802bd30a1e53fff341697925f05d6/9700:83` | `Text/text-white-on-color` | `--sa-text-text-white-on-color` | NOT_F"
+    },
+    {
+      "file": "components/button.md",
+      "value": "9cc60f902feddd6d3a7b156ac0ca62b2f0197288",
+      "type": "qualified variable/style identifier",
+      "context": "b` | `--sa-component-button-border-secondary-sub` | B | #CBCFD3 | | `VariableID:9cc60f902feddd6d3a7b156ac0ca62b2f0197288/15669:265` | `component/icon/common/primary-green` | `--sa-component-icon-commo"
+    },
+    {
+      "file": "components/button.md",
+      "value": "00cbad29e66150dee4837b2fd44ade72657406f0",
+      "type": "qualified variable/style identifier",
+      "context": "ay` | `--sa-component-icon-common-secondary-gray` | E | #9EA1A5 | | `VariableID:00cbad29e66150dee4837b2fd44ade72657406f0/16211:501` | `Primary/Normal` | `--sa-primary-normal` | NOT_FOUND | #0066FF | |"
+    },
+    {
+      "file": "components/checkbox.md",
+      "value": "d0332892173773e85560a15440f9017ae8ef6c1b",
+      "type": "qualified variable/style identifier",
+      "context": " | Dấu tích (Default, Hover, Focus) | `Colors/Foreground/fg-white` (`VariableID:d0332892173773e85560a15440f9017ae8ef6c1b/6668:213`, collection \"1. Color modes\", **remote**, alias `Colors/Base/white`) "
+    },
+    {
+      "file": "components/checkbox.md",
+      "value": "d0332892173773e85560a15440f9017ae8ef6c1b",
+      "type": "qualified variable/style identifier",
+      "context": "ận)* Dấu tích gắn variable **remote** `Colors/Foreground/fg-white` (`VariableID:d0332892173773e85560a15440f9017ae8ef6c1b/6668:213`, collection \"1. Color modes\"), không có trong snapshot; dấu trừ và ch"
+    },
+    {
+      "file": "components/avatar.md",
+      "value": "85d4b947ec9772d4555bb13547f15687c74caa79",
+      "type": "imageHash",
+      "context": " dùng **cùng một ảnh mẫu** 400 × 400 (image fill, `scaleMode: FILL`, imageHash `85d4b947ec9772d4555bb13547f15687c74caa79`, ví dụ layer ellipse `519:3243`). Bài không kèm ảnh trong code bàn giao; viewe"
+    },
+    {
+      "file": "components/avatar.md",
+      "value": "9cc60f902feddd6d3a7b156ac0ca62b2f0197288",
+      "type": "qualified variable/style identifier",
+      "context": "rong `icon-verified` (kiểm ở `6197:174047`) gắn variable **remote** `VariableID:9cc60f902feddd6d3a7b156ac0ca62b2f0197288/15669:265` (`component/icon/common/primary-green`, `remote: true`), khác variab"
+    }
+  ],
+  "unclassifiedOpaque": []
+}

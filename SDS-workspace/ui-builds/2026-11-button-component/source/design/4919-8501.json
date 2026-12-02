@@ -1,0 +1,27 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "const imgVuesaxLinearArrowLeft = \"https://www.figma.com/api/mcp/asset/b88b02ef-c418-4f94-82dd-a40d37ae9afc.svg\";\n\ntype ArrowLeftProps = {\n  className?: string;\n  property1?: \"linear\";\n};\n\nfunction ArrowLeft({ className, property1 = \"linear\" }: ArrowLeftProps) {\n  return (\n    <div className={className || \"relative size-[24px]\"} data-node-id=\"16133:59735\">\n      <div className=\"absolute contents inset-0\" data-node-id=\"16133:59741\" data-name=\"vuesax/linear/arrow-left\">\n        <img alt=\"\" className=\"absolute block inset-0 max-w-none size-full\" src={imgVuesaxLinearArrowLeft} />\n      </div>\n    </div>\n  );\n}\n\ntype ButtonMainSystemProps = {\n  className?: string;\n  iconPosition?: \"only (circle)\";\n  size?: \"lg\";\n  state?: \"Press\";\n  type?: \"Ghost Border\";\n};\n\nfunction ButtonMainSystem({ className, iconPosition = \"only (circle)\", size = \"lg\", state = \"Press\", type = \"Ghost Border\" }: ButtonMainSystemProps) {\n  return (\n    <div className={className || \"bg-[var(--component\\\\/button\\\\/surface\\\\/primary-subdued\\\\/select,#f4fff4)] border border-[var(--component\\\\/button\\\\/border\\\\/primary\\\\/default,#048845)] border-solid content-stretch flex h-[48px] isolate items-center justify-center overflow-clip p-[var(--spacing\\\\/md,12px)] relative rounded-[var(--radius\\\\/full,999px)]\"} data-node-id=\"4919:8501\">\n      <ArrowLeft className=\"relative shrink-0 size-[24px] z-[2]\" />\n      <div className=\"absolute bg-[var(--color\\/opacity\\/black\\/0,rgba(0,0,0,0))] inset-[-1px] z-[1]\" data-node-id=\"4919:8503\" data-name=\"state-layer\" />\n    </div>\n  );\n}"
+    },
+    {
+      "type": "text",
+      "text": "SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.\n1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens\n2. Convert React syntax to the target framework/library\n3. Transform all Tailwind classes to the target styling system while preserving exact visual design\n4. Follow the project's existing patterns and conventions\nDO NOT install any Tailwind as a dependency unless the user instructs you to do so.\n"
+    },
+    {
+      "type": "text",
+      "text": "Node ids have been added to the code as data attributes, e.g. `data-node-id=\"1:2\"`."
+    },
+    {
+      "type": "text",
+      "text": "Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.\n\n## State=Press, Size=lg, Icon Position=only (circle), Type=Ghost Border\n**Node ID:** 4919:8501\n\nButton dự phòng hoặc bổ trợ cho hành động chính (Primary)."
+    },
+    {
+      "type": "text",
+      "text": "The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources."
+    }
+  ],
+  "_meta": {
+    "mcpRequestId": "d61c9b9e-6718-4a76-8544-2ee7aa3aa85e"
+  }
+}

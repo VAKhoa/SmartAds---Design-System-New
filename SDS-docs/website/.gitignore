@@ -13,3 +13,8 @@ public/source/
 src/data/site.generated.json
 src/data/mingcute.generated.json
 public/mingcute/
+src/data/sidebar-tags.generated.json
+src/data/figma-identifiers.generated.json
+src/data/figma-code-comments.generated.json
+/hide-figma-*.json
+/hide-figma-*.log

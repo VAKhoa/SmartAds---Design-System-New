@@ -1,0 +1,31 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "const imgVuesaxLinearArrowRight = \"https://www.figma.com/api/mcp/asset/4d719757-eba4-483c-8d7c-c8fdfd716a47.svg\";\n\ntype ButtonMainSystemProps = {\n  className?: string;\n  iconPosition?: \"center right\";\n  size?: \"sm\";\n  state?: \"Focus\";\n  type?: \"Secondary Subdued\";\n};\n\nfunction ButtonMainSystem({ className, iconPosition = \"center right\", size = \"sm\", state = \"Focus\", type = \"Secondary Subdued\" }: ButtonMainSystemProps) {\n  return (\n    <div className={className || \"bg-[var(--component\\\\/button\\\\/surface\\\\/primary-subdued\\\\/default,#dffcdd)] content-stretch flex isolate items-center justify-center pl-[var(--spacing\\\\/lg-\\\\(base\\\\),16px)] pr-[var(--spacing\\\\/md,12px)] py-[var(--spacing\\\\/sm,8px)] relative rounded-[var(--radius\\\\/md,8px)] shadow-[0px_1px_2px_0px_rgba(22,22,22,0.1),0px_0px_0px_0px_rgba(4,136,69,0.2)]\"} data-node-id=\"4912:6640\">\n      <div className=\"absolute border-3 border-[var(--component\\/button\\/border\\/focus\\/focus,#8cc8a9)] border-solid inset-[-2px] rounded-[var(--radius\\/md,8px)] z-[4]\" data-node-id=\"11087:589598\" data-name=\"_focus-ring\" />\n      <div className=\"content-stretch flex gap-[var(--spacing\\/none,0px)] items-center justify-center px-[var(--spacing\\/sm,8px)] py-[var(--spacing\\/none,0px)] relative shrink-0 z-[3]\" data-node-id=\"4912:6641\" data-name=\"Label\">\n        <div className=\"[word-break:break-word] flex flex-col font-[family-name:var(--typography\\/family\\/display,'Public_Sans:SemiBold')] font-semibold justify-center leading-[0] relative shrink-0 text-[color:var(--text\\/primary-green,#048845)] text-[length:var(--typography\\/size\\/fs-2xl,14px)] whitespace-nowrap\" data-node-id=\"4912:6642\">\n          <p className=\"leading-[1.2]\">Label</p>\n        </div>\n      </div>\n      <div className=\"relative shrink-0 size-[20px] z-[2]\" data-node-id=\"4912:6643\" data-name=\"arrow-right\">\n        <div className=\"absolute contents inset-0\" data-node-id=\"I4912:6643;1:8226\" data-name=\"vuesax/linear/arrow-right\">\n          <img alt=\"\" className=\"absolute block inset-0 max-w-none size-full\" src={imgVuesaxLinearArrowRight} />\n        </div>\n      </div>\n      <div className=\"-translate-y-1/2 absolute bg-[var(--color\\/opacity\\/black\\/0,rgba(0,0,0,0))] h-[36px] left-0 right-0 top-1/2 z-[1]\" data-node-id=\"4912:6644\" data-name=\"state-layer\" />\n    </div>\n  );\n}"
+    },
+    {
+      "type": "text",
+      "text": "SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.\n1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens\n2. Convert React syntax to the target framework/library\n3. Transform all Tailwind classes to the target styling system while preserving exact visual design\n4. Follow the project's existing patterns and conventions\nDO NOT install any Tailwind as a dependency unless the user instructs you to do so.\n"
+    },
+    {
+      "type": "text",
+      "text": "Node ids have been added to the code as data attributes, e.g. `data-node-id=\"1:2\"`."
+    },
+    {
+      "type": "text",
+      "text": "These styles are contained in the design: Brand/Body-xs/Semi: Font(family: \"typography/family/display\", style: typography/weight/Semi, size: typography/size/fs-2xl, weight: 600, lineHeight: 1.2000000476837158, letterSpacing: 0), Focus/ringShadow-primary-lg: Effect(type: DROP_SHADOW, color: #04884533, offset: (0, 0), radius: 0, spread: 4); Effect(type: DROP_SHADOW, color: #1616161A, offset: (0, 1), radius: 2, spread: 0)."
+    },
+    {
+      "type": "text",
+      "text": "Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.\n\n## State=Focus, Size=sm, Icon Position=center right, Type=Secondary Subdued\n**Node ID:** 4912:6640\n\nSubdued cho các hành động **Secondary (Cấp 2)** nhưng vẫn muốn mang lại cảm giác tích cực hoặc khuyến khích người dùng bấm vào."
+    },
+    {
+      "type": "text",
+      "text": "The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources."
+    }
+  ],
+  "_meta": {
+    "mcpRequestId": "f08f6364-3d7d-43c5-8ebf-b66fa36daec1"
+  }
+}

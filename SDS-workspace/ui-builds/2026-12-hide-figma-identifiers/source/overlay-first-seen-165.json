@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-02T06:45:33.190Z",
+  "scope": "Read-only observation/snapshot; no source/permanent map edits or provenance approval",
+  "owner": "Unknown external/concurrent work observed; Core and Maker state they did not produce the165-entry transition",
+  "file": "SDS-workspace/ui-builds/2026-12-hide-figma-identifiers/source/figma-presentation-labels.json",
+  "permanent": "SDS-docs/website/src/data/figma-presentation-labels.json",
+  "sha256": "4dbc381213347274dcc35beb0c9a8c2f2d45a1511da2c570130d536fbff3ebbf",
+  "entries": 165,
+  "bytes": 7563,
+  "permanentByteEqual": true,
+  "knownSourceEvidenceEntries": 89,
+  "exactKnownLabels": 89,
+  "missingKnownKeys": 0,
+  "differentKnownLabels": 0,
+  "additionalKeys": 76,
+  "snapshot": "SDS-workspace/ui-builds/2026-12-hide-figma-identifiers/source/checkpoints/figma-presentation-labels-first-seen-165.json",
+  "gate": "Coverage and future prepare stability require independent review; this snapshot is not design/source-label certification"
+}

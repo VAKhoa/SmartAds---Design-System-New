@@ -1,0 +1,1397 @@
+{
+  "at": "2026-12-01T02:27:31.712Z",
+  "viewport": [
+    748,
+    966
+  ],
+  "cases": [
+    {
+      "name": "playground",
+      "steps": [
+        {
+          "action": "rest",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 1,
+            "roots": [
+              {
+                "name": "Label",
+                "width": 130,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Label",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "hover",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 1,
+            "roots": [
+              {
+                "name": "Label",
+                "width": 260,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Label",
+                    "width": 42
+                  },
+                  {
+                    "text": "Label",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "down",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 1,
+            "roots": [
+              {
+                "name": "Label",
+                "width": 390,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Label",
+                    "width": 42
+                  },
+                  {
+                    "text": "Label",
+                    "width": 42
+                  },
+                  {
+                    "text": "Label",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "up",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 1,
+            "roots": [
+              {
+                "name": "Label",
+                "width": 260,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Label",
+                    "width": 42
+                  },
+                  {
+                    "text": "Label",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "leave",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 1,
+            "roots": [
+              {
+                "name": "Label",
+                "width": 130,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Label",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "keyboard-focus",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 1,
+            "roots": [
+              {
+                "name": "Label",
+                "width": 130,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Label",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "keyboard-space-down",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 1,
+            "roots": [
+              {
+                "name": "Label",
+                "width": 390,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Press",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Label",
+                    "width": 42
+                  },
+                  {
+                    "text": "Label",
+                    "width": 42
+                  },
+                  {
+                    "text": "Label",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "keyboard-space-up",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 1,
+            "roots": [
+              {
+                "name": "Label",
+                "width": 260,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Label",
+                    "width": 42
+                  },
+                  {
+                    "text": "Label",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "keyboard-enter",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 1,
+            "roots": [
+              {
+                "name": "Label",
+                "width": 260,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "flex",
+                    "width": 130,
+                    "height": 48
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Label",
+                    "width": 42
+                  },
+                  {
+                    "text": "Label",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "example",
+      "steps": [
+        {
+          "action": "rest",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 2,
+            "roots": [
+              {
+                "name": "Lưu",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Lưu",
+                    "width": 42
+                  }
+                ]
+              },
+              {
+                "name": "Hủy",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Hủy",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "hover",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 2,
+            "roots": [
+              {
+                "name": "Lưu",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Lưu",
+                    "width": 42
+                  }
+                ]
+              },
+              {
+                "name": "Hủy",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Hủy",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "down",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 2,
+            "roots": [
+              {
+                "name": "Lưu",
+                "width": 164,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Lưu",
+                    "width": 42
+                  },
+                  {
+                    "text": "Lưu",
+                    "width": 42
+                  }
+                ]
+              },
+              {
+                "name": "Hủy",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Hủy",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "up",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 2,
+            "roots": [
+              {
+                "name": "Lưu",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Lưu",
+                    "width": 42
+                  }
+                ]
+              },
+              {
+                "name": "Hủy",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Hủy",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "leave",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 2,
+            "roots": [
+              {
+                "name": "Lưu",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Lưu",
+                    "width": 42
+                  }
+                ]
+              },
+              {
+                "name": "Hủy",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Hủy",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "keyboard-focus",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 2,
+            "roots": [
+              {
+                "name": "Lưu",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Lưu",
+                    "width": 42
+                  }
+                ]
+              },
+              {
+                "name": "Hủy",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Hủy",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "keyboard-space-down",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 2,
+            "roots": [
+              {
+                "name": "Lưu",
+                "width": 164,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Press",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Lưu",
+                    "width": 42
+                  },
+                  {
+                    "text": "Lưu",
+                    "width": 42
+                  }
+                ]
+              },
+              {
+                "name": "Hủy",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Hủy",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "keyboard-space-up",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 2,
+            "roots": [
+              {
+                "name": "Lưu",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Lưu",
+                    "width": 42
+                  }
+                ]
+              },
+              {
+                "name": "Hủy",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Hủy",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "action": "keyboard-enter",
+          "sameRoot": true,
+          "metrics": {
+            "buttons": 2,
+            "roots": [
+              {
+                "name": "Lưu",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Lưu",
+                    "width": 42
+                  }
+                ]
+              },
+              {
+                "name": "Hủy",
+                "width": 82,
+                "height": 48,
+                "frames": [
+                  {
+                    "state": "Default",
+                    "display": "flex",
+                    "width": 82,
+                    "height": 48
+                  },
+                  {
+                    "state": "Hover",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Focus",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Press",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  },
+                  {
+                    "state": "Disable",
+                    "display": "none",
+                    "width": 0,
+                    "height": 0
+                  }
+                ],
+                "visibleTexts": [
+                  {
+                    "text": "Hủy",
+                    "width": 42
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "rules": [
+    ".sa-button,.sa-button-art{--sa-spacing-md:12px;--sa-radius-md:8px;--sa-component-button-surface-primary-accent-default:rgba(4.000000236555934,136.00000709295273,69.00000348687172,1);--sa-spacing-none:0px;--sa-spacing-sm:8px;--sa-typography-family-display:\"Public Sans\";--sa-radius-none:0px;--sa-color-opacity-black-10:rgba(0,0,0,0.10000000149011612);--sa-component-button-border-focus-focus:rgba(140.00000685453415,200.00000327825546,169.00000512599945,1);--sa-color-opacity-black-0:rgba(0,0,0,0);--sa-component-button-surface-primary-subdued-select:rgba(244.0000006556511,255,244.0000006556511,1);--sa-component-button-border-primary-default:rgba(4.000000236555934,136.00000709295273,69.00000348687172,1);display:inline-flex;position:relative;vertical-align:middle;flex-shrink:0;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:initial;appearance:none;isolation:isolate}.sa-button{cursor:pointer}.sa-button:disabled{cursor:default}.sa-button:focus{outline:none}.sa-button-frame{display:none}.sa-button-frame>span{flex-shrink:0}.sa-button-glyph{display:block;max-width:none;flex-shrink:0;pointer-events:none}.sa-button-node{border:0}",
+    ".sa-button[data-sa-base=\"Default\"]>.sa-button-frame[data-sa-state=\"Default\"]{display:inline-flex}",
+    ".sa-button[data-sa-base=\"Hover\"]>.sa-button-frame[data-sa-state=\"Hover\"]{display:inline-flex}",
+    ".sa-button[data-sa-base=\"Focus\"]>.sa-button-frame[data-sa-state=\"Focus\"]{display:inline-flex}",
+    ".sa-button[data-sa-base=\"Press\"]>.sa-button-frame[data-sa-state=\"Press\"]{display:inline-flex}",
+    ".sa-button[data-sa-base=\"Disable\"]>.sa-button-frame[data-sa-state=\"Disable\"]{display:inline-flex}",
+    ".sa-button[data-sa-states~=\"Hover\"]:hover>.sa-button-frame{display:none}.sa-button[data-sa-states~=\"Hover\"]:hover>.sa-button-frame[data-sa-state=\"Hover\"]{display:inline-flex}",
+    ".sa-button[data-sa-states~=\"Focus\"]:focus-visible>.sa-button-frame{display:none}.sa-button[data-sa-states~=\"Focus\"]:focus-visible>.sa-button-frame[data-sa-state=\"Focus\"]{display:inline-flex}",
+    ".sa-button[data-sa-states~=\"Press\"]:active>.sa-button-frame{display:none}.sa-button[data-sa-states~=\"Press\"]:active>.sa-button-frame[data-sa-state=\"Press\"]{display:inline-flex}",
+    ".sa-button[data-sa-states~=\"Disable\"]:disabled>.sa-button-frame{display:none}.sa-button[data-sa-states~=\"Disable\"]:disabled>.sa-button-frame[data-sa-state=\"Disable\"]{display:inline-flex}",
+    ".sa-button,.sa-button-art{--sa-spacing-md:12px;--sa-radius-md:8px;--sa-component-button-surface-secondary-default:rgba(255,255,255,1);--sa-component-button-border-secondary-default:rgba(223.00000190734863,227.00000166893005,232.00000137090686,1);--sa-spacing-none:0px;--sa-spacing-sm:8px;--sa-typography-family-display:\"Public Sans\";--sa-radius-none:0px;--sa-color-opacity-black-2:rgba(0,0,0,0.019999999552965164);--sa-component-button-border-focus-focus:rgba(140.00000685453415,200.00000327825546,169.00000512599945,1);--sa-color-opacity-black-0:rgba(0,0,0,0);--sa-component-button-surface-primary-subdued-select:rgba(244.0000006556511,255,244.0000006556511,1);--sa-component-button-border-primary-default:rgba(4.000000236555934,136.00000709295273,69.00000348687172,1);--sa-component-button-border-secondary-sub:rgba(203.00000309944153,207.00000286102295,211.00000262260437,1);display:inline-flex;position:relative;vertical-align:middle;flex-shrink:0;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:initial;appearance:none;isolation:isolate}.sa-button{cursor:pointer}.sa-button:disabled{cursor:default}.sa-button:focus{outline:none}.sa-button-frame{display:none}.sa-button-frame>span{flex-shrink:0}.sa-button-glyph{display:block;max-width:none;flex-shrink:0;pointer-events:none}.sa-button-node{border:0}"
+  ],
+  "moduleSha256": "b0b58df97b6b2e445cfdfe36aea6ea9dd588319bbbca480a813bec178f55156d"
+}

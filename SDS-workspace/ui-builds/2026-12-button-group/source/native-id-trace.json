@@ -1,0 +1,621 @@
+{
+ "generated": "2026-12-02",
+ "note": "Các dòng chứa ID Figma trong out/native trước khi bỏ ID (website-ui-rules: định danh chỉ giữ ở source).",
+ "files": {
+  "button-group.css": [
+   {
+    "line": 3,
+    "ids": [
+     "11666:23704",
+     "6831:117605"
+    ],
+    "text": "* Nguồn: Figma cRZ5kIi4kD6j9lh1dbh5mh, node 11666:23704 + 6831:117605, đọc 01/12/2026 (info@smartads.tech)."
+   },
+   {
+    "line": 57,
+    "ids": [
+     "6538:37659"
+    ],
+    "text": "--_bg-pad-both: var(--sa-spacing-xs-plus, 6px);  /* 6538:37659 */"
+   },
+   {
+    "line": 60,
+    "ids": [
+     "6836:5134"
+    ],
+    "text": "/* Segmented (_segmented-button-group 6836:5134) */"
+   },
+   {
+    "line": 67,
+    "ids": [
+     "6860:19804"
+    ],
+    "text": "/* Orientation (_orientation-button-group 6860:19804) */"
+   },
+   {
+    "line": 75,
+    "ids": [
+     "6864:20051",
+     "6864:20049",
+     "6864:20048",
+     "6864:20047"
+    ],
+    "text": "/* Split (_split-button-group 6864:20051): lg bo radius/md-plus; md, sm, xs bo radius/md (6864:20049, 6864:20048, 6864:20047) */"
+   },
+   {
+    "line": 79,
+    "ids": [
+     "12959:179672",
+     "14200:348555"
+    ],
+    "text": "/* Thanh công cụ ghép nhiều cụm (split Type=Group 12959:179672, sync-fetch 14200:348555) */"
+   },
+   {
+    "line": 86,
+    "ids": [
+     "6507:177807"
+    ],
+    "text": "/* ---------- Phần tử nút (_actions Button Group 6507:177807) ---------- */"
+   },
+   {
+    "line": 139,
+    "ids": [
+     "7396:234736"
+    ],
+    "text": "/* Ô icon thông tin 16px (_tooltips 7396:234736, Shape 14px) trong nút Sync — chỉ trang trí */"
+   },
+   {
+    "line": 169,
+    "ids": [
+     "6507:177808",
+     "13707:213628",
+     "6507:177815",
+     "6507:177819"
+    ],
+    "text": "/* ---------- State (nguồn: 6507:177808 Hover, 13707:213628 Press, 6507:177815 Focus, 6507:177819 Disable) ---------- */"
+   },
+   {
+    "line": 185,
+    "ids": [
+     "6532:145147"
+    ],
+    "text": "--_bg-icon-color: #1f1f1f;   /* component/icon/common/secondary-black (main) (gate E: naming) — asset 6532:145147 */"
+   },
+   {
+    "line": 190,
+    "ids": [
+     "11122:1232"
+    ],
+    "text": "inset: -2px -3px -2px -2px;  /* literal theo 11122:1232 */"
+   },
+   {
+    "line": 202,
+    "ids": [
+     "14204:414919"
+    ],
+    "text": "/* Đang tải (sync-fetch State=Fetch Loading 14204:414919): nền + chữ như Press, viền _border-on-surface */"
+   },
+   {
+    "line": 204,
+    "ids": [
+     "14204:414919"
+    ],
+    "text": "z-index: 3;                  /* viền border/primary nằm trên viền khung nhóm, đủ 4 cạnh (14204:414919) */"
+   },
+   {
+    "line": 213,
+    "ids": [
+     "14200:294064/294066"
+    ],
+    "text": "border: 1px solid var(--sa-border-primary, #048845); /* _border-on-surface Left/Right 14200:294064/294066 */"
+   },
+   {
+    "line": 228,
+    "ids": [
+     "12959:237167",
+     "12960:237371",
+     "14926:567950"
+    ],
+    "text": "/* Action Single: viền 4 cạnh (12959:237167, 12960:237371, 14926:567950) */"
+   },
+   {
+    "line": 236,
+    "ids": [
+     "13707:212234",
+     "14926:567957"
+    ],
+    "text": "/* Press Action Single: viền border/primary (13707:212234 lg, 14926:567957 2xs); md/sm/xs suy cùng mẫu */"
+   },
+   {
+    "line": 238,
+    "ids": [
+     "12959:237174",
+     "14926:567961"
+    ],
+    "text": "/* Focus Action Single: vòng focus tràn đều 3px (12959:237174 lg, 14926:567961 2xs) */"
+   },
+   {
+    "line": 246,
+    "ids": [
+     "12960:237235",
+     "12960:237303"
+    ],
+    "text": "/* md/sm Action Single cũng radius/md (12960:237235, 12960:237303) */"
+   },
+   {
+    "line": 248,
+    "ids": [
+     "9001:26812"
+    ],
+    "text": "/* ---------- Nút xóa đơn (_primitives-single-button-delete 9001:26812) ---------- */"
+   },
+   {
+    "line": 256,
+    "ids": [
+     "9001:26818"
+    ],
+    "text": "background: rgba(255, 0, 0, 0.06); /* literal trong Figma 9001:26818 — needs-value: chưa có token */"
+   },
+   {
+    "line": 261,
+    "ids": [
+     "9001:26820"
+    ],
+    "text": "background: rgba(255, 0, 0, 0.08);               /* literal 9001:26820 — needs-value */"
+   },
+   {
+    "line": 262,
+    "ids": [
+     "9001:26820"
+    ],
+    "text": "box-shadow: inset 0 0 0 1px rgba(255, 0, 0, 0.32); /* literal 9001:26820 — needs-value */"
+   },
+   {
+    "line": 267,
+    "ids": [
+     "9249:38839"
+    ],
+    "text": "background: var(--sa-surface-elevation, #fcfcfd); /* 9249:38839 */"
+   },
+   {
+    "line": 270,
+    "ids": [
+     "14202:410994"
+    ],
+    "text": "/* Nuance=Weak (14202:410994): icon 16px màu component/icon/common/on-primary */"
+   },
+   {
+    "line": 273,
+    "ids": [
+     "14202:388673"
+    ],
+    "text": "/* backgroud=true (14202:388673): không nền, không viền ở Default */"
+   },
+   {
+    "line": 277,
+    "ids": [
+     "6214:149265"
+    ],
+    "text": "/* ---------- Split primary (_split-button-group-primary 6214:149265) ---------- */"
+   },
+   {
+    "line": 296,
+    "ids": [
+     "6214:149271"
+    ],
+    "text": "width: 40px;                 /* 6214:149271: 40×40, viền trái nằm trong ô */"
+   },
+   {
+    "line": 308,
+    "ids": [
+     "6214:149287"
+    ],
+    "text": "/* Hover Icon right (6214:149287): lớp phủ color/opacity/black/10 trên ô mở menu */"
+   },
+   {
+    "line": 313,
+    "ids": [
+     "6214:149294"
+    ],
+    "text": "/* Dropdown=true (6214:149294): ô mở menu nền surface-hover, chevron lật dọc */"
+   },
+   {
+    "line": 317,
+    "ids": [
+     "6214:149294",
+     "6879:5361"
+    ],
+    "text": "/* Chevron lật dọc khi mở: split primary (6214:149294) và split Filter (6879:5361; Figma dùng asset 10×6 khác, chưa tải — [UNVERIFIED]) */"
+   },
+   {
+    "line": 325,
+    "ids": [
+     "6214:149273"
+    ],
+    "text": "/* Disable (6214:149273): cả khối opacity 0.3 literal */"
+   },
+   {
+    "line": 328,
+    "ids": [
+     "14206:418340"
+    ],
+    "text": "/* Type=Published (14206:418340): cùng khung, icon check trắng 20px. Published ở Hover/Disable: [UNVERIFIED] */"
+   },
+   {
+    "line": 330,
+    "ids": [
+     "6879:6629"
+    ],
+    "text": "/* Ô giữ chỗ Slot (_Internal/Slot 6879:6629) chỉ là khung Figma; trong code chèn nút thật vào nhóm. */"
+   }
+  ],
+  "button-group.html": [
+   {
+    "line": 4,
+    "ids": [
+     "6836:5133"
+    ],
+    "text": "<!-- 1. Segmented, Text Only, lg — 6836:5133 -->"
+   },
+   {
+    "line": 5,
+    "ids": [
+     "6836:5133"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--segmented\" role=\"group\" aria-label=\"[Tên nhóm hành động]\" data-figma-node=\"6836:5133\">"
+   },
+   {
+    "line": 14,
+    "ids": [
+     "6837:5135"
+    ],
+    "text": "<!-- 2. Segmented, Icon + Text, lg — 6837:5135 -->"
+   },
+   {
+    "line": 15,
+    "ids": [
+     "6837:5135"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--segmented\" role=\"group\" aria-label=\"Kiểu hiển thị\" data-figma-node=\"6837:5135\">"
+   },
+   {
+    "line": 27,
+    "ids": [
+     "6860:19803",
+     "6862:19860"
+    ],
+    "text": "<!-- 3. Orientation Horizontal / Vertical, lg — 6860:19803 / 6862:19860 -->"
+   },
+   {
+    "line": 28,
+    "ids": [
+     "6860:19803"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--orientation\" role=\"group\" aria-label=\"[Tên nhóm tăng giảm]\" data-figma-node=\"6860:19803\">"
+   },
+   {
+    "line": 32,
+    "ids": [
+     "6862:19860"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--orientation sa-button-group--vertical\" role=\"group\" aria-label=\"[Tên nhóm tăng giảm]\" data-figma-node=\"6862:19860\">"
+   },
+   {
+    "line": 37,
+    "ids": [
+     "6864:20050"
+    ],
+    "text": "<!-- 4. Split, Default, lg — 6864:20050 (nút \"…\" mở menu Dropdown do ứng dụng gắn) -->"
+   },
+   {
+    "line": 38,
+    "ids": [
+     "6864:20050"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--split\" role=\"group\" aria-label=\"Lưu trữ\" data-figma-node=\"6864:20050\">"
+   },
+   {
+    "line": 48,
+    "ids": [
+     "6879:4948"
+    ],
+    "text": "<!-- 5. Split, Filter, lg — 6879:4948 (chevron là asset 2 màu, giữ <img> nguyên bản) -->"
+   },
+   {
+    "line": 49,
+    "ids": [
+     "6879:4948"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--split\" role=\"group\" aria-label=\"Bộ lọc\" data-figma-node=\"6879:4948\">"
+   },
+   {
+    "line": 59,
+    "ids": [
+     "12959:179672",
+     "5128:7887"
+    ],
+    "text": "<!-- 6. Split, Type=Group, sm — 12959:179672: Button có sẵn (5128:7887) + hai cụm split sm."
+   },
+   {
+    "line": 61,
+    "ids": [
+     "12959:179672"
+    ],
+    "text": "<div class=\"sa-button-group-toolbar\" data-figma-node=\"12959:179672\">"
+   },
+   {
+    "line": 76,
+    "ids": [
+     "6214:149266"
+    ],
+    "text": "<!-- 7. Split primary, Add Product — 6214:149266 -->"
+   },
+   {
+    "line": 77,
+    "ids": [
+     "6214:149266"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--split-primary\" role=\"group\" aria-label=\"Thêm sản phẩm\" data-figma-node=\"6214:149266\">"
+   },
+   {
+    "line": 89,
+    "ids": [
+     "14206:418340"
+    ],
+    "text": "<!-- 7b. Split primary, Published — 14206:418340 (trình đơn chứa các trạng thái thay thế) -->"
+   },
+   {
+    "line": 90,
+    "ids": [
+     "14206:418340"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--split-primary\" role=\"group\" aria-label=\"Trạng thái xuất bản\" data-figma-node=\"14206:418340\">"
+   },
+   {
+    "line": 100,
+    "ids": [
+     "6214:149273"
+    ],
+    "text": "<!-- 7c. Split primary, Disable — 6214:149273 (cả hai ô disabled → khối mờ 0.3) -->"
+   },
+   {
+    "line": 101,
+    "ids": [
+     "6214:149273"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--split-primary\" role=\"group\" aria-label=\"Thêm sản phẩm\" data-figma-node=\"6214:149273\">"
+   },
+   {
+    "line": 112,
+    "ids": [
+     "14200:348554"
+    ],
+    "text": "<!-- 8. Sync / Fetch, Short, Default — 14200:348554: split group + nút xóa đơn -->"
+   },
+   {
+    "line": 113,
+    "ids": [
+     "14200:348554"
+    ],
+    "text": "<div class=\"sa-button-group-toolbar\" data-figma-node=\"14200:348554\">"
+   },
+   {
+    "line": 128,
+    "ids": [
+     "14204:414919"
+    ],
+    "text": "<!-- 8b. Sync / Fetch, Full, Fetch Loading — 14204:414919 (ô đang tải: aria-busy, viền _border-on-surface) -->"
+   },
+   {
+    "line": 129,
+    "ids": [
+     "14204:414919"
+    ],
+    "text": "<div class=\"sa-button-group-toolbar\" data-figma-node=\"14204:414919\">"
+   },
+   {
+    "line": 144,
+    "ids": [
+     "9001:26813",
+     "14202:410994",
+     "14202:388673",
+     "9249:38839"
+    ],
+    "text": "<!-- 8c. Nút xóa đơn: Strong · Weak · không nền · Disable — 9001:26813, 14202:410994, 14202:388673, 9249:38839 -->"
+   },
+   {
+    "line": 152,
+    "ids": [
+     "12959:237167",
+     "12960:237371",
+     "14926:567950"
+    ],
+    "text": "<!-- 9. Action Single (ô đứng riêng) — 12959:237167 lg, 12960:237371 xs, 14926:567950 2xs -->"
+   }
+  ],
+  "index.html": [
+   {
+    "line": 36,
+    "ids": [
+     "6836:5133"
+    ],
+    "text": "<!-- 1. Segmented, Text Only, lg — 6836:5133 -->"
+   },
+   {
+    "line": 37,
+    "ids": [
+     "6836:5133"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--segmented\" role=\"group\" aria-label=\"[Tên nhóm hành động]\" data-figma-node=\"6836:5133\">"
+   },
+   {
+    "line": 46,
+    "ids": [
+     "6837:5135"
+    ],
+    "text": "<!-- 2. Segmented, Icon + Text, lg — 6837:5135 -->"
+   },
+   {
+    "line": 47,
+    "ids": [
+     "6837:5135"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--segmented\" role=\"group\" aria-label=\"Kiểu hiển thị\" data-figma-node=\"6837:5135\">"
+   },
+   {
+    "line": 59,
+    "ids": [
+     "6860:19803",
+     "6862:19860"
+    ],
+    "text": "<!-- 3. Orientation Horizontal / Vertical, lg — 6860:19803 / 6862:19860 -->"
+   },
+   {
+    "line": 60,
+    "ids": [
+     "6860:19803"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--orientation\" role=\"group\" aria-label=\"[Tên nhóm tăng giảm]\" data-figma-node=\"6860:19803\">"
+   },
+   {
+    "line": 64,
+    "ids": [
+     "6862:19860"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--orientation sa-button-group--vertical\" role=\"group\" aria-label=\"[Tên nhóm tăng giảm]\" data-figma-node=\"6862:19860\">"
+   },
+   {
+    "line": 69,
+    "ids": [
+     "6864:20050"
+    ],
+    "text": "<!-- 4. Split, Default, lg — 6864:20050 (nút \"…\" mở menu Dropdown do ứng dụng gắn) -->"
+   },
+   {
+    "line": 70,
+    "ids": [
+     "6864:20050"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--split\" role=\"group\" aria-label=\"Lưu trữ\" data-figma-node=\"6864:20050\">"
+   },
+   {
+    "line": 80,
+    "ids": [
+     "6879:4948"
+    ],
+    "text": "<!-- 5. Split, Filter, lg — 6879:4948 (chevron là asset 2 màu, giữ <img> nguyên bản) -->"
+   },
+   {
+    "line": 81,
+    "ids": [
+     "6879:4948"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--split\" role=\"group\" aria-label=\"Bộ lọc\" data-figma-node=\"6879:4948\">"
+   },
+   {
+    "line": 91,
+    "ids": [
+     "12959:179672",
+     "5128:7887"
+    ],
+    "text": "<!-- 6. Split, Type=Group, sm — 12959:179672: Button có sẵn (5128:7887) + hai cụm split sm."
+   },
+   {
+    "line": 93,
+    "ids": [
+     "12959:179672"
+    ],
+    "text": "<div class=\"sa-button-group-toolbar\" data-figma-node=\"12959:179672\">"
+   },
+   {
+    "line": 108,
+    "ids": [
+     "6214:149266"
+    ],
+    "text": "<!-- 7. Split primary, Add Product — 6214:149266 -->"
+   },
+   {
+    "line": 109,
+    "ids": [
+     "6214:149266"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--split-primary\" role=\"group\" aria-label=\"Thêm sản phẩm\" data-figma-node=\"6214:149266\">"
+   },
+   {
+    "line": 121,
+    "ids": [
+     "14206:418340"
+    ],
+    "text": "<!-- 7b. Split primary, Published — 14206:418340 (trình đơn chứa các trạng thái thay thế) -->"
+   },
+   {
+    "line": 122,
+    "ids": [
+     "14206:418340"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--split-primary\" role=\"group\" aria-label=\"Trạng thái xuất bản\" data-figma-node=\"14206:418340\">"
+   },
+   {
+    "line": 132,
+    "ids": [
+     "6214:149273"
+    ],
+    "text": "<!-- 7c. Split primary, Disable — 6214:149273 (cả hai ô disabled → khối mờ 0.3) -->"
+   },
+   {
+    "line": 133,
+    "ids": [
+     "6214:149273"
+    ],
+    "text": "<div class=\"sa-button-group sa-button-group--split-primary\" role=\"group\" aria-label=\"Thêm sản phẩm\" data-figma-node=\"6214:149273\">"
+   },
+   {
+    "line": 144,
+    "ids": [
+     "14200:348554"
+    ],
+    "text": "<!-- 8. Sync / Fetch, Short, Default — 14200:348554: split group + nút xóa đơn -->"
+   },
+   {
+    "line": 145,
+    "ids": [
+     "14200:348554"
+    ],
+    "text": "<div class=\"sa-button-group-toolbar\" data-figma-node=\"14200:348554\">"
+   },
+   {
+    "line": 160,
+    "ids": [
+     "14204:414919"
+    ],
+    "text": "<!-- 8b. Sync / Fetch, Full, Fetch Loading — 14204:414919 (ô đang tải: aria-busy, viền _border-on-surface) -->"
+   },
+   {
+    "line": 161,
+    "ids": [
+     "14204:414919"
+    ],
+    "text": "<div class=\"sa-button-group-toolbar\" data-figma-node=\"14204:414919\">"
+   },
+   {
+    "line": 176,
+    "ids": [
+     "9001:26813",
+     "14202:410994",
+     "14202:388673",
+     "9249:38839"
+    ],
+    "text": "<!-- 8c. Nút xóa đơn: Strong · Weak · không nền · Disable — 9001:26813, 14202:410994, 14202:388673, 9249:38839 -->"
+   },
+   {
+    "line": 184,
+    "ids": [
+     "12959:237167",
+     "12960:237371",
+     "14926:567950"
+    ],
+    "text": "<!-- 9. Action Single (ô đứng riêng) — 12959:237167 lg, 12960:237371 xs, 14926:567950 2xs -->"
+   }
+  ]
+ }
+}
