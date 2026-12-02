@@ -1,0 +1,165 @@
+{
+  "checkpoint": "round-1 fixes (vòng sửa 1/2)",
+  "date": "2026-12-01",
+  "figma": {
+    "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+    "roots": [
+      "11666:23704",
+      "6831:117605"
+    ],
+    "account": "info@smartads.tech",
+    "readDate": "2026-12-01",
+    "calls": 64,
+    "writes": 0,
+    "passes": [
+      {
+        "whoami": "info@smartads.tech",
+        "calls": 43
+      },
+      {
+        "whoami": "info@smartads.tech",
+        "calls": 21
+      }
+    ]
+  },
+  "inventory": {
+    "sets": 9,
+    "variants": 257,
+    "perSet": [
+      {
+        "id": "6507:177807",
+        "name": "_actions Button Group",
+        "count": 125
+      },
+      {
+        "id": "9001:26812",
+        "name": "_primitives-single-button-delete ",
+        "count": 64
+      },
+      {
+        "id": "14200:294065",
+        "name": "_border-on-surface",
+        "count": 2
+      },
+      {
+        "id": "6879:8055",
+        "name": "_Internal/Slot",
+        "count": 1
+      },
+      {
+        "id": "6836:5134",
+        "name": "_segmented-button-group",
+        "count": 10
+      },
+      {
+        "id": "6860:19804",
+        "name": "_orientation-button-group",
+        "count": 8
+      },
+      {
+        "id": "6864:20051",
+        "name": "_split-button-group",
+        "count": 18
+      },
+      {
+        "id": "6214:149265",
+        "name": "_split-button-group-primary",
+        "count": 10
+      },
+      {
+        "id": "14200:348555",
+        "name": "_button-group-sync-fetch",
+        "count": 19
+      }
+    ]
+  },
+  "highFidelityReads": 54,
+  "tokens": {
+    "bound": 52,
+    "byGate": {
+      "A": 8,
+      "B": 22,
+      "E": 20,
+      "NOT FOUND": 2
+    }
+  },
+  "assets": {
+    "deliveredSvg": 27,
+    "stateEvidenceSvg": 14,
+    "fonts": [
+      "public-sans-500-normal.ttf",
+      "public-sans-600-normal.ttf",
+      "OFL.txt"
+    ]
+  },
+  "tokenScan": {
+    "total": 42,
+    "buttonGroupCss": {
+      "hardcodedGateE": 20,
+      "notInToken": 5
+    },
+    "buttonSlotCss": {
+      "hardcodedFromButtonRenderer": 10
+    },
+    "demoCss": 7,
+    "allowlisted": 0
+  },
+  "browserCheck": {
+    "url": "http://127.0.0.1:4388/native/",
+    "fontsLoaded": true,
+    "consoleErrors": 0,
+    "http4xx": 0,
+    "toggleAriaExpanded": "PASS",
+    "escapeClose": "PASS",
+    "doubleInitNoDuplicateEvents": "PASS (2 events cho click+Esc)",
+    "focusRingVisible": "PASS",
+    "widthsVsMetadata": "<=0.6px lệch (render chữ)",
+    "pass2": {
+      "splitPrimary": "178.9x40 (Figma 179)",
+      "published": "155.6x40 (Figma 156)",
+      "fetchLoadingFull": "266.1x40 (Figma 267)",
+      "splitRadius": "lg 10px, sm 8px",
+      "toggleOpen": "#047c3f + chevron scaleY(-1)",
+      "disabledPrimaryOpacity": "0.3",
+      "consoleErrors": 0,
+      "http4xx": 0
+    },
+    "round1": {
+      "busyZIndex": 3,
+      "splitGroupToolbar": "284.1x32 (Figma 286)",
+      "buttonSlot": "32x32",
+      "openToggleHoverBg": "#047c3f",
+      "chevronFlipOnOpen": "Filter + primary",
+      "consoleErrors": 0,
+      "http4xx": 0
+    }
+  },
+  "notDone": [
+    "website (website-builder)",
+    "qa/ (verifier)",
+    "_knowledge"
+  ],
+  "sha256": {
+    "button-group.css": "88677151d4775ded40beefad7ca94b6dfec9d575445a12350deb12bc43c2c61a",
+    "button-group.html": "ba0ec1614e4812b47d1f2c3a34af306a0f23d2c67acc5c69c70a7fac116e4228",
+    "button-group.js": "5cb1dd10447af937c181713f1d624561bb6e2ab4c4a7a175d9e7e19bf24825de",
+    "button-slot.css": "cbd74f43a1f4cd587ea0d2f347b5d13f8c5bc98d8e71e4d4e227216b210f3218",
+    "button-slot.html": "39624c74d5d30cb4056520f631ef28190b9eb3cc822401221a4dee3a3d60efd3"
+  },
+  "stillUnverified": [
+    "loại node COMPONENT_SET",
+    "nút xóa Weak/backgroud=true ở Hover/Press/Disable và size md/sm/xs",
+    "Published Hover/Disable",
+    "sync-fetch Type=Full Default và state Sync/Delete",
+    "split Filter/Open md/sm/xs",
+    "chuyển động spinner"
+  ],
+  "verificationStatus": {
+    "file": "source/verification-status.json",
+    "read": 60,
+    "inferred": 106,
+    "unverified": 88,
+    "helper": 3
+  },
+  "minorFix": "m2 hover không áp cho aria-busy (01/12/2026)"
+}

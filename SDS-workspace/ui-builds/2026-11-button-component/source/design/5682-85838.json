@@ -1,0 +1,31 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "const imgVuesaxLinearArrowRight = \"https://www.figma.com/api/mcp/asset/4e594d3b-5bd6-4dac-bfd9-ac913833899d.svg\";\n\ntype ButtonMainSystemProps = {\n  className?: string;\n  iconPosition?: \"center left\";\n  size?: \"xs\";\n  state?: \"Disable\";\n  type?: \"Link Tinted\";\n};\n\nfunction ButtonMainSystem({ className, iconPosition = \"center left\", size = \"xs\", state = \"Disable\", type = \"Link Tinted\" }: ButtonMainSystemProps) {\n  return (\n    <div className={className || \"border border-[var(--component\\\\/button\\\\/border\\\\/link\\\\/default,#3d63f0)] border-solid content-stretch flex isolate items-center justify-center opacity-30 overflow-clip pl-[var(--spacing\\\\/sm,8px)] pr-[var(--spacing\\\\/md,12px)] py-[var(--spacing\\\\/sm,8px)] relative rounded-[var(--radius\\\\/md,8px)]\"} data-node-id=\"5682:85838\">\n      <div className=\"content-stretch flex gap-[var(--spacing\\/xs,4px)] items-center justify-center px-[var(--spacing\\/xs,4px)] py-[var(--spacing\\/none,0px)] relative shrink-0 z-[3]\" data-node-id=\"5682:85839\" data-name=\"Label\">\n        <div className=\"[word-break:break-word] flex flex-col font-[family-name:var(--typography\\/family\\/display,'Public_Sans:SemiBold')] font-semibold justify-center leading-[0] relative shrink-0 text-[0px] text-[color:var(--text\\/link,#6482f3)] whitespace-nowrap\" data-node-id=\"5682:85840\">\n          <p className=\"[text-underline-position:from-font] decoration-from-font decoration-solid font-['Public_Sans:SemiBold'] leading-[1.2] text-[14px] underline\">Label</p>\n        </div>\n      </div>\n      <div className=\"relative shrink-0 size-[16px] z-[2]\" data-node-id=\"5682:85841\" data-name=\"arrow-right\">\n        <div className=\"absolute contents inset-0\" data-node-id=\"I5682:85841;1:8226\" data-name=\"vuesax/linear/arrow-right\">\n          <img alt=\"\" className=\"absolute block inset-0 max-w-none size-full\" src={imgVuesaxLinearArrowRight} />\n        </div>\n      </div>\n      <div className=\"absolute bg-[rgba(255,255,255,0)] inset-[-1px] z-[1]\" data-node-id=\"5682:85842\" data-name=\"state-layer\" />\n    </div>\n  );\n}"
+    },
+    {
+      "type": "text",
+      "text": "SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.\n1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens\n2. Convert React syntax to the target framework/library\n3. Transform all Tailwind classes to the target styling system while preserving exact visual design\n4. Follow the project's existing patterns and conventions\nDO NOT install any Tailwind as a dependency unless the user instructs you to do so.\n"
+    },
+    {
+      "type": "text",
+      "text": "Node ids have been added to the code as data attributes, e.g. `data-node-id=\"1:2\"`."
+    },
+    {
+      "type": "text",
+      "text": "These styles are contained in the design: Brand/Body-xs/Semi: Font(family: \"typography/family/display\", style: typography/weight/Semi, size: typography/size/fs-2xl, weight: 600, lineHeight: 1.2000000476837158, letterSpacing: 0)."
+    },
+    {
+      "type": "text",
+      "text": "Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.\n\n## State=Disable, Size=xs, Icon Position=center left, Type=Link Tinted\n**Node ID:** 5682:85838\n\nDùng cho các hành động ít quan trọng, không ảnh hưởng đến luồng chính, hoặc dùng để giảm bớt sự lộn xộn (de-clutter) khi có quá nhiều nút."
+    },
+    {
+      "type": "text",
+      "text": "The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources."
+    }
+  ],
+  "_meta": {
+    "mcpRequestId": "71d4fa04-ef82-463d-b8d2-396be98e2d9a"
+  }
+}

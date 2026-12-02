@@ -1,0 +1,967 @@
+{
+  "time": "2026-11-26T08:55:38.690Z",
+  "base": "http://127.0.0.1:4321",
+  "results": [
+    {
+      "label": "avatar 1440/light",
+      "status": "PASS",
+      "selects": 4,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 289,
+          "stageLeft": 24,
+          "right": 329,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 257,
+          "stageLeft": 24,
+          "right": 361,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 221,
+          "stageLeft": 24,
+          "right": 397,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        }
+      ]
+    },
+    {
+      "label": "avatar 390/light",
+      "status": "PASS",
+      "selects": 4,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 156,
+          "stageLeft": 24,
+          "right": 196,
+          "stageRight": 328,
+          "scroll": 304,
+          "client": 304
+        },
+        {
+          "left": 124,
+          "stageLeft": 24,
+          "right": 228,
+          "stageRight": 328,
+          "scroll": 304,
+          "client": 304
+        },
+        {
+          "left": 88,
+          "stageLeft": 24,
+          "right": 264,
+          "stageRight": 328,
+          "scroll": 304,
+          "client": 304
+        }
+      ]
+    },
+    {
+      "label": "avatar 320/light",
+      "status": "PASS",
+      "selects": 4,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 121,
+          "stageLeft": 24,
+          "right": 161,
+          "stageRight": 258,
+          "scroll": 234,
+          "client": 234
+        },
+        {
+          "left": 89,
+          "stageLeft": 24,
+          "right": 193,
+          "stageRight": 258,
+          "scroll": 234,
+          "client": 234
+        },
+        {
+          "left": 53,
+          "stageLeft": 24,
+          "right": 229,
+          "stageRight": 258,
+          "scroll": 234,
+          "client": 234
+        }
+      ]
+    },
+    {
+      "label": "avatar 1440/dark",
+      "status": "PASS",
+      "selects": 4,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 289,
+          "stageLeft": 24,
+          "right": 329,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 257,
+          "stageLeft": 24,
+          "right": 361,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 221,
+          "stageLeft": 24,
+          "right": 397,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        }
+      ]
+    },
+    {
+      "label": "checkbox 1440/light",
+      "status": "PASS",
+      "selects": 6,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 147,
+          "stageLeft": 24,
+          "right": 471,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 147,
+          "stageLeft": 24,
+          "right": 471,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 147,
+          "stageLeft": 24,
+          "right": 471,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 145,
+          "stageLeft": 24,
+          "right": 473,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 145,
+          "stageLeft": 24,
+          "right": 473,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 299,
+          "stageLeft": 24,
+          "right": 319,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 299,
+          "stageLeft": 24,
+          "right": 319,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        }
+      ]
+    },
+    {
+      "label": "radio-button 1440/light",
+      "status": "PASS",
+      "selects": 6,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 147,
+          "stageLeft": 24,
+          "right": 471,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 147,
+          "stageLeft": 24,
+          "right": 471,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 145,
+          "stageLeft": 24,
+          "right": 473,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 145,
+          "stageLeft": 24,
+          "right": 473,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 145,
+          "stageLeft": 24,
+          "right": 473,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 299,
+          "stageLeft": 24,
+          "right": 319,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 299,
+          "stageLeft": 24,
+          "right": 319,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        }
+      ]
+    },
+    {
+      "label": "checkbox 390/light",
+      "status": "PASS",
+      "selects": 6,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 328,
+          "scroll": 340,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 328,
+          "scroll": 340,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 328,
+          "scroll": 340,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 328,
+          "scroll": 344,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 328,
+          "scroll": 344,
+          "client": 304
+        },
+        {
+          "left": 166,
+          "stageLeft": 24,
+          "right": 186,
+          "stageRight": 328,
+          "scroll": 304,
+          "client": 304
+        },
+        {
+          "left": 166,
+          "stageLeft": 24,
+          "right": 186,
+          "stageRight": 328,
+          "scroll": 304,
+          "client": 304
+        }
+      ]
+    },
+    {
+      "label": "radio-button 390/light",
+      "status": "PASS",
+      "selects": 6,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 328,
+          "scroll": 340,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 328,
+          "scroll": 340,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 328,
+          "scroll": 344,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 328,
+          "scroll": 344,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 328,
+          "scroll": 344,
+          "client": 304
+        },
+        {
+          "left": 166,
+          "stageLeft": 24,
+          "right": 186,
+          "stageRight": 328,
+          "scroll": 304,
+          "client": 304
+        },
+        {
+          "left": 166,
+          "stageLeft": 24,
+          "right": 186,
+          "stageRight": 328,
+          "scroll": 304,
+          "client": 304
+        }
+      ]
+    },
+    {
+      "label": "checkbox 320/light",
+      "status": "PASS",
+      "selects": 6,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 258,
+          "scroll": 340,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 258,
+          "scroll": 340,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 258,
+          "scroll": 340,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 258,
+          "scroll": 344,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 258,
+          "scroll": 344,
+          "client": 234
+        },
+        {
+          "left": 131,
+          "stageLeft": 24,
+          "right": 151,
+          "stageRight": 258,
+          "scroll": 234,
+          "client": 234
+        },
+        {
+          "left": 131,
+          "stageLeft": 24,
+          "right": 151,
+          "stageRight": 258,
+          "scroll": 234,
+          "client": 234
+        }
+      ]
+    },
+    {
+      "label": "radio-button 320/light",
+      "status": "PASS",
+      "selects": 6,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 258,
+          "scroll": 340,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 258,
+          "scroll": 340,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 258,
+          "scroll": 344,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 258,
+          "scroll": 344,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 258,
+          "scroll": 344,
+          "client": 234
+        },
+        {
+          "left": 131,
+          "stageLeft": 24,
+          "right": 151,
+          "stageRight": 258,
+          "scroll": 234,
+          "client": 234
+        },
+        {
+          "left": 131,
+          "stageLeft": 24,
+          "right": 151,
+          "stageRight": 258,
+          "scroll": 234,
+          "client": 234
+        }
+      ]
+    },
+    {
+      "label": "checkbox 1440/dark",
+      "status": "PASS",
+      "selects": 6,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 147,
+          "stageLeft": 24,
+          "right": 471,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 147,
+          "stageLeft": 24,
+          "right": 471,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 147,
+          "stageLeft": 24,
+          "right": 471,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 145,
+          "stageLeft": 24,
+          "right": 473,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 145,
+          "stageLeft": 24,
+          "right": 473,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 299,
+          "stageLeft": 24,
+          "right": 319,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 299,
+          "stageLeft": 24,
+          "right": 319,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        }
+      ]
+    },
+    {
+      "label": "radio-button 1440/dark",
+      "status": "PASS",
+      "selects": 6,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 147,
+          "stageLeft": 24,
+          "right": 471,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 147,
+          "stageLeft": 24,
+          "right": 471,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 145,
+          "stageLeft": 24,
+          "right": 473,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 145,
+          "stageLeft": 24,
+          "right": 473,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 145,
+          "stageLeft": 24,
+          "right": 473,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 299,
+          "stageLeft": 24,
+          "right": 319,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        },
+        {
+          "left": 299,
+          "stageLeft": 24,
+          "right": 319,
+          "stageRight": 594,
+          "scroll": 570,
+          "client": 570
+        }
+      ]
+    },
+    {
+      "label": "avatar 390/dark",
+      "status": "PASS",
+      "selects": 4,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 156,
+          "stageLeft": 24,
+          "right": 196,
+          "stageRight": 328,
+          "scroll": 304,
+          "client": 304
+        },
+        {
+          "left": 124,
+          "stageLeft": 24,
+          "right": 228,
+          "stageRight": 328,
+          "scroll": 304,
+          "client": 304
+        },
+        {
+          "left": 88,
+          "stageLeft": 24,
+          "right": 264,
+          "stageRight": 328,
+          "scroll": 304,
+          "client": 304
+        }
+      ]
+    },
+    {
+      "label": "checkbox 390/dark",
+      "status": "PASS",
+      "selects": 6,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 328,
+          "scroll": 340,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 328,
+          "scroll": 340,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 328,
+          "scroll": 340,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 328,
+          "scroll": 344,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 328,
+          "scroll": 344,
+          "client": 304
+        },
+        {
+          "left": 166,
+          "stageLeft": 24,
+          "right": 186,
+          "stageRight": 328,
+          "scroll": 304,
+          "client": 304
+        },
+        {
+          "left": 166,
+          "stageLeft": 24,
+          "right": 186,
+          "stageRight": 328,
+          "scroll": 304,
+          "client": 304
+        }
+      ]
+    },
+    {
+      "label": "radio-button 390/dark",
+      "status": "PASS",
+      "selects": 6,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 328,
+          "scroll": 340,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 328,
+          "scroll": 340,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 328,
+          "scroll": 344,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 328,
+          "scroll": 344,
+          "client": 304
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 328,
+          "scroll": 344,
+          "client": 304
+        },
+        {
+          "left": 166,
+          "stageLeft": 24,
+          "right": 186,
+          "stageRight": 328,
+          "scroll": 304,
+          "client": 304
+        },
+        {
+          "left": 166,
+          "stageLeft": 24,
+          "right": 186,
+          "stageRight": 328,
+          "scroll": 304,
+          "client": 304
+        }
+      ]
+    },
+    {
+      "label": "avatar 320/dark",
+      "status": "PASS",
+      "selects": 4,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 121,
+          "stageLeft": 24,
+          "right": 161,
+          "stageRight": 258,
+          "scroll": 234,
+          "client": 234
+        },
+        {
+          "left": 89,
+          "stageLeft": 24,
+          "right": 193,
+          "stageRight": 258,
+          "scroll": 234,
+          "client": 234
+        },
+        {
+          "left": 53,
+          "stageLeft": 24,
+          "right": 229,
+          "stageRight": 258,
+          "scroll": 234,
+          "client": 234
+        }
+      ]
+    },
+    {
+      "label": "checkbox 320/dark",
+      "status": "PASS",
+      "selects": 6,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 258,
+          "scroll": 340,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 258,
+          "scroll": 340,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 258,
+          "scroll": 340,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 258,
+          "scroll": 344,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 258,
+          "scroll": 344,
+          "client": 234
+        },
+        {
+          "left": 131,
+          "stageLeft": 24,
+          "right": 151,
+          "stageRight": 258,
+          "scroll": 234,
+          "client": 234
+        },
+        {
+          "left": 131,
+          "stageLeft": 24,
+          "right": 151,
+          "stageRight": 258,
+          "scroll": 234,
+          "client": 234
+        }
+      ]
+    },
+    {
+      "label": "radio-button 320/dark",
+      "status": "PASS",
+      "selects": 6,
+      "properties": 4,
+      "bounds": [
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 258,
+          "scroll": 340,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 356,
+          "stageRight": 258,
+          "scroll": 340,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 258,
+          "scroll": 344,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 258,
+          "scroll": 344,
+          "client": 234
+        },
+        {
+          "left": 32,
+          "stageLeft": 24,
+          "right": 360,
+          "stageRight": 258,
+          "scroll": 344,
+          "client": 234
+        },
+        {
+          "left": 131,
+          "stageLeft": 24,
+          "right": 151,
+          "stageRight": 258,
+          "scroll": 234,
+          "client": 234
+        },
+        {
+          "left": 131,
+          "stageLeft": 24,
+          "right": 151,
+          "stageRight": 258,
+          "scroll": 234,
+          "client": 234
+        }
+      ]
+    }
+  ],
+  "failures": []
+}

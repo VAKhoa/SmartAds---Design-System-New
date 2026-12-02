@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-02T01:52:58.588Z",
+  "verdict": "FAIL",
+  "checks": [
+    {
+      "name": "Projection/native regression assertion",
+      "pass": false,
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: 2\nReceived: 0\n    at captureRawStack (E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\node_modules\\playwright-core\\lib\\coreBundle.js:9282:17)\n    at callMatcherAsStep (E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\node_modules\\playwright\\lib\\matchers\\expect.js:13316:57)\n    at Object.toBe (E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\node_modules\\playwright\\lib\\matchers\\expect.js:13308:23)\n    at E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-workspace\\ui-builds\\2026-12-hide-figma-identifiers\\qa\\regression.mjs:16:109"
+    }
+  ],
+  "errors": [],
+  "scope": "Current build regression only: Button66b2 actual mouse/key, raw Boolean keys and canonical clipboard retained while readable pane hides metadata; Checkbox/Radio native examples"
+}

@@ -1,0 +1,503 @@
+{
+  "checkedAt": "2026-11-27T07:19:20.638Z",
+  "scope": "Lossless source transport and structural membership only; native styling/asset slot fidelity still requires separate gates",
+  "verdict": "PASS",
+  "reports": [
+    {
+      "family": "main",
+      "sha256": "354c721459eb691970aea2a2d5609903263a048518a381b2e6c655e648bb8c7c",
+      "packedChars": 282176,
+      "decodedBytes": 1451276,
+      "fields": [
+        "visible",
+        "opacity",
+        "blendMode",
+        "x",
+        "y",
+        "width",
+        "height",
+        "rotation",
+        "relativeTransform",
+        "layoutMode",
+        "layoutSizingHorizontal",
+        "layoutSizingVertical",
+        "primaryAxisAlignItems",
+        "counterAxisAlignItems",
+        "primaryAxisSizingMode",
+        "counterAxisSizingMode",
+        "paddingLeft",
+        "paddingRight",
+        "paddingTop",
+        "paddingBottom",
+        "itemSpacing",
+        "counterAxisSpacing",
+        "layoutWrap",
+        "layoutPositioning",
+        "layoutAlign",
+        "layoutGrow",
+        "minWidth",
+        "maxWidth",
+        "minHeight",
+        "maxHeight",
+        "clipsContent",
+        "fills",
+        "strokes",
+        "effects",
+        "strokeWeight",
+        "strokeAlign",
+        "strokeTopWeight",
+        "strokeBottomWeight",
+        "strokeLeftWeight",
+        "strokeRightWeight",
+        "dashPattern",
+        "cornerRadius",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "cornerSmoothing",
+        "boundVariables",
+        "componentPropertyReferences",
+        "componentProperties",
+        "textStyleId",
+        "fillStyleId",
+        "strokeStyleId",
+        "effectStyleId",
+        "fontName",
+        "fontSize",
+        "fontWeight",
+        "lineHeight",
+        "letterSpacing",
+        "textCase",
+        "textDecoration",
+        "textAlignHorizontal",
+        "textAlignVertical",
+        "textAutoResize",
+        "characters",
+        "textTruncation",
+        "maxLines",
+        "paragraphSpacing",
+        "paragraphIndent",
+        "constraints",
+        "isMask",
+        "maskType",
+        "layoutGrids",
+        "exportSettings",
+        "styledTextSegments"
+      ],
+      "nodeCount": 16504,
+      "variants": 1445,
+      "assetCandidates": 3528,
+      "textNodes": 1080,
+      "boundNodes": 10375,
+      "limitations": [
+        "Vector paths intentionally excluded: exact assets must use download_assets",
+        "Asset candidate list includes instances pending exact asset-slot classification",
+        "Canvas root position omitted; inner local positions and transforms retained"
+      ],
+      "verdict": "PASS",
+      "checks": [
+        {
+          "name": "chunk 0 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "chunk 1 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "chunk 2 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "chunk 3 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "chunk 4 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "chunk 5 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "chunk 6 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "chunk 7 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "packed character count",
+          "pass": true,
+          "detail": {
+            "actual": 282176,
+            "source": 282176
+          }
+        },
+        {
+          "name": "source FNV and decoded characters",
+          "pass": true,
+          "detail": {
+            "fnv": 1217714133,
+            "sourceFNV": 1217714133,
+            "characters": 1451272,
+            "sourceCharacters": 1451272
+          }
+        },
+        {
+          "name": "decoded schema and file key",
+          "pass": true,
+          "detail": {
+            "schema": "sds-node-values-v1",
+            "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh"
+          }
+        },
+        {
+          "name": "expected source set IDs",
+          "pass": true,
+          "detail": [
+            "4772:61267",
+            "11120:388564",
+            "11074:26283"
+          ]
+        },
+        {
+          "name": "exact source property definitions",
+          "pass": true
+        },
+        {
+          "name": "nodes count",
+          "pass": true,
+          "detail": {
+            "actual": 16504,
+            "source": 16504
+          }
+        },
+        {
+          "name": "variants count",
+          "pass": true,
+          "detail": {
+            "actual": 1445,
+            "source": 1445
+          }
+        },
+        {
+          "name": "styles count",
+          "pass": true,
+          "detail": {
+            "actual": 1508,
+            "source": 1508
+          }
+        },
+        {
+          "name": "values count",
+          "pass": true,
+          "detail": {
+            "actual": 2180,
+            "source": 2180
+          }
+        },
+        {
+          "name": "assetCandidates count",
+          "pass": true,
+          "detail": {
+            "actual": 3528,
+            "source": 3528
+          }
+        },
+        {
+          "name": "saved decoded bytes exact",
+          "pass": true,
+          "detail": {
+            "sha256": "354c721459eb691970aea2a2d5609903263a048518a381b2e6c655e648bb8c7c"
+          }
+        },
+        {
+          "name": "all and only actual variants, unique IDs",
+          "pass": true
+        },
+        {
+          "name": "all node IDs unique",
+          "pass": true
+        },
+        {
+          "name": "asset candidate node references",
+          "pass": true
+        },
+        {
+          "name": "valid forest and node dictionary references",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "each forest root is an actual variant",
+          "pass": true
+        },
+        {
+          "name": "style pairs and dictionary references",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "variant root identity/set/dimensions exact",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "all text retains segment content",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "family": "state",
+      "sha256": "01e2d6c966f004653a6c9ef216bf5ef6bb1b624d8d31bebb450917551e4e5841",
+      "packedChars": 296484,
+      "decodedBytes": 1502785,
+      "fields": [
+        "visible",
+        "opacity",
+        "blendMode",
+        "x",
+        "y",
+        "width",
+        "height",
+        "rotation",
+        "relativeTransform",
+        "layoutMode",
+        "layoutSizingHorizontal",
+        "layoutSizingVertical",
+        "primaryAxisAlignItems",
+        "counterAxisAlignItems",
+        "primaryAxisSizingMode",
+        "counterAxisSizingMode",
+        "paddingLeft",
+        "paddingRight",
+        "paddingTop",
+        "paddingBottom",
+        "itemSpacing",
+        "counterAxisSpacing",
+        "layoutWrap",
+        "layoutPositioning",
+        "layoutAlign",
+        "layoutGrow",
+        "minWidth",
+        "maxWidth",
+        "minHeight",
+        "maxHeight",
+        "clipsContent",
+        "fills",
+        "strokes",
+        "effects",
+        "strokeWeight",
+        "strokeAlign",
+        "strokeTopWeight",
+        "strokeBottomWeight",
+        "strokeLeftWeight",
+        "strokeRightWeight",
+        "dashPattern",
+        "cornerRadius",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "cornerSmoothing",
+        "boundVariables",
+        "componentPropertyReferences",
+        "componentProperties",
+        "textStyleId",
+        "fillStyleId",
+        "strokeStyleId",
+        "effectStyleId",
+        "fontName",
+        "fontSize",
+        "fontWeight",
+        "lineHeight",
+        "letterSpacing",
+        "textCase",
+        "textDecoration",
+        "textAlignHorizontal",
+        "textAlignVertical",
+        "textAutoResize",
+        "characters",
+        "textTruncation",
+        "maxLines",
+        "paragraphSpacing",
+        "paragraphIndent",
+        "constraints",
+        "isMask",
+        "maskType",
+        "layoutGrids",
+        "exportSettings",
+        "styledTextSegments"
+      ],
+      "nodeCount": 18320,
+      "variants": 1600,
+      "assetCandidates": 3920,
+      "textNodes": 1200,
+      "boundNodes": 11578,
+      "limitations": [
+        "Vector paths intentionally excluded: exact assets must use download_assets",
+        "Asset candidate list includes instances pending exact asset-slot classification",
+        "Canvas root position omitted; inner local positions and transforms retained"
+      ],
+      "verdict": "PASS",
+      "checks": [
+        {
+          "name": "chunk 0 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "chunk 1 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "chunk 2 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "chunk 3 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "chunk 4 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "chunk 5 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "chunk 6 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "chunk 7 stable header/index",
+          "pass": true
+        },
+        {
+          "name": "packed character count",
+          "pass": true,
+          "detail": {
+            "actual": 296484,
+            "source": 296484
+          }
+        },
+        {
+          "name": "source FNV and decoded characters",
+          "pass": true,
+          "detail": {
+            "fnv": 1996679036,
+            "sourceFNV": 1996679036,
+            "characters": 1502781,
+            "sourceCharacters": 1502781
+          }
+        },
+        {
+          "name": "decoded schema and file key",
+          "pass": true,
+          "detail": {
+            "schema": "sds-node-values-v1",
+            "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh"
+          }
+        },
+        {
+          "name": "expected source set IDs",
+          "pass": true,
+          "detail": [
+            "5680:61221"
+          ]
+        },
+        {
+          "name": "exact source property definitions",
+          "pass": true
+        },
+        {
+          "name": "nodes count",
+          "pass": true,
+          "detail": {
+            "actual": 18320,
+            "source": 18320
+          }
+        },
+        {
+          "name": "variants count",
+          "pass": true,
+          "detail": {
+            "actual": 1600,
+            "source": 1600
+          }
+        },
+        {
+          "name": "styles count",
+          "pass": true,
+          "detail": {
+            "actual": 1264,
+            "source": 1264
+          }
+        },
+        {
+          "name": "values count",
+          "pass": true,
+          "detail": {
+            "actual": 2286,
+            "source": 2286
+          }
+        },
+        {
+          "name": "assetCandidates count",
+          "pass": true,
+          "detail": {
+            "actual": 3920,
+            "source": 3920
+          }
+        },
+        {
+          "name": "saved decoded bytes exact",
+          "pass": true,
+          "detail": {
+            "sha256": "01e2d6c966f004653a6c9ef216bf5ef6bb1b624d8d31bebb450917551e4e5841"
+          }
+        },
+        {
+          "name": "all and only actual variants, unique IDs",
+          "pass": true
+        },
+        {
+          "name": "all node IDs unique",
+          "pass": true
+        },
+        {
+          "name": "asset candidate node references",
+          "pass": true
+        },
+        {
+          "name": "valid forest and node dictionary references",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "each forest root is an actual variant",
+          "pass": true
+        },
+        {
+          "name": "style pairs and dictionary references",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "variant root identity/set/dimensions exact",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "all text retains segment content",
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

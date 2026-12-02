@@ -384,10 +384,11 @@
     {
       "collection": "Alias",
       "from": "text/secondary-black (700)",
-      "to": null,
-      "reason": "Ngoặc; cùng quyết định bộ vai trò text",
-      "status": "needs-decision",
-      "source": "audit-2026-11-14"
+      "to": "text/secondary-black-weak",
+      "reason": "Bỏ ngoặc và nhãn (700) không khớp giá trị (neutral/900); người dùng tự đổi trong Figma. Tên mới vẫn còn `secondary`/`black` (TK-03, cùng quyết định bộ vai trò text)",
+      "status": "approved",
+      "source": "user-applied-2026-11-25",
+      "appliedInFigma": "2026-11-25"
     },
     {
       "collection": "Alias",

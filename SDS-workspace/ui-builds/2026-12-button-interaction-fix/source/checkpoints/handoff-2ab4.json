@@ -1,0 +1,187 @@
+{
+  "status": "GENERATED-AWAITING-INDEPENDENT-INTERACTION-VERIFICATION",
+  "sourceSha256": "a489e225f4ed212b41c8e7021ff5ee9fccd3e2d1414ff61f8a35ce5589341580",
+  "recipeSha256": "8e002e202a6255e38e70518d8193507d002c9c6561e638fdd5051cfb23d76413",
+  "canonicalModuleSha256": "2ab47cb58caa0f144d83b88bb578e2988bd3c9a81139cc1c9e69eef524957bac",
+  "interactiveButtonCount": 5,
+  "recipeIds": [
+    "4772:61266",
+    "4919:8352",
+    "4900:2858"
+  ],
+  "htmlSha256": "74de5ef51eaed96ba0376118d634a2b01e47d0f48180638e47f032eefa2c35d9",
+  "cssSha256": "81bdf2a77f5ef2a284f63ccad764236b2f7b054e0d33eac2079ec4d28e3de9f6",
+  "jsSha256": null,
+  "staticMatrixIncluded": false,
+  "forcedPreviewStateIncluded": false,
+  "dependencies": [
+    {
+      "publicPath": "/figma/button/asset-0.svg",
+      "sha256": "7094e02c598a919cf9c39699394dcfea8be581ed094525c78d372dc85782677d"
+    },
+    {
+      "publicPath": "/figma/button/asset-1.svg",
+      "sha256": "97637729f4802a8c6d9a16a8f0a1cb746c2394b5f0ce2142519fe3ba3904a49f"
+    },
+    {
+      "publicPath": "/figma/button/asset-2.svg",
+      "sha256": "3732e91dd134242fa72b1b18f4208491d7998135d32e0798d0769774bcd14a05"
+    },
+    {
+      "publicPath": "/figma/button/asset-3.svg",
+      "sha256": "63f94d2a7f3c6600d6acbb562315321dc730a335001b91a22db783daca3b1c75"
+    },
+    {
+      "publicPath": "/figma/button/asset-4.svg",
+      "sha256": "af3badd782285728464dc14566452415e8127e0d7d1ef198dfc5249d2a1c6c01"
+    },
+    {
+      "publicPath": "/figma/button/asset-5.svg",
+      "sha256": "02ac1461fa397937734a68926ec57804d10749cdf88a67d70bedb82160937c72"
+    },
+    {
+      "publicPath": "/figma/button/asset-6.svg",
+      "sha256": "dc4c4d528ee4d138bf18c51ab47ede71cd6219f9a3f9692189f93fd0977df4c2"
+    },
+    {
+      "publicPath": "/figma/button/asset-7.svg",
+      "sha256": "a77afeaa555c6f35a5f6be699d643d33b1b1317481d854ab5b9be3dd81d13ba1"
+    },
+    {
+      "publicPath": "/figma/button/asset-8.svg",
+      "sha256": "bf160e6c35c20ffef88f0169b26d6b69a494617815818eea8fd77278ea6165dc"
+    },
+    {
+      "publicPath": "/figma/button/asset-9.svg",
+      "sha256": "69d7f25f19780d7fa682f825056924f3f10166faa4df679a8a69629d8a42c999"
+    },
+    {
+      "publicPath": "/figma/button/asset-10.svg",
+      "sha256": "f535002c9e41d395323c623743178b0701da647e3796300a3ee13c3ebf5fdd05"
+    },
+    {
+      "publicPath": "/figma/button/asset-11.svg",
+      "sha256": "e8ffb5d7bf1bb89cded5142dbb32474042cda5e59b02ad83fcccf3c95394fe10"
+    },
+    {
+      "publicPath": "/figma/button/asset-12.svg",
+      "sha256": "5e94b22f0cc05451d1424a4d3df027d3e25de163cbc00fbaa4e68799b651c44f"
+    },
+    {
+      "publicPath": "/figma/button/asset-13.svg",
+      "sha256": "4194f1e617c68affef43f032533a56e68613aae1cdcecd6ff507fab1f321dd61"
+    },
+    {
+      "publicPath": "/figma/button/asset-14.svg",
+      "sha256": "63498f19a7503089c3c148ed68395f474d91659e6388d38ce66b67165f8fb358"
+    },
+    {
+      "publicPath": "/figma/button/asset-18.svg",
+      "sha256": "170ce23030e01908cdad236ddca6a312be9f2593ef9d1fafc954d546e19d9098"
+    },
+    {
+      "publicPath": "/figma/button/asset-15.svg",
+      "sha256": "eae6f5ec28c1f1eef42087a905d62fc719796524065211067753a6b49a8e8915"
+    },
+    {
+      "publicPath": "/figma/button/asset-16.svg",
+      "sha256": "d89af4081dba6321cbe2ed66be48c2dc70591202ed22f4b48bbfdb46a66511f9"
+    },
+    {
+      "publicPath": "/figma/button/asset-17.svg",
+      "sha256": "4194f1e617c68affef43f032533a56e68613aae1cdcecd6ff507fab1f321dd61"
+    },
+    {
+      "publicPath": "/figma/button/asset-19.svg",
+      "sha256": "63498f19a7503089c3c148ed68395f474d91659e6388d38ce66b67165f8fb358"
+    },
+    {
+      "publicPath": "/figma/button/asset-20.svg",
+      "sha256": "0d8887e882a65e9d862752bf6bed742fe974531109a2909e35eaecc9483b3d8d"
+    },
+    {
+      "publicPath": "/figma/button/asset-21.svg",
+      "sha256": "eae6f5ec28c1f1eef42087a905d62fc719796524065211067753a6b49a8e8915"
+    },
+    {
+      "publicPath": "/figma/button/asset-22.svg",
+      "sha256": "4194f1e617c68affef43f032533a56e68613aae1cdcecd6ff507fab1f321dd61"
+    },
+    {
+      "publicPath": "/figma/button/asset-23.svg",
+      "sha256": "63498f19a7503089c3c148ed68395f474d91659e6388d38ce66b67165f8fb358"
+    },
+    {
+      "publicPath": "/figma/button/asset-24.svg",
+      "sha256": "e13912470df1bf219d7aee49b376eed2a79d46e74250433361343b8f0505b42b"
+    },
+    {
+      "publicPath": "/figma/button/asset-25.svg",
+      "sha256": "e3c1be4ec8656ed97996adf2a97d7963457fe647266c7bd734184f796c57c2d1"
+    },
+    {
+      "publicPath": "/figma/button/asset-26.svg",
+      "sha256": "4cb56497cff1036552bbff913701648e799731d922b4f1d4663bb5e309c8c406"
+    },
+    {
+      "publicPath": "/figma/button/asset-27.svg",
+      "sha256": "c816d71dd59862a5e995b10e92a052bb26dd90273a7a1d5a9955ed4d23b9dddb"
+    },
+    {
+      "publicPath": "/figma/button/asset-28.svg",
+      "sha256": "fe30781abfdd2dc6fa98893c8a5a58a5ed66feadbc95fc2e346f8acc0505315d"
+    },
+    {
+      "publicPath": "/figma/button/asset-29.svg",
+      "sha256": "669b388e7a37c3964dec04533fba39c4c35de95768f92e57d767c43fd0a0b2f2"
+    },
+    {
+      "publicPath": "/figma/button/asset-30.svg",
+      "sha256": "979e139888b0b1936252d840de66b738529039191e0ba372719a838cb10b83d4"
+    },
+    {
+      "publicPath": "/figma/button/asset-31.svg",
+      "sha256": "f09bcb504f99578c04448cab87d6a4976af70226b5602862ec61737fc864e2cf"
+    },
+    {
+      "publicPath": "/figma/button/asset-32.svg",
+      "sha256": "76a25969f0c5d01a4c8d1dd35a90e84312beb53c15d6b5a0969d27bba6759146"
+    },
+    {
+      "publicPath": "/figma/button/asset-33.svg",
+      "sha256": "0d8887e882a65e9d862752bf6bed742fe974531109a2909e35eaecc9483b3d8d"
+    },
+    {
+      "publicPath": "/figma/button/asset-34.svg",
+      "sha256": "71332c6d033f6d97087db60da5f2387702c5eeaac8066919bbd4f433786dc4f7"
+    },
+    {
+      "publicPath": "/figma/button/asset-35.svg",
+      "sha256": "0d8887e882a65e9d862752bf6bed742fe974531109a2909e35eaecc9483b3d8d"
+    },
+    {
+      "publicPath": "/figma/button/asset-36.svg",
+      "sha256": "870a831c3dc81a7923d4b4081c949e4d3cde6640113158a636a57767b569198d"
+    },
+    {
+      "publicPath": "/figma/button/asset-37.svg",
+      "sha256": "69c563a0b1e12a908b5a125c1f9e1b82db6ae5041d7c1cb04b8158221ae3d6a4"
+    },
+    {
+      "publicPath": "/fonts/public-sans/public-sans-600-normal.ttf",
+      "sha256": "b463fd85acc683d2bb5066f222c0a56152ceab1301e80051bcc65755db6872f0"
+    },
+    {
+      "publicPath": "/fonts/public-sans/OFL.txt",
+      "sha256": "157a9e77f7580246e97c769490e2e977ae94399f9d30f4556015c41fe8c28bac"
+    }
+  ],
+  "files": [
+    "native/index.html",
+    "native/button.html",
+    "native/button.css",
+    "native/demo.css",
+    "native/button-component.js",
+    "button-recipes.json"
+  ]
+}

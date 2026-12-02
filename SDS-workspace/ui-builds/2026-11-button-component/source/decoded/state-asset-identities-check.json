@@ -1,0 +1,30 @@
+{
+  "family": "state",
+  "status": "IDENTITIES-READY",
+  "slotCount": 2000,
+  "identityCount": 4,
+  "overrideCount": 2000,
+  "sha256": "7a5bd3b25bb1f0cfbbad58c1a961512950b66a8ad0dfade31df3306c0ec6a4ff",
+  "identities": [
+    {
+      "id": "430:1883",
+      "key": "354a3c2f17ca5caad679d6f1708b8f7de3c1fdbe",
+      "remote": false
+    },
+    {
+      "id": "430:1891",
+      "key": "9beb1dbef88372e05522d6dd6b4918dfceeb58d9",
+      "remote": false
+    },
+    {
+      "id": "16133:59735",
+      "key": "2d0209271dff89c26938f08e61f3473af97c63f0",
+      "remote": true
+    },
+    {
+      "id": "16133:47499",
+      "key": "cf24a1c1063c4bf0d5ab604054d8a35bacee9895",
+      "remote": true
+    }
+  ]
+}

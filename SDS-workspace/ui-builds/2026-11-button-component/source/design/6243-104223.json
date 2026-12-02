@@ -1,0 +1,27 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "const imgLeadingIcon = \"https://www.figma.com/api/mcp/asset/e486b8eb-670c-46ac-bc4e-b5c4994367a2.svg\";\nconst imgTrailingIcon = \"https://www.figma.com/api/mcp/asset/1d0a7628-de81-411f-bec0-10fe03d4090d.svg\";\n\ntype ButtonMainSystemProps = {\n  className?: string;\n  iconLeft?: boolean;\n  iconPosition?: \"default\";\n  iconRight?: boolean;\n  size?: \"sm\";\n  state?: \"Default\";\n  type?: \"Outline Primary\";\n};\n\nfunction ButtonMainSystem({ className, iconLeft = true, iconPosition = \"default\", iconRight = true, size = \"sm\", state = \"Default\", type = \"Outline Primary\" }: ButtonMainSystemProps) {\n  return (\n    <div className={className || \"bg-[var(--surface\\\\/neutral-white,white)] border border-[var(--border\\\\/primary,#048845)] border-solid content-stretch flex isolate items-center justify-center overflow-clip px-[var(--spacing\\\\/md,12px)] py-[var(--spacing\\\\/sm,8px)] relative rounded-[var(--radius\\\\/md,8px)]\"} data-node-id=\"6243:104223\">\n      {iconLeft && (\n        <div className=\"relative shrink-0 size-[20px] z-[4]\" data-node-id=\"6243:104224\" data-name=\"⇄ Leading Icon\">\n          <img alt=\"\" className=\"absolute block inset-0 max-w-none size-full\" src={imgLeadingIcon} />\n        </div>\n      )}\n      <div className=\"content-stretch flex gap-[var(--spacing\\/none,0px)] items-center justify-center px-[var(--spacing\\/sm,8px)] py-[var(--spacing\\/none,0px)] relative shrink-0 z-[3]\" data-node-id=\"6243:104225\" data-name=\"Label\">\n        <div className=\"[word-break:break-word] flex flex-col font-[family-name:var(--typography\\/family\\/display,'Public_Sans:SemiBold')] font-semibold justify-center leading-[0] relative shrink-0 text-[color:var(--text\\/primary-green,#048845)] text-[length:var(--typography\\/size\\/fs-2xl,14px)] whitespace-nowrap\" data-node-id=\"6243:104226\">\n          <p className=\"leading-[1.2]\">Label</p>\n        </div>\n      </div>\n      {iconRight && (\n        <div className=\"relative shrink-0 size-[20px] z-[2]\" data-node-id=\"6243:104227\" data-name=\"⇄ Trailing Icon\">\n          <img alt=\"\" className=\"absolute block inset-0 max-w-none size-full\" src={imgTrailingIcon} />\n        </div>\n      )}\n      <div className=\"absolute bg-[rgba(255,255,255,0)] inset-[-1px] z-[1]\" data-node-id=\"6243:104228\" data-name=\"state-layer\" />\n    </div>\n  );\n}"
+    },
+    {
+      "type": "text",
+      "text": "SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.\n1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens\n2. Convert React syntax to the target framework/library\n3. Transform all Tailwind classes to the target styling system while preserving exact visual design\n4. Follow the project's existing patterns and conventions\nDO NOT install any Tailwind as a dependency unless the user instructs you to do so.\n"
+    },
+    {
+      "type": "text",
+      "text": "Node ids have been added to the code as data attributes, e.g. `data-node-id=\"1:2\"`."
+    },
+    {
+      "type": "text",
+      "text": "These styles are contained in the design: Brand/Body-xs/Semi: Font(family: \"typography/family/display\", style: typography/weight/Semi, size: typography/size/fs-2xl, weight: 600, lineHeight: 1.2000000476837158, letterSpacing: 0)."
+    },
+    {
+      "type": "text",
+      "text": "The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources."
+    }
+  ],
+  "_meta": {
+    "mcpRequestId": "942a6298-3099-4e07-bd85-a753369f4dd6"
+  }
+}

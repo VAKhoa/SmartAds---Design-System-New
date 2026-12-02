@@ -1,0 +1,2558 @@
+[
+  {
+    "id": "VariableID:4865:59700",
+    "name": "component/button/surface/primary-accent/default",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:6:28"
+    },
+    "cssName": "--sa-component-button-surface-primary-accent-default",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/surface/primary-accent/default",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.01568627543747425,
+        "g": 0.5333333611488342,
+        "b": 0.2705882489681244,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4865:59700",
+        "VariableID:6:28"
+      ]
+    },
+    "cssValue": "rgba(4, 136, 69, 1)"
+  },
+  {
+    "id": "VariableID:3826:23390",
+    "name": "radius/md",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:4:15",
+    "modeId": "4:1",
+    "modeName": "sm",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:165"
+    },
+    "cssName": "--sa-radius-md",
+    "gate": "A",
+    "snapshotGateReasons": [],
+    "snapshotName": "radius/md",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "FLOAT",
+      "status": "resolved",
+      "value": 8,
+      "chain": [
+        "VariableID:3826:23390",
+        "VariableID:12:165"
+      ]
+    },
+    "cssValue": "8px"
+  },
+  {
+    "id": "VariableID:4754:32689",
+    "name": "spacing/md",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:4:15",
+    "modeId": "4:1",
+    "modeName": "sm",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:166"
+    },
+    "cssName": "--sa-spacing-md",
+    "gate": "A",
+    "snapshotGateReasons": [],
+    "snapshotName": "spacing/md",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "FLOAT",
+      "status": "resolved",
+      "value": 12,
+      "chain": [
+        "VariableID:4754:32689",
+        "VariableID:12:166"
+      ]
+    },
+    "cssValue": "12px"
+  },
+  {
+    "id": "VariableID:44:51",
+    "name": "component/icon/common/primary-neutral",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:5:181"
+    },
+    "cssName": "--sa-component-icon-common-primary-neutral",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/icon/common/primary-neutral",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:44:51",
+        "VariableID:5:181"
+      ]
+    },
+    "cssValue": "rgba(255, 255, 255, 1)"
+  },
+  {
+    "id": "VariableID:4754:32681",
+    "name": "spacing/none",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:4:15",
+    "modeId": "4:1",
+    "modeName": "sm",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:162"
+    },
+    "cssName": "--sa-spacing-none",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "spacing/none",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "FLOAT",
+      "status": "resolved",
+      "value": 0,
+      "chain": [
+        "VariableID:4754:32681",
+        "VariableID:12:162"
+      ]
+    },
+    "cssValue": "0px"
+  },
+  {
+    "id": "VariableID:4754:32687",
+    "name": "spacing/sm",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:4:15",
+    "modeId": "4:1",
+    "modeName": "sm",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:165"
+    },
+    "cssName": "--sa-spacing-sm",
+    "gate": "A",
+    "snapshotGateReasons": [],
+    "snapshotName": "spacing/sm",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "FLOAT",
+      "status": "resolved",
+      "value": 8,
+      "chain": [
+        "VariableID:4754:32687",
+        "VariableID:12:165"
+      ]
+    },
+    "cssValue": "8px"
+  },
+  {
+    "id": "VariableID:33af805db07802bd30a1e53fff341697925f05d6/9700:83",
+    "name": "Text/text-white-on-color",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:c33712dc6d37e558c3f5c8e2a0962f0c1b5c27c5/9622:122",
+    "modeId": "7160:2",
+    "modeName": "Light",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:324e188ac2685d90b25f7cf6f2e62026c1a394d2/9622:601"
+    },
+    "cssName": "--sa-text-text-white-on-color",
+    "gate": "NOT_FOUND",
+    "snapshotGateReasons": [],
+    "snapshotName": null,
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:33af805db07802bd30a1e53fff341697925f05d6/9700:83",
+        "VariableID:324e188ac2685d90b25f7cf6f2e62026c1a394d2/9622:601"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:939:385",
+    "name": "typography/family/display",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:938:385",
+    "modeId": "938:0",
+    "modeName": "Mode 1",
+    "value": "Public Sans",
+    "cssName": "--sa-typography-family-display",
+    "gate": "A",
+    "snapshotGateReasons": [],
+    "snapshotName": "typography/family/display",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "STRING",
+      "status": "resolved",
+      "value": "Public Sans",
+      "chain": [
+        "VariableID:939:385"
+      ]
+    },
+    "cssValue": "\"Public Sans\""
+  },
+  {
+    "id": "VariableID:939:397",
+    "name": "typography/size/fs-xs",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:938:385",
+    "modeId": "938:0",
+    "modeName": "Mode 1",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:939:409"
+    },
+    "cssName": "--sa-typography-size-fs-xs",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "scale-order"
+    ],
+    "snapshotName": "typography/size/fs-xs",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "FLOAT",
+      "status": "resolved",
+      "value": 16,
+      "chain": [
+        "VariableID:939:397",
+        "VariableID:939:409"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:939:420",
+    "name": "typography/weight/Semi",
+    "type": "STRING",
+    "collectionId": "VariableCollectionId:938:385",
+    "modeId": "938:0",
+    "modeName": "Mode 1",
+    "value": "Semi",
+    "cssName": "--sa-typography-weight-semi",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "naming"
+    ],
+    "snapshotName": "typography/weight/Semi",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "STRING",
+      "status": "resolved",
+      "value": "Semi",
+      "chain": [
+        "VariableID:939:420"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:3826:23394",
+    "name": "radius/none",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:4:15",
+    "modeId": "4:1",
+    "modeName": "sm",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:162"
+    },
+    "cssName": "--sa-radius-none",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "radius/none",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "FLOAT",
+      "status": "resolved",
+      "value": 0,
+      "chain": [
+        "VariableID:3826:23394",
+        "VariableID:12:162"
+      ]
+    },
+    "cssValue": "0px"
+  },
+  {
+    "id": "VariableID:160:444",
+    "name": "surface/neutral-white",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:5:181"
+    },
+    "cssName": "--sa-surface-neutral-white",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "value-named"
+    ],
+    "snapshotName": "surface/neutral-white",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:160:444",
+        "VariableID:5:181"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:150:705",
+    "name": "border/primary",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:6:28"
+    },
+    "cssName": "--sa-border-primary",
+    "gate": "A",
+    "snapshotGateReasons": [],
+    "snapshotName": "border/primary",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.01568627543747425,
+        "g": 0.5333333611488342,
+        "b": 0.2705882489681244,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:150:705",
+        "VariableID:6:28"
+      ]
+    },
+    "cssValue": "rgba(4, 136, 69, 1)"
+  },
+  {
+    "id": "VariableID:150:707",
+    "name": "component/icon/common/primary-green",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:6:28"
+    },
+    "cssName": "--sa-component-icon-common-primary-green",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/icon/common/primary-green",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.01568627543747425,
+        "g": 0.5333333611488342,
+        "b": 0.2705882489681244,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:150:707",
+        "VariableID:6:28"
+      ]
+    },
+    "cssValue": "rgba(4, 136, 69, 1)"
+  },
+  {
+    "id": "VariableID:150:706",
+    "name": "text/primary-green",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:6:28"
+    },
+    "cssName": "--sa-text-primary-green",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "value-named"
+    ],
+    "snapshotName": "text/primary-green",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.01568627543747425,
+        "g": 0.5333333611488342,
+        "b": 0.2705882489681244,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:150:706",
+        "VariableID:6:28"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:4921:8802",
+    "name": "component/button/surface/secondary/default",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:5:181"
+    },
+    "cssName": "--sa-component-button-surface-secondary-default",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/surface/secondary/default",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4921:8802",
+        "VariableID:5:181"
+      ]
+    },
+    "cssValue": "rgba(255, 255, 255, 1)"
+  },
+  {
+    "id": "VariableID:4925:8850",
+    "name": "component/button/border/secondary/default",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:322"
+    },
+    "cssName": "--sa-component-button-border-secondary-default",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/border/secondary/default",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.8745098114013672,
+        "g": 0.8901960849761963,
+        "b": 0.9098039269447327,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4925:8850",
+        "VariableID:12:322"
+      ]
+    },
+    "cssValue": "rgba(223, 227, 232, 1)"
+  },
+  {
+    "id": "VariableID:1443:5908",
+    "name": "component/icon/common/on-primary",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:315"
+    },
+    "cssName": "--sa-component-icon-common-on-primary",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/icon/common/on-primary",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.48235294222831726,
+        "g": 0.4901960790157318,
+        "b": 0.501960813999176,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:1443:5908",
+        "VariableID:12:315"
+      ]
+    },
+    "cssValue": "rgba(123, 125, 128, 1)"
+  },
+  {
+    "id": "VariableID:15:24",
+    "name": "text/gray-on-surface",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:315"
+    },
+    "cssName": "--sa-text-gray-on-surface",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "value-named",
+      "a11y:4.13"
+    ],
+    "snapshotName": "text/gray-on-surface",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.48235294222831726,
+        "g": 0.4901960790157318,
+        "b": 0.501960813999176,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:15:24",
+        "VariableID:12:315"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:4754:32688",
+    "name": "spacing/sm-plus",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:4:15",
+    "modeId": "4:1",
+    "modeName": "sm",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:126:2428"
+    },
+    "cssName": "--sa-spacing-sm-plus",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "spacing/sm-plus",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "FLOAT",
+      "status": "resolved",
+      "value": 10,
+      "chain": [
+        "VariableID:4754:32688",
+        "VariableID:126:2428"
+      ]
+    },
+    "cssValue": "10px"
+  },
+  {
+    "id": "VariableID:939:396",
+    "name": "typography/size/fs-2xl",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:938:385",
+    "modeId": "938:0",
+    "modeName": "Mode 1",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:939:408"
+    },
+    "cssName": "--sa-typography-size-fs-2xl",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "scale-order"
+    ],
+    "snapshotName": "typography/size/fs-2xl",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "FLOAT",
+      "status": "resolved",
+      "value": 14,
+      "chain": [
+        "VariableID:939:396",
+        "VariableID:939:408"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:4754:32684",
+    "name": "spacing/xs",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:4:15",
+    "modeId": "4:1",
+    "modeName": "sm",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:164"
+    },
+    "cssName": "--sa-spacing-xs",
+    "gate": "A",
+    "snapshotGateReasons": [],
+    "snapshotName": "spacing/xs",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "FLOAT",
+      "status": "resolved",
+      "value": 4,
+      "chain": [
+        "VariableID:4754:32684",
+        "VariableID:12:164"
+      ]
+    },
+    "cssValue": "4px"
+  },
+  {
+    "id": "VariableID:4900:5252",
+    "name": "typography/size/fs-xl",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:938:385",
+    "modeId": "938:0",
+    "modeName": "Mode 1",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:4900:5253"
+    },
+    "cssName": "--sa-typography-size-fs-xl",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "scale-order"
+    ],
+    "snapshotName": "typography/size/fs-xl",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "FLOAT",
+      "status": "resolved",
+      "value": 13,
+      "chain": [
+        "VariableID:4900:5252",
+        "VariableID:4900:5253"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:2176:2111",
+    "name": "border/gray-stronger",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:322"
+    },
+    "cssName": "--sa-border-gray-stronger",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "value-named",
+      "duplicate:border/secondary-disable"
+    ],
+    "snapshotName": "border/gray-stronger",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.8745098114013672,
+        "g": 0.8901960849761963,
+        "b": 0.9098039269447327,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:2176:2111",
+        "VariableID:12:322"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:5473:119553",
+    "name": "component/icon/common/on-secondary",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:158"
+    },
+    "cssName": "--sa-component-icon-common-on-secondary",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/icon/common/on-secondary",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.23529411852359772,
+        "g": 0.23529411852359772,
+        "b": 0.23529411852359772,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:5473:119553",
+        "VariableID:12:158"
+      ]
+    },
+    "cssValue": "rgba(60, 60, 60, 1)"
+  },
+  {
+    "id": "VariableID:3611:38412",
+    "name": "text/on-primary-black-weak",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:2615:14848"
+    },
+    "cssName": "--sa-text-on-primary-black-weak",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "value-named"
+    ],
+    "snapshotName": "text/on-primary-black-weak",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.23529411852359772,
+        "g": 0.250980406999588,
+        "b": 0.26274511218070984,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:3611:38412",
+        "VariableID:2615:14848"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:4957:4966",
+    "name": "component/icon/common/link",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:843"
+    },
+    "cssName": "--sa-component-icon-common-link",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "orphan"
+    ],
+    "snapshotName": "component/icon/common/link",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.4901960790157318,
+        "g": 0.5882353186607361,
+        "b": 0.9607843160629272,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4957:4966",
+        "VariableID:12:843"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:4957:4924",
+    "name": "text/link",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:844"
+    },
+    "cssName": "--sa-text-link",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "duplicate:text/accent",
+      "a11y:3.48"
+    ],
+    "snapshotName": "text/link",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.3921568691730499,
+        "g": 0.5098039507865906,
+        "b": 0.9529411792755127,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4957:4924",
+        "VariableID:12:844"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:205:4228",
+    "name": "component/icon/common/primary",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:320"
+    },
+    "cssName": "--sa-component-icon-common-primary",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/icon/common/primary",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.6196078658103943,
+        "g": 0.6313725709915161,
+        "b": 0.6470588445663452,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:205:4228",
+        "VariableID:12:320"
+      ]
+    },
+    "cssValue": "rgba(158, 161, 165, 1)"
+  },
+  {
+    "id": "VariableID:1047:451",
+    "name": "text/gray",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:320"
+    },
+    "cssName": "--sa-text-gray",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "value-named",
+      "a11y:2.59"
+    ],
+    "snapshotName": "text/gray",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.6196078658103943,
+        "g": 0.6313725709915161,
+        "b": 0.6470588445663452,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:1047:451",
+        "VariableID:12:320"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:4900:55141",
+    "name": "component/button/surface/primary-subdued/default",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:2490:1967"
+    },
+    "cssName": "--sa-component-button-surface-primary-subdued-default",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/surface/primary-subdued/default",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.8745098114013672,
+        "g": 0.9882352948188782,
+        "b": 0.8666666746139526,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4900:55141",
+        "VariableID:2490:1967"
+      ]
+    },
+    "cssValue": "rgba(223, 252, 221, 1)"
+  },
+  {
+    "id": "VariableID:4754:32691",
+    "name": "spacing/lg (Base)",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:4:15",
+    "modeId": "4:1",
+    "modeName": "sm",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:168"
+    },
+    "cssName": "--sa-spacing-lg",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "naming"
+    ],
+    "snapshotName": "spacing/lg (Base)",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "FLOAT",
+      "status": "resolved",
+      "value": 16,
+      "chain": [
+        "VariableID:4754:32691",
+        "VariableID:12:168"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:4754:32685",
+    "name": "spacing/xs-plus",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:4:15",
+    "modeId": "4:1",
+    "modeName": "sm",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:437:4487"
+    },
+    "cssName": "--sa-spacing-xs-plus",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "spacing/xs-plus",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "FLOAT",
+      "status": "resolved",
+      "value": 6,
+      "chain": [
+        "VariableID:4754:32685",
+        "VariableID:437:4487"
+      ]
+    },
+    "cssValue": "6px"
+  },
+  {
+    "id": "VariableID:4765:36697",
+    "name": "radius/full",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:4:15",
+    "modeId": "4:1",
+    "modeName": "sm",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:4765:36698"
+    },
+    "cssName": "--sa-radius-full",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "radius/full",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "FLOAT",
+      "status": "resolved",
+      "value": 999,
+      "chain": [
+        "VariableID:4765:36697",
+        "VariableID:4765:36698"
+      ]
+    },
+    "cssValue": "999px"
+  },
+  {
+    "id": "VariableID:11865:502",
+    "name": "color/opacity/black/10",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:13",
+    "modeId": "4:0",
+    "modeName": "Value",
+    "value": {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 0.10000000149011612
+    },
+    "cssName": "--sa-color-opacity-black-10",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "color/opacity/black/10",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0.10000000149011612
+      },
+      "chain": [
+        "VariableID:11865:502"
+      ]
+    },
+    "cssValue": "rgba(0, 0, 0, 0.10000000149011612)"
+  },
+  {
+    "id": "VariableID:44:48",
+    "name": "text/on-primary-white",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:191"
+    },
+    "cssName": "--sa-text-on-primary-white",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "value-named",
+      "a11y:4.44"
+    ],
+    "snapshotName": "text/on-primary-white",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.9882352948188782,
+        "g": 0.9882352948188782,
+        "b": 0.9921568632125854,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:44:48",
+        "VariableID:12:191"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:11865:500",
+    "name": "color/opacity/black/2",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:13",
+    "modeId": "4:0",
+    "modeName": "Value",
+    "value": {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 0.019999999552965164
+    },
+    "cssName": "--sa-color-opacity-black-2",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "color/opacity/black/2",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0.019999999552965164
+      },
+      "chain": [
+        "VariableID:11865:500"
+      ]
+    },
+    "cssValue": "rgba(0, 0, 0, 0.019999999552965164)"
+  },
+  {
+    "id": "VariableID:4865:59708",
+    "name": "component/button/surface/integrity/tertiary-fg",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:191"
+    },
+    "cssName": "--sa-component-button-surface-integrity-tertiary-fg",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/surface/integrity/tertiary-fg",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.9882352948188782,
+        "g": 0.9882352948188782,
+        "b": 0.9921568632125854,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4865:59708",
+        "VariableID:12:191"
+      ]
+    },
+    "cssValue": "rgba(252, 252, 253, 1)"
+  },
+  {
+    "id": "VariableID:4957:4987",
+    "name": "component/button/surface/integrity/link-default",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "r": 0.9509614706039429,
+      "g": 0.959134578704834,
+      "b": 1,
+      "a": 1
+    },
+    "cssName": "--sa-component-button-surface-integrity-link-default",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "hardcode"
+    ],
+    "snapshotName": "component/button/surface/integrity/link-default",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.9509614706039429,
+        "g": 0.959134578704834,
+        "b": 1,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4957:4987"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:4957:5890",
+    "name": "component/button/surface/secondary/link-subtle",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:316"
+    },
+    "cssName": "--sa-component-button-surface-secondary-link-subtle",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/surface/secondary/link-subtle",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.9686274528503418,
+        "g": 0.9686274528503418,
+        "b": 0.9725490212440491,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4957:5890",
+        "VariableID:12:316"
+      ]
+    },
+    "cssValue": "rgba(247, 247, 248, 1)"
+  },
+  {
+    "id": "VariableID:11865:501",
+    "name": "color/opacity/black/4",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:13",
+    "modeId": "4:0",
+    "modeName": "Value",
+    "value": {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 0.03999999910593033
+    },
+    "cssName": "--sa-color-opacity-black-4",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "color/opacity/black/4",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0.03999999910593033
+      },
+      "chain": [
+        "VariableID:11865:501"
+      ]
+    },
+    "cssValue": "rgba(0, 0, 0, 0.03999999910593033)"
+  },
+  {
+    "id": "VariableID:4865:59707",
+    "name": "component/button/surface/primary-subdued/select",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:2186:1328"
+    },
+    "cssName": "--sa-component-button-surface-primary-subdued-select",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/surface/primary-subdued/select",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.95686274766922,
+        "g": 1,
+        "b": 0.95686274766922,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4865:59707",
+        "VariableID:2186:1328"
+      ]
+    },
+    "cssValue": "rgba(244, 255, 244, 1)"
+  },
+  {
+    "id": "VariableID:4949:69059",
+    "name": "component/button/border/primary/select",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:6:24"
+    },
+    "cssName": "--sa-component-button-border-primary-select",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/border/primary/select",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.6941176652908325,
+        "g": 0.8549019694328308,
+        "b": 0.772549033164978,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4949:69059",
+        "VariableID:6:24"
+      ]
+    },
+    "cssValue": "rgba(177, 218, 197, 1)"
+  },
+  {
+    "id": "VariableID:11074:26278",
+    "name": "component/button/border/focus/focus",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:6:25"
+    },
+    "cssName": "--sa-component-button-border-focus-focus",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/border/focus/focus",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.5490196347236633,
+        "g": 0.7843137383460999,
+        "b": 0.6627451181411743,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:11074:26278",
+        "VariableID:6:25"
+      ]
+    },
+    "cssValue": "rgba(140, 200, 169, 1)"
+  },
+  {
+    "id": "VariableID:11865:499",
+    "name": "color/opacity/black/0",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:13",
+    "modeId": "4:0",
+    "modeName": "Value",
+    "value": {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 0
+    },
+    "cssName": "--sa-color-opacity-black-0",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "color/opacity/black/0",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "chain": [
+        "VariableID:11865:499"
+      ]
+    },
+    "cssValue": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "id": "VariableID:4925:54294",
+    "name": "component/button/border/primary/default",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:6:28"
+    },
+    "cssName": "--sa-component-button-border-primary-default",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/border/primary/default",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.01568627543747425,
+        "g": 0.5333333611488342,
+        "b": 0.2705882489681244,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4925:54294",
+        "VariableID:6:28"
+      ]
+    },
+    "cssValue": "rgba(4, 136, 69, 1)"
+  },
+  {
+    "id": "VariableID:4957:4989",
+    "name": "component/button/border/link/default",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:847"
+    },
+    "cssName": "--sa-component-button-border-link-default",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/border/link/default",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.239215686917305,
+        "g": 0.38823530077934265,
+        "b": 0.9411764740943909,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4957:4989",
+        "VariableID:12:847"
+      ]
+    },
+    "cssValue": "rgba(61, 99, 240, 1)"
+  },
+  {
+    "id": "VariableID:4949:69162",
+    "name": "component/button/border/secondary/sub",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:321"
+    },
+    "cssName": "--sa-component-button-border-secondary-sub",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/border/secondary/sub",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.7960784435272217,
+        "g": 0.8117647171020508,
+        "b": 0.8274509906768799,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4949:69162",
+        "VariableID:12:321"
+      ]
+    },
+    "cssValue": "rgba(203, 207, 211, 1)"
+  },
+  {
+    "id": "VariableID:9cc60f902feddd6d3a7b156ac0ca62b2f0197288/15669:265",
+    "name": "component/icon/common/primary-green",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:9535092a07858ab147a3a29283d5753d79d3850f/4313:164",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:f395c1b67e9c38a916784bf696b188073747d8e1/15669:98"
+    },
+    "cssName": "--sa-component-icon-common-primary-green",
+    "gate": "NOT_FOUND",
+    "snapshotGateReasons": [],
+    "snapshotName": null,
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.01568627543747425,
+        "g": 0.5333333611488342,
+        "b": 0.2705882489681244,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:9cc60f902feddd6d3a7b156ac0ca62b2f0197288/15669:265",
+        "VariableID:f395c1b67e9c38a916784bf696b188073747d8e1/15669:98"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:12:853",
+    "name": "text/primary-white",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:5:181"
+    },
+    "cssName": "--sa-text-primary-white",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "value-named"
+    ],
+    "snapshotName": "text/primary-white",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:12:853",
+        "VariableID:5:181"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:160:443",
+    "name": "component/icon/common/secondary-gray",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:320"
+    },
+    "cssName": "--sa-component-icon-common-secondary-gray",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "orphan"
+    ],
+    "snapshotName": "component/icon/common/secondary-gray",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.6196078658103943,
+        "g": 0.6313725709915161,
+        "b": 0.6470588445663452,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:160:443",
+        "VariableID:12:320"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:00cbad29e66150dee4837b2fd44ade72657406f0/16211:501",
+    "name": "Primary/Normal",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:02beb38e71864c4bf96a10153bf358abc7a22336/16211:534",
+    "modeId": "15633:1",
+    "modeName": "Light",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:5ebc246617574d2609744a7027ccdcbb14ac25ad/16211:70"
+    },
+    "cssName": "--sa-primary-normal",
+    "gate": "NOT_FOUND",
+    "snapshotGateReasons": [],
+    "snapshotName": null,
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0,
+        "g": 0.39999985694885254,
+        "b": 1,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:00cbad29e66150dee4837b2fd44ade72657406f0/16211:501",
+        "VariableID:5ebc246617574d2609744a7027ccdcbb14ac25ad/16211:70"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:3826:23501",
+    "name": "radius/sm",
+    "type": "FLOAT",
+    "collectionId": "VariableCollectionId:4:15",
+    "modeId": "4:1",
+    "modeName": "sm",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:164"
+    },
+    "cssName": "--sa-radius-sm",
+    "gate": "A",
+    "snapshotGateReasons": [],
+    "snapshotName": "radius/sm",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "FLOAT",
+      "status": "resolved",
+      "value": 4,
+      "chain": [
+        "VariableID:3826:23501",
+        "VariableID:12:164"
+      ]
+    },
+    "cssValue": "4px"
+  },
+  {
+    "id": "VariableID:4957:6792",
+    "name": "component/button/surface/info/default",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:847"
+    },
+    "cssName": "--sa-component-button-surface-info-default",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/surface/info/default",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.239215686917305,
+        "g": 0.38823530077934265,
+        "b": 0.9411764740943909,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4957:6792",
+        "VariableID:12:847"
+      ]
+    },
+    "cssValue": "rgba(61, 99, 240, 1)"
+  },
+  {
+    "id": "VariableID:50:107",
+    "name": "surface/success",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:332"
+    },
+    "cssName": "--sa-surface-success",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "surface/success",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.13333334028720856,
+        "g": 0.6039215922355652,
+        "b": 0.08627451211214066,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:50:107",
+        "VariableID:12:332"
+      ]
+    },
+    "cssValue": "rgba(34, 154, 22, 1)"
+  },
+  {
+    "id": "VariableID:4957:7246",
+    "name": "component/button/surface/info/subtle",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:591"
+    },
+    "cssName": "--sa-component-button-surface-info-subtle",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/surface/info/subtle",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.9254902005195618,
+        "g": 0.9372549057006836,
+        "b": 0.9960784316062927,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4957:7246",
+        "VariableID:12:591"
+      ]
+    },
+    "cssValue": "rgba(236, 239, 254, 1)"
+  },
+  {
+    "id": "VariableID:12928:350876",
+    "name": "component/button/border/info/subtle",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:839"
+    },
+    "cssName": "--sa-component-button-border-info-subtle",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/border/info/subtle",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.7647058963775635,
+        "g": 0.8117647171020508,
+        "b": 0.9803921580314636,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:12928:350876",
+        "VariableID:12:839"
+      ]
+    },
+    "cssValue": "rgba(195, 207, 250, 1)"
+  },
+  {
+    "id": "VariableID:44:90",
+    "name": "component/icon/common/info",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:847"
+    },
+    "cssName": "--sa-component-icon-common-info",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/icon/common/info",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.239215686917305,
+        "g": 0.38823530077934265,
+        "b": 0.9411764740943909,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:44:90",
+        "VariableID:12:847"
+      ]
+    },
+    "cssValue": "rgba(61, 99, 240, 1)"
+  },
+  {
+    "id": "VariableID:43:39",
+    "name": "text/info",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:847"
+    },
+    "cssName": "--sa-text-info",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "text/info",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.239215686917305,
+        "g": 0.38823530077934265,
+        "b": 0.9411764740943909,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:43:39",
+        "VariableID:12:847"
+      ]
+    },
+    "cssValue": "rgba(61, 99, 240, 1)"
+  },
+  {
+    "id": "VariableID:12931:598542",
+    "name": "component/button/border/success/subtle",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:326"
+    },
+    "cssName": "--sa-component-button-border-success-subtle",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/border/success/subtle",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.729411780834198,
+        "g": 0.8784313797950745,
+        "b": 0.7176470756530762,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:12931:598542",
+        "VariableID:12:326"
+      ]
+    },
+    "cssValue": "rgba(186, 224, 183, 1)"
+  },
+  {
+    "id": "VariableID:44:92",
+    "name": "component/icon/common/success",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:332"
+    },
+    "cssName": "--sa-component-icon-common-success",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/icon/common/success",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.13333334028720856,
+        "g": 0.6039215922355652,
+        "b": 0.08627451211214066,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:44:92",
+        "VariableID:12:332"
+      ]
+    },
+    "cssValue": "rgba(34, 154, 22, 1)"
+  },
+  {
+    "id": "VariableID:44:42",
+    "name": "text/success",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:332"
+    },
+    "cssName": "--sa-text-success",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "a11y:3.68"
+    ],
+    "snapshotName": "text/success",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.13333334028720856,
+        "g": 0.6039215922355652,
+        "b": 0.08627451211214066,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:44:42",
+        "VariableID:12:332"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:6243:107373",
+    "name": "component/button/surface/warning/default",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:200:1151"
+    },
+    "cssName": "--sa-component-button-surface-warning-default",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/surface/warning/default",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.9803921580314636,
+        "g": 0.6784313917160034,
+        "b": 0.0784313753247261,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:6243:107373",
+        "VariableID:200:1151"
+      ]
+    },
+    "cssValue": "rgba(250, 173, 20, 1)"
+  },
+  {
+    "id": "VariableID:6243:107374",
+    "name": "component/button/surface/warning/subtle",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:200:1145"
+    },
+    "cssName": "--sa-component-button-surface-warning-subtle",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/surface/warning/subtle",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 1,
+        "g": 0.9686274528503418,
+        "b": 0.9098039269447327,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:6243:107374",
+        "VariableID:200:1145"
+      ]
+    },
+    "cssValue": "rgba(255, 247, 232, 1)"
+  },
+  {
+    "id": "VariableID:12931:598539",
+    "name": "component/button/border/warning/subtle",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:200:1147"
+    },
+    "cssName": "--sa-component-button-border-warning-subtle",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/border/warning/subtle",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.9921568632125854,
+        "g": 0.9019607901573181,
+        "b": 0.7137255072593689,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:12931:598539",
+        "VariableID:200:1147"
+      ]
+    },
+    "cssValue": "rgba(253, 230, 182, 1)"
+  },
+  {
+    "id": "VariableID:1473:2240",
+    "name": "component/icon/common/warning",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:200:1151"
+    },
+    "cssName": "--sa-component-icon-common-warning",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/icon/common/warning",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.9803921580314636,
+        "g": 0.6784313917160034,
+        "b": 0.0784313753247261,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:1473:2240",
+        "VariableID:200:1151"
+      ]
+    },
+    "cssValue": "rgba(250, 173, 20, 1)"
+  },
+  {
+    "id": "VariableID:200:1156",
+    "name": "text/warning",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:200:1151"
+    },
+    "cssName": "--sa-text-warning",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "a11y:1.90"
+    ],
+    "snapshotName": "text/warning",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.9803921580314636,
+        "g": 0.6784313917160034,
+        "b": 0.0784313753247261,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:200:1156",
+        "VariableID:200:1151"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:6243:109181",
+    "name": "component/button/surface/danger/subtle",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:457"
+    },
+    "cssName": "--sa-component-button-surface-danger-subtle",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/surface/danger/subtle",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.9882352948188782,
+        "g": 0.9254902005195618,
+        "b": 0.9215686321258545,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:6243:109181",
+        "VariableID:12:457"
+      ]
+    },
+    "cssValue": "rgba(252, 236, 235, 1)"
+  },
+  {
+    "id": "VariableID:12931:598540",
+    "name": "component/button/border/danger/subtle",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:459"
+    },
+    "cssName": "--sa-component-button-border-danger-subtle",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/border/danger/subtle",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.9647058844566345,
+        "g": 0.7647058963775635,
+        "b": 0.7490196228027344,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:12931:598540",
+        "VariableID:12:459"
+      ]
+    },
+    "cssValue": "rgba(246, 195, 191, 1)"
+  },
+  {
+    "id": "VariableID:47:94",
+    "name": "component/icon/common/danger",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:464"
+    },
+    "cssName": "--sa-component-icon-common-danger",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/icon/common/danger",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.8901960849761963,
+        "g": 0.24313725531101227,
+        "b": 0.19607843458652496,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:47:94",
+        "VariableID:12:464"
+      ]
+    },
+    "cssValue": "rgba(227, 62, 50, 1)"
+  },
+  {
+    "id": "VariableID:44:45",
+    "name": "text/danger",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:464"
+    },
+    "cssName": "--sa-text-danger",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "a11y:4.20"
+    ],
+    "snapshotName": "text/danger",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.8901960849761963,
+        "g": 0.24313725531101227,
+        "b": 0.19607843458652496,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:44:45",
+        "VariableID:12:464"
+      ]
+    },
+    "cssValue": null
+  },
+  {
+    "id": "VariableID:6243:109180",
+    "name": "component/button/surface/danger/default",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:464"
+    },
+    "cssName": "--sa-component-button-surface-danger-default",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/surface/danger/default",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.8901960849761963,
+        "g": 0.24313725531101227,
+        "b": 0.19607843458652496,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:6243:109180",
+        "VariableID:12:464"
+      ]
+    },
+    "cssValue": "rgba(227, 62, 50, 1)"
+  },
+  {
+    "id": "VariableID:411:2468",
+    "name": "border/info",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:847"
+    },
+    "cssName": "--sa-border-info",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "border/info",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.239215686917305,
+        "g": 0.38823530077934265,
+        "b": 0.9411764740943909,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:411:2468",
+        "VariableID:12:847"
+      ]
+    },
+    "cssValue": "rgba(61, 99, 240, 1)"
+  },
+  {
+    "id": "VariableID:197:767",
+    "name": "border/success",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:332"
+    },
+    "cssName": "--sa-border-success",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "border/success",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.13333334028720856,
+        "g": 0.6039215922355652,
+        "b": 0.08627451211214066,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:197:767",
+        "VariableID:12:332"
+      ]
+    },
+    "cssValue": "rgba(34, 154, 22, 1)"
+  },
+  {
+    "id": "VariableID:199:1021",
+    "name": "border/warning",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:200:1151"
+    },
+    "cssName": "--sa-border-warning",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "border/warning",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.9803921580314636,
+        "g": 0.6784313917160034,
+        "b": 0.0784313753247261,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:199:1021",
+        "VariableID:200:1151"
+      ]
+    },
+    "cssValue": "rgba(250, 173, 20, 1)"
+  },
+  {
+    "id": "VariableID:197:639",
+    "name": "border/error",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:464"
+    },
+    "cssName": "--sa-border-error",
+    "gate": "A",
+    "snapshotGateReasons": [],
+    "snapshotName": "border/error",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.8901960849761963,
+        "g": 0.24313725531101227,
+        "b": 0.19607843458652496,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:197:639",
+        "VariableID:12:464"
+      ]
+    },
+    "cssValue": "rgba(227, 62, 50, 1)"
+  },
+  {
+    "id": "VariableID:4957:7244",
+    "name": "component/button/border/info/default",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:847"
+    },
+    "cssName": "--sa-component-button-border-info-default",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/border/info/default",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.239215686917305,
+        "g": 0.38823530077934265,
+        "b": 0.9411764740943909,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:4957:7244",
+        "VariableID:12:847"
+      ]
+    },
+    "cssValue": "rgba(61, 99, 240, 1)"
+  },
+  {
+    "id": "VariableID:12931:598541",
+    "name": "component/button/border/success/default",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:332"
+    },
+    "cssName": "--sa-component-button-border-success-default",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/border/success/default",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.13333334028720856,
+        "g": 0.6039215922355652,
+        "b": 0.08627451211214066,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:12931:598541",
+        "VariableID:12:332"
+      ]
+    },
+    "cssValue": "rgba(34, 154, 22, 1)"
+  },
+  {
+    "id": "VariableID:6254:12539",
+    "name": "component/button/border/warning/default",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:200:1151"
+    },
+    "cssName": "--sa-component-button-border-warning-default",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/border/warning/default",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.9803921580314636,
+        "g": 0.6784313917160034,
+        "b": 0.0784313753247261,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:6254:12539",
+        "VariableID:200:1151"
+      ]
+    },
+    "cssValue": "rgba(250, 173, 20, 1)"
+  },
+  {
+    "id": "VariableID:6254:12537",
+    "name": "component/button/border/danger/default",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:464"
+    },
+    "cssName": "--sa-component-button-border-danger-default",
+    "gate": "B",
+    "snapshotGateReasons": [],
+    "snapshotName": "component/button/border/danger/default",
+    "cssConsumptionAllowed": true,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.8901960849761963,
+        "g": 0.24313725531101227,
+        "b": 0.19607843458652496,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:6254:12537",
+        "VariableID:12:464"
+      ]
+    },
+    "cssValue": "rgba(227, 62, 50, 1)"
+  },
+  {
+    "id": "VariableID:50:105",
+    "name": "surface/info",
+    "type": "COLOR",
+    "collectionId": "VariableCollectionId:4:16",
+    "modeId": "4:2",
+    "modeName": "Accessible (Light Mode)",
+    "value": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:12:847"
+    },
+    "cssName": "--sa-surface-info",
+    "gate": "E",
+    "snapshotGateReasons": [
+      "duplicate:surface/accent"
+    ],
+    "snapshotName": "surface/info",
+    "cssConsumptionAllowed": false,
+    "resolvedLight": {
+      "type": "COLOR",
+      "status": "resolved",
+      "value": {
+        "r": 0.239215686917305,
+        "g": 0.38823530077934265,
+        "b": 0.9411764740943909,
+        "a": 1
+      },
+      "chain": [
+        "VariableID:50:105",
+        "VariableID:12:847"
+      ]
+    },
+    "cssValue": null
+  }
+]

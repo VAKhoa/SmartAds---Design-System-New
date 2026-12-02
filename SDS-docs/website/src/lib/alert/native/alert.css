@@ -1,0 +1,298 @@
+/*
+ * SmartAds Alert — CSS bàn giao (HTML/CSS/JS thuần, chỉ Light theo D9).
+ * Bốn bộ trong Figma SmartAds Design System, đọc 02/12/2026 (info@smartads.tech; định danh node ở ../../source/):
+ *   alert-plain-inline · toast-alert · inline-alert · _notification-alert (bộ nội bộ).
+ * Độc lập với CSS website tài liệu và với Button. Nút hành động bên trong toast Interactive / inline-alert Button Action
+ * là component Button có sẵn: mỗi nút là một <button class="sa-button sa-button--<type> sa-button--xs">, CSS ở button-slot.css (không import ở đây).
+ *
+ * Quy ước token (theo tiền lệ Button Group, Agent Core 01/12/2026):
+ *   - Token qua gate A/B: var(--sa-…, giá trị Light), tên CSS theo SDS-docs/scripts/css-name.mjs.
+ *   - Token gate E (naming / value-named / duplicate / scale-order / a11y): giữ giá trị Figma, ghi tên variable gốc trong comment.
+ *   - Variable Figma không có trong snapshot tokens.json: giữ giá trị, ghi "[NOT FOUND] snapshot".
+ *   - Giá trị không bind variable: ghi "literal". Giá trị Figma không có: ghi "needs-value" (giá trị tạm, chưa duyệt).
+ * Bảng đầy đủ: ../../source/token-map.json. Phục vụ thư mục out/ qua HTTP (font + đường dẫn tuyệt đối của button-slot).
+ */
+
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/public-sans/public-sans-400-normal.ttf") format("truetype"); }
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/public-sans/public-sans-500-normal.ttf") format("truetype"); }
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/public-sans/public-sans-600-normal.ttf") format("truetype"); }
+
+/* ---------- Dùng chung ---------- */
+.sa-alert-plain,
+.sa-toast,
+.sa-inline-alert,
+.sa-notification-alert {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: var(--sa-typography-family-display, "Public Sans"), sans-serif;
+  font-size: 14px;          /* typography/size/fs-2xl (gate E: scale-order) */
+  line-height: 1.2;
+  font-weight: 500;         /* style Brand/Body-xs/Medium */
+  overflow-wrap: anywhere;  /* Figma: word-break: break-word */
+}
+.sa-alert-plain *,
+.sa-toast *,
+.sa-inline-alert *,
+.sa-notification-alert * { box-sizing: border-box; }
+
+.sa-alert__icon { display: block; flex-shrink: 0; width: 20px; height: 20px; }
+.sa-alert__title,
+.sa-alert__message { margin: 0; }
+.sa-alert__message { font-weight: 400; }  /* style Brand/Body-xs/Regular */
+
+/* Nút đóng: instance "Button Close" (component khác, ngoài 4 bộ Alert). Filled · Retangle · md = vùng 24px (padding 4 + icon 16). */
+.sa-alert-close {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: var(--sa-spacing-xs, 4px);
+  border: 0;
+  border-radius: 4px;       /* literal — chỉ cho vòng focus; button-close Focus chưa đọc Figma [UNVERIFIED] */
+  background: transparent;
+  cursor: pointer;
+  line-height: 0;
+}
+.sa-alert-close img { display: block; width: 16px; height: 16px; pointer-events: none; }
+/* Ghost · Circle · md: 20px, không padding (inline-alert Has Description=false ở một số state) */
+.sa-alert-close--ghost { padding: 0; }
+.sa-alert-close--ghost img { width: 20px; height: 20px; }
+.sa-alert-close:focus { outline: none; }
+.sa-alert-close:focus-visible {
+  /* Đề xuất – chờ duyệt: vòng focus mượn màu component/button/border/focus/focus #8CC8A9 (gate E); hover/focus của button-close chưa có nguồn. */
+  box-shadow: 0 0 0 3px #8cc8a9;
+}
+
+/* =========================================================
+ * 1. alert-plain-inline — icon + một dòng chữ, không nền
+ *    Alignment Left / Center / Right · State alt_info / alt_sucess / alt_error / alt_waring / alt_info_gray · Text Color
+ * ========================================================= */
+.sa-alert-plain {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--sa-spacing-md, 12px);
+  width: 100%;
+  color: #385ada;           /* text/info-on-surface (gate E: duplicate) — mặc định alt_info */
+}
+.sa-alert-plain .sa-alert__title { flex: 1 1 0; min-width: 1px; }
+.sa-alert-plain--center { justify-content: center; }
+.sa-alert-plain--right { justify-content: flex-end; }
+.sa-alert-plain--center .sa-alert__title,
+.sa-alert-plain--right .sa-alert__title { flex: 0 0 auto; white-space: nowrap; }
+
+/* Text Color = Color State */
+.sa-alert-plain--info { color: #385ada; }                                   /* text/info-on-surface (gate E: duplicate) */
+.sa-alert-plain--success { color: #1f8c14; }                                /* text/success-on-surface (gate E: a11y 4.36) */
+.sa-alert-plain--error { color: var(--sa-text-danger-on-surface, #cf382e); }
+.sa-alert-plain--warning { color: #e49d12; }                                /* text/warning-on-surface (gate E: a11y 2.30) */
+/* Text Color = Color Default */
+.sa-alert-plain--text-default { color: #1f1f1f; }                           /* text/secondary-black (main) (gate E: naming) */
+.sa-alert-plain--info-gray { color: #7b7d80; }                              /* text/gray-on-surface (gate E: value-named + a11y 4.13) */
+
+/* =========================================================
+ * 2. toast-alert — thông báo nổi, tự đóng
+ *    Type Single line / Multi line / Interactive · State Sucess / Warning / Error / Info · Animation Active run / Active overtime / Hidden
+ * ========================================================= */
+.sa-toast-region {
+  position: fixed;
+  z-index: 1000;            /* needs-value: Figma không quy định lớp chồng */
+  top: 16px;                /* needs-value: Figma chỉ ghi "góc trên bên phải", không có khoảng cách tới mép */
+  right: 16px;              /* needs-value (như trên) */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--sa-spacing-sm, 8px);   /* mô tả component toast-alert: "khoảng cách đệm 8px giữa mỗi thông báo" */
+  max-width: calc(100vw - 32px);
+  pointer-events: none;
+}
+.sa-toast-region > * { pointer-events: auto; }
+
+.sa-toast {
+  --_toast-width: 314px;    /* Single line (Figma 314; Error 340 do chữ dài hơn) */
+  --_toast-bg: var(--sa-surface-success-muted, #ecffea);
+  --_toast-border: var(--sa-border-success-muted, #99d194);
+  --_toast-text: #1f8c14;   /* text/success-on-surface (gate E: a11y 4.36) */
+  --_toast-accent: var(--sa-component-icon-common-success, #229a16);
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--sa-spacing-md, 12px);
+  width: var(--_toast-width);
+  max-width: 100%;
+  padding: var(--sa-spacing-md, 12px) 16px;   /* px: spacing/lg (Base) 16 (gate E: naming) */
+  overflow: hidden;
+  border-radius: var(--sa-radius-md, 8px);
+  background: var(--_toast-bg);
+  /* Viền 1px vẽ bên trong khung (để thanh tiến trình phủ cạnh dưới như Figma) + style Shadow/elevation-light/400 (chưa bind variable) */
+  box-shadow:
+    inset 0 0 0 1px var(--_toast-border),
+    0 4px 8px -2px rgba(16, 24, 40, 0.05),
+    0 12px 24px -6px rgba(16, 24, 40, 0.1);
+  color: var(--_toast-text);
+  opacity: 1;
+  transition: opacity 200ms ease;   /* needs-value: Figma không có thời lượng/easing chuyển sang Animation=Hidden; giá trị tạm, chưa duyệt */
+}
+.sa-toast--error {
+  --_toast-bg: var(--sa-surface-danger-muted, #fceceb);
+  --_toast-border: var(--sa-border-error-muted, #f2a6a1);
+  --_toast-text: var(--sa-text-danger-on-surface, #cf382e);
+  --_toast-accent: var(--sa-component-icon-common-danger, #e33e32);
+}
+.sa-toast--warning {
+  --_toast-bg: var(--sa-surface-warning-muted, #fff7e8);
+  --_toast-border: var(--sa-border-warning-muted, #fdd993);
+  --_toast-text: #e49d12;   /* text/warning-on-surface (gate E: a11y 2.30) */
+  --_toast-accent: var(--sa-component-icon-common-warning, #faad14);
+}
+.sa-toast--info {
+  --_toast-bg: var(--sa-surface-info-muted, #eceffe);
+  --_toast-border: var(--sa-border-info-muted, #a6b7f8);
+  --_toast-text: #385ada;   /* text/info-on-surface (gate E: duplicate) */
+  --_toast-accent: var(--sa-component-icon-common-info, #3d63f0);
+}
+.sa-toast--error { --_toast-width: 340px; }   /* Figma: Single line Error rộng 340 (mọi Animation) */
+.sa-toast--multi,
+.sa-toast--interactive { --_toast-width: 426px; align-items: flex-start; }   /* Figma 426 (Interactive Sucess 418) */
+
+.sa-toast__main { display: flex; flex: 1 1 0; min-width: 1px; flex-direction: column; gap: var(--sa-spacing-md, 12px); }
+.sa-toast__alert { display: flex; align-items: center; gap: var(--sa-spacing-md, 12px); }
+.sa-toast--multi .sa-toast__alert,
+.sa-toast--interactive .sa-toast__alert { align-items: flex-start; }
+.sa-toast__content { display: flex; flex: 1 1 0; min-width: 1px; flex-direction: column; gap: var(--sa-spacing-xs, 4px); }
+.sa-toast__actions { display: flex; align-items: center; padding-left: 16px; }   /* spacing/lg (Base) 16 (gate E: naming) */
+
+/* Thanh tiến trình: cao 3px, phủ cạnh dưới, màu component/icon/common/<state>.
+ * Active run = đủ chiều rộng; Active overtime = rộng 4px, opacity 0 → co từ phải sang trái rồi ẩn. */
+.sa-toast__progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  border-radius: 16px;      /* typography/size/fs-xs (gate E) — Figma bind biến cỡ chữ cho bo góc, xem designer-feedback */
+  background: var(--_toast-accent);
+  transform-origin: left center;
+  animation: sa-toast-progress var(--_toast-duration, 5000ms) linear forwards;   /* easing: needs-value (Figma tĩnh), tạm linear */
+}
+.sa-toast[data-paused="true"] .sa-toast__progress { animation-play-state: paused; }
+.sa-toast[data-sa-toast-duration="0"] .sa-toast__progress { display: none; }
+@keyframes sa-toast-progress { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+
+.sa-toast[data-state="hidden"] { opacity: 0; }   /* Animation=Hidden: opacity 0 */
+
+@media (prefers-reduced-motion: reduce) {
+  .sa-toast { transition: none; }
+  .sa-toast__progress { animation: none; }   /* thanh đứng yên; toast vẫn tự đóng theo thời gian, vẫn tạm dừng khi hover/focus */
+}
+
+/* =========================================================
+ * 3. inline-alert — khối thông báo trong luồng trang
+ *    State Info / Success / Error / Waring · Style · Requirement Info · Has Description · Button Action
+ * ========================================================= */
+.sa-inline-alert {
+  --_ia-bg: var(--sa-surface-info-muted, #eceffe);
+  --_ia-border: var(--sa-border-info, #3d63f0);
+  --_ia-accent-text: #385ada;   /* text/info-on-surface (gate E: duplicate) */
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sa-spacing-md, 12px);
+  width: 100%;
+  padding: var(--sa-spacing-md, 12px) 16px;   /* px: spacing/lg (Base) 16 (gate E: naming) */
+  border-radius: var(--sa-radius-md, 8px);
+  background: var(--_ia-bg);
+  color: #1f1f1f;           /* text/secondary-black (main) (gate E: naming) — Filled Subtle (Main), Filled Neutral, System Banner */
+}
+.sa-inline-alert--success {
+  --_ia-bg: var(--sa-surface-success-muted, #ecffea);
+  --_ia-border: var(--sa-border-success, #229a16);   /* suy từ biến thể cùng bộ: Border Outlined Success chưa đọc */
+  --_ia-accent-text: #1f8c14;   /* text/success-on-surface (gate E: a11y 4.36) */
+}
+.sa-inline-alert--error {
+  --_ia-bg: var(--sa-surface-danger-muted, #fceceb);
+  --_ia-border: var(--sa-border-error, #e33e32);
+  --_ia-accent-text: var(--sa-text-danger-on-surface, #cf382e);
+}
+.sa-inline-alert--warning {   /* Figma: State=Waring */
+  --_ia-bg: var(--sa-surface-warning-muted, #fff7e8);
+  --_ia-border: var(--sa-border-warning, #faad14);
+  --_ia-accent-text: #e49d12;   /* text/warning-on-surface (gate E: a11y 2.30) */
+}
+
+/* Style */
+.sa-inline-alert--outlined { color: var(--_ia-accent-text); box-shadow: inset 0 0 0 1px var(--_ia-border); }   /* Border Outlined */
+.sa-inline-alert--left { color: var(--_ia-accent-text); border-left: 2px solid var(--_ia-border); }           /* Border Left Outline */
+.sa-inline-alert--tinted { color: var(--_ia-accent-text); }                                                    /* Filled Tinted */
+.sa-inline-alert--subtle { }                                                                                   /* Filled Subtle (Main) */
+.sa-inline-alert--neutral {                                                                                    /* Filled Neutral */
+  background: var(--sa-surface-elevation, #fcfcfd);
+  box-shadow: inset 0 0 0 1px #dfe3e8;   /* border/gray-stronger (gate E: value-named + duplicate) */
+}
+.sa-inline-alert--banner { gap: var(--sa-spacing-sm, 8px); flex-wrap: wrap; align-items: center; border-radius: 0; padding-top: var(--sa-spacing-xs-plus, 6px); padding-bottom: var(--sa-spacing-xs-plus, 6px); }   /* System Banner: không bo góc */
+
+.sa-inline-alert__body { display: flex; flex: 1 1 0; min-width: 1px; align-items: flex-start; gap: var(--sa-spacing-md, 12px); }
+.sa-inline-alert__content { display: flex; flex: 1 1 0; min-width: 1px; flex-direction: column; gap: var(--sa-spacing-xs, 4px); }
+
+/* Button Action = true: căn giữa theo chiều dọc, padding dọc 6px, cụm nút + nút đóng cách 8px */
+.sa-inline-alert--actions { align-items: center; padding-top: var(--sa-spacing-xs-plus, 6px); padding-bottom: var(--sa-spacing-xs-plus, 6px); }
+.sa-inline-alert__actions { display: flex; flex-shrink: 0; align-items: center; gap: var(--sa-spacing-sm, 8px); }
+
+/* Requirement Info = true: tiêu đề + chevron, khung trắng chứa danh sách cuộn */
+.sa-inline-alert--requirement { flex-direction: column; align-items: stretch; }
+.sa-inline-alert__header { display: flex; align-items: center; gap: var(--sa-spacing-md, 12px); width: 100%; }
+.sa-inline-alert__header .sa-alert__title { flex: 1 1 0; min-width: 1px; }
+.sa-inline-alert--requirement.sa-inline-alert--subtle .sa-alert__title { color: var(--_ia-accent-text); }   /* Requirement Info Subtle: tiêu đề màu state (đọc Figma) */
+.sa-inline-alert__chevron { display: block; flex-shrink: 0; width: 20px; height: 20px; }   /* asset 24px thu về 20px như Figma */
+.sa-inline-alert__panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sa-spacing-sm, 8px);
+  width: 100%;
+  height: 234px;            /* khung cố định, suy từ khung Figma cao 290: 290 − 2×12 padding − 20 tiêu đề − 12 khoảng cách (viền vẽ bên trong) */
+  padding: var(--sa-spacing-md, 12px);
+  overflow-y: auto;
+  border-radius: var(--sa-radius-md, 8px);
+  background: #ffffff;      /* surface/neutral-white (gate E: value-named) */
+  color: #1f1f1f;           /* text/secondary-black (main) (gate E: naming) */
+  scrollbar-width: thin;
+  scrollbar-color: var(--sa-component-divider-divider-strong, #e5e9ed) transparent;   /* thay _primitive-scrollBar bằng thanh cuộn native */
+}
+.sa-inline-alert__panel:focus { outline: none; }
+.sa-inline-alert__panel:focus-visible { box-shadow: 0 0 0 3px #8cc8a9; }   /* đề xuất – chờ duyệt, như nút đóng */
+.sa-inline-alert__panel-title { display: flex; align-items: center; gap: var(--sa-spacing-sm, 8px); margin: 0; font-weight: 500; }   /* gap 8 literal trong Figma */
+.sa-inline-alert__panel-title img { display: block; flex-shrink: 0; width: 16px; height: 16px; }
+.sa-inline-alert__list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;                 /* margin/4 ([NOT FOUND] snapshot) */
+  margin: 0;
+  padding: 0 0 0 21px;      /* literal: ms-21px của list-disc */
+  color: #7b7d80;           /* text/gray-on-surface (gate E: value-named + a11y 4.13) */
+  font-weight: 400;         /* style Body-small/Regular, cỡ Typography/Font size/fs-xl = 14 ([NOT FOUND] snapshot) */
+  list-style: disc;
+}
+
+/* =========================================================
+ * 4. _notification-alert — BỘ NỘI BỘ (tên bắt đầu bằng "_"), dùng làm khối thông báo hệ thống toàn trang
+ *    Line=1 / Line=2
+ * ========================================================= */
+.sa-notification-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sa-spacing-md, 12px);
+  width: 100%;
+  padding: var(--sa-spacing-md, 12px) 16px;   /* px: spacing/lg (Base) 16 (gate E: naming) */
+  border-radius: var(--sa-radius-md, 8px);
+  background: #ffffff;      /* surface/neutral-white (gate E: value-named) */
+  /* Viền border/primary 1px vẽ bên trong + style Shadow/elevation-light/400 */
+  box-shadow:
+    inset 0 0 0 1px var(--sa-border-primary, #048845),
+    0 4px 8px -2px rgba(16, 24, 40, 0.05),
+    0 12px 24px -6px rgba(16, 24, 40, 0.1);
+  color: #1f1f1f;           /* text/secondary-black (main) (gate E: naming) */
+}
+.sa-notification-alert__body { display: flex; flex: 1 1 0; min-width: 1px; align-items: flex-start; gap: var(--sa-spacing-md, 12px); }
+.sa-notification-alert--line-1 .sa-notification-alert__body { align-items: center; }
+.sa-notification-alert__highlight { font-weight: 600; color: #048845; }   /* text/primary-green (gate E: value-named) */

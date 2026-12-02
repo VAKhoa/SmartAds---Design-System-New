@@ -1,6 +1,6 @@
 # Sổ quyết định SDS
 
-> Cập nhật: 2026-11-16 (đối chiếu lại với `open-decisions.md`). Chỉ ghi quyết định có bằng chứng. "Duyệt" = người dùng (chủ dự án); không ghi tên cá nhân.
+> Cập nhật quy trình website: 2026-11-26; các quyết định D1–D12 đối chiếu `open-decisions.md` ngày 2026-11-16. Chỉ ghi quyết định có bằng chứng. "Duyệt" = người dùng (chủ dự án); không ghi tên cá nhân.
 
 ## A. Quyết định thiết kế (D1–D12)
 | ID | Nội dung | Ngày | Duyệt | Trạng thái | Nguồn |
@@ -29,6 +29,9 @@ Ghi chú nhãn: Audit gọi hai quyết định 14/11 là **Q1 (bỏ dark)** và
 | P4 | `AGENTS.md` là điểm vào duy nhất cho mọi AI; được viết lại 10 mục | 2026-11-15 | Người dùng (yêu cầu) | Chat Agent Core 11:47–11:49; `AGENTS.md` | High |
 | P5 | Đề xuất đổi tên chỉ ở `rename-map.json` (`proposed`/`needs-decision`); 0 `approved` | 2026-11-15 | Quy tắc dự án | `AGENTS.md` §4.6; `rename-map.json` | High |
 | P6 | Đặt `SDS-RECONCILIATION.md` (thống nhất tiền tố `SDS-`) | 2026-11-15 | Agent Core, theo chat | Chat Agent Core 11:27 | Low |
+| P7 | Áp dụng R2/R3 và UI website docs theo loại trang: SourceFileLinks gốc; Component sáu khối; không TOC, metadata strip, Foundation Journey hoặc API; giữ Foundation catalogs, source/datasets, D9 và D10 | 2026-11-26 | Người dùng: “Áp dụng cả UI website” | `AGENTS.md` §5; `content/rules/website-ui-rules.md`; `SDS-workspace/ui-builds/2026-11-approved-docs-structure/brief.md` | High |
+| P8 | Thay phần “không TOC” của P7: thêm mục lục trang “On this page” tự sinh H2/H3, cột phải sticky 240px từ 1280px, chỉ khi ≥2 heading, scroll-spy + vạch phủ nhóm H2 đang đọc; vẫn không TOC trong body, không mobile TOC. Các phần khác của P7 giữ nguyên | 2026-11-27 | Người dùng: “Bỏ cấm, cập nhật rule” · “Cột phải, sticky” · “Phủ nhóm đang đọc” · “Mọi trang có ≥2 heading” | `content/rules/website-ui-rules.md` mục “Mục lục trang (On this page)” | High |
+| P9 | Không render định danh kỹ thuật Figma trên FE, kể cả details/code pane/tooltip/accessible names/search và hậu tố property-key; raw clipboard/download/native source có thể giữ audit attrs/wire keys, không ép strip native; giữ raw source audit, tên/CSS/giá trị/mã chức năng cùng Figma href/Markdown links. Thay hướng dẫn cũ cho mở IDs trong SourceDetails; không cấp quyền sửa Figma | 2026-12-01 | Người dùng yêu cầu trực tiếp, Agent Core chuyển phạm vi | `content/rules/website-ui-rules.md` mục “Định danh Figma và bản hiển thị”; task `2026-12-hide-figma-identifiers/brief.md` | High |
 
 ## C. Đề xuất chưa duyệt (KHÔNG coi là quyết định)
 - Thứ tự "sửa Figma trước, repo theo" (Agent Core đề xuất 2026-11-15 11:27) — chưa duyệt; mọi bước sửa Figma cần cho phép riêng.

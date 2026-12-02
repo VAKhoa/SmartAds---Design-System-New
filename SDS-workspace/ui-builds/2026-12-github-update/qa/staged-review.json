@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-02",
+  "indexFiles": 3976,
+  "changedFiles": 3445,
+  "totalBytes": 227765235.0,
+  "largest": [
+    {
+      "file": "SDS-docs/website/src/data/button-source.json",
+      "bytes": 7339142
+    },
+    {
+      "file": "SDS-workspace/ui-builds/2026-11-button-component/out/button-source.json",
+      "bytes": 7339142
+    },
+    {
+      "file": "SDS-workspace/ui-builds/2026-11-button-component/out/button-source.partial.json",
+      "bytes": 7337794
+    }
+  ],
+  "unmerged": [],
+  "gitLinks": [],
+  "cachePaths": [],
+  "unrelatedPaths": [],
+  "sensitiveNames": [],
+  "aliasesTracked": [],
+  "aliasDeletions": [
+    "D\t.agents/skills/external-design-system/skill-design-system.md",
+    "D\t.agents/skills/sds-fe-website-builder/SKILL.md"
+  ],
+  "popupPreserved": 16,
+  "unstaged": [],
+  "untracked": []
+}

@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-11-30T02:29:18.385Z",
+  "verdict": "PASS",
+  "compiledVariants": 3045,
+  "compiledAssetCallsites": 3800,
+  "mappingMismatches": [],
+  "consumedColorBindingsDifferFromObserved": [],
+  "scope": "Native compiler output maps all exact source slots, file/intrinsics/proofs and consumed mask colors; asset pixels were independently certified per group"
+}

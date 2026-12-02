@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-02T07:17:56.881Z",
+  "verdict": "PASS",
+  "checks": [
+    {
+      "name": "Actual full registry: ratio/time/HEX/CSS names/checksums/product IDs and values preserved; explicit imageHash hidden",
+      "pass": true
+    },
+    {
+      "name": "Observed165-entry permanent overlay remains exact first-seen4dbc bytes; no old63479 recovery claim",
+      "pass": true,
+      "sha256": "4dbc381213347274dcc35beb0c9a8c2f2d45a1511da2c570130d536fbff3ebbf",
+      "entries": 165
+    },
+    {
+      "name": "Group CSS pane/light:0IDs, rawclipboard kept, all noncomment CSS bytes equivalent",
+      "pass": true,
+      "displayChars": 19400,
+      "rawChars": 19071,
+      "rawProvenanceFindings": 46
+    },
+    {
+      "name": "Group CSS pane/dark:0IDs, rawclipboard kept, all noncomment CSS bytes equivalent",
+      "pass": true,
+      "displayChars": 19400,
+      "rawChars": 19071,
+      "rawProvenanceFindings": 46
+    }
+  ],
+  "errors": [],
+  "scope": "Final57430 boundedGroup CSS L/D only +actualregistry and exact165overlay guards; prior route observations retained"
+}

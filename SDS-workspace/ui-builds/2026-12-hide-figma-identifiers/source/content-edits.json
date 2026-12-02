@@ -1,0 +1,15 @@
+{
+  "changed": [
+    "SDS-docs/content/pages/components/avatar.md",
+    "SDS-docs/content/pages/components/button.md",
+    "SDS-docs/content/pages/components/checkbox.md",
+    "SDS-docs/content/pages/components/radio-button.md",
+    "SDS-docs/content/pages/foundation/icons.md",
+    "SDS-docs/content/pages/foundation/layout.md",
+    "SDS-docs/content/pages/foundation/logo.md",
+    "SDS-docs/content/pages/foundation/sds-color.md",
+    "SDS-docs/content/pages/foundation/spacing.md",
+    "SDS-docs/content/pages/foundation/typography.md"
+  ],
+  "scope": "Frontmatter readable labels and user prose only; raw source tables/fences/provenance retained"
+}

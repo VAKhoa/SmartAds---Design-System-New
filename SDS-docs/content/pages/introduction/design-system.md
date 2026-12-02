@@ -1,8 +1,8 @@
 ---
 title: Design System?
-description: Hiểu SDS là gì, phục vụ ai và kết nối những phần nào trong quá trình xây dựng giao diện SmartAds.
+description: Hiểu SDS, người sử dụng và các phần của hệ thống.
 section: Introduction
-updated: 02/11/2026
+updated: 27/11/2026
 status: draft
 sources:
   - label: SmartAds
@@ -13,32 +13,32 @@ sources:
 
 ## SDS là gì?
 
-**SmartAds Design System (SDS)** là hệ thống các quyết định thiết kế, thành phần giao diện và hướng dẫn sử dụng dành cho sản phẩm SmartAds. SDS giúp một cách thể hiện được hiểu thống nhất từ Figma đến code.
+**SmartAds Design System (SDS)** là tập hợp các quyết định thiết kế, thành phần giao diện và hướng dẫn sử dụng cho sản phẩm SmartAds. Mục tiêu là để một thiết kế được hiểu giống nhau từ Figma đến code.
 
-Ví dụ: khi designer chọn màu cho một trạng thái, developer cần biết vai trò của màu đó, giá trị ở từng mode và nơi nào được phép sử dụng. Tài liệu SDS sẽ ghi lại mối liên hệ này.
+Ví dụ: designer chọn một màu cho trạng thái lỗi. Developer cần biết vai trò của màu đó, giá trị ở từng mode và nơi được phép dùng. Tài liệu SDS ghi lại các thông tin này.
 
 ## Ai sử dụng SDS?
 
 | Vai trò | Dùng SDS để |
 | --- | --- |
-| Designer | Chọn variable, style và thành phần phù hợp trong Figma. |
+| Designer | Chọn variable, style và component phù hợp trong Figma. |
 | Developer | Hiểu giá trị, vai trò và hành vi trước khi triển khai giao diện. |
-| Product và QA | Review tính nhất quán và phát hiện trường hợp còn thiếu hướng dẫn. |
+| PM và QA | Review tính nhất quán và phát hiện chỗ còn thiếu hướng dẫn. |
 | AI agent | Đọc ngữ cảnh và quy tắc của SmartAds trước khi hỗ trợ thiết kế hoặc code. |
 
-Advertiser và Publisher là người dùng nền tảng SmartAds. Đội ngũ xây sản phẩm sử dụng SDS để tạo trải nghiệm phục vụ các nhóm này.
+Advertiser và Publisher là người dùng nền tảng SmartAds, không dùng SDS trực tiếp. Đội ngũ sản phẩm dùng SDS để tạo trải nghiệm cho họ.
 
 ## Các phần của hệ thống
 
-- **Foundations:** màu sắc, typography, khoảng cách, bo góc và các nền tảng thị giác.
-- **Design tokens:** giá trị có tên, vai trò và mối liên hệ giữa các variables/styles.
-- **Components:** thành phần giao diện với biến thể, trạng thái và hành vi được xác định.
-- **Documentation:** hướng dẫn chọn và sử dụng đúng những phần trên.
+- **Foundation:** màu, typography, khoảng cách, bo góc, bố cục, icon và logo.
+- **Design token:** giá trị có tên và vai trò, liên kết với variable/style trong Figma.
+- **Component:** thành phần giao diện có biến thể, trạng thái và hành vi xác định.
+- **Tài liệu:** hướng dẫn chọn và dùng đúng các phần trên.
 
-Đây là cấu trúc định hướng. Website hiện mới triển khai phần Introduction; các nhóm tài liệu còn lại sẽ được bổ sung theo dữ liệu đã kiểm tra và phạm vi được duyệt.
+Phần nào đã có bài, phần nào chưa: xem [Overview](/).
 
 ## Nguồn thiết kế
 
-Figma SmartAds Design System là nguồn tham chiếu cho tên, giá trị và liên kết variable/style. Khi gặp khác biệt giữa thiết kế và tài liệu, cần xác định phiên bản, ghi nhận chênh lệch và review trước khi cập nhật.
+Figma SmartAds Design System là nguồn gốc cho tên, giá trị và liên kết của variable/style. Khi Figma và tài liệu khác nhau, xử lý theo hướng dẫn trong [FAQ](/introduction/faq/).
 
-Tiếp tục với [Principles](/introduction/principles/) để hiểu các định hướng đang được đề xuất cho SDS.
+Tiếp tục với [Principles](/introduction/principles/) để xem các định hướng thiết kế đang được đề xuất.

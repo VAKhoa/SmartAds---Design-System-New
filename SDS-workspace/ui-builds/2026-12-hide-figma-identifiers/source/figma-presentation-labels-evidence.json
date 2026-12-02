@@ -1,0 +1,740 @@
+{
+  "updated": "2026-12-02",
+  "residualInput": "website/test-results/hide-figma-identifiers/projection-residuals.json",
+  "records": 91,
+  "uniqueIds": 89,
+  "scope": "Exact supplemental display aliases including one explicit Figma imageHash; raw audit/compiler/assets untouched; no Figma reads",
+  "evidence": [
+    {
+      "page": "foundation/colors",
+      "sourceId": "11898:82644",
+      "label": "ví dụ kiểm tra contrast",
+      "sourceFile": "SDS-docs/content/pages/foundation/sds-color.md",
+      "contextSha256": "1eebf7f12b1b90e4b691c6b6623a2b79dd9bfe1b7d81bf3e22641a865222ba6f",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "foundation/colors",
+      "sourceId": "11898:82732",
+      "label": "bảng Primitives Color",
+      "sourceFile": "SDS-docs/content/pages/foundation/sds-color.md",
+      "contextSha256": "da1f389de26277bed6501f4d89b44700548b167c1613fb9bc5abe0832832bfe2",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "foundation/layout",
+      "sourceId": "14422:138428",
+      "label": "frame bố cục 1440px",
+      "sourceFile": "SDS-docs/content/pages/foundation/layout.md",
+      "contextSha256": "f762f09d2ecf64ed8545371aac3f9ba31e844e17a35f9f7f58b70dc043b66521",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "446:8052",
+      "label": "page Check Box",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "0f07f561f242a6defc873d422829df5a7c7a251a223eae825c3f2f0a85624d97",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "11728:182297",
+      "label": "frame nhãn icon/componet",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "dd1043abee830f3dbd6e4dcadbae483086ab3ac6f3696c9ecb81b3651a13f629",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "11728:182293",
+      "label": "frame nhãn icon/componet",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "3aa2e2c8deb774e3054881587a0348fbc8afedbc43326d14710401c6e8287fae",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "5998:116992",
+      "label": "mẫu Checked lg Default",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "237bfa5380872bdf4f9cfda75fea3042df7e1cbcd29b435226a6d6331448de2d",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "5998:117039",
+      "label": "mẫu Indeteriminate lg Default",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "2784b43ab7b98b8ec19cc0552931e90503c924f40a46451f6be477bbee602744",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "5998:117102",
+      "label": "mẫu Number lg Default",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "d3ae4c3d76c498c551c0505c3144d6f67907bf33f94d12836cb677d1cc1ff307",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "5998:116984",
+      "label": "mẫu Focus lg Default",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "663b79207311b7ffb63a95422d0b792dfd3c378a8841cca31356fa59174e0d90",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "5998:116988",
+      "label": "mẫu Disable lg Default",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "35ebce255e0f705029b7ea34abeed225e71130354777e93f4a1354542e3d4b63",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6112:116244",
+      "label": "mẫu chỉ ô chọn lg có số",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "378152ffc428651498a9b7992a3f21da642cb337bfc6fde17313cfddc9087cfb",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6112:116233",
+      "label": "mẫu chỉ ô chọn lg có số",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "2ac393d1a6debb52fbf9056a4ef58945099f9ab651df74763d0ffc4fe3f42183",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6112:116245",
+      "label": "mẫu chỉ ô chọn lg có số",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "1f54d267fa31d60c7018c9db909845d55801ed991ab4f5e1985cbab14ef4c8b7",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6112:116220",
+      "label": "mẫu chỉ ô chọn lg có số",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "16fabb523710178dad7a20ee8fbd4452b3798ff1686439bd1dd718ac834c7ea0",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "449:4137",
+      "label": "mẫu input md Default Left chưa chọn",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "4faa5ca47d9ca869b3df623f072d010c7fd1bd9cd3c7b63407e2a33b05186bbd",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6098:96843",
+      "label": "mẫu input lg",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "c0de95537ea66c66787c2a024c6924aa37d83cb295973b423adfe91f0414daa5",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6098:96381",
+      "label": "mẫu input md Right",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "fae7193469f75b86fc779f6d538c005b00594c49155b4560813bb53498396b7b",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "455:2157",
+      "label": "mẫu input md Checked",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "b35935ad0d7ecf624d5da2f0affb4b5bf4bc438518863e0f7363dc84d658cc97",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "455:2242",
+      "label": "mẫu input md Indeterminate",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "7b83f19294906d4cf261e9b3d11630245a76b9f46f4f6cd70c44a3b775aeb0dc",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "455:2330",
+      "label": "mẫu input md Count Number",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "956a9c7b1f098a1ae9af08671cc0727347d733aa32a5116a1b29ee8c5a3be532",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "449:4139",
+      "label": "mẫu input md Hover",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "fa9b2430704fa3554ab0615390d2aa505c80b651625b188659de412b32fd0d7a",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "453:2041",
+      "label": "mẫu input md Focus",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "240bcf9047951c978073e48c5e978fc0db4cbc38a2443d06fe3f5503d8014501",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "453:2047",
+      "label": "mẫu input md Disable",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "6e0594174cdd9392687270f0ebde75247c6f60d5f4d83b29db79268aac400849",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6098:96964",
+      "label": "mẫu Disable chưa chọn có nhãn",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "ecf65c5f1a45796faf339aae023c4d7af83e7cbc77aa6b1fd97c76e8aa62f4b2",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6098:96393",
+      "label": "mẫu Disable chưa chọn có nhãn",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "ab311c7295aaefdfc063337301fa985b6bfabfee96e4c2a9e9d7a87d69298a7f",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6102:45129",
+      "label": "mẫu Disable chưa chọn có nhãn",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "ccc36c4f9301136e0c2d538a889c775b9a80bb82eb9268d035c1ec1004a317a8",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "818:2383",
+      "label": "page Table",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "224480cb8e5672c9a5b42ae60ef9ebb68dc4a5446d55e6e891617c3903a26d6a",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6178:43942",
+      "label": "primitive-table-header-cell",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "22ccb5cf8a76ee020f845f2598a63b2da0bcac9ae5fedc729ca0b34ce77dcc47",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6183:1105",
+      "label": "mẫu table header chứa checkbox",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "c175a3630a54a2321c79f647fe06a645530d6f1cd2b54b77d609f9be5b6f8f6b",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6272:127027",
+      "label": "mẫu table header chứa checkbox",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "3e37bd390cb96953f676f48f754f8fd79de2d4e5f44752010fac04d4feb5c3ea",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6183:1139",
+      "label": "checkbox trong table header",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "34ee6c09443e754be2b5ea0c3574cd07be32101d9af8c6d608a9ba3ca42fe98a",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6272:127108",
+      "label": "checkbox trong table header",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "7e01d218020e2530b8013aef2acf64fefbd21aa63c5efbbde6c89e1c06452e35",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6186:1381",
+      "label": "primitive-table-body-cell",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "ad883d6b2d8a2470a7383ce7d722303149c67660ac1e99ad189dfcddba5f515d",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6198:174986",
+      "label": "mẫu Check Box Default trong table body",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "3ab6a9ecb01af20ac19b4016c5f1cc0ba87a0d7deeab45db8a1b926d220382b7",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6198:174989",
+      "label": "mẫu Check Box Hover trong table body",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "6b6004137e6f7862539557a9a3e89f9c55e8d124a720ac79da206e0b09e35000",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6198:175014",
+      "label": "checkbox trong table body",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "e21e43483157a269dde08cb948ae8503a74b7ad7d915e04634dce91fb8ceedb6",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6198:175041",
+      "label": "checkbox trong table body",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "32f7960ba9faa59ef813bc7710b4d553abd48b27732d8cb0f60cec75c85aed18",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "792:4862",
+      "label": "page Dropdown",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "1324d992774f5cc6c562a85b4c3af23a71f009b237d798e225274cbf647cd531",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "6171:4706",
+      "label": "mẫu dropdown chứa checkbox",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "7443470aae14e87c42d0f609b9eb16ee60ceeb092a1464b653a64f3310170bb5",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "14551:384791",
+      "label": "mẫu dropdown chứa checkbox",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "ca1777d936702f95286237e95990a8560e4d0eef24a2d725e1aed1db2ef2ef75",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "14553:386414",
+      "label": "mẫu dropdown chứa checkbox",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "fe49add6f66d458551f6bdd5316c2245bf49c9d7973142bd7a26e27300aa3eac",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "15279:280546",
+      "label": "_chips Type=Check Box",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "f9f94b7530edaf223aa5e0b54787611bbc6ac8aa7c823d9408419863fc329d08",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "15279:280531",
+      "label": "_dropdown-trigger chứa checkbox",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "7d70d3f2d056e94d50a05c5fd167fc0a7d673ec3802cf06f79ba5100157a67cf",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "13039:291461",
+      "label": "primitive-table-footer-cell",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "ac47a428b156e954d2022cc6a4858b4ad23638039f35b87f8d3f114e843a38c7",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "I13039:291410;10392:58590",
+      "label": "checkbox trong bộ lọc chân bảng",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "0f1b18aeb975a38b093c694aa9c33a34303c9f0287b11970ca2a45ef98d09921",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "2447:2190",
+      "label": "page Create Campaign",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "194d81ea887ae9110faff283955a3997ffa49b0ee6e2129324463ab1d0227cea",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "3427:6038",
+      "label": "instance Checkbox trong Create Campaign",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "6d8536b162e4710af378135a110064a1837ba99bcf6f82287604f5b80fe12d29",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "3427:6066",
+      "label": "instance Checkbox trong Create Campaign",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "9c12480f82228fb8619087b9c7289eb64e41907bb0f913b10e2f81cd94c023f9",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "3427:5680",
+      "label": "Demographics Container",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "b3dc784acdca215883aa0e1a3813cb8aca40858db6657ded3233fedcfc6a5543",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "I3427:6038;6136:108920",
+      "label": "primitive-checkbox trong Demographics Container",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "c24451b8840ab11d2f963f6c8bfbb3afdf67bfde742fd86ad27897d3e8338551",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "I3491:45802;3427:7529",
+      "label": "__list-contextual",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "abca518d5ea4f987c699201ffcc729eab5fa054ed61c6adc0304eec783dc8088",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "I7688:129930;7666:254024",
+      "label": "Positive/Negative/Neutral Option",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "074a96fc507d9adf1cd8d768cf7a7c3bd51dc7c768ab40e2df339003eeca4c2a",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "5991:56781",
+      "label": "_content-label",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "44a945559f917ae5d3286007fe8dd5ba5ff6e4a97cf4bfc8d6d60573c7d12282",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "5992:123730",
+      "label": "primitive-label",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "2e2f2a6257b9b2d70e7aec0e01fd0902df1dfcb3faf9c509625c2018111d8857",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "5992:123724",
+      "label": "primitive-label",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "3926cf734bf7b7cd4393172b67d89ff1f138bc21eb22d3d6b137aae9eaabf1e2",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/checkbox",
+      "sourceId": "2173:1698",
+      "label": "Badge",
+      "sourceFile": "SDS-docs/content/pages/components/checkbox.md",
+      "contextSha256": "1e96640993155ddb08331a27c1c6a35c73828cc941c3ccee1284e36b302fe8eb",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "16133:51212",
+      "label": "icon-verified",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "ed175094ade3aff06d584358b083cfaa5f2ca43a5e1494b565578ba8bee12ee6",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "16133:51213",
+      "label": "icon-verified Color=Gray",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "96decd3708a1392a90e2164b1b67131d26c72c1bb2dbe56f62f3fdf6fbd8fb53",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "16133:51214",
+      "label": "icon-verified Color=Green",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "2642cc026c4ea5f40c835a5f8e2df1fa7efae0a084d774277c76c74dac4463d0",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "11667:52167",
+      "label": "Introduction Avatar",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "117f7f3abeb183c6722eef6da97614368f9f1be7aec935f88228f24bc1342221",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "519:3490",
+      "label": "mẫu avatar Online=false",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "36be12a59df3f82a33abd5f8b72057bf00af9dac5d0cd3bc1dd6896fb4a1fa2f",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "15462:122063",
+      "label": "_name-account-header Hover",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "b0d7e4b5a5ef099070a098d46a31f4bc5deccf723352571f6a2c430ea84917ab",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "6198:174932",
+      "label": "mẫu Count Avatar Group Hover",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "8e0c452f14a62efd82848add2d2361633bc2aeed726379aa3bd6b230df7128e1",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "519:3243",
+      "label": "layer ellipse của avatar",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "efef9dc0603a4e11dc5ddf637aec614013f498e294010b7f2f8c48067cede700",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "11939:161335",
+      "label": "mẫu _generic-avatar Text/Gradient/Dot",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "de1deb0d99bbd899ddccc216a92f9ae3d298778cdf8c7d8921e0f69dabe6258e",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "VariableID:12:182",
+      "label": "radius/40 (40px)",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "b36aaa8875b48e449016109602ca6c409927a58f8836fd82e1eecdd7c028e060",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "13011:577717",
+      "label": "primitive-avatar-chatbot",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "55b97f17410c4c6fcf58bfa8e43c46821a5b3e1ace492db907421591af1c3183",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "2666:8609",
+      "label": "page AI Chatbot",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "4dc1ebab791946ca4475e9be39a6b5ec18ec0c5adda328cfc9e8ee6810382498",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "15788:15454",
+      "label": "avatar-skeleton",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "5ade243e24d16e580cd3f3c6f82a233aa7e203c7191310412d6fa13bbb61f352",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "15785:381266",
+      "label": "_search-input-item State=Skeleton",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "48aa14a449bf686798a56657b610b1fdf4aa1e79ff085c6a1a9beb09ef14f698",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "10094:48411",
+      "label": "primitive-skeleton dạng tròn",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "336042015bfc0de65bf762c40997bc09b31036a8236ab93db35d749b28e0cba3",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "10092:48223",
+      "label": "page Skeleton",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "4515238643d5b671a81cd0fce14a0db3dbb7ad7e64e122503b2e163fc295198a",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "10094:51563",
+      "label": "skeleton tròn xl",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "3ffbc52ee6f7a6f2d97cf1795a8f41ba1e4d4a16e358ccf2b9bab232f73c6c8e",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "10094:51562",
+      "label": "skeleton tròn lg",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "540f06726ff1d17e412b190cec87f5819dd0e5add2a9631d4b4bd508498271b1",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "10094:51561",
+      "label": "skeleton tròn md",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "923bd409bfca6184d1e8a5a28fea8ceabec6b7abeafc2e72e4d09a36f055bf97",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "10094:51560",
+      "label": "skeleton tròn sm",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "acb35053a502a9569f3d8e824f460bfcfa6bc55ca7b67c34eca80ffb508a4d3d",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "2636:4239",
+      "label": "Primitive / userInfo",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "b60b67583a7207c7284e664caf8c91bcb9ba7e2225e11cd4e93284601dd00b03",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "792:4862",
+      "label": "page Dropdown",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "676ff1506a50c89e1a35dd590c60d692dd6b03ebc71e13317d883a86f1294761",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "15462:122064",
+      "label": "_name-account-header Default",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "bf7b94644132cd01e73b24bc54e240ebc0d853c95b1daae143117d4017993181",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "15462:124741",
+      "label": "_name-account-header Only Avatar",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "9d55f6e37c8c8895c82d329b440789b91f16e61269ae03578db6a9430a4a02eb",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "2219:2859",
+      "label": "page Header - Main Navigation Bar",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "be71deee729d802ded379af08a7b35aa908f1dc00e25d1d54d15472f9044a2e8",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "818:2383",
+      "label": "page Table",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "d4efefa74a497761b7f9b1295593fa6688c7c65ff8c33aeb0d346330b6287062",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "6195:172910",
+      "label": "mẫu Content=Avatar Group",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "1d253fd3431cb83bd1399c968d0fde9ca32c0c46d5412d4548b9372ace899559",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "6198:174930",
+      "label": "mẫu Count Avatar Group",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "3c1e916c77de8cef920faad42ec58580fb0706628dda21757d2009297b966996",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "11433:183804",
+      "label": "mẫu primitive_dropdown-list-item Avatar",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "f732a0f4d021bec4e26759dd637a11cd6e651966ee64f95bbefdb969037cb4fe",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "6143:2333",
+      "label": "mẫu _input-dropdown Avatar",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "2625f7114a4f8ddd6c61498c649cdae58f79e5dcd92d08a456854e3cdd61f117",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "5421:93461",
+      "label": "mẫu _search-input-item Avatar Leading",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "fc6dc45c0718d8d0a9a66d6edbae0969d4e5ef7d0dafeb7e1bd1095899c4847c",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "3826:122701",
+      "label": "set Avatar được tham chiếu",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "159b065ea48cecb7e762754607eefe95187dcb7f2d8ff14fd8676cdf715e8ccd",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "6197:174047",
+      "label": "vector huy hiệu icon-verified",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "contextSha256": "784b21083a3dafe4d2ba07c6d4399cd2f75a7e7121c80725bae9562c29defefe",
+      "basis": "Cached source prose/context only; presentation alias, not a newly approved Figma name"
+    },
+    {
+      "page": "components/avatar",
+      "sourceId": "85d4b947ec9772d4555bb13547f15687c74caa79",
+      "label": "ảnh gốc từ Figma",
+      "sourceFile": "SDS-docs/content/pages/components/avatar.md",
+      "line": 169,
+      "contextSha256": "182c04304a640a379ab1d901850647d2289e4f0fd75141d5db7992514a96d32b",
+      "basis": "Explicit imageHash Figma identity in cached Avatar audit prose; display alias only, no source/asset mutation"
+    }
+  ],
+  "coverageNote": "This evidence covers only89 Source-authored base labels (91 per-page records), not all165 entries observed in source/permanent after external/concurrent changes. See overlay-first-seen-165.json; no authorship or design certification is assigned to76 additions.",
+  "currentMapObservation": "overlay-first-seen-165.json"
+}

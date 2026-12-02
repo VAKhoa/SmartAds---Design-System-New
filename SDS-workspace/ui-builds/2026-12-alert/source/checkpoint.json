@@ -1,0 +1,159 @@
+{
+  "checkpoint": "giai đoạn 1 — nguồn, spec, native handoff, bài Markdown (chờ kiểm)",
+  "date": "2026-12-02",
+  "figma": {
+    "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+    "root": "11799:50007",
+    "account": "info@smartads.tech",
+    "readDate": "2026-12-02",
+    "calls": 34,
+    "writes": 0,
+    "byTool": {
+      "whoami": 1,
+      "get_metadata": 1,
+      "get_design_context": 31,
+      "get_motion_context": 1
+    }
+  },
+  "inventory": {
+    "sets": 4,
+    "variants": 117,
+    "perSet": [
+      {
+        "id": "5747:108768",
+        "name": "alert-plain-inline",
+        "count": 27
+      },
+      {
+        "id": "5652:54036",
+        "name": "toast-alert",
+        "count": 36
+      },
+      {
+        "id": "2219:6598",
+        "name": "inline-alert",
+        "count": 52
+      },
+      {
+        "id": "14478:315231",
+        "name": "_notification-alert",
+        "count": 2,
+        "internal": true
+      }
+    ]
+  },
+  "verificationStatus": {
+    "file": "source/verification-status.json",
+    "read": 56,
+    "inferred": 57,
+    "unverified": 4
+  },
+  "tokens": {
+    "bound": 49,
+    "byGate": {
+      "A": 9,
+      "B": 20,
+      "E": 15,
+      "NOT FOUND": 5
+    }
+  },
+  "toastTiming": {
+    "durationMs": 5000,
+    "durationSource": "mô tả component toast-alert trong Figma",
+    "exitMs": 200,
+    "exitStatus": "needs-value — người dùng cho dùng tạm, giữ nhãn chưa duyệt (02/12/2026)",
+    "easing": "linear — needs-value",
+    "interactive": "không tự đóng (quyết định người dùng 02/12/2026), data-sa-toast-duration=0, không thanh tiến trình"
+  },
+  "assets": {
+    "deliveredSvg": 14,
+    "files": [
+      "alert-info-20",
+      "alert-success-20",
+      "alert-error-20",
+      "alert-warning-20",
+      "toast-error-20",
+      "close-success-16",
+      "close-error-16",
+      "close-warning-16",
+      "close-info-16",
+      "close-gray-16",
+      "close-ghost-20",
+      "chevron-down-24",
+      "file-16",
+      "notification-20"
+    ],
+    "evidenceOnly": [
+      "asset-evidence/scroll-arrow-up.svg",
+      "asset-evidence/scroll-arrow-down.svg"
+    ],
+    "fonts": [
+      "public-sans-400-normal.ttf",
+      "public-sans-500-normal.ttf",
+      "public-sans-600-normal.ttf",
+      "OFL.txt"
+    ],
+    "note": "Icon info/success/warning của toast trùng byte với icon inline/plain nên dùng chung; icon lỗi của toast (x tròn) khác."
+  },
+  "tokenScan": {
+    "file": "source/token-scan.json",
+    "total": 104,
+    "alertCss": {
+      "total": 21,
+      "gateELiteral": 14,
+      "fontSizeGateE": 1,
+      "focusRingProposal": 2,
+      "shadowStyleNotInToken": 4
+    },
+    "buttonSlotCss": {
+      "total": 62,
+      "note": "CSS component Button sinh từ renderer Button (cùng loại phát hiện như button-slot.css của Button Group)"
+    },
+    "demoCss": {
+      "total": 21,
+      "note": "khung trang minh họa, không phải handoff"
+    },
+    "allowlisted": 0
+  },
+  "browserCheck": {
+    "url": "http://127.0.0.1:4391/native/",
+    "fontsLoaded": [
+      400,
+      500,
+      600
+    ],
+    "consoleErrors": 0,
+    "http4xx": 0,
+    "brokenImages": 0,
+    "sizeVsMetadata": "113/113 mẫu vẽ được lệch ≤ 1px (4 ô [UNVERIFIED] không vẽ)",
+    "toastAutoClose": "PASS — sự kiện timeout ở 5007 ms, phần tử gỡ trước 5,4 s",
+    "pauseHover": "PASS — còn mở sau 6 s hover; data-paused + animation-play-state paused; đóng đúng ~5 s sau khi rời",
+    "pauseFocus": "PASS — focusin giữ toast 6 s; focusout chạy tiếp, đóng sau phần còn lại",
+    "escape": "PASS — reason=escape, focus chuyển sang nút đóng của toast còn lại",
+    "dismissButton": "PASS — reason=dismiss",
+    "roles": "Error=alert, các state khác=status",
+    "reducedMotion": "PASS — rule @media có animation none; JS gỡ ngay khi matchMedia(reduce)",
+    "regionGap": "8px giữa hai toast; vùng cách mép trên 16px",
+    "inlineDismiss": "PASS — hidden=true",
+    "limit": "Pane trình duyệt chạy nền (document.hasFocus=false): timeline CSS animation không tiến đều nên không đo được độ khớp hình ảnh thanh tiến trình với hẹn giờ; focus thật thay bằng sự kiện focusin/focusout.",
+    "round2": "Sau 6 s: Single Sucess, Multi Error đã đóng; 4 Interactive còn mở; JS default Interactive duration 0; progress Interactive none; Dismiss/Esc PASS; 0 console error, 0 4xx"
+  },
+  "sha256": {
+    "alert.css": "8e36bcd021006ba6dab5b763a816c8cf1c745cd7d8b7651d5367ace1fda667ee",
+    "alert.html": "07f49022c2685165f07c2d5e8c351dc222e71a1f9bec38b677d2288124651498",
+    "alert.js": "a55b7c01c9f7e8d98e4c28c4919b14bccdf6accbaa2b0d7965e74a3d9d4b39db",
+    "button-slot.css": "749f372000839ef33a9e102b8d14d118a63f6691eb1d0e6ba757fc75f649b259",
+    "button-slot.html": "3bd39836f4b7c3f5647e81ddc2bfee95bbadb41cfbc7734ba9a1c5bd416f8458"
+  },
+  "notDone": [
+    "website (website-builder, giai đoạn 2)",
+    "qa/ (ui-qa-auditor, rules-verifier)",
+    "_knowledge"
+  ],
+  "decisions2026_12_02": [
+    "Interactive không tự đóng",
+    "Chevron Requirement Info: chờ Designer, [NOT FOUND]",
+    "200ms/linear/16px/z-index 1000 dùng tạm, chưa duyệt",
+    "1 Playground có bộ chọn 4 bộ (out/README.md)"
+  ]
+}

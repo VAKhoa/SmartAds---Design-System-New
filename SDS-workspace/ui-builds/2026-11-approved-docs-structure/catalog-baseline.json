@@ -1,0 +1,35 @@
+{
+  "SDS-docs/website/src/data/mingcute.generated.json": {
+    "sha256": "d8f6228a1a026f0d3332e37ff73c4a36b19da548f50110db738e58a917875497",
+    "keys": [
+      "source",
+      "version",
+      "license",
+      "styles",
+      "categories",
+      "icons"
+    ],
+    "counts": {
+      "styles": 2,
+      "categories": 26,
+      "icons": 2263
+    }
+  },
+  "SDS-docs/website/src/data/color.generated.json": {
+    "sha256": "810c2fe3000d1f5803f025856ec9025a6980aa6befc1e85c0ffaeddf0e5e9d3e",
+    "keys": [
+      "primitives",
+      "aliases"
+    ],
+    "counts": {
+      "primitives": 161,
+      "aliases": 293
+    }
+  },
+  "SDS-docs/website/public/brand/logo-library/manifest.json": {
+    "sha256": "5ca814f69ef618f591880fac6097e967329d800b598980472848cc7b8542be80",
+    "counts": {
+      "assets": 177
+    }
+  }
+}

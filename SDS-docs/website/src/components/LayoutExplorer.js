@@ -8,7 +8,7 @@ export function GridSpecimen({ columns, gutter, offset, styleId, readDate }) {
   return <section className="sa-layout-specimen" aria-label="Minh họa Grid/Body Layout">
     <div className="sa-layout-specimen-heading">
       <div><p className="sa-layout-eyebrow">GRID STYLE · SNAPSHOT {readDate}</p><h3>Grid/Body Layout</h3></div>
-      <code title={styleId}>12 cột · STRETCH</code>
+      <code title="Grid/Body Layout" data-figma-style={styleId}>12 cột · STRETCH</code>
     </div>
     <div className="sa-layout-grid-canvas" role="img" aria-label={`${columns} cột co giãn, gutter ${gutter}px, offset ${offset}px`}>
       <div className="sa-layout-grid-columns" style={{ gridTemplateColumns: `repeat(${columns}, minmax(0, 1fr))`, gap: gutter, marginInline: offset }}>
@@ -74,7 +74,7 @@ export function CampaignSpecimen() {
       <div><dt>Overview</dt><dd>{frame.overview}px</dd></div>
       {frame.chatPanel && <div><dt>AI Chat</dt><dd>{frame.chatPanel}px</dd></div>}
     </dl>
-    <p className="sa-layout-specimen-note">Sơ đồ tỷ lệ của các lớp đo được, không phải ảnh chụp hay CSS breakpoint. Frame <code>{frame.frameId}</code> trả metadata ở mức sparse; chưa suy ra Auto Layout/constraints từ đây.</p>
+    <p className="sa-layout-specimen-note">Sơ đồ tỷ lệ của các lớp đo được, không phải ảnh chụp hay CSS breakpoint. Frame Campaign trả metadata ở mức sparse; chưa suy ra Auto Layout/constraints từ đây.</p>
     {state !== 'expanded' && <p className="sa-layout-conflict">Cần đối chiếu: frame này có sidebar thu gọn 60px; variable <code>Screen/Sidebar/Collapsed</code> trong snapshot là 84px.</p>}
   </section>;
 }
@@ -123,7 +123,7 @@ export function DashboardSpecimen() {
       <div><dt>KPI gap</dt><dd>{dashboard.kpi.gap}px</dd></div>
       <div><dt>Panel min-width</dt><dd>{dashboard.kpi.minPanelWidth}px</dd></div>
     </dl>
-    <p className="sa-layout-specimen-note">Sơ đồ thu nhỏ mô tả thứ tự khối, không phải screenshot hay hành vi cuộn. Frame <code>{frame.frameId}</code> chỉ cho số đo shell; dải KPI được đọc chi tiết tại <code>{dashboard.kpi.sourceNodeId}</code> với gap gắn <code>{dashboard.kpi.gapVariable}</code>.</p>
+    <p className="sa-layout-specimen-note">Sơ đồ thu nhỏ mô tả thứ tự khối, không phải screenshot hay hành vi cuộn. Frame Dashboard chỉ cho số đo shell; dải KPI được đọc chi tiết trong thiết kế với gap gắn <code>{dashboard.kpi.gapVariable}</code>.</p>
     {state === 'collapsed' && <p className="sa-layout-conflict">Cần đối chiếu: frame Dashboard có sidebar thu gọn 60px, còn variable <code>Screen/Sidebar/Collapsed</code> trong snapshot là 84px.</p>}
   </section>;
 }

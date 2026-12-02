@@ -1,0 +1,6238 @@
+{
+ "iframe": {
+  "sandbox": "allow-same-origin",
+  "csp": "default-src 'none'; img-src 'self'; font-src 'self'; style-src 'unsafe-inline'; script-src 'none'",
+  "scripts": 0,
+  "inertUnits": 64,
+  "units": 64
+ },
+ "primitive": [
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Default, Type=Default",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(223, 227, 232)",
+    "radius": "6px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Default, Type=Checked",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Default, Type=Indeteriminate",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Default, Type=Number",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Hover, Type=Default",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "6px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Hover, Type=Checked",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Hover, Type=Indeteriminate",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Hover, Type=Number",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Focus, Type=Default",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "6px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Focus, Type=Checked",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Focus, Type=Indeteriminate",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Focus, Type=Number",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Disable, Type=Default",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Disable, Type=Checked",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(203, 207, 211)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Disable, Type=Indeteriminate",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgb(203, 207, 211)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=xl, State=Disable, Type=Number",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Default, Type=Default",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(223, 227, 232)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Default, Type=Checked",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Default, Type=Indeteriminate",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Default, Type=Number",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Hover, Type=Default",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Hover, Type=Checked",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Hover, Type=Indeteriminate",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Hover, Type=Number",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Focus, Type=Default",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Focus, Type=Checked",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Focus, Type=Indeteriminate",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Focus, Type=Number",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Disable, Type=Default",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Disable, Type=Checked",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(203, 207, 211)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Disable, Type=Indeteriminate",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgb(203, 207, 211)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=lg (main), State=Disable, Type=Number",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Default, Type=Default",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgb(223, 227, 232)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Default, Type=Checked",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 13.33,
+    "h": 13.33,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Default, Type=Indeteriminate",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 7.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Default, Type=Number",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.28,
+    "h": 12,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 10px / 12px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Hover, Type=Default",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Hover, Type=Checked",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 13.33,
+    "h": 13.33,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Hover, Type=Indeteriminate",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 7.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Hover, Type=Number",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.28,
+    "h": 12,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 10px / 12px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Focus, Type=Default",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Focus, Type=Checked",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": {
+    "w": 13.33,
+    "h": 13.33,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Focus, Type=Indeteriminate",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": {
+    "w": 7.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Focus, Type=Number",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.28,
+    "h": 12,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 10px / 12px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Disable, Type=Default",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Disable, Type=Checked",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 13.33,
+    "h": 13.33,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(203, 207, 211)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Disable, Type=Indeteriminate",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 9.5,
+    "h": 1.5,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgb(203, 207, 211)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=md, State=Disable, Type=Number",
+   "label": {
+    "w": 14,
+    "h": 14
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 14,
+    "h": 14,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.28,
+    "h": 12,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 10px / 12px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Default, Type=Default",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgb(223, 227, 232)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Default, Type=Checked",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 10.66,
+    "h": 10.66,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.22px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Default, Type=Indeteriminate",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 6.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Default, Type=Number",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.28,
+    "h": 12,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 10px / 12px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Hover, Type=Default",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Hover, Type=Checked",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 10.66,
+    "h": 10.66,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.22px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Hover, Type=Indeteriminate",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 6.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Hover, Type=Number",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.28,
+    "h": 12,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 10px / 12px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Focus, Type=Default",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Focus, Type=Checked",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": {
+    "w": 10.66,
+    "h": 10.66,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.22px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Focus, Type=Indeteriminate",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": {
+    "w": 6.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Focus, Type=Number",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.28,
+    "h": 12,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 10px / 12px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Disable, Type=Default",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Disable, Type=Checked",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 10.66,
+    "h": 10.66,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(203, 207, 211)",
+    "sw": "1.22px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Disable, Type=Indeteriminate",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 6.5,
+    "h": 1.5,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgb(203, 207, 211)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  },
+  {
+   "variant": "primitive-checkbox · Size=sm, State=Disable, Type=Number",
+   "label": {
+    "w": 12,
+    "h": 12
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 12,
+    "h": 12,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.28,
+    "h": 12,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 10px / 12px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": false
+  }
+ ],
+ "codeTabsIds": [
+  "_R_ab5jav5ubtb_-preview-panel",
+  "_R_ab5jav5ubtb_-html-panel",
+  "_R_ab5jav5ubtb_-css-panel",
+  "_R_ab5jav5ubtb_-js-panel"
+ ],
+ "md5": {
+  "_R_ab5jav5ubtb_-html-panel": {
+   "md5": "78517a5629702d718cda7a87720a33b1",
+   "md5nl": "a2405dc165a5f2c74728e860f09eb234",
+   "len": 35615
+  },
+  "_R_ab5jav5ubtb_-css-panel": {
+   "md5": "fb30170b7f2be804c910f93787cb32b1",
+   "md5nl": "099cacd18028b8815c7bdbedf8307e0a",
+   "len": 9255
+  },
+  "_R_ab5jav5ubtb_-js-panel": {
+   "md5": "cd11a831c80ceacc9ac9dfa506293c89",
+   "md5nl": "059f77134eea502a6ac07bdfa97271d5",
+   "len": 1697
+  }
+ },
+ "input": [
+  {
+   "variant": "_input-checkbox · Size=md, State=Default, Checked=false, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(223, 227, 232)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Default, Checked=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Default, Checked=true, Indeterminate=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Default, Checked=true, Count Number=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Hover, Checked=false, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Hover, Checked=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Hover, Checked=true, Indeterminate=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Hover, Checked=true, Count Number=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Focus, Checked=false, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Focus, Checked=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Focus, Checked=true, Indeterminate=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Focus, Checked=true, Count Number=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Disable, Checked=false, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Disable, Checked=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(203, 207, 211)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Disable, Checked=true, Indeterminate=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgb(203, 207, 211)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Disable, Checked=true, Count Number=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Default, Checked=false, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(223, 227, 232)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Default, Checked=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Default, Checked=true, Indeterminate=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Default, Checked=true, Count Number=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Hover, Checked=false, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Hover, Checked=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Hover, Checked=true, Indeterminate=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Hover, Checked=true, Count Number=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Focus, Checked=false, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Focus, Checked=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Focus, Checked=true, Indeterminate=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Focus, Checked=true, Count Number=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Disable, Checked=false, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Disable, Checked=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(203, 207, 211)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Disable, Checked=true, Indeterminate=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgb(203, 207, 211)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Disable, Checked=true, Count Number=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 324,
+    "h": 36
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 17
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Default, Checked=false, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(223, 227, 232)",
+    "radius": "6px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Default, Checked=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Default, Checked=true, Indeterminate=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Default, Checked=true, Count Number=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Hover, Checked=false, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "6px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Hover, Checked=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Hover, Checked=true, Indeterminate=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Hover, Checked=true, Count Number=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Focus, Checked=false, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "6px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Focus, Checked=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Focus, Checked=true, Indeterminate=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Focus, Checked=true, Count Number=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Disable, Checked=false, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Disable, Checked=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(203, 207, 211)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Disable, Checked=true, Indeterminate=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgb(203, 207, 211)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Disable, Checked=true, Count Number=true, Flip Checkbox=Left, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 0,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Default, Checked=false, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(223, 227, 232)",
+    "radius": "6px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Default, Checked=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Default, Checked=true, Indeterminate=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Default, Checked=true, Count Number=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Hover, Checked=false, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "6px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Hover, Checked=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Hover, Checked=true, Indeterminate=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Hover, Checked=true, Count Number=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Focus, Checked=false, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "6px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Focus, Checked=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Focus, Checked=true, Indeterminate=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Focus, Checked=true, Count Number=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Disable, Checked=false, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Disable, Checked=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(203, 207, 211)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Disable, Checked=true, Indeterminate=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgb(203, 207, 211)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Disable, Checked=true, Count Number=true, Flip Checkbox=Right, Checbox Only=false",
+   "label": {
+    "w": 328,
+    "h": 38
+   },
+   "boxX": 308,
+   "boxY": 2,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": {
+    "font": "500 16px / 19px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(31, 31, 31)",
+    "h": 19
+   },
+   "badge": {
+    "font": "10px / 12px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(34, 154, 22)",
+    "bg": "rgb(236, 255, 234)",
+    "pad": "2px 6px",
+    "radius": "999px",
+    "w": 33.5625,
+    "h": 16
+   },
+   "desc": {
+    "font": "14px / 17px \"Public Sans\", system-ui, sans-serif",
+    "color": "rgb(123, 125, 128)",
+    "h": 17
+   },
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Default, Checked=false, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(223, 227, 232)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Default, Checked=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Default, Checked=false, Indeterminate=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Default, Checked=false, Count Number=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Hover, Checked=false, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Hover, Checked=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Hover, Checked=false, Indeterminate=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Hover, Checked=false, Count Number=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Focus, Checked=false, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "4px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Focus, Checked=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Focus, Checked=false, Indeterminate=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Focus, Checked=false, Count Number=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "4px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Disable, Checked=false, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Disable, Checked=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 16,
+    "h": 16,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(203, 207, 211)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Disable, Checked=false, Indeterminate=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 8.5,
+    "h": 1.5,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgb(203, 207, 211)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=md, State=Disable, Checked=false, Count Number=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 16,
+    "h": 16
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 16,
+    "h": 16,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "4px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 4.72,
+    "h": 12.09,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 11px / 12.1px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Default, Checked=false, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(223, 227, 232)",
+    "radius": "6px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Default, Checked=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Default, Checked=false, Indeterminate=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Default, Checked=false, Count Number=true, Indeterminate=Checkbox, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 136, 69)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Hover, Checked=false, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "6px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Hover, Checked=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Hover, Checked=false, Indeterminate=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Hover, Checked=false, Count Number=true, Indeterminate=Checkbox, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Focus, Checked=false, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(4, 136, 69)",
+    "radius": "6px",
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Focus, Checked=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(255, 255, 255)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Focus, Checked=false, Indeterminate=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(255, 255, 255)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Focus, Checked=false, Count Number=true, Indeterminate=Checkbox, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "bg": "rgb(4, 124, 63)",
+    "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+    "outline": "solid 1px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Disable, Checked=false, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Disable, Checked=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": {
+    "w": 18.66,
+    "h": 18.66,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "rgb(203, 207, 211)",
+    "sw": "1.6666px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "minus": null,
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Disable, Checked=false, Indeterminate=true, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": {
+    "w": 10,
+    "h": 2,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgb(203, 207, 211)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "13px / 19.5px \"Public Sans\", system-ui, sans-serif"
+   },
+   "count": null,
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  },
+  {
+   "variant": "_input-checkbox · Size=lg, State=Disable, Checked=false, Count Number=true, Indeterminate=Checkbox, Flip Checkbox=Null, Checbox Only=true",
+   "label": {
+    "w": 20,
+    "h": 20
+   },
+   "boxX": 0,
+   "boxY": 0,
+   "box": {
+    "w": 20,
+    "h": 20,
+    "border": "1px rgb(234, 236, 240)",
+    "radius": "6px",
+    "bg": "rgb(247, 247, 248)",
+    "shadow": "none",
+    "outline": "none 3px"
+   },
+   "check": null,
+   "minus": null,
+   "count": {
+    "w": 5.14,
+    "h": 14.39,
+    "color": "rgb(203, 207, 211)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "stroke": "none",
+    "sw": "1px",
+    "font": "700 12px / 14.4px \"Public Sans\", system-ui, sans-serif"
+   },
+   "title": null,
+   "badge": null,
+   "desc": null,
+   "fontsOk": true
+  }
+ ],
+ "inputHtmlHasPreviewAttr": false,
+ "exampleMd5": {
+  "_R_ab5jav5ubtb_-html-panel": {
+   "md5": "d265604f4096826e67ee8e0301632c35",
+   "md5nl": "b46d7b7ce29bee23e8a8cdc7754acbe7"
+  },
+  "_R_ab5jav5ubtb_-css-panel": {
+   "md5": "fb30170b7f2be804c910f93787cb32b1",
+   "md5nl": "099cacd18028b8815c7bdbedf8307e0a"
+  },
+  "_R_ab5jav5ubtb_-js-panel": {
+   "md5": "cd11a831c80ceacc9ac9dfa506293c89",
+   "md5nl": "059f77134eea502a6ac07bdfa97271d5"
+  }
+ },
+ "chips": [
+  {
+   "group": "Bộ component",
+   "pressed": [
+    "primitive-checkbox=false",
+    "_input-checkbox=false",
+    "Ví dụ trong bài=true"
+   ]
+  }
+ ],
+ "keyboardSwitch": [
+  "true",
+  "false",
+  "false"
+ ],
+ "focusRing": {
+  "tag": "BUTTON",
+  "outline": "rgb(4, 136, 69) solid 2px",
+  "shadow": "none"
+ },
+ "overflow": {
+  "1440 primitive-checkbox": {
+   "page": 0,
+   "iframeInner": 0,
+   "iframeH": 1817,
+   "bodyH": 1817
+  },
+  "1440 _input-checkbox": {
+   "page": 0,
+   "iframeInner": 0,
+   "iframeH": 8426,
+   "bodyH": 8426
+  },
+  "1440 Ví dụ trong bài": {
+   "page": 0,
+   "iframeInner": 0,
+   "iframeH": 512,
+   "bodyH": 512
+  },
+  "768 primitive-checkbox": {
+   "page": 0,
+   "iframeInner": 0,
+   "iframeH": 3420,
+   "bodyH": 3420
+  },
+  "768 _input-checkbox": {
+   "page": 0,
+   "iframeInner": 0,
+   "iframeH": 8981,
+   "bodyH": 8981
+  },
+  "768 Ví dụ trong bài": {
+   "page": 0,
+   "iframeInner": 0,
+   "iframeH": 512,
+   "bodyH": 512
+  },
+  "390 primitive-checkbox": {
+   "page": 0,
+   "iframeInner": 0,
+   "iframeH": 3423,
+   "bodyH": 3423
+  },
+  "390 _input-checkbox": {
+   "page": 0,
+   "iframeInner": 0,
+   "iframeH": 9365,
+   "bodyH": 9365
+  },
+  "390 Ví dụ trong bài": {
+   "page": 0,
+   "iframeInner": 0,
+   "iframeH": 496,
+   "bodyH": 496
+  },
+  "320 primitive-checkbox": {
+   "page": 0,
+   "iframeInner": 0,
+   "iframeH": 3423,
+   "bodyH": 3423
+  },
+  "320 _input-checkbox": {
+   "page": 0,
+   "iframeInner": 0,
+   "iframeH": 9634,
+   "bodyH": 9634
+  },
+  "320 Ví dụ trong bài": {
+   "page": 0,
+   "iframeInner": 0,
+   "iframeH": 496,
+   "bodyH": 496
+  }
+ },
+ "consoleErrors": [
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)"
+ ],
+ "standalone": [
+  {
+   "name": "Title here Beta Insert description right",
+   "checked": false,
+   "ind": false,
+   "disabled": false
+  },
+  {
+   "name": "Title here Beta Insert description right",
+   "checked": true,
+   "ind": false,
+   "disabled": false
+  },
+  {
+   "name": "Title here Beta Insert description right",
+   "checked": false,
+   "ind": true,
+   "disabled": false
+  },
+  {
+   "name": "1 Title here Beta Insert description rig",
+   "checked": true,
+   "ind": false,
+   "disabled": false
+  },
+  {
+   "name": "Title here Beta Insert description right",
+   "checked": false,
+   "ind": false,
+   "disabled": true
+  },
+  {
+   "name": "Title here Beta Insert description right",
+   "checked": true,
+   "ind": false,
+   "disabled": true
+  },
+  {
+   "name": "Title here Beta Insert description right",
+   "checked": true,
+   "ind": false,
+   "disabled": false
+  },
+  {
+   "name": "Title here Beta Insert description right",
+   "checked": true,
+   "ind": false,
+   "disabled": false
+  },
+  {
+   "name": "Chọn mục này (20px)",
+   "checked": true,
+   "ind": false,
+   "disabled": false
+  },
+  {
+   "name": "Chọn mục này (16px)",
+   "checked": true,
+   "ind": false,
+   "disabled": false
+  },
+  {
+   "name": "Chọn mục này (14px)",
+   "checked": true,
+   "ind": false,
+   "disabled": false
+  },
+  {
+   "name": "Chọn mục này (12px)",
+   "checked": true,
+   "ind": false,
+   "disabled": false
+  }
+ ],
+ "axCheckboxes": "n/a",
+ "focusStandalone": {
+  "fv": true,
+  "shadow": "rgba(4, 136, 69, 0.1) 0px 0px 0px 2px",
+  "border": "rgb(4, 136, 69)",
+  "outline": "solid 1px"
+ },
+ "tabOrder": "ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,BODY,ok,ok,ok,ok,ok,ok,ok,ok,ok,ok,BODY,ok,ok,ok,ok,ok,ok,ok,ok",
+ "hoverStandalone": "rgb(4, 136, 69)",
+ "indeterminateCount": 1,
+ "spaceToggles": true,
+ "forcedColorsFocus": {
+  "outline": "solid 1px rgb(0, 0, 0)",
+  "border": "rgb(0, 0, 0)"
+ }
+}

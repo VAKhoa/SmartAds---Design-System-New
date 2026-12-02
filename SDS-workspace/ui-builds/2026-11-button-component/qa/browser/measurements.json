@@ -1,0 +1,4111 @@
+{
+  "base": "http://127.0.0.1:4321/components/button/",
+  "measuredAt": "2026-11-30T07:17:34.035Z",
+  "verdict": "PASS",
+  "cases": [
+    {
+      "width": 320,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "theme": "dark",
+      "pass": true
+    }
+  ],
+  "measurements": [
+    {
+      "width": 320,
+      "theme": "light",
+      "documentWidth": 320,
+      "viewport": 320,
+      "fontLoaded": true,
+      "sourceCount": 1,
+      "sourceHref": "/source/docs/components/button.md",
+      "sourceOrder": true,
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Button"
+        },
+        {
+          "level": "H2",
+          "text": "Mở file Markdown"
+        },
+        {
+          "level": "H2",
+          "text": "Playground"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính"
+        },
+        {
+          "level": "H2",
+          "text": "Biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận mẫu"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính Figma"
+        },
+        {
+          "level": "H3",
+          "text": "Ví dụ thực tế"
+        },
+        {
+          "level": "H2",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "level": "H2",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "level": "H3",
+          "text": "Do"
+        },
+        {
+          "level": "H3",
+          "text": "Don't"
+        },
+        {
+          "level": "H2",
+          "text": "Trợ năng"
+        },
+        {
+          "level": "H3",
+          "text": "Phạm vi, ngày và chất lượng nguồn"
+        },
+        {
+          "level": "H3",
+          "text": "Ngoại lệ kích thước và helper"
+        },
+        {
+          "level": "H3",
+          "text": "Boolean, asset boundary và SVG"
+        },
+        {
+          "level": "H3",
+          "text": "Token và font bàn giao"
+        },
+        {
+          "level": "H3",
+          "text": "Source dùng chung và cách chạy"
+        }
+      ],
+      "playground": {
+        "x": 18,
+        "y": 641,
+        "width": 284,
+        "height": 1477,
+        "right": 302
+      },
+      "controls": {
+        "x": 18,
+        "y": 1296,
+        "width": 284,
+        "height": 822,
+        "right": 302
+      },
+      "main": {
+        "x": 0,
+        "y": 64,
+        "width": 320,
+        "height": 10445.859375,
+        "right": 320
+      },
+      "toc": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "visible": false,
+        "position": "static",
+        "bodyToc": false
+      },
+      "search": {
+        "button": {
+          "x": 148,
+          "y": 13.5,
+          "width": 36,
+          "height": 36,
+          "right": 184
+        },
+        "label": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "right": 0
+        },
+        "display": "none",
+        "whiteSpace": "nowrap",
+        "lineHeight": "15.6px"
+      },
+      "catalogSourceCount": "3045",
+      "invalidControlIDs": [],
+      "overflow": [
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        }
+      ],
+      "frames": [
+        {
+          "title": "Preview Button · Mẫu đang xem",
+          "x": 19,
+          "y": 848,
+          "width": 282,
+          "height": 220,
+          "right": 301,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": [
+            {
+              "label": "Mẫu component, cuộn ngang khi cần",
+              "tabIndex": 0,
+              "clientWidth": 234,
+              "scrollWidth": 234,
+              "scrollLeft": 0
+            }
+          ]
+        },
+        {
+          "title": "Ma trận Button",
+          "x": 18,
+          "y": 3054,
+          "width": 284,
+          "height": 560,
+          "right": 302,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 24,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Hành động chính và phụ",
+          "x": 19,
+          "y": 5392,
+          "width": 282,
+          "height": 240,
+          "right": 301,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Nút chỉ có icon",
+          "x": 19,
+          "y": 6041,
+          "width": 282,
+          "height": 240,
+          "right": 301,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Nên · Ví dụ minh họa",
+          "x": 39,
+          "y": 8889,
+          "width": 242,
+          "height": 180,
+          "right": 281,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Không nên · Ví dụ minh họa",
+          "x": 39,
+          "y": 9365,
+          "width": 242,
+          "height": 180,
+          "right": 281,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        }
+      ],
+      "forbiddenUI": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "documentWidth": 320,
+      "viewport": 320,
+      "fontLoaded": true,
+      "sourceCount": 1,
+      "sourceHref": "/source/docs/components/button.md",
+      "sourceOrder": true,
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Button"
+        },
+        {
+          "level": "H2",
+          "text": "Mở file Markdown"
+        },
+        {
+          "level": "H2",
+          "text": "Playground"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính"
+        },
+        {
+          "level": "H2",
+          "text": "Biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận mẫu"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính Figma"
+        },
+        {
+          "level": "H3",
+          "text": "Ví dụ thực tế"
+        },
+        {
+          "level": "H2",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "level": "H2",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "level": "H3",
+          "text": "Do"
+        },
+        {
+          "level": "H3",
+          "text": "Don't"
+        },
+        {
+          "level": "H2",
+          "text": "Trợ năng"
+        },
+        {
+          "level": "H3",
+          "text": "Phạm vi, ngày và chất lượng nguồn"
+        },
+        {
+          "level": "H3",
+          "text": "Ngoại lệ kích thước và helper"
+        },
+        {
+          "level": "H3",
+          "text": "Boolean, asset boundary và SVG"
+        },
+        {
+          "level": "H3",
+          "text": "Token và font bàn giao"
+        },
+        {
+          "level": "H3",
+          "text": "Source dùng chung và cách chạy"
+        }
+      ],
+      "playground": {
+        "x": 18,
+        "y": 641,
+        "width": 284,
+        "height": 1477,
+        "right": 302
+      },
+      "controls": {
+        "x": 18,
+        "y": 1296,
+        "width": 284,
+        "height": 822,
+        "right": 302
+      },
+      "main": {
+        "x": 0,
+        "y": 64,
+        "width": 320,
+        "height": 10445.859375,
+        "right": 320
+      },
+      "toc": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "visible": false,
+        "position": "static",
+        "bodyToc": false
+      },
+      "search": {
+        "button": {
+          "x": 148,
+          "y": 13.5,
+          "width": 36,
+          "height": 36,
+          "right": 184
+        },
+        "label": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "right": 0
+        },
+        "display": "none",
+        "whiteSpace": "nowrap",
+        "lineHeight": "15.6px"
+      },
+      "catalogSourceCount": "3045",
+      "invalidControlIDs": [],
+      "overflow": [
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        }
+      ],
+      "frames": [
+        {
+          "title": "Preview Button · Mẫu đang xem",
+          "x": 19,
+          "y": 848,
+          "width": 282,
+          "height": 220,
+          "right": 301,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": [
+            {
+              "label": "Mẫu component, cuộn ngang khi cần",
+              "tabIndex": 0,
+              "clientWidth": 234,
+              "scrollWidth": 234,
+              "scrollLeft": 0
+            }
+          ]
+        },
+        {
+          "title": "Ma trận Button",
+          "x": 18,
+          "y": 3054,
+          "width": 284,
+          "height": 560,
+          "right": 302,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 24,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Hành động chính và phụ",
+          "x": 19,
+          "y": 5392,
+          "width": 282,
+          "height": 240,
+          "right": 301,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Nút chỉ có icon",
+          "x": 19,
+          "y": 6041,
+          "width": 282,
+          "height": 240,
+          "right": 301,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Nên · Ví dụ minh họa",
+          "x": 39,
+          "y": 8889,
+          "width": 242,
+          "height": 180,
+          "right": 281,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Không nên · Ví dụ minh họa",
+          "x": 39,
+          "y": 9365,
+          "width": 242,
+          "height": 180,
+          "right": 281,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        }
+      ],
+      "forbiddenUI": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "documentWidth": 390,
+      "viewport": 390,
+      "fontLoaded": true,
+      "sourceCount": 1,
+      "sourceHref": "/source/docs/components/button.md",
+      "sourceOrder": true,
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Button"
+        },
+        {
+          "level": "H2",
+          "text": "Mở file Markdown"
+        },
+        {
+          "level": "H2",
+          "text": "Playground"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính"
+        },
+        {
+          "level": "H2",
+          "text": "Biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận mẫu"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính Figma"
+        },
+        {
+          "level": "H3",
+          "text": "Ví dụ thực tế"
+        },
+        {
+          "level": "H2",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "level": "H2",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "level": "H3",
+          "text": "Do"
+        },
+        {
+          "level": "H3",
+          "text": "Don't"
+        },
+        {
+          "level": "H2",
+          "text": "Trợ năng"
+        },
+        {
+          "level": "H3",
+          "text": "Phạm vi, ngày và chất lượng nguồn"
+        },
+        {
+          "level": "H3",
+          "text": "Ngoại lệ kích thước và helper"
+        },
+        {
+          "level": "H3",
+          "text": "Boolean, asset boundary và SVG"
+        },
+        {
+          "level": "H3",
+          "text": "Token và font bàn giao"
+        },
+        {
+          "level": "H3",
+          "text": "Source dùng chung và cách chạy"
+        }
+      ],
+      "playground": {
+        "x": 18,
+        "y": 619,
+        "width": 354,
+        "height": 1393,
+        "right": 372
+      },
+      "controls": {
+        "x": 18,
+        "y": 1214,
+        "width": 354,
+        "height": 798,
+        "right": 372
+      },
+      "main": {
+        "x": 0,
+        "y": 64,
+        "width": 390,
+        "height": 9865.859375,
+        "right": 390
+      },
+      "toc": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "visible": false,
+        "position": "static",
+        "bodyToc": false
+      },
+      "search": {
+        "button": {
+          "x": 218,
+          "y": 13.5,
+          "width": 36,
+          "height": 36,
+          "right": 254
+        },
+        "label": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "right": 0
+        },
+        "display": "none",
+        "whiteSpace": "nowrap",
+        "lineHeight": "15.6px"
+      },
+      "catalogSourceCount": "3045",
+      "invalidControlIDs": [],
+      "overflow": [
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        }
+      ],
+      "frames": [
+        {
+          "title": "Preview Button · Mẫu đang xem",
+          "x": 19,
+          "y": 788,
+          "width": 352,
+          "height": 220,
+          "right": 371,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": [
+            {
+              "label": "Mẫu component, cuộn ngang khi cần",
+              "tabIndex": 0,
+              "clientWidth": 304,
+              "scrollWidth": 304,
+              "scrollLeft": 0
+            }
+          ]
+        },
+        {
+          "title": "Ma trận Button",
+          "x": 18,
+          "y": 2912,
+          "width": 354,
+          "height": 560,
+          "right": 372,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 24,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Hành động chính và phụ",
+          "x": 19,
+          "y": 5156,
+          "width": 352,
+          "height": 240,
+          "right": 371,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Nút chỉ có icon",
+          "x": 19,
+          "y": 5781,
+          "width": 352,
+          "height": 240,
+          "right": 371,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Nên · Ví dụ minh họa",
+          "x": 39,
+          "y": 8437,
+          "width": 312,
+          "height": 180,
+          "right": 351,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Không nên · Ví dụ minh họa",
+          "x": 39,
+          "y": 8881,
+          "width": 312,
+          "height": 180,
+          "right": 351,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        }
+      ],
+      "forbiddenUI": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "documentWidth": 390,
+      "viewport": 390,
+      "fontLoaded": true,
+      "sourceCount": 1,
+      "sourceHref": "/source/docs/components/button.md",
+      "sourceOrder": true,
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Button"
+        },
+        {
+          "level": "H2",
+          "text": "Mở file Markdown"
+        },
+        {
+          "level": "H2",
+          "text": "Playground"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính"
+        },
+        {
+          "level": "H2",
+          "text": "Biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận mẫu"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính Figma"
+        },
+        {
+          "level": "H3",
+          "text": "Ví dụ thực tế"
+        },
+        {
+          "level": "H2",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "level": "H2",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "level": "H3",
+          "text": "Do"
+        },
+        {
+          "level": "H3",
+          "text": "Don't"
+        },
+        {
+          "level": "H2",
+          "text": "Trợ năng"
+        },
+        {
+          "level": "H3",
+          "text": "Phạm vi, ngày và chất lượng nguồn"
+        },
+        {
+          "level": "H3",
+          "text": "Ngoại lệ kích thước và helper"
+        },
+        {
+          "level": "H3",
+          "text": "Boolean, asset boundary và SVG"
+        },
+        {
+          "level": "H3",
+          "text": "Token và font bàn giao"
+        },
+        {
+          "level": "H3",
+          "text": "Source dùng chung và cách chạy"
+        }
+      ],
+      "playground": {
+        "x": 18,
+        "y": 619,
+        "width": 354,
+        "height": 1393,
+        "right": 372
+      },
+      "controls": {
+        "x": 18,
+        "y": 1214,
+        "width": 354,
+        "height": 798,
+        "right": 372
+      },
+      "main": {
+        "x": 0,
+        "y": 64,
+        "width": 390,
+        "height": 9865.859375,
+        "right": 390
+      },
+      "toc": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "visible": false,
+        "position": "static",
+        "bodyToc": false
+      },
+      "search": {
+        "button": {
+          "x": 218,
+          "y": 13.5,
+          "width": 36,
+          "height": 36,
+          "right": 254
+        },
+        "label": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "right": 0
+        },
+        "display": "none",
+        "whiteSpace": "nowrap",
+        "lineHeight": "15.6px"
+      },
+      "catalogSourceCount": "3045",
+      "invalidControlIDs": [],
+      "overflow": [
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        }
+      ],
+      "frames": [
+        {
+          "title": "Preview Button · Mẫu đang xem",
+          "x": 19,
+          "y": 788,
+          "width": 352,
+          "height": 220,
+          "right": 371,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": [
+            {
+              "label": "Mẫu component, cuộn ngang khi cần",
+              "tabIndex": 0,
+              "clientWidth": 304,
+              "scrollWidth": 304,
+              "scrollLeft": 0
+            }
+          ]
+        },
+        {
+          "title": "Ma trận Button",
+          "x": 18,
+          "y": 2912,
+          "width": 354,
+          "height": 560,
+          "right": 372,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 24,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Hành động chính và phụ",
+          "x": 19,
+          "y": 5156,
+          "width": 352,
+          "height": 240,
+          "right": 371,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Nút chỉ có icon",
+          "x": 19,
+          "y": 5781,
+          "width": 352,
+          "height": 240,
+          "right": 371,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Nên · Ví dụ minh họa",
+          "x": 39,
+          "y": 8437,
+          "width": 312,
+          "height": 180,
+          "right": 351,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Không nên · Ví dụ minh họa",
+          "x": 39,
+          "y": 8881,
+          "width": 312,
+          "height": 180,
+          "right": 351,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        }
+      ],
+      "forbiddenUI": []
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "documentWidth": 768,
+      "viewport": 768,
+      "fontLoaded": true,
+      "sourceCount": 1,
+      "sourceHref": "/source/docs/components/button.md",
+      "sourceOrder": true,
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Button"
+        },
+        {
+          "level": "H2",
+          "text": "Mở file Markdown"
+        },
+        {
+          "level": "H2",
+          "text": "Playground"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính"
+        },
+        {
+          "level": "H2",
+          "text": "Biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận mẫu"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính Figma"
+        },
+        {
+          "level": "H3",
+          "text": "Ví dụ thực tế"
+        },
+        {
+          "level": "H2",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "level": "H2",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "level": "H3",
+          "text": "Do"
+        },
+        {
+          "level": "H3",
+          "text": "Don't"
+        },
+        {
+          "level": "H2",
+          "text": "Trợ năng"
+        },
+        {
+          "level": "H3",
+          "text": "Phạm vi, ngày và chất lượng nguồn"
+        },
+        {
+          "level": "H3",
+          "text": "Ngoại lệ kích thước và helper"
+        },
+        {
+          "level": "H3",
+          "text": "Boolean, asset boundary và SVG"
+        },
+        {
+          "level": "H3",
+          "text": "Token và font bàn giao"
+        },
+        {
+          "level": "H3",
+          "text": "Source dùng chung và cách chạy"
+        }
+      ],
+      "playground": {
+        "x": 268,
+        "y": 663,
+        "width": 472,
+        "height": 1051,
+        "right": 740
+      },
+      "controls": {
+        "x": 268,
+        "y": 1180,
+        "width": 472,
+        "height": 534,
+        "right": 740
+      },
+      "main": {
+        "x": 240,
+        "y": 64,
+        "width": 528,
+        "height": 8627.859375,
+        "right": 768
+      },
+      "toc": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "visible": false,
+        "position": "static",
+        "bodyToc": false
+      },
+      "search": {
+        "button": {
+          "x": 334.515625,
+          "y": 13.5,
+          "width": 210,
+          "height": 36,
+          "right": 544.515625
+        },
+        "label": {
+          "x": 373.515625,
+          "y": 23.703125,
+          "width": 109.03125,
+          "height": 15.59375,
+          "right": 482.546875
+        },
+        "display": "block",
+        "whiteSpace": "nowrap",
+        "lineHeight": "15.6px"
+      },
+      "catalogSourceCount": "3045",
+      "invalidControlIDs": [],
+      "overflow": [
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        }
+      ],
+      "frames": [
+        {
+          "title": "Preview Button · Mẫu đang xem",
+          "x": 269,
+          "y": 776,
+          "width": 470,
+          "height": 220,
+          "right": 739,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": [
+            {
+              "label": "Mẫu component, cuộn ngang khi cần",
+              "tabIndex": 0,
+              "clientWidth": 422,
+              "scrollWidth": 422,
+              "scrollLeft": 0
+            }
+          ]
+        },
+        {
+          "title": "Ma trận Button",
+          "x": 268,
+          "y": 2238,
+          "width": 472,
+          "height": 680,
+          "right": 740,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 24,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Hành động chính và phụ",
+          "x": 269,
+          "y": 4562,
+          "width": 470,
+          "height": 240,
+          "right": 739,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Nút chỉ có icon",
+          "x": 269,
+          "y": 5157,
+          "width": 470,
+          "height": 240,
+          "right": 739,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Nên · Ví dụ minh họa",
+          "x": 289,
+          "y": 7615,
+          "width": 186,
+          "height": 180,
+          "right": 475,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Không nên · Ví dụ minh họa",
+          "x": 533,
+          "y": 7615,
+          "width": 186,
+          "height": 180,
+          "right": 719,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        }
+      ],
+      "forbiddenUI": []
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "documentWidth": 768,
+      "viewport": 768,
+      "fontLoaded": true,
+      "sourceCount": 1,
+      "sourceHref": "/source/docs/components/button.md",
+      "sourceOrder": true,
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Button"
+        },
+        {
+          "level": "H2",
+          "text": "Mở file Markdown"
+        },
+        {
+          "level": "H2",
+          "text": "Playground"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính"
+        },
+        {
+          "level": "H2",
+          "text": "Biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận mẫu"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính Figma"
+        },
+        {
+          "level": "H3",
+          "text": "Ví dụ thực tế"
+        },
+        {
+          "level": "H2",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "level": "H2",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "level": "H3",
+          "text": "Do"
+        },
+        {
+          "level": "H3",
+          "text": "Don't"
+        },
+        {
+          "level": "H2",
+          "text": "Trợ năng"
+        },
+        {
+          "level": "H3",
+          "text": "Phạm vi, ngày và chất lượng nguồn"
+        },
+        {
+          "level": "H3",
+          "text": "Ngoại lệ kích thước và helper"
+        },
+        {
+          "level": "H3",
+          "text": "Boolean, asset boundary và SVG"
+        },
+        {
+          "level": "H3",
+          "text": "Token và font bàn giao"
+        },
+        {
+          "level": "H3",
+          "text": "Source dùng chung và cách chạy"
+        }
+      ],
+      "playground": {
+        "x": 268,
+        "y": 663,
+        "width": 472,
+        "height": 1051,
+        "right": 740
+      },
+      "controls": {
+        "x": 268,
+        "y": 1180,
+        "width": 472,
+        "height": 534,
+        "right": 740
+      },
+      "main": {
+        "x": 240,
+        "y": 64,
+        "width": 528,
+        "height": 8627.859375,
+        "right": 768
+      },
+      "toc": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "visible": false,
+        "position": "static",
+        "bodyToc": false
+      },
+      "search": {
+        "button": {
+          "x": 334.515625,
+          "y": 13.5,
+          "width": 210,
+          "height": 36,
+          "right": 544.515625
+        },
+        "label": {
+          "x": 375.515625,
+          "y": 23.703125,
+          "width": 107.03125,
+          "height": 15.59375,
+          "right": 482.546875
+        },
+        "display": "block",
+        "whiteSpace": "nowrap",
+        "lineHeight": "15.6px"
+      },
+      "catalogSourceCount": "3045",
+      "invalidControlIDs": [],
+      "overflow": [
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        }
+      ],
+      "frames": [
+        {
+          "title": "Preview Button · Mẫu đang xem",
+          "x": 269,
+          "y": 776,
+          "width": 470,
+          "height": 220,
+          "right": 739,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": [
+            {
+              "label": "Mẫu component, cuộn ngang khi cần",
+              "tabIndex": 0,
+              "clientWidth": 422,
+              "scrollWidth": 422,
+              "scrollLeft": 0
+            }
+          ]
+        },
+        {
+          "title": "Ma trận Button",
+          "x": 268,
+          "y": 2238,
+          "width": 472,
+          "height": 680,
+          "right": 740,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 24,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Hành động chính và phụ",
+          "x": 269,
+          "y": 4562,
+          "width": 470,
+          "height": 240,
+          "right": 739,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Nút chỉ có icon",
+          "x": 269,
+          "y": 5157,
+          "width": 470,
+          "height": 240,
+          "right": 739,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Nên · Ví dụ minh họa",
+          "x": 289,
+          "y": 7615,
+          "width": 186,
+          "height": 180,
+          "right": 475,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Không nên · Ví dụ minh họa",
+          "x": 533,
+          "y": 7615,
+          "width": 186,
+          "height": 180,
+          "right": 719,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        }
+      ],
+      "forbiddenUI": []
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "documentWidth": 1440,
+      "viewport": 1440,
+      "fontLoaded": true,
+      "sourceCount": 1,
+      "sourceHref": "/source/docs/components/button.md",
+      "sourceOrder": true,
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Button"
+        },
+        {
+          "level": "H2",
+          "text": "Mở file Markdown"
+        },
+        {
+          "level": "H2",
+          "text": "Playground"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính"
+        },
+        {
+          "level": "H2",
+          "text": "Biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận mẫu"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính Figma"
+        },
+        {
+          "level": "H3",
+          "text": "Ví dụ thực tế"
+        },
+        {
+          "level": "H2",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "level": "H2",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "level": "H3",
+          "text": "Do"
+        },
+        {
+          "level": "H3",
+          "text": "Don't"
+        },
+        {
+          "level": "H2",
+          "text": "Trợ năng"
+        },
+        {
+          "level": "H3",
+          "text": "Phạm vi, ngày và chất lượng nguồn"
+        },
+        {
+          "level": "H3",
+          "text": "Ngoại lệ kích thước và helper"
+        },
+        {
+          "level": "H3",
+          "text": "Boolean, asset boundary và SVG"
+        },
+        {
+          "level": "H3",
+          "text": "Token và font bàn giao"
+        },
+        {
+          "level": "H3",
+          "text": "Source dùng chung và cách chạy"
+        }
+      ],
+      "playground": {
+        "x": 288,
+        "y": 639,
+        "width": 864,
+        "height": 846,
+        "right": 1152
+      },
+      "controls": {
+        "x": 912,
+        "y": 639,
+        "width": 240,
+        "height": 846,
+        "right": 1152
+      },
+      "main": {
+        "x": 240,
+        "y": 64,
+        "width": 960,
+        "height": 7442.859375,
+        "right": 1200
+      },
+      "toc": {
+        "x": 1200,
+        "y": 64,
+        "width": 240,
+        "height": 385.921875,
+        "right": 1440,
+        "visible": true,
+        "position": "sticky",
+        "bodyToc": false
+      },
+      "search": {
+        "button": {
+          "x": 928.515625,
+          "y": 13.5,
+          "width": 264,
+          "height": 36,
+          "right": 1192.515625
+        },
+        "label": {
+          "x": 967.515625,
+          "y": 23.703125,
+          "width": 163.03125,
+          "height": 15.59375,
+          "right": 1130.546875
+        },
+        "display": "block",
+        "whiteSpace": "nowrap",
+        "lineHeight": "15.6px"
+      },
+      "catalogSourceCount": "3045",
+      "invalidControlIDs": [],
+      "overflow": [
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        }
+      ],
+      "frames": [
+        {
+          "title": "Preview Button · Mẫu đang xem",
+          "x": 289,
+          "y": 752,
+          "width": 602,
+          "height": 220,
+          "right": 891,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": [
+            {
+              "label": "Mẫu component, cuộn ngang khi cần",
+              "tabIndex": 0,
+              "clientWidth": 554,
+              "scrollWidth": 554,
+              "scrollLeft": 0
+            }
+          ]
+        },
+        {
+          "title": "Ma trận Button",
+          "x": 288,
+          "y": 1977,
+          "width": 864,
+          "height": 680,
+          "right": 1152,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 24,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Hành động chính và phụ",
+          "x": 289,
+          "y": 4107,
+          "width": 862,
+          "height": 240,
+          "right": 1151,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Nút chỉ có icon",
+          "x": 289,
+          "y": 4656,
+          "width": 862,
+          "height": 240,
+          "right": 1151,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Nên · Ví dụ minh họa",
+          "x": 309,
+          "y": 6612,
+          "width": 382,
+          "height": 180,
+          "right": 691,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Không nên · Ví dụ minh họa",
+          "x": 749,
+          "y": 6612,
+          "width": 382,
+          "height": 180,
+          "right": 1131,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        }
+      ],
+      "forbiddenUI": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "documentWidth": 1440,
+      "viewport": 1440,
+      "fontLoaded": true,
+      "sourceCount": 1,
+      "sourceHref": "/source/docs/components/button.md",
+      "sourceOrder": true,
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Button"
+        },
+        {
+          "level": "H2",
+          "text": "Mở file Markdown"
+        },
+        {
+          "level": "H2",
+          "text": "Playground"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính"
+        },
+        {
+          "level": "H2",
+          "text": "Biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận mẫu"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính Figma"
+        },
+        {
+          "level": "H3",
+          "text": "Ví dụ thực tế"
+        },
+        {
+          "level": "H2",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "level": "H2",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "level": "H3",
+          "text": "Do"
+        },
+        {
+          "level": "H3",
+          "text": "Don't"
+        },
+        {
+          "level": "H2",
+          "text": "Trợ năng"
+        },
+        {
+          "level": "H3",
+          "text": "Phạm vi, ngày và chất lượng nguồn"
+        },
+        {
+          "level": "H3",
+          "text": "Ngoại lệ kích thước và helper"
+        },
+        {
+          "level": "H3",
+          "text": "Boolean, asset boundary và SVG"
+        },
+        {
+          "level": "H3",
+          "text": "Token và font bàn giao"
+        },
+        {
+          "level": "H3",
+          "text": "Source dùng chung và cách chạy"
+        }
+      ],
+      "playground": {
+        "x": 288,
+        "y": 639,
+        "width": 864,
+        "height": 846,
+        "right": 1152
+      },
+      "controls": {
+        "x": 912,
+        "y": 639,
+        "width": 240,
+        "height": 846,
+        "right": 1152
+      },
+      "main": {
+        "x": 240,
+        "y": 64,
+        "width": 960,
+        "height": 7442.859375,
+        "right": 1200
+      },
+      "toc": {
+        "x": 1200,
+        "y": 64,
+        "width": 240,
+        "height": 385.921875,
+        "right": 1440,
+        "visible": true,
+        "position": "sticky",
+        "bodyToc": false
+      },
+      "search": {
+        "button": {
+          "x": 928.515625,
+          "y": 13.5,
+          "width": 264,
+          "height": 36,
+          "right": 1192.515625
+        },
+        "label": {
+          "x": 969.515625,
+          "y": 23.703125,
+          "width": 161.03125,
+          "height": 15.59375,
+          "right": 1130.546875
+        },
+        "display": "block",
+        "whiteSpace": "nowrap",
+        "lineHeight": "15.6px"
+      },
+      "catalogSourceCount": "3045",
+      "invalidControlIDs": [],
+      "overflow": [
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        }
+      ],
+      "frames": [
+        {
+          "title": "Preview Button · Mẫu đang xem",
+          "x": 289,
+          "y": 752,
+          "width": 602,
+          "height": 220,
+          "right": 891,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": [
+            {
+              "label": "Mẫu component, cuộn ngang khi cần",
+              "tabIndex": 0,
+              "clientWidth": 554,
+              "scrollWidth": 554,
+              "scrollLeft": 0
+            }
+          ]
+        },
+        {
+          "title": "Ma trận Button",
+          "x": 288,
+          "y": 1977,
+          "width": 864,
+          "height": 680,
+          "right": 1152,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 24,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Hành động chính và phụ",
+          "x": 289,
+          "y": 4107,
+          "width": 862,
+          "height": 240,
+          "right": 1151,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Nút chỉ có icon",
+          "x": 289,
+          "y": 4656,
+          "width": 862,
+          "height": 240,
+          "right": 1151,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Nên · Ví dụ minh họa",
+          "x": 309,
+          "y": 6612,
+          "width": 382,
+          "height": 180,
+          "right": 691,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Không nên · Ví dụ minh họa",
+          "x": 749,
+          "y": 6612,
+          "width": 382,
+          "height": 180,
+          "right": 1131,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        }
+      ],
+      "forbiddenUI": []
+    },
+    {
+      "width": 1920,
+      "theme": "light",
+      "documentWidth": 1920,
+      "viewport": 1920,
+      "fontLoaded": true,
+      "sourceCount": 1,
+      "sourceHref": "/source/docs/components/button.md",
+      "sourceOrder": true,
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Button"
+        },
+        {
+          "level": "H2",
+          "text": "Mở file Markdown"
+        },
+        {
+          "level": "H2",
+          "text": "Playground"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính"
+        },
+        {
+          "level": "H2",
+          "text": "Biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận mẫu"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính Figma"
+        },
+        {
+          "level": "H3",
+          "text": "Ví dụ thực tế"
+        },
+        {
+          "level": "H2",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "level": "H2",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "level": "H3",
+          "text": "Do"
+        },
+        {
+          "level": "H3",
+          "text": "Don't"
+        },
+        {
+          "level": "H2",
+          "text": "Trợ năng"
+        },
+        {
+          "level": "H3",
+          "text": "Phạm vi, ngày và chất lượng nguồn"
+        },
+        {
+          "level": "H3",
+          "text": "Ngoại lệ kích thước và helper"
+        },
+        {
+          "level": "H3",
+          "text": "Boolean, asset boundary và SVG"
+        },
+        {
+          "level": "H3",
+          "text": "Token và font bàn giao"
+        },
+        {
+          "level": "H3",
+          "text": "Source dùng chung và cách chạy"
+        }
+      ],
+      "playground": {
+        "x": 440,
+        "y": 639,
+        "width": 1040,
+        "height": 846,
+        "right": 1480
+      },
+      "controls": {
+        "x": 1240,
+        "y": 639,
+        "width": 240,
+        "height": 846,
+        "right": 1480
+      },
+      "main": {
+        "x": 240,
+        "y": 64,
+        "width": 1440,
+        "height": 7314.859375,
+        "right": 1680
+      },
+      "toc": {
+        "x": 1680,
+        "y": 64,
+        "width": 240,
+        "height": 385.921875,
+        "right": 1920,
+        "visible": true,
+        "position": "sticky",
+        "bodyToc": false
+      },
+      "search": {
+        "button": {
+          "x": 1408.515625,
+          "y": 13.5,
+          "width": 264,
+          "height": 36,
+          "right": 1672.515625
+        },
+        "label": {
+          "x": 1447.515625,
+          "y": 23.703125,
+          "width": 163.03125,
+          "height": 15.59375,
+          "right": 1610.546875
+        },
+        "display": "block",
+        "whiteSpace": "nowrap",
+        "lineHeight": "15.6px"
+      },
+      "catalogSourceCount": "3045",
+      "invalidControlIDs": [],
+      "overflow": [
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        }
+      ],
+      "frames": [
+        {
+          "title": "Preview Button · Mẫu đang xem",
+          "x": 441,
+          "y": 752,
+          "width": 778,
+          "height": 220,
+          "right": 1219,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": [
+            {
+              "label": "Mẫu component, cuộn ngang khi cần",
+              "tabIndex": 0,
+              "clientWidth": 730,
+              "scrollWidth": 730,
+              "scrollLeft": 0
+            }
+          ]
+        },
+        {
+          "title": "Ma trận Button",
+          "x": 440,
+          "y": 1977,
+          "width": 1040,
+          "height": 680,
+          "right": 1480,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 24,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Hành động chính và phụ",
+          "x": 441,
+          "y": 4075,
+          "width": 1038,
+          "height": 240,
+          "right": 1479,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Nút chỉ có icon",
+          "x": 441,
+          "y": 4624,
+          "width": 1038,
+          "height": 240,
+          "right": 1479,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Nên · Ví dụ minh họa",
+          "x": 461,
+          "y": 6548,
+          "width": 470,
+          "height": 180,
+          "right": 931,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Không nên · Ví dụ minh họa",
+          "x": 989,
+          "y": 6548,
+          "width": 470,
+          "height": 180,
+          "right": 1459,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        }
+      ],
+      "forbiddenUI": []
+    },
+    {
+      "width": 1920,
+      "theme": "dark",
+      "documentWidth": 1920,
+      "viewport": 1920,
+      "fontLoaded": true,
+      "sourceCount": 1,
+      "sourceHref": "/source/docs/components/button.md",
+      "sourceOrder": true,
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Button"
+        },
+        {
+          "level": "H2",
+          "text": "Mở file Markdown"
+        },
+        {
+          "level": "H2",
+          "text": "Playground"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính"
+        },
+        {
+          "level": "H2",
+          "text": "Biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận biến thể"
+        },
+        {
+          "level": "H3",
+          "text": "Ma trận mẫu"
+        },
+        {
+          "level": "H3",
+          "text": "Thuộc tính Figma"
+        },
+        {
+          "level": "H3",
+          "text": "Ví dụ thực tế"
+        },
+        {
+          "level": "H2",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "level": "H2",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "level": "H3",
+          "text": "Do"
+        },
+        {
+          "level": "H3",
+          "text": "Don't"
+        },
+        {
+          "level": "H2",
+          "text": "Trợ năng"
+        },
+        {
+          "level": "H3",
+          "text": "Phạm vi, ngày và chất lượng nguồn"
+        },
+        {
+          "level": "H3",
+          "text": "Ngoại lệ kích thước và helper"
+        },
+        {
+          "level": "H3",
+          "text": "Boolean, asset boundary và SVG"
+        },
+        {
+          "level": "H3",
+          "text": "Token và font bàn giao"
+        },
+        {
+          "level": "H3",
+          "text": "Source dùng chung và cách chạy"
+        }
+      ],
+      "playground": {
+        "x": 440,
+        "y": 639,
+        "width": 1040,
+        "height": 846,
+        "right": 1480
+      },
+      "controls": {
+        "x": 1240,
+        "y": 639,
+        "width": 240,
+        "height": 846,
+        "right": 1480
+      },
+      "main": {
+        "x": 240,
+        "y": 64,
+        "width": 1440,
+        "height": 7314.859375,
+        "right": 1680
+      },
+      "toc": {
+        "x": 1680,
+        "y": 64,
+        "width": 240,
+        "height": 385.921875,
+        "right": 1920,
+        "visible": true,
+        "position": "sticky",
+        "bodyToc": false
+      },
+      "search": {
+        "button": {
+          "x": 1408.515625,
+          "y": 13.5,
+          "width": 264,
+          "height": 36,
+          "right": 1672.515625
+        },
+        "label": {
+          "x": 1449.515625,
+          "y": 23.703125,
+          "width": 161.03125,
+          "height": 15.59375,
+          "right": 1610.546875
+        },
+        "display": "block",
+        "whiteSpace": "nowrap",
+        "lineHeight": "15.6px"
+      },
+      "catalogSourceCount": "3045",
+      "invalidControlIDs": [],
+      "overflow": [
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        },
+        {
+          "tag": "A",
+          "className": "sa-heading-anchor",
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "svg",
+          "className": {},
+          "x": -18,
+          "y": 4,
+          "width": 14,
+          "height": 14,
+          "right": -4
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -12.75,
+          "y": 9.25,
+          "width": 3.5,
+          "height": 3.5,
+          "right": -9.25
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -11.583333969116211,
+          "y": 6.333867073059082,
+          "width": 5.248592376708984,
+          "height": 5.249466896057129,
+          "right": -6.334741592407227
+        },
+        {
+          "tag": "path",
+          "className": {},
+          "x": -15.666749000549316,
+          "y": 10.416666030883789,
+          "width": 5.250082969665527,
+          "height": 5.249054908752441,
+          "right": -10.416666030883789
+        }
+      ],
+      "frames": [
+        {
+          "title": "Preview Button · Mẫu đang xem",
+          "x": 441,
+          "y": 752,
+          "width": 778,
+          "height": 220,
+          "right": 1219,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": [
+            {
+              "label": "Mẫu component, cuộn ngang khi cần",
+              "tabIndex": 0,
+              "clientWidth": 730,
+              "scrollWidth": 730,
+              "scrollLeft": 0
+            }
+          ]
+        },
+        {
+          "title": "Ma trận Button",
+          "x": 440,
+          "y": 1977,
+          "width": 1040,
+          "height": 680,
+          "right": 1480,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 24,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Hành động chính và phụ",
+          "x": 441,
+          "y": 4075,
+          "width": 1038,
+          "height": 240,
+          "right": 1479,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Preview Nút chỉ có icon",
+          "x": 441,
+          "y": 4624,
+          "width": 1038,
+          "height": 240,
+          "right": 1479,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Nên · Ví dụ minh họa",
+          "x": 461,
+          "y": 6548,
+          "width": 470,
+          "height": 180,
+          "right": 931,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        },
+        {
+          "title": "Không nên · Ví dụ minh họa",
+          "x": 989,
+          "y": 6548,
+          "width": 470,
+          "height": 180,
+          "right": 1459,
+          "productBackground": "rgb(255, 255, 255)",
+          "productScheme": "light",
+          "sourceRows": 0,
+          "scrollRegions": []
+        }
+      ],
+      "forbiddenUI": []
+    }
+  ],
+  "errors": [],
+  "failedRequests": []
+}

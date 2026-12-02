@@ -1,0 +1,360 @@
+{
+  "phase": "Gate 1A inventory only; high fidelity/bindings/assets pending source READY",
+  "checkedAt": "2026-11-27T02:24:52.962Z",
+  "verdict": "PASS",
+  "totalNodes": 34846,
+  "checks": [
+    {
+      "name": "identity",
+      "pass": true,
+      "detail": "info@smartads.tech"
+    },
+    {
+      "name": "file key",
+      "pass": true,
+      "detail": "cRZ5kIi4kD6j9lh1dbh5mh"
+    },
+    {
+      "name": "two exact roots",
+      "pass": true,
+      "detail": [
+        {
+          "id": "11662:25211",
+          "name": "body",
+          "width": 4601,
+          "height": 6820
+        },
+        {
+          "id": "11662:25957",
+          "name": "body",
+          "width": 3902,
+          "height": 12259
+        }
+      ]
+    },
+    {
+      "name": "unique actual IDs",
+      "pass": true,
+      "detail": {
+        "count": 3045,
+        "unique": 3045
+      }
+    },
+    {
+      "name": "metadata IDs exact",
+      "pass": true,
+      "detail": {
+        "metadata": 3045,
+        "inventory": 3045,
+        "missing": [],
+        "invented": []
+      }
+    },
+    {
+      "name": "no loose variants",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "metadata dimensions exact",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "button-main-system count",
+      "pass": true,
+      "detail": {
+        "declared": 1440,
+        "actual": 1440
+      }
+    },
+    {
+      "name": "Interaction count",
+      "pass": true,
+      "detail": {
+        "declared": 2,
+        "actual": 2
+      }
+    },
+    {
+      "name": "_focus-ring count",
+      "pass": true,
+      "detail": {
+        "declared": 3,
+        "actual": 3
+      }
+    },
+    {
+      "name": "button-state count",
+      "pass": true,
+      "detail": {
+        "declared": 1600,
+        "actual": 1600
+      }
+    }
+  ],
+  "sets": [
+    {
+      "name": "button-main-system",
+      "id": "4772:61267",
+      "rootId": "11662:25211",
+      "actualCount": 1440,
+      "uniqueTuples": 1440,
+      "duplicates": [],
+      "declaredVariantProperties": {
+        "State": [
+          "Hover",
+          "Focus",
+          "Press",
+          "Disable",
+          "Default"
+        ],
+        "Size": [
+          "lg",
+          "md",
+          "sm",
+          "xs"
+        ],
+        "Icon Position": [
+          "default",
+          "left & right",
+          "fair left",
+          "fair right",
+          "center left",
+          "only (rounded)",
+          "only (circle)",
+          "center right"
+        ],
+        "Type": [
+          "Primary",
+          "Outline Primary",
+          "Secondary Subdued",
+          "Secondary Tinted",
+          "Secondary Gray",
+          "Ghost Border",
+          "Tertiary",
+          "Link Tinted",
+          "Link Gray"
+        ]
+      },
+      "actualValues": {
+        "State": [
+          "Default",
+          "Hover",
+          "Focus",
+          "Press",
+          "Disable"
+        ],
+        "Size": [
+          "lg",
+          "md",
+          "sm",
+          "xs"
+        ],
+        "Icon Position": [
+          "default",
+          "left & right",
+          "center left",
+          "center right",
+          "fair right",
+          "only (rounded)",
+          "only (circle)",
+          "fair left"
+        ],
+        "Type": [
+          "Primary",
+          "Outline Primary",
+          "Ghost Border",
+          "Tertiary",
+          "Secondary Gray",
+          "Link Tinted",
+          "Link Gray",
+          "Secondary Subdued",
+          "Secondary Tinted"
+        ]
+      },
+      "valuesAbsentFromDeclared": {},
+      "dimensions": [
+        "130 × 48",
+        "117 × 40",
+        "117 × 36",
+        "91 × 32",
+        "95 × 32",
+        "110 × 48",
+        "101 × 40",
+        "101 × 36",
+        "79 × 32",
+        "130 × 40",
+        "130 × 36",
+        "125 × 40",
+        "115 × 40",
+        "48 × 48",
+        "40 × 40",
+        "36 × 36",
+        "32 × 32",
+        "28 × 28",
+        "115 × 36",
+        "118 × 40",
+        "97 × 33",
+        "81 × 33",
+        "79 × 33"
+      ]
+    },
+    {
+      "name": "Interaction",
+      "id": "11120:388564",
+      "rootId": "11662:25211",
+      "actualCount": 2,
+      "uniqueTuples": 2,
+      "duplicates": [],
+      "declaredVariantProperties": {
+        "Property 1": [
+          "Default",
+          "Variant2"
+        ]
+      },
+      "actualValues": {
+        "Property 1": [
+          "Default",
+          "Variant2"
+        ]
+      },
+      "valuesAbsentFromDeclared": {},
+      "dimensions": [
+        "255 × 48"
+      ]
+    },
+    {
+      "name": "_focus-ring",
+      "id": "11074:26283",
+      "rootId": "11662:25211",
+      "actualCount": 3,
+      "uniqueTuples": 3,
+      "duplicates": [],
+      "declaredVariantProperties": {
+        "Type": [
+          "Rounded",
+          "Circle",
+          "Retangle"
+        ]
+      },
+      "actualValues": {
+        "Type": [
+          "Rounded",
+          "Retangle",
+          "Circle"
+        ]
+      },
+      "valuesAbsentFromDeclared": {},
+      "dimensions": [
+        "135 × 52"
+      ]
+    },
+    {
+      "name": "button-state",
+      "id": "5680:61221",
+      "rootId": "11662:25957",
+      "actualCount": 1600,
+      "uniqueTuples": 1600,
+      "duplicates": [],
+      "declaredVariantProperties": {
+        "Type": [
+          "Info",
+          "Info Subdued",
+          "Info Outline",
+          "Warning",
+          "Warning Subdued",
+          "Warning Outline",
+          "Errror",
+          "Error Subdued",
+          "Error Outline",
+          "Info Tint",
+          "Warning Tint",
+          "Error Tint",
+          "Success",
+          "Success Subdued",
+          "Success Outline",
+          "Success Tint"
+        ],
+        "Size": [
+          "lg",
+          "md",
+          "xs"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Focus",
+          "Press",
+          "Disable"
+        ],
+        "Icon Position": [
+          "default",
+          "left & right",
+          "fair left",
+          "fair right",
+          "right",
+          "left",
+          "only (rounded)",
+          "only (circle)"
+        ]
+      },
+      "actualValues": {
+        "Type": [
+          "Info",
+          "Info Outline",
+          "Success Outline",
+          "Info Tint",
+          "Success Tint",
+          "Warning",
+          "Success",
+          "Success Subdued",
+          "Warning Outline",
+          "Warning Tint",
+          "Error Tint",
+          "Errror",
+          "Error Outline",
+          "Info Subdued",
+          "Warning Subdued",
+          "Error Subdued"
+        ],
+        "Size": [
+          "lg",
+          "md",
+          "xs"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Focus",
+          "Press",
+          "Disable"
+        ],
+        "Icon Position": [
+          "default",
+          "left & right",
+          "left",
+          "fair right",
+          "only (rounded)",
+          "only (circle)",
+          "right",
+          "fair left"
+        ]
+      },
+      "valuesAbsentFromDeclared": {},
+      "dimensions": [
+        "130 × 48",
+        "117 × 40",
+        "110 × 48",
+        "101 × 40",
+        "130 × 40",
+        "48 × 48",
+        "40 × 40",
+        "91 × 32",
+        "79 × 32",
+        "32 × 32",
+        "95 × 32"
+      ]
+    }
+  ]
+}

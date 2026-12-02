@@ -1,0 +1,62 @@
+{
+  "checkedAt": "2026-11-30T01:54:16.218Z",
+  "sourceReadDate": "2026-11-30",
+  "cachedGeometryDate": "2026-11-27",
+  "verdict": "PASS",
+  "rowCount": 5935,
+  "uniqueActualValues": [
+    [
+      false,
+      true,
+      "AUTO"
+    ],
+    [
+      false,
+      false,
+      "AUTO"
+    ]
+  ],
+  "checks": [
+    {
+      "name": "source single chunk lossless",
+      "pass": true,
+      "detail": {
+        "checksum": 4257043471,
+        "sha256": "6121ee00e0422d6da4480c1b5eadb0db90b4e37b254ad9676f4e481bc2909cee"
+      }
+    },
+    {
+      "name": "exact supplement fields",
+      "pass": true
+    },
+    {
+      "name": "source record counts",
+      "pass": true
+    },
+    {
+      "name": "visited node count matches full cached forests",
+      "pass": true,
+      "detail": {
+        "cached": 34824,
+        "source": 34824
+      }
+    },
+    {
+      "name": "all and only cached Auto Layout IDs",
+      "pass": true,
+      "detail": {
+        "expected": 5935,
+        "actual": 5935
+      }
+    },
+    {
+      "name": "native has all exact source rows without defaults",
+      "pass": true
+    },
+    {
+      "name": "Boolean flags and alignment enum retain actual values",
+      "pass": true
+    }
+  ],
+  "scope": "Three newly read Auto Layout flags only; no claim that all 27/11 geometry was reread on 30/11"
+}

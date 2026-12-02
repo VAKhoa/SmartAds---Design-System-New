@@ -1,0 +1,339 @@
+{
+  "readDate": "2026-12-01",
+  "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+  "account": "info@smartads.tech (whoami 01/12/2026)",
+  "tool": "Figma MCP connector, chỉ đọc: whoami, get_metadata, get_design_context, get_variable_defs, get_screenshot. Không gọi use_figma, không ghi Figma.",
+  "callCount": {
+    "pass1": {
+      "whoami": 1,
+      "get_metadata": 2,
+      "get_design_context": 35,
+      "get_variable_defs": 3,
+      "get_screenshot": 2,
+      "total": 43
+    },
+    "pass2": {
+      "whoami": 1,
+      "get_metadata": 1,
+      "get_design_context": 19,
+      "total": 21
+    },
+    "total": 64
+  },
+  "note": "Tóm tắt giá trị đọc từ get_design_context (reference React+Tailwind do MCP sinh, đã chuyển thành số đo). px = giá trị cuối; token = variable bind trong node. 'literal' = giá trị không bind variable.",
+  "reads": {
+    "6507:177806": {
+      "set": "_actions Button Group",
+      "variant": "Default lg None Group Border=true",
+      "item": "bg surface/neutral-white; border-right 1px border/gray-stronger; stateLayer color/opacity/black/0 inset 0 -1px 0 0",
+      "container": "h40 px spacing/md(12) py 6 literal; inner rounded-tl/bl 8 literal",
+      "label": "Public Sans Medium 500, typography/size/fs-2xl 14, lh 1.2, component/button group/group-text #3c4043",
+      "booleanProps": [
+        "showTooltips (tooltip primitive-info-tips, ẩn mặc định)"
+      ]
+    },
+    "6507:177808": {
+      "variant": "Hover lg None",
+      "item": "bg surface/primary-default #f7f7f8; không có stateLayer",
+      "label": "group-text #3c4043"
+    },
+    "13707:213628": {
+      "variant": "Press lg None",
+      "item": "bg surface/box #f4fff4",
+      "label": "text/primary-green #048845"
+    },
+    "6507:177815": {
+      "variant": "Focus lg None",
+      "item": "bg surface/primary-default #f7f7f8",
+      "focusRing": "absolute, border 3px component/button/border/focus/focus #8cc8a9, inset -2px -3px -2px -2px, radius/sm 4",
+      "label": "text/on-primary-black-weak #3c4043 (token khác Default, cùng giá trị)"
+    },
+    "6507:177819": {
+      "variant": "Disable lg None",
+      "item": "bg surface/elevation #fcfcfd",
+      "label": "text/disable #cbcfd3"
+    },
+    "6532:145362": {
+      "variant": "Default lg left & right",
+      "container": "px spacing/sm-plus 10, py spacing/xs-plus 6, gap spacing/xs-plus 6",
+      "icons": "arrow-left 20 + arrow-right 20, stroke #3C3C3C"
+    },
+    "6532:145270": {
+      "variant": "Default lg Icon Position=Default (Only icon=false)",
+      "container": "pl spacing/md 12, pr spacing/sm-plus 10, gap 6",
+      "icons": "arrow-right 20 bên phải — 'Default' ở lg tương đương 'Icon right' ở md/sm/xs"
+    },
+    "13707:213631": {
+      "variant": "Press lg Icon left",
+      "container": "pl 10 pr 12 py 6 gap 6",
+      "icon": "arrow-left 20 stroke #048845 (asset riêng, cùng hình học với Default)",
+      "label": "text/primary-green"
+    },
+    "6532:145138": {
+      "variant": "Disable lg Icon left",
+      "icon": "arrow-left 20 stroke #CBCFD3 (cùng hình học)",
+      "label": "text/disable",
+      "item": "bg surface/elevation"
+    },
+    "12959:237167": {
+      "variant": "Default lg Only icon Action Single Border=false",
+      "item": "border 1px all border/gray-stronger dù tên Border=false; radius/md-plus 10; w40",
+      "container": "h40 px12 py6 gap8; icon arrow-left 20"
+    },
+    "12960:237371": {
+      "variant": "Default xs Only icon Action Single Border=true",
+      "item": "border 1px all border/gray-stronger; radius/md 8",
+      "container": "p spacing/xs-plus 6; icon 16 → 28×28"
+    },
+    "14926:567950": {
+      "variant": "Default 2xs Only icon Action Single",
+      "item": "16×16 cố định, border 1px border/gray-stronger, radius/sm 4",
+      "container": "p 6 (tràn, overflow clip); icon-plus 10×10"
+    },
+    "6827:100510": {
+      "variant": "Default md None",
+      "container": "px 12, py spacing/sm-plus 10",
+      "label": "typography/size/fs-xl 13 (Brand/Microscope/Medium)"
+    },
+    "6827:100514": {
+      "variant": "Default md Icon left",
+      "container": "pl 10 pr 12 py 10 gap 6; icon 16"
+    },
+    "6827:100530": {
+      "variant": "Default md Only icon Group",
+      "container": "p spacing/sm-plus 10; icon 16 → 36×36; không có stateLayer"
+    },
+    "6827:100162": {
+      "variant": "Default sm left & right",
+      "container": "px 10 py spacing/sm 8 gap 6; icon 16; label 13"
+    },
+    "6538:37645": {
+      "variant": "Default xs None",
+      "container": "px 12 py spacing/xs-plus 6; label 13"
+    },
+    "6538:37649": {
+      "variant": "Default xs Icon left",
+      "container": "pl spacing/xs-plus 6, pr spacing/sm 8, py 6, gap 6; icon 16"
+    },
+    "6538:37654": {
+      "variant": "Default xs Icon right",
+      "container": "pl spacing/sm 8, pr spacing/xs-plus 6, py 6, gap 6; icon 16"
+    },
+    "6538:37665": {
+      "variant": "Default xs Only icon Group",
+      "container": "p 6; icon 16 → 28×28"
+    },
+    "6836:5133": {
+      "set": "_segmented-button-group",
+      "variant": "Text Only lg Slots=false",
+      "root": "bg surface/neutral-white; border 1px border/gray-stronger; radius/md 8; overflow clip; shadow Shadow/elevation-light/100",
+      "children": "3 instance _actions Button Group (lg None) + 1 instance lg Only icon (add 20); không gap; mọi item kể cả item cuối có border-right"
+    },
+    "6837:5135": {
+      "variant": "Icon + Text lg",
+      "children": "3 instance lg Icon left (icon-grid / icon-list / icon-grid) nhãn Grid / List / Card"
+    },
+    "15767:361523": {
+      "variant": "Text Only lg Slots=true",
+      "children": "3 item nhãn 'Slot' + 1 item add — Slots=true là bản trình bày nội dung slot, cùng cấu trúc"
+    },
+    "6879:6629": {
+      "set": "_Internal/Slot",
+      "root": "border 1px border/gray-stronger, radius/lg 12, overflow clip",
+      "slot": "Slot 1 401×40, border-right gray-stronger, stateLayer rỗng; mô tả Figma: swap instance để thêm nội dung"
+    },
+    "6860:19803": {
+      "set": "_orientation-button-group",
+      "variant": "lg Horizontal",
+      "root": "border 1px border/gray-stronger, radius/lg 12, overflow clip, gap 1px literal (gap-px), không nền, không shadow",
+      "children": "2 item lg Only icon (icon-plus 20, icon-minus 20) có border-right"
+    },
+    "6862:19860": {
+      "variant": "lg Vertical",
+      "root": "flex-col, không gap",
+      "children": "2 item, mỗi item border-bottom (thay border-right)"
+    },
+    "6864:20050": {
+      "set": "_split-button-group",
+      "variant": "lg Open=false Default",
+      "root": "bg white, border 1px gray-stronger, radius/md-plus 10, overflow clip",
+      "children": "item lg Icon left (icon-save 'Archive') + item lg Only icon (icon-more)"
+    },
+    "6870:804": {
+      "variant": "lg Open=true Default",
+      "root": "flex-col gap spacing/xs 4: split group + _dropdown-list-item (component khác)",
+      "trigger": "item icon-more bg surface/primary-default #f7f7f8 khi mở"
+    },
+    "6879:4948": {
+      "variant": "lg Open=false Filter",
+      "children": "item filter-light 'Filter' + item icon-chevron (asset 2 màu #9EA1A5/#828282)"
+    },
+    "12959:179672": {
+      "variant": "sm Open=false Group",
+      "root": "flex gap spacing/sm 8, không viền",
+      "children": "INSTANCE button-main-system 5128:7887 (Ghost Border xs only rounded, arrow-left 16) + 2 '_button Group (Split)' radius/md 8 (Archive|Report, Snooze|more)"
+    },
+    "6214:149266": {
+      "set": "_split-button-group-primary",
+      "variant": "Enable Add Product",
+      "root": "bg component/button/surface/primary-accent/default #048845, radius/md 8, pl 10 pr 0, overflow clip",
+      "icon": "icon-plus 20 white",
+      "label": "pl 8 pr 12, Public Sans SemiBold 600 14 text/primary-white",
+      "dropdown": "border-left 1px component/button/split button/opacity-line #36a06a, p 10 literal, chevron Union 10×5.714 white trong khung 20"
+    },
+    "6214:149280": {
+      "variant": "Hover Add Product",
+      "root": "bg component/button/split button/surface-hover #047c3f (h40)",
+      "icon": "đổi sang asset 'add' (vuesax) — khác Enable",
+      "label": "text/text-white-on-color",
+      "dropdown": "giữ primary-accent/default"
+    },
+    "14200:348554": {
+      "set": "_button-group-sync-fetch",
+      "variant": "Short Default",
+      "root": "flex gap spacing/sm 8",
+      "children": "_split-button-group (Sync + icon-refresh 20 + _tooltips info 16 | icon-crawl data) + _primitives-single-button-delete lg"
+    },
+    "9001:26813": {
+      "set": "_primitives-single-button-delete",
+      "variant": "Default lg Strong bg=false",
+      "root": "40×40, bg white, border 1px gray-stronger, radius/md 8, px12 py6",
+      "icon": "Delete Icon 20 #3C3C3C"
+    },
+    "9001:26818": {
+      "variant": "Hover lg Strong bg=false",
+      "root": "bg rgba(255,0,0,0.06) literal (không token), không viền",
+      "icon": "Delete Icon 20 #E33E32 (cùng hình học)",
+      "tooltip": "primitive-info-tips hiện sẵn 'Xóa toàn bộ dữ liệu sản phẩm' dù Tooltip=false"
+    },
+    "14200:294064": {
+      "set": "_border-on-surface",
+      "variant": "Position=Left",
+      "root": "97×40, border 1px border/primary #048845, radius tl/bl radius/md-plus 10"
+    },
+    "6827:100519": {
+      "pass": 2,
+      "variant": "Default md Icon right",
+      "container": "pl spacing/md 12, pr spacing/sm-plus 10, py 10, gap 6; icon 16"
+    },
+    "6827:100157": {
+      "pass": 2,
+      "variant": "Default sm Icon right",
+      "container": "pl 12, pr 10, py spacing/sm 8, gap 6; icon 16"
+    },
+    "6827:100524": {
+      "pass": 2,
+      "variant": "Default md left & right",
+      "container": "p spacing/sm-plus 10 (px 10), gap 6; icon 16"
+    },
+    "6538:37659": {
+      "pass": 2,
+      "variant": "Default xs left & right",
+      "container": "p spacing/xs-plus 6, gap 6; icon 16"
+    },
+    "6864:20049": {
+      "pass": 2,
+      "set": "_split-button-group",
+      "variant": "md Default",
+      "root": "radius/md 8",
+      "children": "icon-save 16 (cùng asset sm) + icon-more p 10"
+    },
+    "6864:20047": {
+      "pass": 2,
+      "variant": "xs Default",
+      "root": "radius/md 8",
+      "children": "icon-left pl 6 pr 8; icon-more p 6"
+    },
+    "12960:237235": {
+      "pass": 2,
+      "variant": "Default md Action Single",
+      "item": "border 1px 4 cạnh, radius/md 8, p 10, icon 16"
+    },
+    "12960:237303": {
+      "pass": 2,
+      "variant": "Default sm Action Single",
+      "item": "border 1px 4 cạnh, radius/md 8, p 8, icon 16"
+    },
+    "6532:145132": {
+      "pass": 2,
+      "variant": "Hover lg Icon left",
+      "icon": "asset giống hệt Default (#3C3C3C)"
+    },
+    "6532:145135": {
+      "pass": 2,
+      "variant": "Focus lg Icon left",
+      "icon": "#1F1F1F (component/icon/common/secondary-black (main)), cùng hình học",
+      "label": "text/on-primary-black-weak"
+    },
+    "6214:149266 (metadata)": {
+      "pass": 2,
+      "note": "main 139×40, toggle `_actions Button Group` x=139 w=40 h=40 → viền trái nằm trong ô 40px; label frame 109 (text 89)"
+    },
+    "14206:418340": {
+      "pass": 2,
+      "variant": "Enable Published",
+      "icon": "Icon/Normal/Check trắng 20 (check-white-20.svg)",
+      "label": "Published, SemiBold 14, width 66 cố định"
+    },
+    "6214:149287": {
+      "pass": 2,
+      "variant": "Hover Icon right Add Product",
+      "root": "nền primary-accent/default",
+      "toggle": "stateLayer color/opacity/black/10 inset 0 0 0 -1px",
+      "icon": "add (vuesax) trắng"
+    },
+    "6214:149273": {
+      "pass": 2,
+      "variant": "Disable Add Product",
+      "root": "opacity 0.3 literal, nền primary-accent/default",
+      "icon": "add (vuesax)"
+    },
+    "6214:149294": {
+      "pass": 2,
+      "variant": "Hover Icon right Dropdown=true",
+      "toggle": "nền component/button/split button/surface-hover #047c3f; chevron Union thêm -scale-y (lật dọc)",
+      "menu": "Dropdown Menu 140px phía trên (component Dropdown, ngoài phạm vi)"
+    },
+    "14204:414919": {
+      "pass": 2,
+      "set": "_button-group-sync-fetch",
+      "variant": "Full Fetch Loading",
+      "children": "Sync (refresh + info) | Fetch data: nền surface/box, chữ text/primary-green, Loading circle 20 (2 màu #048845/#F0F2F4) pl10 pr12; _border-on-surface (Position=Right instance) đè lên ô Fetch: viền border/primary, bo tr/br radius/md-plus; + nút xóa"
+    },
+    "9001:26820": {
+      "pass": 2,
+      "set": "_primitives-single-button-delete",
+      "variant": "press lg Strong",
+      "root": "nền rgba(255,0,0,0.08) literal, viền 1px rgba(255,0,0,0.32) literal",
+      "icon": "#E33E32"
+    },
+    "9249:38839": {
+      "pass": 2,
+      "variant": "Disable lg Strong",
+      "root": "nền surface/elevation, viền border/gray-stronger",
+      "icon": "#CBCFD3"
+    },
+    "14202:410994": {
+      "pass": 2,
+      "variant": "Default lg Weak",
+      "root": "như Strong",
+      "icon": "Delete Icon 16px #7B7D80 (component/icon/common/on-primary)"
+    },
+    "14202:388673": {
+      "pass": 2,
+      "variant": "Default lg backgroud=true Strong",
+      "root": "không nền, không viền",
+      "icon": "giống Default Strong"
+    },
+    "6864:20048": {
+      "pass": 1,
+      "set": "_split-button-group",
+      "variant": "sm Default (trả kèm trong response của 12959:179672)",
+      "root": "radius/md 8, viền gray-stronger",
+      "children": "icon-save 16 Archive pl10 pr12 py8 + icon-more p8"
+    }
+  },
+  "notReadable": {
+    "node type COMPONENT_SET": "MCP get_metadata/get_design_context chỉ trả <frame>/<symbol>; không có công cụ chỉ đọc nào trong phạm vi trả node.type → [UNVERIFIED]"
+  }
+}

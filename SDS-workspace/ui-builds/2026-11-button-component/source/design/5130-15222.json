@@ -1,0 +1,31 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "const imgVuesaxLinearArrowLeft = \"https://www.figma.com/api/mcp/asset/489af884-ab6f-463d-933b-2b388877ffeb.svg\";\nconst imgVuesaxLinearArrowRight = \"https://www.figma.com/api/mcp/asset/bda7ab9d-8b92-4f9a-83d7-5654860801fd.svg\";\n\ntype ButtonMainSystemProps = {\n  className?: string;\n  iconLeft?: boolean;\n  iconPosition?: \"left & right\";\n  iconRight?: boolean;\n  size?: \"sm\";\n  state?: \"Default\";\n  type?: \"Tertiary\";\n};\n\nfunction ButtonMainSystem({ className, iconLeft = true, iconPosition = \"left & right\", iconRight = true, size = \"sm\", state = \"Default\", type = \"Tertiary\" }: ButtonMainSystemProps) {\n  return (\n    <div className={className || \"content-stretch flex isolate items-center justify-center overflow-clip px-[var(--spacing\\\\/md,12px)] py-[var(--spacing\\\\/sm,8px)] relative rounded-[var(--radius\\\\/md,8px)]\"} data-node-id=\"5130:15222\">\n      {iconLeft && (\n        <div className=\"relative shrink-0 size-[20px] z-[4]\" data-node-id=\"5130:15223\" data-name=\"arrow-left\">\n          <div className=\"absolute contents inset-0\" data-node-id=\"I5130:15223;1:8189\" data-name=\"vuesax/linear/arrow-left\">\n            <img alt=\"\" className=\"absolute block inset-0 max-w-none size-full\" src={imgVuesaxLinearArrowLeft} />\n          </div>\n        </div>\n      )}\n      <div className=\"content-stretch flex gap-[var(--spacing\\/none,0px)] items-center justify-center px-[var(--spacing\\/sm,8px)] py-[var(--spacing\\/none,0px)] relative shrink-0 z-[3]\" data-node-id=\"5130:15224\" data-name=\"Label\">\n        <div className=\"[word-break:break-word] flex flex-col font-[family-name:var(--typography\\/family\\/display,'Public_Sans:SemiBold')] font-semibold justify-center leading-[0] relative shrink-0 text-[color:var(--text\\/gray-on-surface,#7b7d80)] text-[length:var(--typography\\/size\\/fs-2xl,14px)] whitespace-nowrap\" data-node-id=\"5130:15225\">\n          <p className=\"leading-[1.2]\">Label</p>\n        </div>\n      </div>\n      {iconRight && (\n        <div className=\"relative shrink-0 size-[20px] z-[2]\" data-node-id=\"5130:15226\" data-name=\"arrow-right\">\n          <div className=\"absolute contents inset-0\" data-node-id=\"I5130:15226;1:8226\" data-name=\"vuesax/linear/arrow-right\">\n            <img alt=\"\" className=\"absolute block inset-0 max-w-none size-full\" src={imgVuesaxLinearArrowRight} />\n          </div>\n        </div>\n      )}\n      <div className=\"absolute bg-[rgba(255,255,255,0)] inset-0 z-[1]\" data-node-id=\"5130:15227\" data-name=\"state-layer\" />\n    </div>\n  );\n}"
+    },
+    {
+      "type": "text",
+      "text": "SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.\n1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens\n2. Convert React syntax to the target framework/library\n3. Transform all Tailwind classes to the target styling system while preserving exact visual design\n4. Follow the project's existing patterns and conventions\nDO NOT install any Tailwind as a dependency unless the user instructs you to do so.\n"
+    },
+    {
+      "type": "text",
+      "text": "Node ids have been added to the code as data attributes, e.g. `data-node-id=\"1:2\"`."
+    },
+    {
+      "type": "text",
+      "text": "These styles are contained in the design: Brand/Body-xs/Semi: Font(family: \"typography/family/display\", style: typography/weight/Semi, size: typography/size/fs-2xl, weight: 600, lineHeight: 1.2000000476837158, letterSpacing: 0)."
+    },
+    {
+      "type": "text",
+      "text": "Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.\n\n## State=Default, Size=sm, Icon Position=left & right, Type=Tertiary\n**Node ID:** 5130:15222\n\nDùng cho các hành động ít quan trọng, không ảnh hưởng đến luồng chính, hoặc dùng để giảm bớt sự lộn xộn (de-clutter) khi có quá nhiều nút."
+    },
+    {
+      "type": "text",
+      "text": "The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources."
+    }
+  ],
+  "_meta": {
+    "mcpRequestId": "f8f200db-038a-4f4a-a3d1-a80635f2eed1"
+  }
+}

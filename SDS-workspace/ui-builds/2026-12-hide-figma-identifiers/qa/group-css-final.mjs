@@ -1,0 +1,22 @@
+import {createRequire} from 'node:module';
+import {readFile,writeFile} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
+import {createFigmaPresentation} from '../../../../SDS-docs/website/src/lib/figma-presentation.js';
+import {detectIdentifiers} from './detect-identifiers.mjs';
+const require=createRequire(new URL('../../../../SDS-docs/website/package.json',import.meta.url)),{chromium,expect}=require('@playwright/test'),sha=v=>createHash('sha256').update(v).digest('hex');
+const registry=JSON.parse(await readFile(new URL('../../../../SDS-docs/website/src/data/figma-identifiers.generated.json',import.meta.url),'utf8')),scopes=JSON.parse(await readFile(new URL('../../../../SDS-docs/website/src/data/figma-code-comments.generated.json',import.meta.url),'utf8')),projection=createFigmaPresentation(registry,scopes),checks=[],errors=[];
+const browser=await chromium.launch({channel:'chrome',headless:true}),context=await browser.newContext({viewport:{width:1440,height:1000},permissions:['clipboard-read','clipboard-write']}),page=await context.newPage();page.setDefaultTimeout(7000);page.on('pageerror',error=>errors.push(String(error)));
+try{
+ const values='Tỷ lệ ảnh 1:1; tương phản 3:1; ratio 4.5:1; aspect 16:9; giờ 12:30; ratio 1920:1080; #048845; --sa-spacing-md';expect(projection.text(values)).toBe(values);expect(projection.html('<p>khớp Figma 1:1</p>')).toBe('<p>khớp Figma 1:1</p>');
+ const hash='85d4b947ec9772d4555bb13547f15687c74caa79',checksum=`SHA1 ${hash}`,sha256='b463fd85acc683d2bb5066f222c0a56152ceab1301e80051bcc65755db6872f0';expect(projection.text(checksum)).toBe(checksum);expect(projection.text(sha256)).toBe(sha256);expect(projection.text(`imageHash ${hash}`)).not.toContain(hash);
+ const product=`<label for="real-product-id">Value</label><input type="text" id="real-product-id" value="12:30">`;expect(projection.code(product,'html')).toBe(product);checks.push({name:'Actual full registry: ratio/time/HEX/CSS names/checksums/product IDs and values preserved; explicit imageHash hidden',pass:true});
+ const overlay=await readFile(new URL('../../../../SDS-docs/website/src/data/figma-presentation-labels.json',import.meta.url));expect(sha(overlay)).toBe('4dbc381213347274dcc35beb0c9a8c2f2d45a1511da2c570130d536fbff3ebbf');checks.push({name:'Observed165-entry permanent overlay remains exact first-seen4dbc bytes; no old63479 recovery claim',pass:true,sha256:sha(overlay),entries:Object.keys(JSON.parse(overlay)).length});
+ for(const theme of ['light','dark']){
+  await page.goto('http://127.0.0.1:4321/components/button-group/');if(await page.locator('html').getAttribute('data-theme')!==theme)await page.getByRole('button',{name:theme==='dark'?'Chuyển giao diện tối':'Chuyển giao diện sáng',exact:true}).click();const viewer=page.locator('.sa-component-playground');await viewer.getByRole('tab',{name:'CSS',exact:true}).click();
+  const display=await viewer.locator('.sa-code-source:visible .sa-code-line>span:last-child').allTextContents(),css=display.join('\n');expect(detectIdentifiers(css).findings).toHaveLength(0);await viewer.getByRole('button',{name:'Sao chép CSS',exact:true}).click();const raw=await page.evaluate(()=>navigator.clipboard.readText()),withoutComments=value=>value.replace(/\/\*[\s\S]*?\*\//g,'').replace(/\r\n/g,'\n').split('\n').map(line=>line.trimEnd()).join('\n').trim();expect(withoutComments(css)).toBe(withoutComments(raw));expect(detectIdentifiers(raw).findings.length).toBeGreaterThan(0);expect(await viewer.locator('.sa-code-viewer-notice').innerText()).toBe('Copied! CSS');
+  await page.screenshot({path:fileURLToPath(new URL(`./shots/group-css-final-${theme}.png`,import.meta.url))});checks.push({name:`Group CSS pane/${theme}:0IDs, rawclipboard kept, all noncomment CSS bytes equivalent`,pass:true,displayChars:css.length,rawChars:raw.length,rawProvenanceFindings:detectIdentifiers(raw).findings.length});
+ }
+ expect(errors).toHaveLength(0);
+}catch(error){checks.push({name:'Final scoped CSS assertion',pass:false,error:error.stack});}
+finally{await browser.close();const result={at:new Date().toISOString(),verdict:checks.every(row=>row.pass)&&!errors.length?'PASS':'FAIL',checks,errors,scope:'Final57430 boundedGroup CSS L/D only +actualregistry and exact165overlay guards; prior route observations retained'};await writeFile(new URL('./group-css-final.json',import.meta.url),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({verdict:result.verdict,checks,errors},null,2));}

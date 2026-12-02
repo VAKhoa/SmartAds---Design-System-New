@@ -1,0 +1,57 @@
+{
+  "task": "2026-12-hide-figma-identifiers",
+  "status": "maker-passed; independent bounded closure pending",
+  "build": {
+    "exitCode": 0,
+    "docs": 19,
+    "pages": 32,
+    "compileSeconds": 19.7,
+    "staticSeconds": 5.7,
+    "cacheCompactionSeconds": 22.4,
+    "log": "hide-figma-context-build.log"
+  },
+  "tests": {
+    "startTime": "2026-12-02T06:59:12.469Z",
+    "duration": 15100.155,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "independentGeneratedAudit": {
+    "verdict": "PASS",
+    "counts": {
+      "documents": 19,
+      "rawOpaqueReferences": 30,
+      "uniqueTypedHashes": 26,
+      "residuals": 0,
+      "unclassifiedOpaque": 0,
+      "preservedValueChecks": 2,
+      "preservedValueFailures": 0
+    },
+    "artifact": "hide-figma-context-scan.json"
+  },
+  "overlay": {
+    "entries": 165,
+    "sha256": "4dbc381213347274dcc35beb0c9a8c2f2d45a1511da2c570130d536fbff3ebbf",
+    "firstSeenSha256": "4dbc381213347274dcc35beb0c9a8c2f2d45a1511da2c570130d536fbff3ebbf",
+    "provenance": "Existing165 map first-seen; external/concurrent author unknown. Not claimed as maker restoration or approved Figma names.",
+    "guard": "Required165keys checked onprepare; additive merge rejects conflicts and preserves existing labels; no-op165/add0 verified."
+  },
+  "registry": {
+    "entries": 1130,
+    "bytes": 57823,
+    "sha256": "4053b1b0c9e8ac956d8631453fee50388c359e3ef3ae7ba0f5aec757bfb9444c"
+  },
+  "context": "Bare numeric pairs and hashes remain unchanged in ordinary text. Explicit ID fields/reference API/source-table columns and contextual inline references project source identities; math/time roles remain values. Actual Avatar/Checkbox one-to-one prose verified.",
+  "preserved": {
+    "buttonRenderer": "66b20743b9fbe935e31f9470ead853d34120f3497f203999754aaa4acd98d229",
+    "buttonSource": "a489e225f4ed212b41c8e7021ff5ee9fccd3e2d1414ff61f8a35ce5589341580",
+    "rawClipboard": true,
+    "rawMarkdown": true,
+    "assets": true,
+    "figmaHrefs": true
+  },
+  "preview": "http://127.0.0.1:4321/",
+  "knownMakerFindings": []
+}

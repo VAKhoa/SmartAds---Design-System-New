@@ -1,0 +1,1532 @@
+{
+ "readDate": "2026-12-02",
+ "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+ "root": "11799:50007",
+ "account": "info@smartads.tech",
+ "method": "get_metadata (MCP Figma, chỉ đọc) trên root body; set = frame cấp 1 có symbol",
+ "note": "Metadata hiển thị container dạng <frame>; việc các frame này là COMPONENT_SET suy từ tên property=value của symbol con [UNVERIFIED loại node]. Boolean property (dismissible, alertTitle, alertMessage, actionButton1/2) đọc từ props React do get_design_context sinh, không có trong metadata.",
+ "sets": [
+  {
+   "setId": "2219:6598",
+   "setName": "inline-alert",
+   "count": 52,
+   "properties": {
+    "State": [
+     "Info",
+     "Success",
+     "Error",
+     "Waring"
+    ],
+    "Style": [
+     "Border Outlined",
+     "Filled Tinted",
+     "Filled Subtle (Main)",
+     "System Banner",
+     "Filled Neutral",
+     "Border Left Outline"
+    ],
+    "Requirement Info": [
+     "false",
+     "true"
+    ],
+    "Has Description": [
+     "true",
+     "false"
+    ],
+    "Button Action": [
+     "false",
+     "true"
+    ]
+   },
+   "cartesianIfFull": 192,
+   "actualCombos": 52,
+   "duplicateNames": [],
+   "sizes": [
+    "414x62",
+    "414x48",
+    "583x44",
+    "414x44",
+    "486x290",
+    "494x290"
+   ],
+   "variants": [
+    {
+     "id": "2219:6599",
+     "name": "State=Info, Style=Border Outlined, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Info",
+      "Style": "Border Outlined",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3610:27928",
+     "name": "State=Info, Style=Filled Tinted, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Info",
+      "Style": "Filled Tinted",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3611:38374",
+     "name": "State=Info, Style=Filled Subtle (Main), Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Info",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "8466:142921",
+     "name": "State=Info, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=false",
+     "props": {
+      "State": "Info",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "false",
+      "Has Description": "false",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 48
+    },
+    {
+     "id": "14470:286082",
+     "name": "State=Info, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=true",
+     "props": {
+      "State": "Info",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "false",
+      "Has Description": "false",
+      "Button Action": "true"
+     },
+     "w": 583,
+     "h": 44
+    },
+    {
+     "id": "14470:286242",
+     "name": "State=Info, Style=System Banner, Requirement Info=false, Has Description=false, Button Action=true",
+     "props": {
+      "State": "Info",
+      "Style": "System Banner",
+      "Requirement Info": "false",
+      "Has Description": "false",
+      "Button Action": "true"
+     },
+     "w": 583,
+     "h": 44
+    },
+    {
+     "id": "12933:714877",
+     "name": "State=Info, Style=Filled Neutral, Requirement Info=false, Has Description=false, Button Action=false",
+     "props": {
+      "State": "Info",
+      "Style": "Filled Neutral",
+      "Requirement Info": "false",
+      "Has Description": "false",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 44
+    },
+    {
+     "id": "5731:84303",
+     "name": "State=Info, Style=Filled Neutral, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Info",
+      "Style": "Filled Neutral",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3532:90",
+     "name": "State=Info, Style=Border Outlined, Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Info",
+      "Style": "Border Outlined",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 486,
+     "h": 290
+    },
+    {
+     "id": "3611:38221",
+     "name": "State=Info, Style=Filled Subtle (Main), Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Info",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 486,
+     "h": 290
+    },
+    {
+     "id": "5737:93173",
+     "name": "State=Info, Style=Filled Neutral, Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Info",
+      "Style": "Filled Neutral",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 486,
+     "h": 290
+    },
+    {
+     "id": "3504:12041",
+     "name": "State=Info, Style=Border Left Outline, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Info",
+      "Style": "Border Left Outline",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3532:1267",
+     "name": "State=Info, Style=Border Left Outline, Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Info",
+      "Style": "Border Left Outline",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 494,
+     "h": 290
+    },
+    {
+     "id": "2219:6603",
+     "name": "State=Success, Style=Border Outlined, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Success",
+      "Style": "Border Outlined",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3610:27932",
+     "name": "State=Success, Style=Filled Tinted, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Success",
+      "Style": "Filled Tinted",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3611:38378",
+     "name": "State=Success, Style=Filled Subtle (Main), Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Success",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "8466:142929",
+     "name": "State=Success, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=false",
+     "props": {
+      "State": "Success",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "false",
+      "Has Description": "false",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 44
+    },
+    {
+     "id": "14470:286088",
+     "name": "State=Success, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=true",
+     "props": {
+      "State": "Success",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "false",
+      "Has Description": "false",
+      "Button Action": "true"
+     },
+     "w": 583,
+     "h": 44
+    },
+    {
+     "id": "14470:286251",
+     "name": "State=Success, Style=System Banner, Requirement Info=false, Has Description=false, Button Action=true",
+     "props": {
+      "State": "Success",
+      "Style": "System Banner",
+      "Requirement Info": "false",
+      "Has Description": "false",
+      "Button Action": "true"
+     },
+     "w": 583,
+     "h": 44
+    },
+    {
+     "id": "12933:714883",
+     "name": "State=Success, Style=Filled Neutral, Requirement Info=false, Has Description=false, Button Action=false",
+     "props": {
+      "State": "Success",
+      "Style": "Filled Neutral",
+      "Requirement Info": "false",
+      "Has Description": "false",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 44
+    },
+    {
+     "id": "5731:84308",
+     "name": "State=Success, Style=Filled Neutral, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Success",
+      "Style": "Filled Neutral",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3532:931",
+     "name": "State=Success, Style=Border Outlined, Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Success",
+      "Style": "Border Outlined",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 486,
+     "h": 290
+    },
+    {
+     "id": "3611:38242",
+     "name": "State=Success, Style=Filled Subtle (Main), Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Success",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 486,
+     "h": 290
+    },
+    {
+     "id": "5737:93194",
+     "name": "State=Success, Style=Filled Neutral, Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Success",
+      "Style": "Filled Neutral",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 486,
+     "h": 290
+    },
+    {
+     "id": "3504:12045",
+     "name": "State=Success, Style=Border Left Outline, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Success",
+      "Style": "Border Left Outline",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3532:1271",
+     "name": "State=Success, Style=Border Left Outline, Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Success",
+      "Style": "Border Left Outline",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 486,
+     "h": 290
+    },
+    {
+     "id": "2219:6606",
+     "name": "State=Error, Style=Border Outlined, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Error",
+      "Style": "Border Outlined",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3610:27935",
+     "name": "State=Error, Style=Filled Tinted, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Error",
+      "Style": "Filled Tinted",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3611:38381",
+     "name": "State=Error, Style=Filled Subtle (Main), Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Error",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "8466:142936",
+     "name": "State=Error, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=false",
+     "props": {
+      "State": "Error",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "false",
+      "Has Description": "false",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 44
+    },
+    {
+     "id": "12933:714888",
+     "name": "State=Error, Style=Filled Neutral, Requirement Info=false, Has Description=false, Button Action=false",
+     "props": {
+      "State": "Error",
+      "Style": "Filled Neutral",
+      "Requirement Info": "false",
+      "Has Description": "false",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 44
+    },
+    {
+     "id": "5731:84312",
+     "name": "State=Error, Style=Filled Neutral, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Error",
+      "Style": "Filled Neutral",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3532:934",
+     "name": "State=Error, Style=Border Outlined, Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Error",
+      "Style": "Border Outlined",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 486,
+     "h": 290
+    },
+    {
+     "id": "3611:38262",
+     "name": "State=Error, Style=Filled Subtle (Main), Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Error",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 486,
+     "h": 290
+    },
+    {
+     "id": "5737:93214",
+     "name": "State=Error, Style=Filled Neutral, Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Error",
+      "Style": "Filled Neutral",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 486,
+     "h": 290
+    },
+    {
+     "id": "3504:12048",
+     "name": "State=Error, Style=Border Left Outline, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Error",
+      "Style": "Border Left Outline",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3532:1274",
+     "name": "State=Error, Style=Border Left Outline, Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Error",
+      "Style": "Border Left Outline",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 486,
+     "h": 290
+    },
+    {
+     "id": "2219:6609",
+     "name": "State=Waring, Style=Border Outlined, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Waring",
+      "Style": "Border Outlined",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3610:27938",
+     "name": "State=Waring, Style=Filled Tinted, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Waring",
+      "Style": "Filled Tinted",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3611:38384",
+     "name": "State=Waring, Style=Filled Subtle (Main), Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Waring",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "14470:207736",
+     "name": "State=Waring, Style=Filled Subtle (Main), Requirement Info=false, Has Description=true, Button Action=true",
+     "props": {
+      "State": "Waring",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "true"
+     },
+     "w": 583,
+     "h": 44
+    },
+    {
+     "id": "14470:286259",
+     "name": "State=Waring, Style=System Banner, Requirement Info=false, Has Description=true, Button Action=true",
+     "props": {
+      "State": "Waring",
+      "Style": "System Banner",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "true"
+     },
+     "w": 583,
+     "h": 44
+    },
+    {
+     "id": "7467:217706",
+     "name": "State=Waring, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=false",
+     "props": {
+      "State": "Waring",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "false",
+      "Has Description": "false",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 44
+    },
+    {
+     "id": "12933:714893",
+     "name": "State=Waring, Style=Filled Neutral, Requirement Info=false, Has Description=false, Button Action=false",
+     "props": {
+      "State": "Waring",
+      "Style": "Filled Neutral",
+      "Requirement Info": "false",
+      "Has Description": "false",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 44
+    },
+    {
+     "id": "5731:84316",
+     "name": "State=Waring, Style=Filled Neutral, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Waring",
+      "Style": "Filled Neutral",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3532:937",
+     "name": "State=Waring, Style=Border Outlined, Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Waring",
+      "Style": "Border Outlined",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 494,
+     "h": 290
+    },
+    {
+     "id": "3611:38282",
+     "name": "State=Waring, Style=Filled Subtle (Main), Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Waring",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 494,
+     "h": 290
+    },
+    {
+     "id": "5737:93234",
+     "name": "State=Waring, Style=Filled Neutral, Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Waring",
+      "Style": "Filled Neutral",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 494,
+     "h": 290
+    },
+    {
+     "id": "3504:12051",
+     "name": "State=Waring, Style=Border Left Outline, Requirement Info=false, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Waring",
+      "Style": "Border Left Outline",
+      "Requirement Info": "false",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 414,
+     "h": 62
+    },
+    {
+     "id": "3532:1277",
+     "name": "State=Waring, Style=Border Left Outline, Requirement Info=true, Has Description=true, Button Action=false",
+     "props": {
+      "State": "Waring",
+      "Style": "Border Left Outline",
+      "Requirement Info": "true",
+      "Has Description": "true",
+      "Button Action": "false"
+     },
+     "w": 494,
+     "h": 290
+    },
+    {
+     "id": "14007:173958",
+     "name": "State=Error, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=true",
+     "props": {
+      "State": "Error",
+      "Style": "Filled Subtle (Main)",
+      "Requirement Info": "false",
+      "Has Description": "false",
+      "Button Action": "true"
+     },
+     "w": 583,
+     "h": 44
+    },
+    {
+     "id": "14470:286267",
+     "name": "State=Error, Style=System Banner, Requirement Info=false, Has Description=false, Button Action=true",
+     "props": {
+      "State": "Error",
+      "Style": "System Banner",
+      "Requirement Info": "false",
+      "Has Description": "false",
+      "Button Action": "true"
+     },
+     "w": 583,
+     "h": 44
+    }
+   ]
+  },
+  {
+   "setId": "5747:108768",
+   "setName": "alert-plain-inline",
+   "count": 27,
+   "properties": {
+    "Alignment": [
+     "Left",
+     "Center",
+     "Right"
+    ],
+    "State": [
+     "alt_info",
+     "alt_sucess",
+     "alt_error",
+     "alt_waring",
+     "alt_info_gray"
+    ],
+    "Text Color": [
+     "Color State",
+     "Color Default"
+    ]
+   },
+   "cartesianIfFull": 30,
+   "actualCombos": 27,
+   "duplicateNames": [],
+   "sizes": [
+    "358x20"
+   ],
+   "variants": [
+    {
+     "id": "5747:108767",
+     "name": "Alignment=Left, State=alt_info, Text Color=Color State",
+     "props": {
+      "Alignment": "Left",
+      "State": "alt_info",
+      "Text Color": "Color State"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "5747:108796",
+     "name": "Alignment=Center, State=alt_info, Text Color=Color State",
+     "props": {
+      "Alignment": "Center",
+      "State": "alt_info",
+      "Text Color": "Color State"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "5747:108904",
+     "name": "Alignment=Right, State=alt_info, Text Color=Color State",
+     "props": {
+      "Alignment": "Right",
+      "State": "alt_info",
+      "Text Color": "Color State"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "5747:108765",
+     "name": "Alignment=Left, State=alt_sucess, Text Color=Color State",
+     "props": {
+      "Alignment": "Left",
+      "State": "alt_sucess",
+      "Text Color": "Color State"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "5747:108799",
+     "name": "Alignment=Center, State=alt_sucess, Text Color=Color State",
+     "props": {
+      "Alignment": "Center",
+      "State": "alt_sucess",
+      "Text Color": "Color State"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "5747:108907",
+     "name": "Alignment=Right, State=alt_sucess, Text Color=Color State",
+     "props": {
+      "Alignment": "Right",
+      "State": "alt_sucess",
+      "Text Color": "Color State"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "5747:108766",
+     "name": "Alignment=Left, State=alt_error, Text Color=Color State",
+     "props": {
+      "Alignment": "Left",
+      "State": "alt_error",
+      "Text Color": "Color State"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "5747:108802",
+     "name": "Alignment=Center, State=alt_error, Text Color=Color State",
+     "props": {
+      "Alignment": "Center",
+      "State": "alt_error",
+      "Text Color": "Color State"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "5747:108910",
+     "name": "Alignment=Right, State=alt_error, Text Color=Color State",
+     "props": {
+      "Alignment": "Right",
+      "State": "alt_error",
+      "Text Color": "Color State"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "5747:108764",
+     "name": "Alignment=Left, State=alt_waring, Text Color=Color State",
+     "props": {
+      "Alignment": "Left",
+      "State": "alt_waring",
+      "Text Color": "Color State"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "5747:108805",
+     "name": "Alignment=Center, State=alt_waring, Text Color=Color State",
+     "props": {
+      "Alignment": "Center",
+      "State": "alt_waring",
+      "Text Color": "Color State"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "5747:108913",
+     "name": "Alignment=Right, State=alt_waring, Text Color=Color State",
+     "props": {
+      "Alignment": "Right",
+      "State": "alt_waring",
+      "Text Color": "Color State"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "7646:152793",
+     "name": "Alignment=Left, State=alt_info_gray, Text Color=Color Default",
+     "props": {
+      "Alignment": "Left",
+      "State": "alt_info_gray",
+      "Text Color": "Color Default"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "7646:152799",
+     "name": "Alignment=Center, State=alt_info_gray, Text Color=Color Default",
+     "props": {
+      "Alignment": "Center",
+      "State": "alt_info_gray",
+      "Text Color": "Color Default"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "7646:152796",
+     "name": "Alignment=Right, State=alt_info_gray, Text Color=Color Default",
+     "props": {
+      "Alignment": "Right",
+      "State": "alt_info_gray",
+      "Text Color": "Color Default"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "7646:151821",
+     "name": "Alignment=Left, State=alt_info, Text Color=Color Default",
+     "props": {
+      "Alignment": "Left",
+      "State": "alt_info",
+      "Text Color": "Color Default"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "7646:151827",
+     "name": "Alignment=Center, State=alt_info, Text Color=Color Default",
+     "props": {
+      "Alignment": "Center",
+      "State": "alt_info",
+      "Text Color": "Color Default"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "7646:151824",
+     "name": "Alignment=Right, State=alt_info, Text Color=Color Default",
+     "props": {
+      "Alignment": "Right",
+      "State": "alt_info",
+      "Text Color": "Color Default"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "7646:151830",
+     "name": "Alignment=Left, State=alt_sucess, Text Color=Color Default",
+     "props": {
+      "Alignment": "Left",
+      "State": "alt_sucess",
+      "Text Color": "Color Default"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "7646:151836",
+     "name": "Alignment=Center, State=alt_sucess, Text Color=Color Default",
+     "props": {
+      "Alignment": "Center",
+      "State": "alt_sucess",
+      "Text Color": "Color Default"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "7646:151833",
+     "name": "Alignment=Right, State=alt_sucess, Text Color=Color Default",
+     "props": {
+      "Alignment": "Right",
+      "State": "alt_sucess",
+      "Text Color": "Color Default"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "7646:151839",
+     "name": "Alignment=Left, State=alt_error, Text Color=Color Default",
+     "props": {
+      "Alignment": "Left",
+      "State": "alt_error",
+      "Text Color": "Color Default"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "7646:151845",
+     "name": "Alignment=Center, State=alt_error, Text Color=Color Default",
+     "props": {
+      "Alignment": "Center",
+      "State": "alt_error",
+      "Text Color": "Color Default"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "7646:151842",
+     "name": "Alignment=Right, State=alt_error, Text Color=Color Default",
+     "props": {
+      "Alignment": "Right",
+      "State": "alt_error",
+      "Text Color": "Color Default"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "7646:151848",
+     "name": "Alignment=Left, State=alt_waring, Text Color=Color Default",
+     "props": {
+      "Alignment": "Left",
+      "State": "alt_waring",
+      "Text Color": "Color Default"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "7646:151854",
+     "name": "Alignment=Center, State=alt_waring, Text Color=Color Default",
+     "props": {
+      "Alignment": "Center",
+      "State": "alt_waring",
+      "Text Color": "Color Default"
+     },
+     "w": 358,
+     "h": 20
+    },
+    {
+     "id": "7646:151851",
+     "name": "Alignment=Right, State=alt_waring, Text Color=Color Default",
+     "props": {
+      "Alignment": "Right",
+      "State": "alt_waring",
+      "Text Color": "Color Default"
+     },
+     "w": 358,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "setId": "5652:54036",
+   "setName": "toast-alert",
+   "count": 36,
+   "properties": {
+    "Type": [
+     "Single line",
+     "Multi line",
+     "Interactive"
+    ],
+    "State": [
+     "Sucess",
+     "Warning",
+     "Error",
+     "Info"
+    ],
+    "Animation": [
+     "Active run",
+     "Active overtime",
+     "Hidden"
+    ]
+   },
+   "cartesianIfFull": 36,
+   "actualCombos": 36,
+   "duplicateNames": [],
+   "sizes": [
+    "314x48",
+    "340x48",
+    "426x96",
+    "418x140",
+    "426x140",
+    "310x48"
+   ],
+   "variants": [
+    {
+     "id": "5652:54037",
+     "name": "Type=Single line, State=Sucess, Animation=Active run",
+     "props": {
+      "Type": "Single line",
+      "State": "Sucess",
+      "Animation": "Active run"
+     },
+     "w": 314,
+     "h": 48
+    },
+    {
+     "id": "12141:170679",
+     "name": "Type=Single line, State=Warning, Animation=Active run",
+     "props": {
+      "Type": "Single line",
+      "State": "Warning",
+      "Animation": "Active run"
+     },
+     "w": 314,
+     "h": 48
+    },
+    {
+     "id": "12141:170770",
+     "name": "Type=Single line, State=Error, Animation=Active run",
+     "props": {
+      "Type": "Single line",
+      "State": "Error",
+      "Animation": "Active run"
+     },
+     "w": 340,
+     "h": 48
+    },
+    {
+     "id": "12151:770",
+     "name": "Type=Single line, State=Info, Animation=Active run",
+     "props": {
+      "Type": "Single line",
+      "State": "Info",
+      "Animation": "Active run"
+     },
+     "w": 314,
+     "h": 48
+    },
+    {
+     "id": "12110:341811",
+     "name": "Type=Multi line, State=Sucess, Animation=Active run",
+     "props": {
+      "Type": "Multi line",
+      "State": "Sucess",
+      "Animation": "Active run"
+     },
+     "w": 426,
+     "h": 96
+    },
+    {
+     "id": "12154:248987",
+     "name": "Type=Interactive, State=Sucess, Animation=Active run",
+     "props": {
+      "Type": "Interactive",
+      "State": "Sucess",
+      "Animation": "Active run"
+     },
+     "w": 418,
+     "h": 140
+    },
+    {
+     "id": "12134:170276",
+     "name": "Type=Multi line, State=Warning, Animation=Active run",
+     "props": {
+      "Type": "Multi line",
+      "State": "Warning",
+      "Animation": "Active run"
+     },
+     "w": 426,
+     "h": 96
+    },
+    {
+     "id": "12934:717659",
+     "name": "Type=Interactive, State=Warning, Animation=Active run",
+     "props": {
+      "Type": "Interactive",
+      "State": "Warning",
+      "Animation": "Active run"
+     },
+     "w": 426,
+     "h": 140
+    },
+    {
+     "id": "12134:170392",
+     "name": "Type=Multi line, State=Error, Animation=Active run",
+     "props": {
+      "Type": "Multi line",
+      "State": "Error",
+      "Animation": "Active run"
+     },
+     "w": 426,
+     "h": 96
+    },
+    {
+     "id": "12933:717070",
+     "name": "Type=Interactive, State=Error, Animation=Active run",
+     "props": {
+      "Type": "Interactive",
+      "State": "Error",
+      "Animation": "Active run"
+     },
+     "w": 426,
+     "h": 140
+    },
+    {
+     "id": "12134:170509",
+     "name": "Type=Multi line, State=Info, Animation=Active run",
+     "props": {
+      "Type": "Multi line",
+      "State": "Info",
+      "Animation": "Active run"
+     },
+     "w": 426,
+     "h": 96
+    },
+    {
+     "id": "12933:717371",
+     "name": "Type=Interactive, State=Info, Animation=Active run",
+     "props": {
+      "Type": "Interactive",
+      "State": "Info",
+      "Animation": "Active run"
+     },
+     "w": 426,
+     "h": 140
+    },
+    {
+     "id": "5652:54048",
+     "name": "Type=Single line, State=Sucess, Animation=Active overtime",
+     "props": {
+      "Type": "Single line",
+      "State": "Sucess",
+      "Animation": "Active overtime"
+     },
+     "w": 314,
+     "h": 48
+    },
+    {
+     "id": "12141:170685",
+     "name": "Type=Single line, State=Warning, Animation=Active overtime",
+     "props": {
+      "Type": "Single line",
+      "State": "Warning",
+      "Animation": "Active overtime"
+     },
+     "w": 314,
+     "h": 48
+    },
+    {
+     "id": "12141:170776",
+     "name": "Type=Single line, State=Error, Animation=Active overtime",
+     "props": {
+      "Type": "Single line",
+      "State": "Error",
+      "Animation": "Active overtime"
+     },
+     "w": 340,
+     "h": 48
+    },
+    {
+     "id": "12151:776",
+     "name": "Type=Single line, State=Info, Animation=Active overtime",
+     "props": {
+      "Type": "Single line",
+      "State": "Info",
+      "Animation": "Active overtime"
+     },
+     "w": 314,
+     "h": 48
+    },
+    {
+     "id": "12110:341817",
+     "name": "Type=Multi line, State=Sucess, Animation=Active overtime",
+     "props": {
+      "Type": "Multi line",
+      "State": "Sucess",
+      "Animation": "Active overtime"
+     },
+     "w": 426,
+     "h": 96
+    },
+    {
+     "id": "12154:249019",
+     "name": "Type=Interactive, State=Sucess, Animation=Active overtime",
+     "props": {
+      "Type": "Interactive",
+      "State": "Sucess",
+      "Animation": "Active overtime"
+     },
+     "w": 418,
+     "h": 140
+    },
+    {
+     "id": "12134:170284",
+     "name": "Type=Multi line, State=Warning, Animation=Active overtime",
+     "props": {
+      "Type": "Multi line",
+      "State": "Warning",
+      "Animation": "Active overtime"
+     },
+     "w": 426,
+     "h": 96
+    },
+    {
+     "id": "12934:717667",
+     "name": "Type=Interactive, State=Warning, Animation=Active overtime",
+     "props": {
+      "Type": "Interactive",
+      "State": "Warning",
+      "Animation": "Active overtime"
+     },
+     "w": 426,
+     "h": 140
+    },
+    {
+     "id": "12134:170400",
+     "name": "Type=Multi line, State=Error, Animation=Active overtime",
+     "props": {
+      "Type": "Multi line",
+      "State": "Error",
+      "Animation": "Active overtime"
+     },
+     "w": 426,
+     "h": 96
+    },
+    {
+     "id": "12933:717078",
+     "name": "Type=Interactive, State=Error, Animation=Active overtime",
+     "props": {
+      "Type": "Interactive",
+      "State": "Error",
+      "Animation": "Active overtime"
+     },
+     "w": 426,
+     "h": 140
+    },
+    {
+     "id": "12134:170517",
+     "name": "Type=Multi line, State=Info, Animation=Active overtime",
+     "props": {
+      "Type": "Multi line",
+      "State": "Info",
+      "Animation": "Active overtime"
+     },
+     "w": 426,
+     "h": 96
+    },
+    {
+     "id": "12933:717379",
+     "name": "Type=Interactive, State=Info, Animation=Active overtime",
+     "props": {
+      "Type": "Interactive",
+      "State": "Info",
+      "Animation": "Active overtime"
+     },
+     "w": 426,
+     "h": 140
+    },
+    {
+     "id": "5652:54059",
+     "name": "Type=Single line, State=Sucess, Animation=Hidden",
+     "props": {
+      "Type": "Single line",
+      "State": "Sucess",
+      "Animation": "Hidden"
+     },
+     "w": 314,
+     "h": 48
+    },
+    {
+     "id": "12141:170691",
+     "name": "Type=Single line, State=Warning, Animation=Hidden",
+     "props": {
+      "Type": "Single line",
+      "State": "Warning",
+      "Animation": "Hidden"
+     },
+     "w": 310,
+     "h": 48
+    },
+    {
+     "id": "12141:170782",
+     "name": "Type=Single line, State=Error, Animation=Hidden",
+     "props": {
+      "Type": "Single line",
+      "State": "Error",
+      "Animation": "Hidden"
+     },
+     "w": 340,
+     "h": 48
+    },
+    {
+     "id": "12151:782",
+     "name": "Type=Single line, State=Info, Animation=Hidden",
+     "props": {
+      "Type": "Single line",
+      "State": "Info",
+      "Animation": "Hidden"
+     },
+     "w": 314,
+     "h": 48
+    },
+    {
+     "id": "12110:341823",
+     "name": "Type=Multi line, State=Sucess, Animation=Hidden",
+     "props": {
+      "Type": "Multi line",
+      "State": "Sucess",
+      "Animation": "Hidden"
+     },
+     "w": 426,
+     "h": 96
+    },
+    {
+     "id": "12154:249051",
+     "name": "Type=Interactive, State=Sucess, Animation=Hidden",
+     "props": {
+      "Type": "Interactive",
+      "State": "Sucess",
+      "Animation": "Hidden"
+     },
+     "w": 418,
+     "h": 140
+    },
+    {
+     "id": "12134:170292",
+     "name": "Type=Multi line, State=Warning, Animation=Hidden",
+     "props": {
+      "Type": "Multi line",
+      "State": "Warning",
+      "Animation": "Hidden"
+     },
+     "w": 426,
+     "h": 96
+    },
+    {
+     "id": "12934:717675",
+     "name": "Type=Interactive, State=Warning, Animation=Hidden",
+     "props": {
+      "Type": "Interactive",
+      "State": "Warning",
+      "Animation": "Hidden"
+     },
+     "w": 426,
+     "h": 140
+    },
+    {
+     "id": "12134:170408",
+     "name": "Type=Multi line, State=Error, Animation=Hidden",
+     "props": {
+      "Type": "Multi line",
+      "State": "Error",
+      "Animation": "Hidden"
+     },
+     "w": 426,
+     "h": 96
+    },
+    {
+     "id": "12933:717086",
+     "name": "Type=Interactive, State=Error, Animation=Hidden",
+     "props": {
+      "Type": "Interactive",
+      "State": "Error",
+      "Animation": "Hidden"
+     },
+     "w": 426,
+     "h": 140
+    },
+    {
+     "id": "12134:170525",
+     "name": "Type=Multi line, State=Info, Animation=Hidden",
+     "props": {
+      "Type": "Multi line",
+      "State": "Info",
+      "Animation": "Hidden"
+     },
+     "w": 426,
+     "h": 96
+    },
+    {
+     "id": "12933:717387",
+     "name": "Type=Interactive, State=Info, Animation=Hidden",
+     "props": {
+      "Type": "Interactive",
+      "State": "Info",
+      "Animation": "Hidden"
+     },
+     "w": 426,
+     "h": 140
+    }
+   ]
+  },
+  {
+   "setId": "14478:315231",
+   "setName": "_notification-alert",
+   "count": 2,
+   "properties": {
+    "Line": [
+     "2",
+     "1"
+    ]
+   },
+   "cartesianIfFull": 2,
+   "actualCombos": 2,
+   "duplicateNames": [],
+   "sizes": [
+    "1116x109",
+    "1116x48"
+   ],
+   "variants": [
+    {
+     "id": "14478:315230",
+     "name": "Line=2",
+     "props": {
+      "Line": "2"
+     },
+     "w": 1116,
+     "h": 109
+    },
+    {
+     "id": "14478:315229",
+     "name": "Line=1",
+     "props": {
+      "Line": "1"
+     },
+     "w": 1116,
+     "h": 48
+    }
+   ]
+  }
+ ],
+ "totalVariants": 117,
+ "setCount": 4
+}

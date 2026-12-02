@@ -1,0 +1,13 @@
+/* Checkbox preview viewer: documentation UI only (not product tokens). The checkbox itself is styled
+   solely by the delivered sa-checkbox.css rendered inside the isolated iframe. */
+.sa-checkbox-viewer { margin: 48px 0; min-width: 0; scroll-margin-top: 90px; }
+.sa-checkbox-viewer .sa-code-viewer-options > .sa-checkbox-viewer-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; width: 100%; min-width: 0; }
+.sa-checkbox-viewer-choice { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; }
+.sa-checkbox-viewer-choice-label { color: var(--sa-docs-muted); font-size: 12px; font-weight: 600; }
+.sa-checkbox-viewer-summary { margin: 12px 0 0; color: var(--sa-docs-muted); font-size: 13px; line-height: 2; }
+.sa-checkbox-viewer-summary strong { color: var(--sa-docs-heading); font-weight: 600; }
+.sa-checkbox-viewer .sa-code-preview iframe { min-height: 120px; }
+@media (max-width: 767px) {
+  .sa-checkbox-viewer .sa-code-viewer-options > .sa-checkbox-viewer-controls { gap: 12px; }
+  .sa-checkbox-viewer-choice { width: 100%; }
+}

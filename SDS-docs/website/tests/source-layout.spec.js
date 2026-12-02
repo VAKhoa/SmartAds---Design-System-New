@@ -5,6 +5,7 @@ const published = [
   ...navigation,
   ...plannedNavigation.flatMap(group => group.items).filter(item => ['foundation/colors', 'foundation/typography', 'foundation/spacing', 'foundation/layout', 'foundation/icons', 'foundation/logo'].includes(item.id)),
   { href: '/resource/figma/', file: 'resource/figma.md' },
+  ...['avatar', 'checkbox', 'radio-button', 'button'].map(slug => ({ href: `/components/${slug}/`, file: `components/${slug}.md` })),
 ];
 
 test('every populated route places its Markdown source directly after title and subtitle', async ({ page, request }) => {

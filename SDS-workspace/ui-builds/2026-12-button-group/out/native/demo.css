@@ -1,0 +1,6 @@
+/* Chỉ dùng cho trang minh họa index.html — KHÔNG phải CSS component. */
+body { margin: 0; padding: 24px; background: #ffffff; color: #1f1f1f; font: 14px/1.4 system-ui, sans-serif; }
+h1 { font-size: 20px; margin: 0 0 16px; }
+h2 { font-size: 15px; margin: 32px 0 12px; }
+.demo-row { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 8px 0; }
+.demo-note { color: #5f6368; font-size: 12px; margin: 4px 0 0; }

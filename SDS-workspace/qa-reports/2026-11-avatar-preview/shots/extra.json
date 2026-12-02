@@ -1,0 +1,504 @@
+{
+ "heights1440": [
+  {
+   "step": "Avatar theo size",
+   "frameH": 161,
+   "frameW": 670,
+   "contentH": 161,
+   "docScrollH": 161,
+   "docScrollW": 670,
+   "docClientW": 670,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar theo size>Bật",
+   "frameH": 367,
+   "frameW": 670,
+   "contentH": 367,
+   "docScrollH": 367,
+   "docScrollW": 670,
+   "docClientW": 670,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar theo size>Focus",
+   "frameH": 367,
+   "frameW": 670,
+   "contentH": 367,
+   "docScrollH": 367,
+   "docScrollW": 670,
+   "docClientW": 670,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Online indicator",
+   "frameH": 467,
+   "frameW": 670,
+   "contentH": 467,
+   "docScrollH": 467,
+   "docScrollW": 670,
+   "docClientW": 670,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Online indicator>Hình người",
+   "frameH": 467,
+   "frameW": 670,
+   "contentH": 467,
+   "docScrollH": 467,
+   "docScrollW": 670,
+   "docClientW": 670,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Generic avatar",
+   "frameH": 1200,
+   "frameW": 670,
+   "contentH": 1200,
+   "docScrollH": 1200,
+   "docScrollW": 670,
+   "docClientW": 670,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Generic avatar>Cả 4 cỡ",
+   "frameH": 1200,
+   "frameW": 670,
+   "contentH": 1200,
+   "docScrollH": 1200,
+   "docScrollW": 670,
+   "docClientW": 670,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar group",
+   "frameH": 396,
+   "frameW": 670,
+   "contentH": 396,
+   "docScrollH": 396,
+   "docScrollW": 670,
+   "docClientW": 670,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar group>Cả 4 cỡ",
+   "frameH": 396,
+   "frameW": 670,
+   "contentH": 396,
+   "docScrollH": 396,
+   "docScrollW": 670,
+   "docClientW": 670,
+   "clipped": false,
+   "hOverflow": false
+  }
+ ],
+ "heights768": [
+  {
+   "step": "Avatar theo size",
+   "frameH": 293,
+   "frameW": 470,
+   "contentH": 293,
+   "docScrollH": 293,
+   "docScrollW": 470,
+   "docClientW": 470,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar theo size>Bật",
+   "frameH": 367,
+   "frameW": 470,
+   "contentH": 367,
+   "docScrollH": 367,
+   "docScrollW": 470,
+   "docClientW": 470,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar theo size>Focus",
+   "frameH": 367,
+   "frameW": 470,
+   "contentH": 367,
+   "docScrollH": 367,
+   "docScrollW": 470,
+   "docClientW": 470,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Online indicator",
+   "frameH": 806,
+   "frameW": 470,
+   "contentH": 806,
+   "docScrollH": 806,
+   "docScrollW": 470,
+   "docClientW": 470,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Online indicator>Hình người",
+   "frameH": 806,
+   "frameW": 470,
+   "contentH": 806,
+   "docScrollH": 806,
+   "docScrollW": 470,
+   "docClientW": 470,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Generic avatar",
+   "frameH": 1216,
+   "frameW": 470,
+   "contentH": 1216,
+   "docScrollH": 1216,
+   "docScrollW": 470,
+   "docClientW": 470,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Generic avatar>Cả 4 cỡ",
+   "frameH": 1420,
+   "frameW": 470,
+   "contentH": 1420,
+   "docScrollH": 1420,
+   "docScrollW": 470,
+   "docClientW": 470,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar group",
+   "frameH": 396,
+   "frameW": 470,
+   "contentH": 396,
+   "docScrollH": 396,
+   "docScrollW": 470,
+   "docClientW": 470,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar group>Cả 4 cỡ",
+   "frameH": 396,
+   "frameW": 470,
+   "contentH": 396,
+   "docScrollH": 396,
+   "docScrollW": 470,
+   "docClientW": 470,
+   "clipped": false,
+   "hOverflow": false
+  }
+ ],
+ "heights390": [
+  {
+   "step": "Avatar theo size",
+   "frameH": 293,
+   "frameW": 352,
+   "contentH": 293,
+   "docScrollH": 293,
+   "docScrollW": 352,
+   "docClientW": 352,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar theo size>Bật",
+   "frameH": 537,
+   "frameW": 352,
+   "contentH": 537,
+   "docScrollH": 537,
+   "docScrollW": 352,
+   "docClientW": 352,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar theo size>Focus",
+   "frameH": 537,
+   "frameW": 352,
+   "contentH": 537,
+   "docScrollH": 537,
+   "docScrollW": 352,
+   "docClientW": 352,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Online indicator",
+   "frameH": 806,
+   "frameW": 352,
+   "contentH": 806,
+   "docScrollH": 806,
+   "docScrollW": 352,
+   "docClientW": 352,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Online indicator>Hình người",
+   "frameH": 806,
+   "frameW": 352,
+   "contentH": 806,
+   "docScrollH": 806,
+   "docScrollW": 352,
+   "docClientW": 352,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Generic avatar",
+   "frameH": 1233,
+   "frameW": 352,
+   "contentH": 1233,
+   "docScrollH": 1233,
+   "docScrollW": 352,
+   "docClientW": 352,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Generic avatar>Cả 4 cỡ",
+   "frameH": 1672,
+   "frameW": 352,
+   "contentH": 1672,
+   "docScrollH": 1672,
+   "docScrollW": 352,
+   "docClientW": 352,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar group",
+   "frameH": 632,
+   "frameW": 352,
+   "contentH": 632,
+   "docScrollH": 632,
+   "docScrollW": 352,
+   "docClientW": 352,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar group>Cả 4 cỡ",
+   "frameH": 632,
+   "frameW": 352,
+   "contentH": 632,
+   "docScrollH": 632,
+   "docScrollW": 352,
+   "docClientW": 352,
+   "clipped": false,
+   "hOverflow": false
+  }
+ ],
+ "heights320": [
+  {
+   "step": "Avatar theo size",
+   "frameH": 426,
+   "frameW": 282,
+   "contentH": 426,
+   "docScrollH": 426,
+   "docScrollW": 282,
+   "docClientW": 282,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar theo size>Bật",
+   "frameH": 537,
+   "frameW": 282,
+   "contentH": 537,
+   "docScrollH": 537,
+   "docScrollW": 282,
+   "docClientW": 282,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar theo size>Focus",
+   "frameH": 537,
+   "frameW": 282,
+   "contentH": 537,
+   "docScrollH": 537,
+   "docScrollW": 282,
+   "docClientW": 282,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Online indicator",
+   "frameH": 1145,
+   "frameW": 282,
+   "contentH": 1145,
+   "docScrollH": 1145,
+   "docScrollW": 282,
+   "docClientW": 282,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Online indicator>Hình người",
+   "frameH": 1145,
+   "frameW": 282,
+   "contentH": 1145,
+   "docScrollH": 1145,
+   "docScrollW": 282,
+   "docClientW": 282,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Generic avatar",
+   "frameH": 1249,
+   "frameW": 282,
+   "contentH": 1249,
+   "docScrollH": 1249,
+   "docScrollW": 282,
+   "docClientW": 282,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Generic avatar>Cả 4 cỡ",
+   "frameH": 1992,
+   "frameW": 282,
+   "contentH": 1992,
+   "docScrollH": 1992,
+   "docScrollW": 282,
+   "docClientW": 282,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar group",
+   "frameH": 632,
+   "frameW": 282,
+   "contentH": 632,
+   "docScrollH": 632,
+   "docScrollW": 282,
+   "docClientW": 282,
+   "clipped": false,
+   "hOverflow": false
+  },
+  {
+   "step": "Avatar group>Cả 4 cỡ",
+   "frameH": 632,
+   "frameW": 282,
+   "contentH": 632,
+   "docScrollH": 632,
+   "docScrollW": 282,
+   "docClientW": 282,
+   "clipped": false,
+   "hOverflow": false
+  }
+ ],
+ "keyboard": {
+  "pressedAfterSpace": "true",
+  "otherPressed": "false",
+  "focusOutline": [
+   "solid",
+   "2px",
+   "rgb(4, 136, 69)",
+   "none"
+  ]
+ },
+ "ariaPressed": [
+  {
+   "label": "Bộ component",
+   "role": "group",
+   "btns": [
+    "Avatar theo size=false",
+    "Online indicator=false",
+    "Generic avatar=false",
+    "Avatar group=true"
+   ]
+  },
+  {
+   "label": "Size nhóm",
+   "role": "group",
+   "btns": [
+    "sm=false",
+    "md=false",
+    "lg=false",
+    "xl=false",
+    "Cả 4 cỡ=true"
+   ]
+  }
+ ],
+ "disabledFocusable": {
+  "active": false,
+  "disabled": true
+ },
+ "enableFocusable": [
+  "SPAN:-1",
+  "SPAN:-1",
+  "SPAN:-1"
+ ],
+ "notice": "Preview dùng đúng CSS ở tab CSS; ảnh là ảnh giữ chỗ do viewer tạo (code bàn giao dùng avatar.png). JavaScript tùy chọn không chạy trong viewer.",
+ "summary": "Avatar theo size · Figma primitive-avatar · 519:3246. 9 kích thước 4xs đến 2xl của primitive-avatar. Chọn State và bật/tắt chấm online; nhãn ghi đường kính và kích thước chấm.",
+ "tabs": [
+  "Preview:true",
+  "HTML:false",
+  "CSS:false",
+  "JavaScript:false"
+ ],
+ "logs": [],
+ "enableTabStops": 0,
+ "focusStaticAttr": 9,
+ "iframeCssSelectors": [
+  ".sa-avatar:is(:focus-visible, [data-sa-preview=\"focus\"])",
+  ".sa-avatar--bordered:is(:focus-visible, [data-sa-preview=\"focus\"])"
+ ],
+ "chromeSelectors": [
+  "@font-face { font-fa",
+  "@font-face { font-fa",
+  "@font-face { font-fa",
+  ":root",
+  "*, ::before, ::after",
+  "html",
+  "body",
+  ".pv-group + .pv-group",
+  ".pv-title",
+  ".pv-row",
+  ".pv-matrix",
+  ".pv-stack",
+  ".pv-stack .pv-cell",
+  ".pv-stack .pv-stage",
+  ".pv-text",
+  ".pv-cell",
+  ".pv-stage",
+  ".pv-label",
+  ".pv-sub",
+  ".pv-missing .pv-stage"
+ ],
+ "csp": "default-src 'none'; img-src data:; font-src 'self'; style-src 'unsafe-inline'; script-src 'none'",
+ "darkIframeBg": "rgb(255, 255, 255)",
+ "logo": {
+  "count": 1,
+  "tabs": [
+   "Preview",
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "notice": "HTML / CSS / JavaScript thuần · Preview dùng cùng source đang hiển thị.",
+  "iframeHeightStyle": null,
+  "iframeH": 200,
+  "csp": "default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'none'",
+  "cssLines": 10,
+  "splitPressed": "true",
+  "logs": []
+ },
+ "logoMobileOverflow": 0
+}

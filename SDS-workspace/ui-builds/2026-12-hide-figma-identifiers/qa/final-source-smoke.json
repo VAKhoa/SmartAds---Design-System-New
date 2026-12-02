@@ -1,0 +1,184 @@
+{
+  "at": "2026-12-02T07:20:34.393Z",
+  "verdict": "PASS",
+  "checks": [
+    {
+      "path": "SDS-docs/content/pages/index.md",
+      "href": "/source/docs/index.md",
+      "status": 200,
+      "canonicalSha256": "6bafd8b61275eac09bedb34525beb5c592b9ca6b481d0bc9872bf3a722a7c7ce",
+      "servedSha256": "6bafd8b61275eac09bedb34525beb5c592b9ca6b481d0bc9872bf3a722a7c7ce",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/introduction/design-system.md",
+      "href": "/source/docs/introduction/design-system.md",
+      "status": 200,
+      "canonicalSha256": "5601edef560289340b08a38c8ff8660f5b3987b93a33fc0b2dfb2bd59e1142db",
+      "servedSha256": "5601edef560289340b08a38c8ff8660f5b3987b93a33fc0b2dfb2bd59e1142db",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/introduction/principles.md",
+      "href": "/source/docs/introduction/principles.md",
+      "status": 200,
+      "canonicalSha256": "e4c797c907c56a3613fc84a250df04eebf107f80f0183796ecd9cae021a9b15e",
+      "servedSha256": "e4c797c907c56a3613fc84a250df04eebf107f80f0183796ecd9cae021a9b15e",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/introduction/getting-started.md",
+      "href": "/source/docs/introduction/getting-started.md",
+      "status": 200,
+      "canonicalSha256": "6f66811a2987aff58d646b3e957738e915a5e2d748efde585887e12597047467",
+      "servedSha256": "6f66811a2987aff58d646b3e957738e915a5e2d748efde585887e12597047467",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/introduction/ai-agents.md",
+      "href": "/source/docs/introduction/ai-agents.md",
+      "status": 200,
+      "canonicalSha256": "1c3b6ae75aba9266ef220856253dbfd4cd234f1d4e917592716ff1db5d1395ce",
+      "servedSha256": "1c3b6ae75aba9266ef220856253dbfd4cd234f1d4e917592716ff1db5d1395ce",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/introduction/faq.md",
+      "href": "/source/docs/introduction/faq.md",
+      "status": 200,
+      "canonicalSha256": "87fb39ab01cec2d82a1fe4a894f8b9f1895036dca784b97ff29fcabeb25998da",
+      "servedSha256": "87fb39ab01cec2d82a1fe4a894f8b9f1895036dca784b97ff29fcabeb25998da",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/introduction/glossary.md",
+      "href": "/source/docs/introduction/glossary.md",
+      "status": 200,
+      "canonicalSha256": "3d918f0a4d1660c160ad2c185c2fcaea4536d64d8283135b93710170479c4da8",
+      "servedSha256": "3d918f0a4d1660c160ad2c185c2fcaea4536d64d8283135b93710170479c4da8",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/foundation/sds-color.md",
+      "href": "/source/docs/foundation/sds-color.md",
+      "status": 200,
+      "canonicalSha256": "65e47668f374101c1649e7dd808fb8afca2cc7cca38a97f8f85df87ff53769b8",
+      "servedSha256": "65e47668f374101c1649e7dd808fb8afca2cc7cca38a97f8f85df87ff53769b8",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/foundation/typography.md",
+      "href": "/source/docs/foundation/typography.md",
+      "status": 200,
+      "canonicalSha256": "b4556f06cc52a45bd03dbef421cc075392a23f4203ee26f9f3448f6ce351d0aa",
+      "servedSha256": "b4556f06cc52a45bd03dbef421cc075392a23f4203ee26f9f3448f6ce351d0aa",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/foundation/spacing.md",
+      "href": "/source/docs/foundation/spacing.md",
+      "status": 200,
+      "canonicalSha256": "05975f333668971f43a9d4d8d05c7d7f06c6bb3379ef294f6f9977be34a361d2",
+      "servedSha256": "05975f333668971f43a9d4d8d05c7d7f06c6bb3379ef294f6f9977be34a361d2",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/foundation/layout.md",
+      "href": "/source/docs/foundation/layout.md",
+      "status": 200,
+      "canonicalSha256": "4410d562fdba766ee49ac6c08fa66b13520d8eaa2def96c53db9b3418994c470",
+      "servedSha256": "4410d562fdba766ee49ac6c08fa66b13520d8eaa2def96c53db9b3418994c470",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/foundation/icons.md",
+      "href": "/source/docs/foundation/icons.md",
+      "status": 200,
+      "canonicalSha256": "8531abc644937327ac859a60b0df776bf524e35b2c402a757d09f6be00b82be5",
+      "servedSha256": "8531abc644937327ac859a60b0df776bf524e35b2c402a757d09f6be00b82be5",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/foundation/logo.md",
+      "href": "/source/docs/foundation/logo.md",
+      "status": 200,
+      "canonicalSha256": "cd2f98b526fa0d7b80c236d1167bfe8167ddce042b35ff368361cefd99dcca88",
+      "servedSha256": "cd2f98b526fa0d7b80c236d1167bfe8167ddce042b35ff368361cefd99dcca88",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/components/button.md",
+      "href": "/source/docs/components/button.md",
+      "status": 200,
+      "canonicalSha256": "33210fae0ee9a448c64eb805cf5a5a803f5bf0d19b03c8d70f4a4134f89f6818",
+      "servedSha256": "33210fae0ee9a448c64eb805cf5a5a803f5bf0d19b03c8d70f4a4134f89f6818",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/components/button-group.md",
+      "href": "/source/docs/components/button-group.md",
+      "status": 200,
+      "canonicalSha256": "dfa4b028395f05a426926f9e47a4183953ba9f9c28695038dd7908e8a38af54d",
+      "servedSha256": "dfa4b028395f05a426926f9e47a4183953ba9f9c28695038dd7908e8a38af54d",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/components/checkbox.md",
+      "href": "/source/docs/components/checkbox.md",
+      "status": 200,
+      "canonicalSha256": "5475a73bc3d6c63c72f63ee6f6e5949d1650cd9566a04a4afba2d6c97900dd03",
+      "servedSha256": "5475a73bc3d6c63c72f63ee6f6e5949d1650cd9566a04a4afba2d6c97900dd03",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/components/radio-button.md",
+      "href": "/source/docs/components/radio-button.md",
+      "status": 200,
+      "canonicalSha256": "fc148d10b451727fa030fbd5a466922a6da60e18eca388c83c26b67cd427c8e5",
+      "servedSha256": "fc148d10b451727fa030fbd5a466922a6da60e18eca388c83c26b67cd427c8e5",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/components/avatar.md",
+      "href": "/source/docs/components/avatar.md",
+      "status": 200,
+      "canonicalSha256": "d8f97a19f871f42a95a149353699e6c886cd46d99764986e2c91db5d3d7f6842",
+      "servedSha256": "d8f97a19f871f42a95a149353699e6c886cd46d99764986e2c91db5d3d7f6842",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/pages/resource/figma.md",
+      "href": "/source/docs/resource/figma.md",
+      "status": 200,
+      "canonicalSha256": "c67c2372f99fe1ed7003c8b2079c1ae160a6e8fbd3a43e018c7aa37525f80ee7",
+      "servedSha256": "c67c2372f99fe1ed7003c8b2079c1ae160a6e8fbd3a43e018c7aa37525f80ee7",
+      "pass": true
+    },
+    {
+      "path": "AGENTS.md",
+      "href": "/source/AGENTS.md",
+      "status": 200,
+      "canonicalSha256": "0c538b5fba751aef8dbb715848893b4675ca647dfdd330a1ea5bccb7ae1f448c",
+      "servedSha256": "0c538b5fba751aef8dbb715848893b4675ca647dfdd330a1ea5bccb7ae1f448c",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/rules/SDS-rules.md",
+      "href": "/source/SDS-docs/content/rules/SDS-rules.md",
+      "status": 200,
+      "canonicalSha256": "aac129cbd189f9d6577813d662c0f05916f77e8a86c2b377afc4c3690fb4d55c",
+      "servedSha256": "aac129cbd189f9d6577813d662c0f05916f77e8a86c2b377afc4c3690fb4d55c",
+      "pass": true
+    },
+    {
+      "path": "SDS-docs/content/guides/workspace-guide.md",
+      "href": "/source/SDS-docs/content/guides/workspace-guide.md",
+      "status": 200,
+      "canonicalSha256": "927adc1666fe17603b586f1118866d90ff9655a3028c7fe51a8359ba21a21f1e",
+      "servedSha256": "927adc1666fe17603b586f1118866d90ff9655a3028c7fe51a8359ba21a21f1e",
+      "pass": true
+    }
+  ],
+  "scope": "Final stable build57430; all19canonical raw Markdown sources plus3AI reference files exact bytes overHTTP",
+  "buildAttribution": "Maker57430 READY preceded this recorded final request batch"
+}

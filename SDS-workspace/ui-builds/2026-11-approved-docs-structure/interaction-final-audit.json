@@ -1,0 +1,243 @@
+{
+  "base": "http://127.0.0.1:4321",
+  "results": [
+    {
+      "name": "Avatar: full source matrix and schema",
+      "status": "PASS",
+      "details": {
+        "total": 130,
+        "setCounts": {
+          "primitive-avatar": 54,
+          "primitive-avatar-online-indicator": 12,
+          "_generic-avatar": 60,
+          "_avatar-group": 4
+        },
+        "fields": [
+          "Bộ componentprimitive-avatarprimitive-avatar-online-indicator_generic-avatar_avatar-group",
+          "Avatar4xs3xs2xsxssmmdlgxl2xl",
+          "StateEnableFocusDisable",
+          "Onlinefalsetrue"
+        ]
+      }
+    },
+    {
+      "name": "Avatar: Playground HTML CSS JS copy, tabs and examples parity",
+      "status": "PASS",
+      "details": {
+        "cssLength": 11070,
+        "jsLength": 3714,
+        "examples": 2
+      }
+    },
+    {
+      "name": "Avatar: Do Don't boxes and plain accessibility",
+      "status": "PASS",
+      "details": [
+        {
+          "borders": [
+            "1px",
+            "1px",
+            "1px",
+            "1px"
+          ],
+          "bg": "rgb(236, 255, 234)",
+          "padding": "20px",
+          "visual": true
+        },
+        {
+          "borders": [
+            "1px",
+            "1px",
+            "1px",
+            "1px"
+          ],
+          "bg": "rgb(252, 236, 235)",
+          "padding": "20px",
+          "visual": true
+        }
+      ]
+    },
+    {
+      "name": "Checkbox: full source matrix and schema",
+      "status": "PASS",
+      "details": {
+        "total": 160,
+        "setCounts": {
+          "primitive-checkbox": 64,
+          "_input-checkbox": 96
+        },
+        "fields": [
+          "Bộ componentprimitive-checkbox_input-checkbox",
+          "StateDefaultHoverFocusDisable",
+          "Sizemdlg",
+          "Checkedfalsetrue",
+          "Flip CheckboxLeftRightNull",
+          "Checbox Onlyfalse"
+        ]
+      }
+    },
+    {
+      "name": "Checkbox: Playground HTML CSS JS copy, tabs and examples parity",
+      "status": "PASS",
+      "details": {
+        "cssLength": 8902,
+        "jsLength": 1668,
+        "examples": 2
+      }
+    },
+    {
+      "name": "Checkbox: Do Don't boxes and plain accessibility",
+      "status": "PASS",
+      "details": [
+        {
+          "borders": [
+            "1px",
+            "1px",
+            "1px",
+            "1px"
+          ],
+          "bg": "rgb(236, 255, 234)",
+          "padding": "20px",
+          "visual": true
+        },
+        {
+          "borders": [
+            "1px",
+            "1px",
+            "1px",
+            "1px"
+          ],
+          "bg": "rgb(252, 236, 235)",
+          "padding": "20px",
+          "visual": true
+        }
+      ]
+    },
+    {
+      "name": "Radio Button: full source matrix and schema",
+      "status": "PASS",
+      "details": {
+        "total": 80,
+        "setCounts": {
+          "primitive-radio-button": 32,
+          "_input-radio-button": 48
+        },
+        "fields": [
+          "Bộ componentprimitive-radio-button_input-radio-button",
+          "Sizemdlg",
+          "StateDefaultHoverFocusDisable",
+          "Checkedfalsetrue",
+          "Radio Onlyfalsetrue",
+          "Flip RadioLeftRight"
+        ]
+      }
+    },
+    {
+      "name": "Radio Button: Playground HTML CSS JS copy, tabs and examples parity",
+      "status": "PASS",
+      "details": {
+        "cssLength": 56367,
+        "jsLength": 532,
+        "examples": 2
+      }
+    },
+    {
+      "name": "Radio Button: Do Don't boxes and plain accessibility",
+      "status": "PASS",
+      "details": [
+        {
+          "borders": [
+            "1px",
+            "1px",
+            "1px",
+            "1px"
+          ],
+          "bg": "rgb(236, 255, 234)",
+          "padding": "20px",
+          "visual": true
+        },
+        {
+          "borders": [
+            "1px",
+            "1px",
+            "1px",
+            "1px"
+          ],
+          "bg": "rgb(252, 236, 235)",
+          "padding": "20px",
+          "visual": true
+        }
+      ]
+    },
+    {
+      "name": "Radio native examples: label/keyboard/single selection/disabled",
+      "status": "PASS",
+      "details": {
+        "radios": 3
+      }
+    },
+    {
+      "name": "Checkbox examples native independent selection",
+      "status": "PASS",
+      "details": {
+        "checkboxes": 2,
+        "labelAndKeyboard": true
+      }
+    },
+    {
+      "name": "Foundation Colors preserves 161 ramps, 293 aliases and keyboard scroll",
+      "status": "PASS",
+      "details": {
+        "tiles": 161,
+        "ramps": 20,
+        "aliasTables": 9
+      }
+    },
+    {
+      "name": "Foundation Spacing scale/exceptions/binding illustration/copy",
+      "status": "PASS",
+      "details": {
+        "scale": 13,
+        "exceptions": 7
+      }
+    },
+    {
+      "name": "Foundation Typography keeps 77 specimens and 21 variables",
+      "status": "PASS",
+      "details": {
+        "specimens": 77,
+        "variables": 21
+      }
+    },
+    {
+      "name": "Foundation Icons source search/filter/clipboard/download",
+      "status": "PASS",
+      "details": {
+        "search": "home-1",
+        "download": true,
+        "styles": 2
+      }
+    },
+    {
+      "name": "Foundation Logo source filter and SVG/PNG downloads",
+      "status": "PASS",
+      "details": {
+        "results": 3,
+        "downloads": [
+          "publisher-vnego-brand.svg",
+          "publisher-vnego-brand.png"
+        ]
+      }
+    },
+    {
+      "name": "Foundation Layout captures and annotation controls",
+      "status": "PASS",
+      "details": {
+        "captures": 3
+      }
+    }
+  ],
+  "failures": [],
+  "supersedes": "interaction-audit.json failed cases; corrected wrapper defects and verifier selectors are resolved by interaction-recheck-audit.json",
+  "recheckTime": "2026-11-26T08:53:29.843Z"
+}

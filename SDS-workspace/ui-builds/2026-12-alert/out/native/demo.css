@@ -1,0 +1,20 @@
+/* Chỉ dùng cho trang minh họa index.html — KHÔNG phải CSS component, không copy vào sản phẩm. */
+body { margin: 0; padding: 24px; background: #ffffff; color: #1f1f1f; font: 14px/1.4 system-ui, sans-serif; }
+h1 { font-size: 20px; margin: 0 0 16px; }
+h2 { font-size: 15px; margin: 32px 0 12px; }
+.demo-note { color: #5f6368; font-size: 12px; margin: 4px 0 12px; }
+.demo-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.demo-launch { padding: 6px 10px; border: 1px solid #cbcfd3; border-radius: 6px; background: #ffffff; font: inherit; font-size: 12px; cursor: pointer; }
+.demo-grid { display: flex; flex-wrap: wrap; gap: 20px 24px; align-items: flex-start; }
+.demo-cell { margin: 0; }
+.demo-cell figcaption { margin: 0 0 6px; color: #5f6368; font-size: 11px; }
+.demo-frame { max-width: 100%; }
+.demo-badge { display: inline-block; margin-left: 4px; padding: 0 4px; border-radius: 4px; font-size: 10px; }
+.demo-badge--inferred { background: #fff7e8; color: #8a5a00; }
+.demo-badge--unverified { background: #fceceb; color: #a1281f; }
+.demo-unverified { padding: 12px; border: 1px dashed #cbcfd3; color: #5f6368; font-size: 12px; }
+/* Mẫu toast tĩnh theo property Animation */
+.sa-toast[data-demo-anim="Active run"] .sa-toast__progress { display: block; animation: none; }
+.sa-toast[data-demo-anim="Active overtime"] .sa-toast__progress { display: none; }
+.sa-toast[data-demo-anim="Hidden"] { opacity: 0; }
+.demo-cell:has([data-demo-anim="Hidden"]) .demo-frame { outline: 1px dashed #cbcfd3; }

@@ -1,0 +1,75 @@
+{
+  "at": "2026-12-01T02:30:55.029Z",
+  "path": "SDS-docs/website/src/data/button-source.json",
+  "sha256": "a489e225f4ed212b41c8e7021ff5ee9fccd3e2d1414ff61f8a35ce5589341580",
+  "fields": {
+    "schema": {
+      "sha256": "f394c5928a12d7ebd4f79a4665b8649a94f69cc123a0b88a744508562ddb0a38"
+    },
+    "status": {
+      "sha256": "fcd7f5fd199cfec289e78a1caee8161966d987a41c2e4530ed33217388a39bbd"
+    },
+    "fileKey": {
+      "sha256": "2072d9874e38cca0a787b3f2615dd55d2a03abe584339302693120642f525b6a"
+    },
+    "sourceDate": {
+      "sha256": "da3bbc3fc2e390fae91450f60b4b1bb6eefca50e93a6c5c3919370bcf751b02d"
+    },
+    "sourceReadDates": {
+      "sha256": "b3af1d3621b4fe42bd3ee732865bdbabea1eaf0d39d405885a24df68e2fce590"
+    },
+    "sourceNodes": {
+      "sha256": "2515829a509702421b15bdeb84f436cec9355d326a56b69642bc12d0d288d0ba",
+      "items": 2
+    },
+    "sets": {
+      "sha256": "4bef674c64907b55de97e0c2d048bb73e6eab2e0d73f3dce26873d44c7649195",
+      "items": 4
+    },
+    "variants": {
+      "sha256": "67828d4c2e7018c09b2d6ff2ba2027cae538f2e1fcb9df051f7b590198d7d147",
+      "items": 3045
+    },
+    "families": {
+      "sha256": "19e3573b087c2015d2a0e4d284e7857224074f29bca368b13b85ce5d54f247ca",
+      "items": 2
+    },
+    "variables": {
+      "sha256": "159092dfa704e2484a5b1f0c38def5eb572a516111edf2b07c387e233d516a3c",
+      "items": 81
+    },
+    "layoutSupplement": {
+      "sha256": "9b9f069a9df46d7bd9da1bca74851f0041d79417e53103d9b8e62f303c3557f4",
+      "items": 5935
+    },
+    "assets": {
+      "sha256": "fcf3700cd8182c50b9588282dc5ccb39a8d089e4ca79dfa744409b886ab4b204",
+      "items": 38
+    },
+    "assetSlots": {
+      "sha256": "e4772c6fcd70cd149cf8053412ffdb2c88a4d1b5b4741c67fe9c32d48207bfa9",
+      "items": 3800
+    },
+    "assetProofs": {
+      "sha256": "0c08c5556532606bf8c1cc9220cdf937cd7f69e35d4d50f65ee02919115417eb",
+      "items": 38
+    },
+    "fonts": {
+      "sha256": "6bfc1c25eaab618f37eafb7f9380eeedf654af4b42e73dbe8d55058c4ca9f920",
+      "items": 1
+    },
+    "initialId": {
+      "sha256": "3b5d0628fe21d5c7cd1181c88277726bf8d2e5abd1fc3976974404574a039694"
+    },
+    "examples": {
+      "sha256": "3fcc8cde8d42e2280de720f3018af0d9c79599d0aaf1bed8c5e9129ebb86a0bf",
+      "items": 2
+    },
+    "guidelines": {
+      "sha256": "9f8888a630000af859816171cb6db441110cfedf3fd5b5aca37380733423a4ac"
+    },
+    "sourceGate": {
+      "sha256": "a75d8abbcc1c3c1cdf32a27f57e4234c89cdd931f9687396f03a195cfa4b539e"
+    }
+  }
+}

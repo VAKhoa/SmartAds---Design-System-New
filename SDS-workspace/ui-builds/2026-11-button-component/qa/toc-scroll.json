@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-11-30T07:24:07.430Z",
+  "verdict": "PASS",
+  "cases": [
+    {
+      "theme": "light",
+      "pass": true,
+      "active": "Biến thể",
+      "groupHeight": 137.96875,
+      "indicatorHeight": 138
+    },
+    {
+      "theme": "dark",
+      "pass": true,
+      "active": "Biến thể",
+      "groupHeight": 137.96875,
+      "indicatorHeight": 138
+    }
+  ],
+  "scope": "Automatic scroll-spy and group-covering rail on the Button route, after layout settles"
+}

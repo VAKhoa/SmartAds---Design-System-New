@@ -1,0 +1,133 @@
+{
+ "generated": "2026-12-02",
+ "decision": "Một <button> ngữ nghĩa mỗi nút, trạng thái bằng :hover/:focus-visible/:active/:disabled (người dùng 02/12/2026)",
+ "data": "SDS-workspace/ui-builds/2026-11-button-component/out (renderer + button-source.json, chỉ đọc)",
+ "slots": [
+  {
+   "key": "toast-sucess",
+   "modifier": "sa-button--secondary-tinted sa-button--xs",
+   "label": "button-main-system · Secondary Tinted · xs (toast Sucess)",
+   "figmaVariant": "State=Default, Size=xs, Icon Position=default, Type=Secondary Tinted",
+   "figmaIds": {
+    "Default": "4957:12200",
+    "Hover": "4957:12238",
+    "Focus": "4957:12276",
+    "Press": "4957:12314",
+    "Disable": "4957:12352"
+   },
+   "iconBooleansOff": [
+    "<- Icon left#4876:0",
+    "Icon right ->#4876:6"
+   ]
+  },
+  {
+   "key": "toast-error",
+   "modifier": "sa-button--error-tint sa-button--xs",
+   "label": "button-state · Error Tint · xs (toast Error)",
+   "figmaVariant": "Type=Error Tint, Size=xs, State=Default, Icon Position=default",
+   "figmaIds": {
+    "Default": "12932:589262",
+    "Hover": "12932:589300",
+    "Focus": "12932:589338",
+    "Press": "12932:589384",
+    "Disable": "12932:589422"
+   },
+   "iconBooleansOff": [
+    "<- Icon left#12934:3678",
+    "Icon right ->#12934:2452"
+   ]
+  },
+  {
+   "key": "toast-warning",
+   "modifier": "sa-button--warning-tint sa-button--xs",
+   "label": "button-state · Warning Tint · xs (toast Warning)",
+   "figmaVariant": "Type=Warning Tint, Size=xs, State=Default, Icon Position=default",
+   "figmaIds": {
+    "Default": "12932:586253",
+    "Hover": "12932:586291",
+    "Focus": "12932:586329",
+    "Press": "12932:586375",
+    "Disable": "12932:586413"
+   },
+   "iconBooleansOff": [
+    "<- Icon left#12934:3678",
+    "Icon right ->#12934:2452"
+   ]
+  },
+  {
+   "key": "toast-info",
+   "modifier": "sa-button--info-tint sa-button--xs",
+   "label": "button-state · Info Tint · xs (toast Info)",
+   "figmaVariant": "Type=Info Tint, Size=xs, State=Default, Icon Position=default",
+   "figmaIds": {
+    "Default": "12930:16822",
+    "Hover": "12930:16860",
+    "Focus": "12930:16898",
+    "Press": "12930:16944",
+    "Disable": "12930:16982"
+   },
+   "iconBooleansOff": [
+    "<- Icon left#12934:3678",
+    "Icon right ->#12934:2452"
+   ]
+  },
+  {
+   "key": "inline-secondary",
+   "modifier": "sa-button--secondary-gray sa-button--xs",
+   "label": "button-main-system · Secondary Gray · xs (inline-alert Button Action)",
+   "figmaVariant": "State=Default, Size=xs, Icon Position=default, Type=Secondary Gray",
+   "figmaIds": {
+    "Default": "5475:79609",
+    "Hover": "5475:79647",
+    "Focus": "5475:79685",
+    "Press": "5475:79723",
+    "Disable": "5475:79761"
+   },
+   "iconBooleansOff": [
+    "<- Icon left#4876:0",
+    "Icon right ->#4876:6"
+   ]
+  },
+  {
+   "key": "inline-primary",
+   "modifier": "sa-button--primary sa-button--xs",
+   "label": "button-main-system · Primary · xs (inline-alert Button Action)",
+   "figmaVariant": "State=Default, Size=xs, Icon Position=default, Type=Primary",
+   "figmaIds": {
+    "Default": "4900:4660",
+    "Hover": "4900:4698",
+    "Focus": "4900:4736",
+    "Press": "4900:4774",
+    "Disable": "4900:4812"
+   },
+   "iconBooleansOff": [
+    "<- Icon left#4876:0",
+    "Icon right ->#4876:6"
+   ]
+  }
+ ],
+ "html": {
+  "toast-sucess": [
+   "<button type=\"button\" class=\"sa-button sa-button--secondary-tinted sa-button--xs\"><span class=\"sa-button__label\">View status</span></button>",
+   "<button type=\"button\" class=\"sa-button sa-button--secondary-tinted sa-button--xs\"><span class=\"sa-button__label\">Dismiss</span></button>"
+  ],
+  "toast-error": [
+   "<button type=\"button\" class=\"sa-button sa-button--error-tint sa-button--xs\"><span class=\"sa-button__label\">View status</span></button>",
+   "<button type=\"button\" class=\"sa-button sa-button--error-tint sa-button--xs\"><span class=\"sa-button__label\">Dismiss</span></button>"
+  ],
+  "toast-warning": [
+   "<button type=\"button\" class=\"sa-button sa-button--warning-tint sa-button--xs\"><span class=\"sa-button__label\">View status</span></button>",
+   "<button type=\"button\" class=\"sa-button sa-button--warning-tint sa-button--xs\"><span class=\"sa-button__label\">Dismiss</span></button>"
+  ],
+  "toast-info": [
+   "<button type=\"button\" class=\"sa-button sa-button--info-tint sa-button--xs\"><span class=\"sa-button__label\">View status</span></button>",
+   "<button type=\"button\" class=\"sa-button sa-button--info-tint sa-button--xs\"><span class=\"sa-button__label\">Dismiss</span></button>"
+  ],
+  "inline-secondary": [
+   "<button type=\"button\" class=\"sa-button sa-button--secondary-gray sa-button--xs\"><span class=\"sa-button__label\">Xem chi tiết</span></button>"
+  ],
+  "inline-primary": [
+   "<button type=\"button\" class=\"sa-button sa-button--primary sa-button--xs\"><span class=\"sa-button__label\">Chỉnh sửa</span></button>"
+  ]
+ }
+}

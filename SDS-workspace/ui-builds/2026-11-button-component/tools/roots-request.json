@@ -1,0 +1,6 @@
+[
+ {"tool":"get_metadata","arguments":{"fileKey":"cRZ5kIi4kD6j9lh1dbh5mh","nodeId":"11662:25211","sessionId":"c49f8454-5b2a-4e38-8509-6b014e5eabe6"},"output":"root-button-metadata.json"},
+ {"tool":"get_metadata","arguments":{"fileKey":"cRZ5kIi4kD6j9lh1dbh5mh","nodeId":"11662:25957","sessionId":"c49f8454-5b2a-4e38-8509-6b014e5eabe6"},"output":"root-actions-metadata.json"},
+ {"tool":"get_design_context","arguments":{"fileKey":"cRZ5kIi4kD6j9lh1dbh5mh","nodeId":"11662:25211","sessionId":"c49f8454-5b2a-4e38-8509-6b014e5eabe6","clientLanguages":"html,css,javascript","clientFrameworks":"none","skillNames":"figma-design-to-code"},"output":"root-button-design.json"},
+ {"tool":"get_design_context","arguments":{"fileKey":"cRZ5kIi4kD6j9lh1dbh5mh","nodeId":"11662:25957","sessionId":"c49f8454-5b2a-4e38-8509-6b014e5eabe6","clientLanguages":"html,css,javascript","clientFrameworks":"none","skillNames":"figma-design-to-code"},"output":"root-actions-design.json"}
+]

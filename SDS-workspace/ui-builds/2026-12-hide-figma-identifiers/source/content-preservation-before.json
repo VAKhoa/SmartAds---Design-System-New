@@ -1,0 +1,259 @@
+{
+  "at": "2026-12-01T06:49:40.588Z",
+  "records": [
+    {
+      "file": "SDS-docs/content/pages/components/avatar.md",
+      "fenceCount": 3,
+      "fenceSha256": "41040365cba7971775a0b02f42d462538e20fea2e822e30e78b17019710a7f61",
+      "tableRowCount": 144,
+      "tableRowsSha256": "cd1796e2ebca6276a9cce4866ff677ee1e618596d3cd2f67a512e95c028e1e63",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=11667-52598&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=519-3246&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=2635-4016&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=5439-2699&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=6198-174798&m=dev"
+      ],
+      "markers": [
+        "<!-- sds-playground -->",
+        "<!-- sds-variants -->",
+        "<!-- sds-examples -->",
+        "<!-- sds-component-source -->"
+      ]
+    },
+    {
+      "file": "SDS-docs/content/pages/components/button.md",
+      "fenceCount": 0,
+      "fenceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tableRowCount": 126,
+      "tableRowsSha256": "129471fe6cf799f59775ac1862dfdca0dc1f8883d43da6f25f053c1151e9e204",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=11662-25211&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=11662-25957&m=dev"
+      ],
+      "markers": [
+        "<!-- sds-playground -->",
+        "<!-- sds-variants -->",
+        "<!-- sds-examples -->",
+        "<!-- sds-component-source -->"
+      ]
+    },
+    {
+      "file": "SDS-docs/content/pages/components/checkbox.md",
+      "fenceCount": 3,
+      "fenceSha256": "8fdc0ec881974665c17ebd6f25c67940ab7013c8fa8aa7fd1067dc2dc23461d9",
+      "tableRowCount": 116,
+      "tableRowsSha256": "ac521bddeb8deeac0a69519bca0eab0489f7bd8791da3f344f6c36b0f541015c",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=11728-182184&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=3768-315&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=449-4138&m=dev"
+      ],
+      "markers": [
+        "<!-- sds-playground -->",
+        "<!-- sds-variants -->",
+        "<!-- sds-examples -->",
+        "<!-- sds-component-source -->"
+      ]
+    },
+    {
+      "file": "SDS-docs/content/pages/components/radio-button.md",
+      "fenceCount": 0,
+      "fenceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tableRowCount": 71,
+      "tableRowsSha256": "fd0907b12032068bc19be98d2b4383ee78ee57fa385799c10f42a68cf2f42d91",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=11700-7676&m=dev"
+      ],
+      "markers": [
+        "<!-- sds-playground -->",
+        "<!-- sds-variants -->",
+        "<!-- sds-examples -->",
+        "<!-- sds-component-source -->"
+      ]
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/icons.md",
+      "fenceCount": 2,
+      "fenceSha256": "61b5745c423ac970c465eedcd58e67cef603f76b204158e9bddf3ce16678d409",
+      "tableRowCount": 8,
+      "tableRowsSha256": "c9241e0dd7c8db68905bfe55401759893e4f0beb5d97ccbad11e43c03ef4e42e",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?m=dev"
+      ],
+      "markers": [
+        "<!-- smartads-icon-catalog -->",
+        "<!-- smartads-icon-connection -->"
+      ]
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/layout.md",
+      "fenceCount": 0,
+      "fenceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tableRowCount": 56,
+      "tableRowsSha256": "820f1e6dd5361644c5b9eca8ef8e22449b4e3ed9a9e488d19712e768daf9bc3c",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=8454-44595&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=12055-243217&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=14637-386593&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=3926-89558&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=14416-263856&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=8454-44595&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=12055-243217&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=14637-386593&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=3926-89558&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=14416-263856&m=dev"
+      ],
+      "markers": [
+        "<!-- smartads-layout-grid -->",
+        "<!-- smartads-layout-drawer -->",
+        "<!-- smartads-layout-campaign -->",
+        "<!-- smartads-layout-dashboard -->"
+      ]
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/logo.md",
+      "fenceCount": 0,
+      "fenceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tableRowCount": 0,
+      "tableRowsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=123-153&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=123-497&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=2391-619&m=dev"
+      ],
+      "markers": [
+        "<!-- smartads-logo-assets -->"
+      ]
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/sds-color.md",
+      "fenceCount": 0,
+      "fenceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tableRowCount": 334,
+      "tableRowsSha256": "f25d9033afa2621e7b63aa14c138edc6bb72c1016dd2051ea0bb2b37d817f8e0",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=55-153&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=11898-82872&m=dev"
+      ],
+      "markers": [
+        "<!-- smartads-color-primitives -->"
+      ]
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/spacing.md",
+      "fenceCount": 2,
+      "fenceSha256": "56924b8a353598958039bfe9352f9ab5e27cf945b1b73c414a0b60154173e6ad",
+      "tableRowCount": 30,
+      "tableRowsSha256": "55de40823dab41ff1bb60e79d7e787061c219cd7ff40436c5bebdaf15665a519",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?m=dev"
+      ],
+      "markers": []
+    },
+    {
+      "file": "SDS-docs/content/pages/foundation/typography.md",
+      "fenceCount": 1,
+      "fenceSha256": "bdc1d9a39df8d733dfdaf26b267a5a3f6fa1068f43726188cd6773a3478ef764",
+      "tableRowCount": 51,
+      "tableRowsSha256": "87a483279e17f47b9f4b057814bb2242e1d972e202e91e44af08b94452d4aa01",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=68-1746&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=68-1746&m=dev",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=11898-84498&m=dev"
+      ],
+      "markers": []
+    },
+    {
+      "file": "SDS-docs/content/pages/index.md",
+      "fenceCount": 0,
+      "fenceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tableRowCount": 0,
+      "tableRowsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System",
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System\""
+      ],
+      "markers": []
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/ai-agents.md",
+      "fenceCount": 5,
+      "fenceSha256": "59f4fa0bc6daf7f57474a4195bedab666f6cf117907726c7dd7d4f2814438582",
+      "tableRowCount": 12,
+      "tableRowsSha256": "a98e1ba8fa196dbe97a4771d7709dd0e42030234cd5f99463430997019cf4eba",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System"
+      ],
+      "markers": []
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/design-system.md",
+      "fenceCount": 0,
+      "fenceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tableRowCount": 6,
+      "tableRowsSha256": "b6b55185fc73d903c6f78acb8f1302c1239179cb295a6b9cb53726f6419b43ed",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System"
+      ],
+      "markers": []
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/faq.md",
+      "fenceCount": 0,
+      "fenceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tableRowCount": 0,
+      "tableRowsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System"
+      ],
+      "markers": []
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/getting-started.md",
+      "fenceCount": 0,
+      "fenceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tableRowCount": 0,
+      "tableRowsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System"
+      ],
+      "markers": []
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/glossary.md",
+      "fenceCount": 0,
+      "fenceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tableRowCount": 90,
+      "tableRowsSha256": "293f7d5b17e236cae37e411a0093e799f95e5be6c33165277d0867131b4ac59f",
+      "figmaHrefs": [],
+      "markers": []
+    },
+    {
+      "file": "SDS-docs/content/pages/introduction/principles.md",
+      "fenceCount": 0,
+      "fenceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tableRowCount": 0,
+      "tableRowsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System"
+      ],
+      "markers": []
+    },
+    {
+      "file": "SDS-docs/content/pages/resource/figma.md",
+      "fenceCount": 0,
+      "fenceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tableRowCount": 0,
+      "tableRowsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "figmaHrefs": [
+        "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System",
+        "https://www.figma.com/design/sQYYGDipDACa8UIqgdWWZq/SmartAds---Component-Library-Overview"
+      ],
+      "markers": []
+    }
+  ]
+}

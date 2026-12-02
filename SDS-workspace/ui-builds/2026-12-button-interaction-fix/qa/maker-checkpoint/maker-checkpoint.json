@@ -1,0 +1,66 @@
+{
+  "task": "2026-12-button-interaction-fix",
+  "status": "maker-complete; independent final QA pending",
+  "sourceSha256": "a489e225f4ed212b41c8e7021ff5ee9fccd3e2d1414ff61f8a35ce5589341580",
+  "rendererSha256": "66b20743b9fbe935e31f9470ead853d34120f3497f203999754aaa4acd98d229",
+  "recipeSha256": "8e002e202a6255e38e70518d8193507d002c9c6561e638fdd5051cfb23d76413",
+  "finalBuild": {
+    "exitCode": 0,
+    "docs": 18,
+    "pages": 31,
+    "compileSeconds": 12.9,
+    "staticSeconds": 4.9,
+    "log": "button-interaction-build-options.log"
+  },
+  "runs": {
+    "prototype": {
+      "stats": {
+        "startTime": "2026-12-01T02:36:49.520Z",
+        "duration": 39518.931,
+        "expected": 2,
+        "skipped": 0,
+        "unexpected": 1,
+        "flaky": 0
+      },
+      "scope": "Native main/icon-only/rare28 dynamic PASS; 608native+5helper compile PASS; label fixture failed because missing UTF8 meta"
+    },
+    "correctedGeometry": {
+      "stats": {
+        "startTime": "2026-12-01T02:38:47.125Z",
+        "duration": 4912.864,
+        "expected": 1,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "scope": "UTF8 fixture fixed only; four override labels 20/20 ink insets with source12/8padding; static source specimen unchanged"
+    },
+    "tenTargeted": {
+      "stats": {
+        "startTime": "2026-12-01T02:42:27.337Z",
+        "duration": 48386.805,
+        "expected": 9,
+        "skipped": 0,
+        "unexpected": 1,
+        "flaky": 0
+      },
+      "rendererSha256": "2ab47cb58caa0f144d83b88bb578e2988bd3c9a81139cc1c9e69eef524957bac",
+      "scope": "9 PASS; one actual canonicalcopy mismatch caused undefined versus empty options classname namespace"
+    },
+    "correctedTargets": {
+      "stats": {
+        "startTime": "2026-12-01T05:52:48.121Z",
+        "duration": 7854.8240000000005,
+        "expected": 2,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "scope": "Failed Button controls copy plus all608+5compile with new emptyoptions/keyorder equivalence regression PASS; final66b2 renderer"
+    }
+  },
+  "attribution": "9 prior targeted PASS + corrected failed control PASS, with options regression; not a clean full10 rerun on66b2.",
+  "preview": "http://127.0.0.1:4321/components/button/",
+  "sourceAndAssetsChanged": false,
+  "openMakerFindings": []
+}

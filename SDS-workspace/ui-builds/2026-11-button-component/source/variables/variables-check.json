@@ -1,0 +1,52 @@
+{
+  "status": "VARIABLES-READY",
+  "sourceDate": "2026-11-27",
+  "directBoundCount": 81,
+  "aliasRecordCount": 122,
+  "resolvedCount": 81,
+  "unresolved": [],
+  "gates": {
+    "B": 49,
+    "A": 8,
+    "NOT_FOUND": 3,
+    "E": 21
+  },
+  "cssNameCollisions": [
+    {
+      "cssName": "--sa-component-icon-common-primary-green",
+      "ids": [
+        "VariableID:150:707",
+        "VariableID:9cc60f902feddd6d3a7b156ac0ca62b2f0197288/15669:265"
+      ],
+      "names": [
+        "component/icon/common/primary-green",
+        "component/icon/common/primary-green"
+      ],
+      "gates": [
+        "B",
+        "NOT_FOUND"
+      ],
+      "resolvedValues": [
+        {
+          "r": 0.01568627543747425,
+          "g": 0.5333333611488342,
+          "b": 0.2705882489681244,
+          "a": 1
+        },
+        {
+          "r": 0.01568627543747425,
+          "g": 0.5333333611488342,
+          "b": 0.2705882489681244,
+          "a": 1
+        }
+      ],
+      "equalResolved": true
+    }
+  ],
+  "limitations": [
+    "E/NOT_FOUND bindings retained as metadata only; render exact observed per-node values instead",
+    "CSS names generated only by canonical css-name.mjs; no token approval or snapshot changes",
+    "FLOAT direct bindings in this dataset are spacing/radius/font-size pixel measures; raw numeric resolvedLight also preserved",
+    "STRING Semi is a Figma style binding, never a numeric CSS font weight; observed fontWeight remains600"
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "at": "2026-12-02T01:57:29.042Z",
+  "verdict": "PASS",
+  "inventory": {
+    "navigation": 30,
+    "populated": 19,
+    "empty": 11,
+    "protectedFiles": 5013
+  },
+  "mode": "targeted Radio/search closure",
+  "counts": {
+    "routeObservations": 2,
+    "populated": 2,
+    "empty": 0,
+    "actions": 34,
+    "residuals": 0
+  },
+  "observations": [
+    {
+      "route": "/components/radio-button/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 5877,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 2
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 14652,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 70737,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 14373,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 143,
+          "textChars": 16641,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 145,
+          "textChars": 15789,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 66,
+          "iframeSurfaces": 148,
+          "textChars": 13776,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 68,
+          "iframeSurfaces": 148,
+          "textChars": 13816,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select5",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 2,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 5877,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 2
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 14652,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 70737,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 14373,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 143,
+          "textChars": 16641,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 145,
+          "textChars": 15789,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 66,
+          "iframeSurfaces": 148,
+          "textChars": 13776,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 68,
+          "iframeSurfaces": 148,
+          "textChars": 13816,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select5",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 2,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "global-search",
+      "theme": "light",
+      "pass": true,
+      "checks": [
+        {
+          "action": "Figma",
+          "surfaces": 5,
+          "iframeSurfaces": 0,
+          "textChars": 1310,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "spacing",
+          "surfaces": 5,
+          "iframeSurfaces": 0,
+          "textChars": 945,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "Button",
+          "surfaces": 5,
+          "iframeSurfaces": 0,
+          "textChars": 674,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "VariableID:6:25",
+          "surfaces": 5,
+          "iframeSurfaces": 0,
+          "textChars": 213,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ]
+    },
+    {
+      "route": "global-search",
+      "theme": "dark",
+      "pass": true,
+      "checks": [
+        {
+          "action": "Figma",
+          "surfaces": 5,
+          "iframeSurfaces": 0,
+          "textChars": 1310,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "spacing",
+          "surfaces": 5,
+          "iframeSurfaces": 0,
+          "textChars": 945,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "Button",
+          "surfaces": 5,
+          "iframeSurfaces": 0,
+          "textChars": 674,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "VariableID:6:25",
+          "surfaces": 5,
+          "iframeSurfaces": 0,
+          "textChars": 213,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ]
+    }
+  ],
+  "residuals": [],
+  "errors": [],
+  "failedRequests": [],
+  "allowedExceptions": [
+    "Unrendered href/data attributes/native source/clipboard may retain audit identifiers",
+    "Functional HTML IDs/classes/CSS variables/HEX/ratios/time values are retained",
+    "Original public Markdown served byte-for-byte; visible code pane is a projection"
+  ]
+}

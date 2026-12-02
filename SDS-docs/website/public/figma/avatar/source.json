@@ -1,0 +1,17 @@
+{
+  "assets": [
+    "avatar.png"
+  ],
+  "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+  "nodeId": "519:3243",
+  "figmaUrl": "https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=519-3243",
+  "imageHash": "85d4b947ec9772d4555bb13547f15687c74caa79",
+  "description": "Original raw image of the image fill used by every photo avatar in frame 11667:52598 (primitive-avatar and _avatar-group). Same hash on all 70 ellipse layers; example ellipses: 519:3243 (md, Enable, Online=false), 2635:4129 (md, Enable, Online=true), 1044:446 (xs, Enable, Online=false). scaleMode FILL. Unchanged bytes from Figma download_assets rawImages.",
+  "format": "png",
+  "width": 400,
+  "height": 400,
+  "bytes": 246993,
+  "exportDate": "2026-11-25",
+  "method": "Figma MCP download_assets (read-only) on node 519:3243, rawImages entry; whoami = info@smartads.tech",
+  "note": "The picture is the sample photo shipped in the Figma file (documented there as a placeholder). The website viewer uses it only for docs preview; handoff code references avatar.png supplied by the product."
+}

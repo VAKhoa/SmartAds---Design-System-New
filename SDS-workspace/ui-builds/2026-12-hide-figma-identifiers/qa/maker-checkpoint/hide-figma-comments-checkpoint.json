@@ -1,0 +1,59 @@
+{
+  "task": "2026-12-hide-figma-identifiers",
+  "status": "maker-passed; independent final Group comment closure pending",
+  "build": {
+    "exitCode": 0,
+    "docs": 19,
+    "pages": 32,
+    "compileSeconds": 8.4,
+    "staticSeconds": 5,
+    "log": "hide-figma-comments-build.log"
+  },
+  "tests": {
+    "startTime": "2026-12-02T07:14:55.363Z",
+    "duration": 7908.909000000001,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "previousContextRegression": {
+    "startTime": "2026-12-02T06:59:12.469Z",
+    "duration": 15100.155,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "independent19HTML": {
+    "documents": 19,
+    "rawOpaqueReferences": 30,
+    "uniqueTypedHashes": 26,
+    "residuals": 0,
+    "unclassifiedOpaque": 0,
+    "preservedValueChecks": 2,
+    "preservedValueFailures": 0
+  },
+  "commentProjection": {
+    "scope": "button-group",
+    "exactComments": 32,
+    "source": "Typed inventory/status IDs and explicit helper provenance declarations in existing native CSS; generated display-only map",
+    "rawCSSChanged": false,
+    "clipboardChanged": false
+  },
+  "overlay": {
+    "entries": 165,
+    "sha256": "4dbc381213347274dcc35beb0c9a8c2f2d45a1511da2c570130d536fbff3ebbf",
+    "provenance": "External/concurrent author unknown; observed first-seen165 map preserved, not claimed as maker restoration or design approval",
+    "requiredKeyGuard": true,
+    "additiveMergeConflictGuard": true
+  },
+  "preserved": {
+    "nativeButtonSha256": "66b20743b9fbe935e31f9470ead853d34120f3497f203999754aaa4acd98d229",
+    "buttonSourceSha256": "a489e225f4ed212b41c8e7021ff5ee9fccd3e2d1414ff61f8a35ce5589341580",
+    "rawMD": true,
+    "assets": true,
+    "hrefs": true
+  },
+  "preview": "http://127.0.0.1:4321/"
+}

@@ -1,0 +1,25 @@
+{
+ "generated": "2026-12-02",
+ "decision": "Một <button> ngữ nghĩa mỗi nút, trạng thái bằng :hover/:focus-visible/:active/:disabled (người dùng 02/12/2026)",
+ "data": "SDS-workspace/ui-builds/2026-11-button-component/out (renderer + button-source.json, chỉ đọc)",
+ "slots": [
+  {
+   "key": "split-group",
+   "usedIn": "split Type=Group (recipe 6)",
+   "modifier": "sa-button--ghost-border sa-button--xs",
+   "label": "button-main-system · Ghost Border · xs · chỉ icon (split Type=Group)",
+   "figmaVariant": "State=Default, Size=xs, Icon Position=only (rounded), Type=Ghost Border",
+   "figmaIds": {
+    "Default": "5128:7887",
+    "Hover": "5128:7935",
+    "Focus": "5128:7973",
+    "Press": "5128:8011",
+    "Disable": "5128:8049"
+   },
+   "iconBooleansOff": []
+  }
+ ],
+ "html": {
+  "split-group": "<button type=\"button\" class=\"sa-button sa-button--ghost-border sa-button--xs sa-button--icon-only\" aria-label=\"[Quay lại]\"><span class=\"sa-button__icon\" aria-hidden=\"true\"></span></button>"
+ }
+}

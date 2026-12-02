@@ -1,0 +1,7318 @@
+{
+  "time": "2026-11-26T08:49:44.804Z",
+  "base": "http://127.0.0.1:4321",
+  "routes": 29,
+  "populated": 17,
+  "failures": [],
+  "pageErrors": [],
+  "results": [
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "SmartAds Design System",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/index.md",
+          "imgs": 6,
+          "text": "index.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "mot-he-thong-cho-doi-ngu-smartads",
+          "text": "Một hệ thống cho đội ngũ SmartAds"
+        },
+        {
+          "id": "bat-dau-tu-day",
+          "text": "Bắt đầu từ đây"
+        },
+        {
+          "id": "tai-lieu-hien-co",
+          "text": "Tài liệu hiện có"
+        },
+        {
+          "id": "pham-vi-hien-tai",
+          "text": "Phạm vi hiện tại"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/design-system/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Design System?",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/design-system.md",
+          "imgs": 6,
+          "text": "introduction/design-system.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sds-la-gi",
+          "text": "SDS là gì?"
+        },
+        {
+          "id": "ai-su-dung-sds",
+          "text": "Ai sử dụng SDS?"
+        },
+        {
+          "id": "cac-phan-cua-he-thong",
+          "text": "Các phần của hệ thống"
+        },
+        {
+          "id": "nguon-thiet-ke",
+          "text": "Nguồn thiết kế"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/principles/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Principles",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/principles.md",
+          "imgs": 6,
+          "text": "introduction/principles.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "giup-nguoi-dung-hieu-quyet-dinh",
+          "text": "Giúp người dùng hiểu quyết định"
+        },
+        {
+          "id": "nhat-quan-tu-thiet-ke-den-code",
+          "text": "Nhất quán từ thiết kế đến code"
+        },
+        {
+          "id": "the-hien-ro-trang-thai-va-phan-hoi",
+          "text": "Thể hiện rõ trạng thái và phản hồi"
+        },
+        {
+          "id": "phat-trien-tu-nguon-da-kiem-chung",
+          "text": "Phát triển từ nguồn đã kiểm chứng"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/getting-started/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Getting Started",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/getting-started.md",
+          "imgs": 6,
+          "text": "introduction/getting-started.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "neu-ban-la-designer",
+          "text": "Nếu bạn là designer"
+        },
+        {
+          "id": "neu-ban-la-developer",
+          "text": "Nếu bạn là developer"
+        },
+        {
+          "id": "neu-ban-review-san-pham",
+          "text": "Nếu bạn review sản phẩm"
+        },
+        {
+          "id": "neu-ban-lam-viec-voi-ai",
+          "text": "Nếu bạn làm việc với AI"
+        },
+        {
+          "id": "neu-ban-lam-viec-voi-ai-1",
+          "text": "Nếu bạn làm việc với AI"
+        },
+        {
+          "id": "doc-tiep",
+          "text": "Đọc tiếp"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/ai-agents/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "AI Agents",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/ai-agents.md",
+          "imgs": 6,
+          "text": "introduction/ai-agents.mdMở file Markdown gốc của trang này."
+        },
+        {
+          "href": "/source/AGENTS.md",
+          "imgs": 6,
+          "text": "AGENTS.mdĐiểm vào duy nhất: việc nào đọc file nào, cấu trúc, quyết định đã chốt, lệnh và quy tắc Figma chỉ đọc."
+        },
+        {
+          "href": "/source/SDS-docs/content/rules/SDS-rules.md",
+          "imgs": 6,
+          "text": "SDS-docs/content/rules/SDS-rules.mdQuy tắc về nguồn, Figma, token và website."
+        },
+        {
+          "href": "/source/SDS-docs/content/guides/workspace-guide.md",
+          "imgs": 6,
+          "text": "SDS-docs/content/guides/workspace-guide.mdCấu trúc thư mục, quy trình và lệnh kiểm tra."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-ai-usage-title",
+          "text": "Cách sử dụng"
+        },
+        {
+          "id": "giao-mot-task",
+          "text": "Giao một task"
+        },
+        {
+          "id": "chon-huong-dan",
+          "text": "Chọn hướng dẫn"
+        },
+        {
+          "id": "prompt-mau",
+          "text": "Prompt mẫu"
+        },
+        {
+          "id": "kiem-tra-ket-qua",
+          "text": "Kiểm tra kết quả"
+        },
+        {
+          "id": "bat-dau-o-day",
+          "text": "Bắt đầu ở đây"
+        },
+        {
+          "id": "lam-viec-qua-agent-core",
+          "text": "Làm việc qua Agent Core"
+        },
+        {
+          "id": "file-nao-lam-viec-gi",
+          "text": "File nào làm việc gì?"
+        },
+        {
+          "id": "chon-dung-skill-theo-task",
+          "text": "Chọn đúng skill theo task"
+        },
+        {
+          "id": "mot-task-di-qua-nhung-buoc-nao",
+          "text": "Một task đi qua những bước nào?"
+        },
+        {
+          "id": "quy-trinh-cu-the-cho-tung-viec-thuong-gap",
+          "text": "Quy trình cụ thể cho từng việc thường gặp"
+        },
+        {
+          "id": "khi-folder-thay-doi-website-duoc-dong-bo-the-nao",
+          "text": "Khi folder thay đổi, website được đồng bộ thế nào?"
+        },
+        {
+          "id": "prompt-co-the-dung-ngay",
+          "text": "Prompt có thể dùng ngay"
+        },
+        {
+          "id": "chay-va-kiem-tra-website",
+          "text": "Chạy và kiểm tra website"
+        },
+        {
+          "id": "kiem-tra-ket-qua-ai-agent-truoc-khi-chap-nhan",
+          "text": "Kiểm tra kết quả AI agent trước khi chấp nhận"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/faq/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "FAQ",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/faq.md",
+          "imgs": 6,
+          "text": "introduction/faq.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "smartads-va-sds-co-quan-he-nhu-the-nao",
+          "text": "SmartAds và SDS có quan hệ như thế nào?"
+        },
+        {
+          "id": "da-co-thu-vien-code-chua",
+          "text": "Đã có thư viện code chưa?"
+        },
+        {
+          "id": "code-component-dung-gi",
+          "text": "Code component dùng gì?"
+        },
+        {
+          "id": "them-bai-cho-mot-muc-sidebar-nhu-the-nao",
+          "text": "Thêm bài cho một mục sidebar như thế nào?"
+        },
+        {
+          "id": "tra-gia-tri-o-dau",
+          "text": "Tra giá trị ở đâu?"
+        },
+        {
+          "id": "tim-va-dung-icon-smartads-o-dau",
+          "text": "Tìm và dùng icon SmartAds ở đâu?"
+        },
+        {
+          "id": "ten-viet-tat-va-tien-to-css-la-gi",
+          "text": "Tên viết tắt và tiền tố CSS là gì?"
+        },
+        {
+          "id": "ban-nhap-co-nghia-la-gi",
+          "text": "Bản nháp có nghĩa là gì?"
+        },
+        {
+          "id": "khi-figma-va-tai-lieu-khac-nhau-thi-lam-gi",
+          "text": "Khi Figma và tài liệu khác nhau thì làm gì?"
+        },
+        {
+          "id": "co-can-goi-nhieu-agent-de-su-dung-sds-khong",
+          "text": "Có cần gọi nhiều agent để sử dụng SDS không?"
+        },
+        {
+          "id": "khi-quy-tac-hoac-file-trong-du-an-thay-doi-website-docs-co-tu-cap-nhat-khong",
+          "text": "Khi quy tắc hoặc file trong dự án thay đổi, website docs có tự cập nhật không?"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/glossary/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Glossary",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/glossary.md",
+          "imgs": 6,
+          "text": "introduction/glossary.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "cach-tra-cuu",
+          "text": "Cách tra cứu"
+        },
+        {
+          "id": "product-design-va-nghien-cuu",
+          "text": "Product Design và nghiên cứu"
+        },
+        {
+          "id": "cau-truc-va-dau-ra-thiet-ke",
+          "text": "Cấu trúc và đầu ra thiết kế"
+        },
+        {
+          "id": "design-system-va-component",
+          "text": "Design System và component"
+        },
+        {
+          "id": "token-va-du-lieu-figma",
+          "text": "Token và dữ liệu Figma"
+        },
+        {
+          "id": "naming-va-anh-xa-sang-code",
+          "text": "Naming và ánh xạ sang code"
+        },
+        {
+          "id": "layout-chu-va-accessibility",
+          "text": "Layout, chữ và accessibility"
+        },
+        {
+          "id": "ban-giao-va-quan-tri-sds",
+          "text": "Bàn giao và quản trị SDS"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/resource/figma/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Figma files",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/resource/figma.md",
+          "imgs": 6,
+          "text": "resource/figma.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/colors/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Colors",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/sds-color.md",
+          "imgs": 6,
+          "text": "foundation/sds-color.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-color-studio-title",
+          "text": "Bảng màu SmartAds"
+        },
+        {
+          "id": "_R_dpjav5ubtb_-title",
+          "text": "Tra cứu Color Alias · Light"
+        },
+        {
+          "id": "pham-vi-va-trang-thai",
+          "text": "Phạm vi và trạng thái"
+        },
+        {
+          "id": "cach-chon-mau-khi-thiet-ke-va-lap-trinh",
+          "text": "Cách chọn màu khi thiết kế và lập trình"
+        },
+        {
+          "id": "mau-thuong-hieu-va-trang-thai-chinh",
+          "text": "Màu thương hiệu và trạng thái chính"
+        },
+        {
+          "id": "nen-chu-va-duong-vien-theo-vai-tro",
+          "text": "Nền, chữ và đường viền theo vai trò"
+        },
+        {
+          "id": "contrast-va-kha-nang-doc",
+          "text": "Contrast và khả năng đọc"
+        },
+        {
+          "id": "gradient",
+          "text": "Gradient"
+        },
+        {
+          "id": "danh-muc-mau-goc",
+          "text": "Danh mục màu gốc"
+        },
+        {
+          "id": "danh-muc-alias-trong-snapshot-figma",
+          "text": "Danh mục Alias trong snapshot Figma"
+        },
+        {
+          "id": "diem-can-review",
+          "text": "Điểm cần review"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/typography/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Typography",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/typography.md",
+          "imgs": 6,
+          "text": "foundation/typography.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "wf-catalog-title",
+          "text": "Catalog 77 specimen"
+        },
+        {
+          "id": "wf-fonts-title",
+          "text": "Font trong snapshot"
+        },
+        {
+          "id": "wf-choose-title",
+          "text": "Chọn từ style trên node"
+        },
+        {
+          "id": "wf-styles-title",
+          "text": "Text styles và binding"
+        },
+        {
+          "id": "wf-code-title",
+          "text": "Dùng trong code"
+        },
+        {
+          "id": "_R_tpjav5ubtb_-title",
+          "text": "Tra cứu Text variables"
+        },
+        {
+          "id": "wf-sizes-title",
+          "text": "Text variables và font size"
+        },
+        {
+          "id": "wf-review-title",
+          "text": "Điểm cần review"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/spacing/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Spacing",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/spacing.md",
+          "imgs": 6,
+          "text": "foundation/spacing.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-spacing-overview-title",
+          "text": "Tra cứu khoảng cách trước khi triển khai"
+        },
+        {
+          "id": "sa-spacing-scale-title",
+          "text": "Spacing scale"
+        },
+        {
+          "id": "sa-spacing-rule-title",
+          "text": "Luôn đọc được cả px và rem"
+        },
+        {
+          "id": "_R_ppjav5ubtb_-title",
+          "text": "Tra cứu spacing Figma"
+        },
+        {
+          "id": "sa-spacing-exceptions-title",
+          "text": "Giá trị Figma ngoài bảng chính"
+        },
+        {
+          "id": "sa-spacing-application-title",
+          "text": "Khoảng cách trong Table Cell"
+        },
+        {
+          "id": "sa-spacing-implementation-title",
+          "text": "Dùng trong code"
+        },
+        {
+          "id": "sa-spacing-source-title",
+          "text": "Nguồn và giới hạn"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/layout/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Layout",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/layout.md",
+          "imgs": 6,
+          "text": "foundation/layout.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "pham-vi-va-muc-do-xac-minh",
+          "text": "Phạm vi và mức độ xác minh"
+        },
+        {
+          "id": "khung-trang-va-viewport-tham-chieu",
+          "text": "Khung trang và viewport tham chiếu"
+        },
+        {
+          "id": "luoi-cot-trong-grid-body-layout",
+          "text": "Lưới cột trong Grid/Body Layout"
+        },
+        {
+          "id": "viewport-mau-khong-phai-breakpoint-css",
+          "text": "Viewport mẫu không phải breakpoint CSS"
+        },
+        {
+          "id": "drawer-ten-variant-va-kich-thuoc-do-duoc",
+          "text": "Drawer: tên variant và kích thước đo được"
+        },
+        {
+          "id": "create-campaign-cac-khung-duoc-quan-sat",
+          "text": "Create Campaign: các khung được quan sát"
+        },
+        {
+          "id": "dashboard-container-va-nhip-doc",
+          "text": "Dashboard: container và nhịp dọc"
+        },
+        {
+          "id": "phu-thuoc-component-va-token",
+          "text": "Phụ thuộc component và token"
+        },
+        {
+          "id": "can-xac-nhan-truoc-khi-phat-hanh-quy-tac-layout",
+          "text": "Cần xác nhận trước khi phát hành quy tắc Layout"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/icons/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Icons",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/icons.md",
+          "imgs": 6,
+          "text": "foundation/icons.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "danh-muc-tim-kiem-va-tai-icon",
+          "text": "Danh mục tìm kiếm và tải icon"
+        },
+        {
+          "id": "pham-vi-thu-vien",
+          "text": "Phạm vi thư viện"
+        },
+        {
+          "id": "ket-noi-thu-vien-tu-github",
+          "text": "Kết nối thư viện từ GitHub"
+        },
+        {
+          "id": "dung-trong-html",
+          "text": "Dùng trong HTML"
+        },
+        {
+          "id": "ten-asset-va-token-smartads",
+          "text": "Tên asset và token SmartAds"
+        },
+        {
+          "id": "nguyen-tac-truy-cap-va-gioi-han",
+          "text": "Nguyên tắc truy cập và giới hạn"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/logo/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Logo",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/logo.md",
+          "imgs": 6,
+          "text": "foundation/logo.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-logo-code-title",
+          "text": "Logo SmartAds · Preview / Code"
+        },
+        {
+          "id": "tong-quan",
+          "text": "Tổng quan"
+        },
+        {
+          "id": "ban-logo-smartads-day-du",
+          "text": "Bản logo SmartAds đầy đủ"
+        },
+        {
+          "id": "danh-muc-bien-the",
+          "text": "Danh mục biến thể"
+        },
+        {
+          "id": "nguon-va-gioi-han",
+          "text": "Nguồn và giới hạn"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/button/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/badge/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/card/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/input/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/dialog/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/select/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/checkbox/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Checkbox",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/components/checkbox.md",
+          "imgs": 6,
+          "text": "components/checkbox.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "playground",
+          "text": "Playground"
+        },
+        {
+          "id": "bien-the",
+          "text": "Biến thể"
+        },
+        {
+          "id": "cau-tao-token",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "id": "huong-dan-dung",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "id": "tro-nang",
+          "text": "Trợ năng"
+        },
+        {
+          "id": "trang-thai-va-nguon",
+          "text": "Trạng thái và nguồn"
+        },
+        {
+          "id": "muc-dich",
+          "text": "Mục đích"
+        },
+        {
+          "id": "hai-component-set",
+          "text": "Hai component set"
+        },
+        {
+          "id": "anatomy",
+          "text": "Anatomy"
+        },
+        {
+          "id": "primitive-checkbox",
+          "text": "primitive-checkbox"
+        },
+        {
+          "id": "input-checkbox",
+          "text": "_input-checkbox"
+        },
+        {
+          "id": "code-ban-giao",
+          "text": "Code bàn giao"
+        },
+        {
+          "id": "accessibility",
+          "text": "Accessibility"
+        },
+        {
+          "id": "bang-component-token",
+          "text": "Bảng component ↔ token"
+        },
+        {
+          "id": "kiem-tra",
+          "text": "Kiểm tra"
+        },
+        {
+          "id": "component-lien-quan-trong-figma-ngoai-2-set-cua-bai",
+          "text": "Component liên quan trong Figma (ngoài 2 set của bài)"
+        },
+        {
+          "id": "gioi-han-va-phan-chua-xac-minh",
+          "text": "Giới hạn và phần chưa xác minh"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/radio-button/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Radio Button",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/components/radio-button.md",
+          "imgs": 6,
+          "text": "components/radio-button.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "playground",
+          "text": "Playground"
+        },
+        {
+          "id": "bien-the",
+          "text": "Biến thể"
+        },
+        {
+          "id": "cau-tao-token",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "id": "huong-dan-dung",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "id": "tro-nang",
+          "text": "Trợ năng"
+        },
+        {
+          "id": "pham-vi-va-nguon",
+          "text": "Phạm vi và nguồn"
+        },
+        {
+          "id": "hai-component-set",
+          "text": "Hai component set"
+        },
+        {
+          "id": "mau-va-token-doi-chieu-live",
+          "text": "Màu và token đối chiếu live"
+        },
+        {
+          "id": "trang-thai-va-ngoai-le-giu-theo-thiet-ke",
+          "text": "Trạng thái và ngoại lệ giữ theo thiết kế"
+        },
+        {
+          "id": "trien-khai-html-css-javascript",
+          "text": "Triển khai HTML / CSS / JavaScript"
+        },
+        {
+          "id": "pham-vi-hanh-vi-va-responsive",
+          "text": "Phạm vi hành vi và responsive"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/switch/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/alert/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/avatar/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Avatar",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/components/avatar.md",
+          "imgs": 6,
+          "text": "components/avatar.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "playground",
+          "text": "Playground"
+        },
+        {
+          "id": "bien-the",
+          "text": "Biến thể"
+        },
+        {
+          "id": "cau-tao-token",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "id": "huong-dan-dung",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "id": "tro-nang",
+          "text": "Trợ năng"
+        },
+        {
+          "id": "trang-thai-va-nguon",
+          "text": "Trạng thái và nguồn"
+        },
+        {
+          "id": "muc-dich",
+          "text": "Mục đích"
+        },
+        {
+          "id": "bon-component-set",
+          "text": "Bốn component set"
+        },
+        {
+          "id": "anatomy",
+          "text": "Anatomy"
+        },
+        {
+          "id": "primitive-avatar",
+          "text": "primitive-avatar"
+        },
+        {
+          "id": "primitive-avatar-online-indicator",
+          "text": "primitive-avatar-online-indicator"
+        },
+        {
+          "id": "generic-avatar",
+          "text": "_generic-avatar"
+        },
+        {
+          "id": "avatar-group",
+          "text": "_avatar-group"
+        },
+        {
+          "id": "code-ban-giao",
+          "text": "Code bàn giao"
+        },
+        {
+          "id": "accessibility",
+          "text": "Accessibility"
+        },
+        {
+          "id": "bang-component-token",
+          "text": "Bảng component ↔ token"
+        },
+        {
+          "id": "kiem-tra",
+          "text": "Kiểm tra"
+        },
+        {
+          "id": "component-lien-quan-trong-figma-ngoai-4-set-cua-bai",
+          "text": "Component liên quan trong Figma (ngoài 4 set của bài)"
+        },
+        {
+          "id": "gioi-han-va-phan-chua-xac-minh",
+          "text": "Giới hạn và phần chưa xác minh"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/tooltips/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/patterns/forms/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/patterns/data-tables/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/patterns/navigation/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "SmartAds Design System",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/index.md",
+          "imgs": 6,
+          "text": "index.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "mot-he-thong-cho-doi-ngu-smartads",
+          "text": "Một hệ thống cho đội ngũ SmartAds"
+        },
+        {
+          "id": "bat-dau-tu-day",
+          "text": "Bắt đầu từ đây"
+        },
+        {
+          "id": "tai-lieu-hien-co",
+          "text": "Tài liệu hiện có"
+        },
+        {
+          "id": "pham-vi-hien-tai",
+          "text": "Phạm vi hiện tại"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/design-system/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Design System?",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/design-system.md",
+          "imgs": 6,
+          "text": "introduction/design-system.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sds-la-gi",
+          "text": "SDS là gì?"
+        },
+        {
+          "id": "ai-su-dung-sds",
+          "text": "Ai sử dụng SDS?"
+        },
+        {
+          "id": "cac-phan-cua-he-thong",
+          "text": "Các phần của hệ thống"
+        },
+        {
+          "id": "nguon-thiet-ke",
+          "text": "Nguồn thiết kế"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/principles/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Principles",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/principles.md",
+          "imgs": 6,
+          "text": "introduction/principles.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "giup-nguoi-dung-hieu-quyet-dinh",
+          "text": "Giúp người dùng hiểu quyết định"
+        },
+        {
+          "id": "nhat-quan-tu-thiet-ke-den-code",
+          "text": "Nhất quán từ thiết kế đến code"
+        },
+        {
+          "id": "the-hien-ro-trang-thai-va-phan-hoi",
+          "text": "Thể hiện rõ trạng thái và phản hồi"
+        },
+        {
+          "id": "phat-trien-tu-nguon-da-kiem-chung",
+          "text": "Phát triển từ nguồn đã kiểm chứng"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/getting-started/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Getting Started",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/getting-started.md",
+          "imgs": 6,
+          "text": "introduction/getting-started.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "neu-ban-la-designer",
+          "text": "Nếu bạn là designer"
+        },
+        {
+          "id": "neu-ban-la-developer",
+          "text": "Nếu bạn là developer"
+        },
+        {
+          "id": "neu-ban-review-san-pham",
+          "text": "Nếu bạn review sản phẩm"
+        },
+        {
+          "id": "neu-ban-lam-viec-voi-ai",
+          "text": "Nếu bạn làm việc với AI"
+        },
+        {
+          "id": "neu-ban-lam-viec-voi-ai-1",
+          "text": "Nếu bạn làm việc với AI"
+        },
+        {
+          "id": "doc-tiep",
+          "text": "Đọc tiếp"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/ai-agents/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "AI Agents",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/ai-agents.md",
+          "imgs": 6,
+          "text": "introduction/ai-agents.mdMở file Markdown gốc của trang này."
+        },
+        {
+          "href": "/source/AGENTS.md",
+          "imgs": 6,
+          "text": "AGENTS.mdĐiểm vào duy nhất: việc nào đọc file nào, cấu trúc, quyết định đã chốt, lệnh và quy tắc Figma chỉ đọc."
+        },
+        {
+          "href": "/source/SDS-docs/content/rules/SDS-rules.md",
+          "imgs": 6,
+          "text": "SDS-docs/content/rules/SDS-rules.mdQuy tắc về nguồn, Figma, token và website."
+        },
+        {
+          "href": "/source/SDS-docs/content/guides/workspace-guide.md",
+          "imgs": 6,
+          "text": "SDS-docs/content/guides/workspace-guide.mdCấu trúc thư mục, quy trình và lệnh kiểm tra."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-ai-usage-title",
+          "text": "Cách sử dụng"
+        },
+        {
+          "id": "giao-mot-task",
+          "text": "Giao một task"
+        },
+        {
+          "id": "chon-huong-dan",
+          "text": "Chọn hướng dẫn"
+        },
+        {
+          "id": "prompt-mau",
+          "text": "Prompt mẫu"
+        },
+        {
+          "id": "kiem-tra-ket-qua",
+          "text": "Kiểm tra kết quả"
+        },
+        {
+          "id": "bat-dau-o-day",
+          "text": "Bắt đầu ở đây"
+        },
+        {
+          "id": "lam-viec-qua-agent-core",
+          "text": "Làm việc qua Agent Core"
+        },
+        {
+          "id": "file-nao-lam-viec-gi",
+          "text": "File nào làm việc gì?"
+        },
+        {
+          "id": "chon-dung-skill-theo-task",
+          "text": "Chọn đúng skill theo task"
+        },
+        {
+          "id": "mot-task-di-qua-nhung-buoc-nao",
+          "text": "Một task đi qua những bước nào?"
+        },
+        {
+          "id": "quy-trinh-cu-the-cho-tung-viec-thuong-gap",
+          "text": "Quy trình cụ thể cho từng việc thường gặp"
+        },
+        {
+          "id": "khi-folder-thay-doi-website-duoc-dong-bo-the-nao",
+          "text": "Khi folder thay đổi, website được đồng bộ thế nào?"
+        },
+        {
+          "id": "prompt-co-the-dung-ngay",
+          "text": "Prompt có thể dùng ngay"
+        },
+        {
+          "id": "chay-va-kiem-tra-website",
+          "text": "Chạy và kiểm tra website"
+        },
+        {
+          "id": "kiem-tra-ket-qua-ai-agent-truoc-khi-chap-nhan",
+          "text": "Kiểm tra kết quả AI agent trước khi chấp nhận"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/faq/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "FAQ",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/faq.md",
+          "imgs": 6,
+          "text": "introduction/faq.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "smartads-va-sds-co-quan-he-nhu-the-nao",
+          "text": "SmartAds và SDS có quan hệ như thế nào?"
+        },
+        {
+          "id": "da-co-thu-vien-code-chua",
+          "text": "Đã có thư viện code chưa?"
+        },
+        {
+          "id": "code-component-dung-gi",
+          "text": "Code component dùng gì?"
+        },
+        {
+          "id": "them-bai-cho-mot-muc-sidebar-nhu-the-nao",
+          "text": "Thêm bài cho một mục sidebar như thế nào?"
+        },
+        {
+          "id": "tra-gia-tri-o-dau",
+          "text": "Tra giá trị ở đâu?"
+        },
+        {
+          "id": "tim-va-dung-icon-smartads-o-dau",
+          "text": "Tìm và dùng icon SmartAds ở đâu?"
+        },
+        {
+          "id": "ten-viet-tat-va-tien-to-css-la-gi",
+          "text": "Tên viết tắt và tiền tố CSS là gì?"
+        },
+        {
+          "id": "ban-nhap-co-nghia-la-gi",
+          "text": "Bản nháp có nghĩa là gì?"
+        },
+        {
+          "id": "khi-figma-va-tai-lieu-khac-nhau-thi-lam-gi",
+          "text": "Khi Figma và tài liệu khác nhau thì làm gì?"
+        },
+        {
+          "id": "co-can-goi-nhieu-agent-de-su-dung-sds-khong",
+          "text": "Có cần gọi nhiều agent để sử dụng SDS không?"
+        },
+        {
+          "id": "khi-quy-tac-hoac-file-trong-du-an-thay-doi-website-docs-co-tu-cap-nhat-khong",
+          "text": "Khi quy tắc hoặc file trong dự án thay đổi, website docs có tự cập nhật không?"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/glossary/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Glossary",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/glossary.md",
+          "imgs": 6,
+          "text": "introduction/glossary.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "cach-tra-cuu",
+          "text": "Cách tra cứu"
+        },
+        {
+          "id": "product-design-va-nghien-cuu",
+          "text": "Product Design và nghiên cứu"
+        },
+        {
+          "id": "cau-truc-va-dau-ra-thiet-ke",
+          "text": "Cấu trúc và đầu ra thiết kế"
+        },
+        {
+          "id": "design-system-va-component",
+          "text": "Design System và component"
+        },
+        {
+          "id": "token-va-du-lieu-figma",
+          "text": "Token và dữ liệu Figma"
+        },
+        {
+          "id": "naming-va-anh-xa-sang-code",
+          "text": "Naming và ánh xạ sang code"
+        },
+        {
+          "id": "layout-chu-va-accessibility",
+          "text": "Layout, chữ và accessibility"
+        },
+        {
+          "id": "ban-giao-va-quan-tri-sds",
+          "text": "Bàn giao và quản trị SDS"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/resource/figma/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Figma files",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/resource/figma.md",
+          "imgs": 6,
+          "text": "resource/figma.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/colors/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Colors",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/sds-color.md",
+          "imgs": 6,
+          "text": "foundation/sds-color.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-color-studio-title",
+          "text": "Bảng màu SmartAds"
+        },
+        {
+          "id": "_R_dpjav5ubtb_-title",
+          "text": "Tra cứu Color Alias · Light"
+        },
+        {
+          "id": "pham-vi-va-trang-thai",
+          "text": "Phạm vi và trạng thái"
+        },
+        {
+          "id": "cach-chon-mau-khi-thiet-ke-va-lap-trinh",
+          "text": "Cách chọn màu khi thiết kế và lập trình"
+        },
+        {
+          "id": "mau-thuong-hieu-va-trang-thai-chinh",
+          "text": "Màu thương hiệu và trạng thái chính"
+        },
+        {
+          "id": "nen-chu-va-duong-vien-theo-vai-tro",
+          "text": "Nền, chữ và đường viền theo vai trò"
+        },
+        {
+          "id": "contrast-va-kha-nang-doc",
+          "text": "Contrast và khả năng đọc"
+        },
+        {
+          "id": "gradient",
+          "text": "Gradient"
+        },
+        {
+          "id": "danh-muc-mau-goc",
+          "text": "Danh mục màu gốc"
+        },
+        {
+          "id": "danh-muc-alias-trong-snapshot-figma",
+          "text": "Danh mục Alias trong snapshot Figma"
+        },
+        {
+          "id": "diem-can-review",
+          "text": "Điểm cần review"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/typography/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Typography",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/typography.md",
+          "imgs": 6,
+          "text": "foundation/typography.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "wf-catalog-title",
+          "text": "Catalog 77 specimen"
+        },
+        {
+          "id": "wf-fonts-title",
+          "text": "Font trong snapshot"
+        },
+        {
+          "id": "wf-choose-title",
+          "text": "Chọn từ style trên node"
+        },
+        {
+          "id": "wf-styles-title",
+          "text": "Text styles và binding"
+        },
+        {
+          "id": "wf-code-title",
+          "text": "Dùng trong code"
+        },
+        {
+          "id": "_R_tpjav5ubtb_-title",
+          "text": "Tra cứu Text variables"
+        },
+        {
+          "id": "wf-sizes-title",
+          "text": "Text variables và font size"
+        },
+        {
+          "id": "wf-review-title",
+          "text": "Điểm cần review"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/spacing/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Spacing",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/spacing.md",
+          "imgs": 6,
+          "text": "foundation/spacing.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-spacing-overview-title",
+          "text": "Tra cứu khoảng cách trước khi triển khai"
+        },
+        {
+          "id": "sa-spacing-scale-title",
+          "text": "Spacing scale"
+        },
+        {
+          "id": "sa-spacing-rule-title",
+          "text": "Luôn đọc được cả px và rem"
+        },
+        {
+          "id": "_R_ppjav5ubtb_-title",
+          "text": "Tra cứu spacing Figma"
+        },
+        {
+          "id": "sa-spacing-exceptions-title",
+          "text": "Giá trị Figma ngoài bảng chính"
+        },
+        {
+          "id": "sa-spacing-application-title",
+          "text": "Khoảng cách trong Table Cell"
+        },
+        {
+          "id": "sa-spacing-implementation-title",
+          "text": "Dùng trong code"
+        },
+        {
+          "id": "sa-spacing-source-title",
+          "text": "Nguồn và giới hạn"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/layout/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Layout",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/layout.md",
+          "imgs": 6,
+          "text": "foundation/layout.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "pham-vi-va-muc-do-xac-minh",
+          "text": "Phạm vi và mức độ xác minh"
+        },
+        {
+          "id": "khung-trang-va-viewport-tham-chieu",
+          "text": "Khung trang và viewport tham chiếu"
+        },
+        {
+          "id": "luoi-cot-trong-grid-body-layout",
+          "text": "Lưới cột trong Grid/Body Layout"
+        },
+        {
+          "id": "viewport-mau-khong-phai-breakpoint-css",
+          "text": "Viewport mẫu không phải breakpoint CSS"
+        },
+        {
+          "id": "drawer-ten-variant-va-kich-thuoc-do-duoc",
+          "text": "Drawer: tên variant và kích thước đo được"
+        },
+        {
+          "id": "create-campaign-cac-khung-duoc-quan-sat",
+          "text": "Create Campaign: các khung được quan sát"
+        },
+        {
+          "id": "dashboard-container-va-nhip-doc",
+          "text": "Dashboard: container và nhịp dọc"
+        },
+        {
+          "id": "phu-thuoc-component-va-token",
+          "text": "Phụ thuộc component và token"
+        },
+        {
+          "id": "can-xac-nhan-truoc-khi-phat-hanh-quy-tac-layout",
+          "text": "Cần xác nhận trước khi phát hành quy tắc Layout"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/icons/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Icons",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/icons.md",
+          "imgs": 6,
+          "text": "foundation/icons.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "danh-muc-tim-kiem-va-tai-icon",
+          "text": "Danh mục tìm kiếm và tải icon"
+        },
+        {
+          "id": "pham-vi-thu-vien",
+          "text": "Phạm vi thư viện"
+        },
+        {
+          "id": "ket-noi-thu-vien-tu-github",
+          "text": "Kết nối thư viện từ GitHub"
+        },
+        {
+          "id": "dung-trong-html",
+          "text": "Dùng trong HTML"
+        },
+        {
+          "id": "ten-asset-va-token-smartads",
+          "text": "Tên asset và token SmartAds"
+        },
+        {
+          "id": "nguyen-tac-truy-cap-va-gioi-han",
+          "text": "Nguyên tắc truy cập và giới hạn"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/logo/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Logo",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/logo.md",
+          "imgs": 6,
+          "text": "foundation/logo.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-logo-code-title",
+          "text": "Logo SmartAds · Preview / Code"
+        },
+        {
+          "id": "tong-quan",
+          "text": "Tổng quan"
+        },
+        {
+          "id": "ban-logo-smartads-day-du",
+          "text": "Bản logo SmartAds đầy đủ"
+        },
+        {
+          "id": "danh-muc-bien-the",
+          "text": "Danh mục biến thể"
+        },
+        {
+          "id": "nguon-va-gioi-han",
+          "text": "Nguồn và giới hạn"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/button/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/badge/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/card/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/input/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/dialog/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/select/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/checkbox/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Checkbox",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/components/checkbox.md",
+          "imgs": 6,
+          "text": "components/checkbox.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "playground",
+          "text": "Playground"
+        },
+        {
+          "id": "bien-the",
+          "text": "Biến thể"
+        },
+        {
+          "id": "cau-tao-token",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "id": "huong-dan-dung",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "id": "tro-nang",
+          "text": "Trợ năng"
+        },
+        {
+          "id": "trang-thai-va-nguon",
+          "text": "Trạng thái và nguồn"
+        },
+        {
+          "id": "muc-dich",
+          "text": "Mục đích"
+        },
+        {
+          "id": "hai-component-set",
+          "text": "Hai component set"
+        },
+        {
+          "id": "anatomy",
+          "text": "Anatomy"
+        },
+        {
+          "id": "primitive-checkbox",
+          "text": "primitive-checkbox"
+        },
+        {
+          "id": "input-checkbox",
+          "text": "_input-checkbox"
+        },
+        {
+          "id": "code-ban-giao",
+          "text": "Code bàn giao"
+        },
+        {
+          "id": "accessibility",
+          "text": "Accessibility"
+        },
+        {
+          "id": "bang-component-token",
+          "text": "Bảng component ↔ token"
+        },
+        {
+          "id": "kiem-tra",
+          "text": "Kiểm tra"
+        },
+        {
+          "id": "component-lien-quan-trong-figma-ngoai-2-set-cua-bai",
+          "text": "Component liên quan trong Figma (ngoài 2 set của bài)"
+        },
+        {
+          "id": "gioi-han-va-phan-chua-xac-minh",
+          "text": "Giới hạn và phần chưa xác minh"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/radio-button/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Radio Button",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/components/radio-button.md",
+          "imgs": 6,
+          "text": "components/radio-button.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "playground",
+          "text": "Playground"
+        },
+        {
+          "id": "bien-the",
+          "text": "Biến thể"
+        },
+        {
+          "id": "cau-tao-token",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "id": "huong-dan-dung",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "id": "tro-nang",
+          "text": "Trợ năng"
+        },
+        {
+          "id": "pham-vi-va-nguon",
+          "text": "Phạm vi và nguồn"
+        },
+        {
+          "id": "hai-component-set",
+          "text": "Hai component set"
+        },
+        {
+          "id": "mau-va-token-doi-chieu-live",
+          "text": "Màu và token đối chiếu live"
+        },
+        {
+          "id": "trang-thai-va-ngoai-le-giu-theo-thiet-ke",
+          "text": "Trạng thái và ngoại lệ giữ theo thiết kế"
+        },
+        {
+          "id": "trien-khai-html-css-javascript",
+          "text": "Triển khai HTML / CSS / JavaScript"
+        },
+        {
+          "id": "pham-vi-hanh-vi-va-responsive",
+          "text": "Phạm vi hành vi và responsive"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/switch/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/alert/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/avatar/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Avatar",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/components/avatar.md",
+          "imgs": 6,
+          "text": "components/avatar.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "playground",
+          "text": "Playground"
+        },
+        {
+          "id": "bien-the",
+          "text": "Biến thể"
+        },
+        {
+          "id": "cau-tao-token",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "id": "huong-dan-dung",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "id": "tro-nang",
+          "text": "Trợ năng"
+        },
+        {
+          "id": "trang-thai-va-nguon",
+          "text": "Trạng thái và nguồn"
+        },
+        {
+          "id": "muc-dich",
+          "text": "Mục đích"
+        },
+        {
+          "id": "bon-component-set",
+          "text": "Bốn component set"
+        },
+        {
+          "id": "anatomy",
+          "text": "Anatomy"
+        },
+        {
+          "id": "primitive-avatar",
+          "text": "primitive-avatar"
+        },
+        {
+          "id": "primitive-avatar-online-indicator",
+          "text": "primitive-avatar-online-indicator"
+        },
+        {
+          "id": "generic-avatar",
+          "text": "_generic-avatar"
+        },
+        {
+          "id": "avatar-group",
+          "text": "_avatar-group"
+        },
+        {
+          "id": "code-ban-giao",
+          "text": "Code bàn giao"
+        },
+        {
+          "id": "accessibility",
+          "text": "Accessibility"
+        },
+        {
+          "id": "bang-component-token",
+          "text": "Bảng component ↔ token"
+        },
+        {
+          "id": "kiem-tra",
+          "text": "Kiểm tra"
+        },
+        {
+          "id": "component-lien-quan-trong-figma-ngoai-4-set-cua-bai",
+          "text": "Component liên quan trong Figma (ngoài 4 set của bài)"
+        },
+        {
+          "id": "gioi-han-va-phan-chua-xac-minh",
+          "text": "Giới hạn và phần chưa xác minh"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/tooltips/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/patterns/forms/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/patterns/data-tables/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/patterns/navigation/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "SmartAds Design System",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/index.md",
+          "imgs": 6,
+          "text": "index.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "mot-he-thong-cho-doi-ngu-smartads",
+          "text": "Một hệ thống cho đội ngũ SmartAds"
+        },
+        {
+          "id": "bat-dau-tu-day",
+          "text": "Bắt đầu từ đây"
+        },
+        {
+          "id": "tai-lieu-hien-co",
+          "text": "Tài liệu hiện có"
+        },
+        {
+          "id": "pham-vi-hien-tai",
+          "text": "Phạm vi hiện tại"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/design-system/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Design System?",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/design-system.md",
+          "imgs": 6,
+          "text": "introduction/design-system.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sds-la-gi",
+          "text": "SDS là gì?"
+        },
+        {
+          "id": "ai-su-dung-sds",
+          "text": "Ai sử dụng SDS?"
+        },
+        {
+          "id": "cac-phan-cua-he-thong",
+          "text": "Các phần của hệ thống"
+        },
+        {
+          "id": "nguon-thiet-ke",
+          "text": "Nguồn thiết kế"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/principles/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Principles",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/principles.md",
+          "imgs": 6,
+          "text": "introduction/principles.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "giup-nguoi-dung-hieu-quyet-dinh",
+          "text": "Giúp người dùng hiểu quyết định"
+        },
+        {
+          "id": "nhat-quan-tu-thiet-ke-den-code",
+          "text": "Nhất quán từ thiết kế đến code"
+        },
+        {
+          "id": "the-hien-ro-trang-thai-va-phan-hoi",
+          "text": "Thể hiện rõ trạng thái và phản hồi"
+        },
+        {
+          "id": "phat-trien-tu-nguon-da-kiem-chung",
+          "text": "Phát triển từ nguồn đã kiểm chứng"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/getting-started/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Getting Started",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/getting-started.md",
+          "imgs": 6,
+          "text": "introduction/getting-started.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "neu-ban-la-designer",
+          "text": "Nếu bạn là designer"
+        },
+        {
+          "id": "neu-ban-la-developer",
+          "text": "Nếu bạn là developer"
+        },
+        {
+          "id": "neu-ban-review-san-pham",
+          "text": "Nếu bạn review sản phẩm"
+        },
+        {
+          "id": "neu-ban-lam-viec-voi-ai",
+          "text": "Nếu bạn làm việc với AI"
+        },
+        {
+          "id": "neu-ban-lam-viec-voi-ai-1",
+          "text": "Nếu bạn làm việc với AI"
+        },
+        {
+          "id": "doc-tiep",
+          "text": "Đọc tiếp"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/ai-agents/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "AI Agents",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/ai-agents.md",
+          "imgs": 6,
+          "text": "introduction/ai-agents.mdMở file Markdown gốc của trang này."
+        },
+        {
+          "href": "/source/AGENTS.md",
+          "imgs": 6,
+          "text": "AGENTS.mdĐiểm vào duy nhất: việc nào đọc file nào, cấu trúc, quyết định đã chốt, lệnh và quy tắc Figma chỉ đọc."
+        },
+        {
+          "href": "/source/SDS-docs/content/rules/SDS-rules.md",
+          "imgs": 6,
+          "text": "SDS-docs/content/rules/SDS-rules.mdQuy tắc về nguồn, Figma, token và website."
+        },
+        {
+          "href": "/source/SDS-docs/content/guides/workspace-guide.md",
+          "imgs": 6,
+          "text": "SDS-docs/content/guides/workspace-guide.mdCấu trúc thư mục, quy trình và lệnh kiểm tra."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-ai-usage-title",
+          "text": "Cách sử dụng"
+        },
+        {
+          "id": "giao-mot-task",
+          "text": "Giao một task"
+        },
+        {
+          "id": "chon-huong-dan",
+          "text": "Chọn hướng dẫn"
+        },
+        {
+          "id": "prompt-mau",
+          "text": "Prompt mẫu"
+        },
+        {
+          "id": "kiem-tra-ket-qua",
+          "text": "Kiểm tra kết quả"
+        },
+        {
+          "id": "bat-dau-o-day",
+          "text": "Bắt đầu ở đây"
+        },
+        {
+          "id": "lam-viec-qua-agent-core",
+          "text": "Làm việc qua Agent Core"
+        },
+        {
+          "id": "file-nao-lam-viec-gi",
+          "text": "File nào làm việc gì?"
+        },
+        {
+          "id": "chon-dung-skill-theo-task",
+          "text": "Chọn đúng skill theo task"
+        },
+        {
+          "id": "mot-task-di-qua-nhung-buoc-nao",
+          "text": "Một task đi qua những bước nào?"
+        },
+        {
+          "id": "quy-trinh-cu-the-cho-tung-viec-thuong-gap",
+          "text": "Quy trình cụ thể cho từng việc thường gặp"
+        },
+        {
+          "id": "khi-folder-thay-doi-website-duoc-dong-bo-the-nao",
+          "text": "Khi folder thay đổi, website được đồng bộ thế nào?"
+        },
+        {
+          "id": "prompt-co-the-dung-ngay",
+          "text": "Prompt có thể dùng ngay"
+        },
+        {
+          "id": "chay-va-kiem-tra-website",
+          "text": "Chạy và kiểm tra website"
+        },
+        {
+          "id": "kiem-tra-ket-qua-ai-agent-truoc-khi-chap-nhan",
+          "text": "Kiểm tra kết quả AI agent trước khi chấp nhận"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/faq/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "FAQ",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/faq.md",
+          "imgs": 6,
+          "text": "introduction/faq.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "smartads-va-sds-co-quan-he-nhu-the-nao",
+          "text": "SmartAds và SDS có quan hệ như thế nào?"
+        },
+        {
+          "id": "da-co-thu-vien-code-chua",
+          "text": "Đã có thư viện code chưa?"
+        },
+        {
+          "id": "code-component-dung-gi",
+          "text": "Code component dùng gì?"
+        },
+        {
+          "id": "them-bai-cho-mot-muc-sidebar-nhu-the-nao",
+          "text": "Thêm bài cho một mục sidebar như thế nào?"
+        },
+        {
+          "id": "tra-gia-tri-o-dau",
+          "text": "Tra giá trị ở đâu?"
+        },
+        {
+          "id": "tim-va-dung-icon-smartads-o-dau",
+          "text": "Tìm và dùng icon SmartAds ở đâu?"
+        },
+        {
+          "id": "ten-viet-tat-va-tien-to-css-la-gi",
+          "text": "Tên viết tắt và tiền tố CSS là gì?"
+        },
+        {
+          "id": "ban-nhap-co-nghia-la-gi",
+          "text": "Bản nháp có nghĩa là gì?"
+        },
+        {
+          "id": "khi-figma-va-tai-lieu-khac-nhau-thi-lam-gi",
+          "text": "Khi Figma và tài liệu khác nhau thì làm gì?"
+        },
+        {
+          "id": "co-can-goi-nhieu-agent-de-su-dung-sds-khong",
+          "text": "Có cần gọi nhiều agent để sử dụng SDS không?"
+        },
+        {
+          "id": "khi-quy-tac-hoac-file-trong-du-an-thay-doi-website-docs-co-tu-cap-nhat-khong",
+          "text": "Khi quy tắc hoặc file trong dự án thay đổi, website docs có tự cập nhật không?"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/glossary/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Glossary",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/glossary.md",
+          "imgs": 6,
+          "text": "introduction/glossary.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "cach-tra-cuu",
+          "text": "Cách tra cứu"
+        },
+        {
+          "id": "product-design-va-nghien-cuu",
+          "text": "Product Design và nghiên cứu"
+        },
+        {
+          "id": "cau-truc-va-dau-ra-thiet-ke",
+          "text": "Cấu trúc và đầu ra thiết kế"
+        },
+        {
+          "id": "design-system-va-component",
+          "text": "Design System và component"
+        },
+        {
+          "id": "token-va-du-lieu-figma",
+          "text": "Token và dữ liệu Figma"
+        },
+        {
+          "id": "naming-va-anh-xa-sang-code",
+          "text": "Naming và ánh xạ sang code"
+        },
+        {
+          "id": "layout-chu-va-accessibility",
+          "text": "Layout, chữ và accessibility"
+        },
+        {
+          "id": "ban-giao-va-quan-tri-sds",
+          "text": "Bàn giao và quản trị SDS"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/resource/figma/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Figma files",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/resource/figma.md",
+          "imgs": 6,
+          "text": "resource/figma.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/colors/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Colors",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/sds-color.md",
+          "imgs": 6,
+          "text": "foundation/sds-color.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-color-studio-title",
+          "text": "Bảng màu SmartAds"
+        },
+        {
+          "id": "_R_dpjav5ubtb_-title",
+          "text": "Tra cứu Color Alias · Light"
+        },
+        {
+          "id": "pham-vi-va-trang-thai",
+          "text": "Phạm vi và trạng thái"
+        },
+        {
+          "id": "cach-chon-mau-khi-thiet-ke-va-lap-trinh",
+          "text": "Cách chọn màu khi thiết kế và lập trình"
+        },
+        {
+          "id": "mau-thuong-hieu-va-trang-thai-chinh",
+          "text": "Màu thương hiệu và trạng thái chính"
+        },
+        {
+          "id": "nen-chu-va-duong-vien-theo-vai-tro",
+          "text": "Nền, chữ và đường viền theo vai trò"
+        },
+        {
+          "id": "contrast-va-kha-nang-doc",
+          "text": "Contrast và khả năng đọc"
+        },
+        {
+          "id": "gradient",
+          "text": "Gradient"
+        },
+        {
+          "id": "danh-muc-mau-goc",
+          "text": "Danh mục màu gốc"
+        },
+        {
+          "id": "danh-muc-alias-trong-snapshot-figma",
+          "text": "Danh mục Alias trong snapshot Figma"
+        },
+        {
+          "id": "diem-can-review",
+          "text": "Điểm cần review"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/typography/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Typography",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/typography.md",
+          "imgs": 6,
+          "text": "foundation/typography.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "wf-catalog-title",
+          "text": "Catalog 77 specimen"
+        },
+        {
+          "id": "wf-fonts-title",
+          "text": "Font trong snapshot"
+        },
+        {
+          "id": "wf-choose-title",
+          "text": "Chọn từ style trên node"
+        },
+        {
+          "id": "wf-styles-title",
+          "text": "Text styles và binding"
+        },
+        {
+          "id": "wf-code-title",
+          "text": "Dùng trong code"
+        },
+        {
+          "id": "_R_tpjav5ubtb_-title",
+          "text": "Tra cứu Text variables"
+        },
+        {
+          "id": "wf-sizes-title",
+          "text": "Text variables và font size"
+        },
+        {
+          "id": "wf-review-title",
+          "text": "Điểm cần review"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/spacing/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Spacing",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/spacing.md",
+          "imgs": 6,
+          "text": "foundation/spacing.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-spacing-overview-title",
+          "text": "Tra cứu khoảng cách trước khi triển khai"
+        },
+        {
+          "id": "sa-spacing-scale-title",
+          "text": "Spacing scale"
+        },
+        {
+          "id": "sa-spacing-rule-title",
+          "text": "Luôn đọc được cả px và rem"
+        },
+        {
+          "id": "_R_ppjav5ubtb_-title",
+          "text": "Tra cứu spacing Figma"
+        },
+        {
+          "id": "sa-spacing-exceptions-title",
+          "text": "Giá trị Figma ngoài bảng chính"
+        },
+        {
+          "id": "sa-spacing-application-title",
+          "text": "Khoảng cách trong Table Cell"
+        },
+        {
+          "id": "sa-spacing-implementation-title",
+          "text": "Dùng trong code"
+        },
+        {
+          "id": "sa-spacing-source-title",
+          "text": "Nguồn và giới hạn"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/layout/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Layout",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/layout.md",
+          "imgs": 6,
+          "text": "foundation/layout.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "pham-vi-va-muc-do-xac-minh",
+          "text": "Phạm vi và mức độ xác minh"
+        },
+        {
+          "id": "khung-trang-va-viewport-tham-chieu",
+          "text": "Khung trang và viewport tham chiếu"
+        },
+        {
+          "id": "luoi-cot-trong-grid-body-layout",
+          "text": "Lưới cột trong Grid/Body Layout"
+        },
+        {
+          "id": "viewport-mau-khong-phai-breakpoint-css",
+          "text": "Viewport mẫu không phải breakpoint CSS"
+        },
+        {
+          "id": "drawer-ten-variant-va-kich-thuoc-do-duoc",
+          "text": "Drawer: tên variant và kích thước đo được"
+        },
+        {
+          "id": "create-campaign-cac-khung-duoc-quan-sat",
+          "text": "Create Campaign: các khung được quan sát"
+        },
+        {
+          "id": "dashboard-container-va-nhip-doc",
+          "text": "Dashboard: container và nhịp dọc"
+        },
+        {
+          "id": "phu-thuoc-component-va-token",
+          "text": "Phụ thuộc component và token"
+        },
+        {
+          "id": "can-xac-nhan-truoc-khi-phat-hanh-quy-tac-layout",
+          "text": "Cần xác nhận trước khi phát hành quy tắc Layout"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/icons/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Icons",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/icons.md",
+          "imgs": 6,
+          "text": "foundation/icons.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "danh-muc-tim-kiem-va-tai-icon",
+          "text": "Danh mục tìm kiếm và tải icon"
+        },
+        {
+          "id": "pham-vi-thu-vien",
+          "text": "Phạm vi thư viện"
+        },
+        {
+          "id": "ket-noi-thu-vien-tu-github",
+          "text": "Kết nối thư viện từ GitHub"
+        },
+        {
+          "id": "dung-trong-html",
+          "text": "Dùng trong HTML"
+        },
+        {
+          "id": "ten-asset-va-token-smartads",
+          "text": "Tên asset và token SmartAds"
+        },
+        {
+          "id": "nguyen-tac-truy-cap-va-gioi-han",
+          "text": "Nguyên tắc truy cập và giới hạn"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/logo/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Logo",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/logo.md",
+          "imgs": 6,
+          "text": "foundation/logo.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-logo-code-title",
+          "text": "Logo SmartAds · Preview / Code"
+        },
+        {
+          "id": "tong-quan",
+          "text": "Tổng quan"
+        },
+        {
+          "id": "ban-logo-smartads-day-du",
+          "text": "Bản logo SmartAds đầy đủ"
+        },
+        {
+          "id": "danh-muc-bien-the",
+          "text": "Danh mục biến thể"
+        },
+        {
+          "id": "nguon-va-gioi-han",
+          "text": "Nguồn và giới hạn"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/button/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/badge/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/card/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/input/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/dialog/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/select/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/checkbox/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Checkbox",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/components/checkbox.md",
+          "imgs": 6,
+          "text": "components/checkbox.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "playground",
+          "text": "Playground"
+        },
+        {
+          "id": "bien-the",
+          "text": "Biến thể"
+        },
+        {
+          "id": "cau-tao-token",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "id": "huong-dan-dung",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "id": "tro-nang",
+          "text": "Trợ năng"
+        },
+        {
+          "id": "trang-thai-va-nguon",
+          "text": "Trạng thái và nguồn"
+        },
+        {
+          "id": "muc-dich",
+          "text": "Mục đích"
+        },
+        {
+          "id": "hai-component-set",
+          "text": "Hai component set"
+        },
+        {
+          "id": "anatomy",
+          "text": "Anatomy"
+        },
+        {
+          "id": "primitive-checkbox",
+          "text": "primitive-checkbox"
+        },
+        {
+          "id": "input-checkbox",
+          "text": "_input-checkbox"
+        },
+        {
+          "id": "code-ban-giao",
+          "text": "Code bàn giao"
+        },
+        {
+          "id": "accessibility",
+          "text": "Accessibility"
+        },
+        {
+          "id": "bang-component-token",
+          "text": "Bảng component ↔ token"
+        },
+        {
+          "id": "kiem-tra",
+          "text": "Kiểm tra"
+        },
+        {
+          "id": "component-lien-quan-trong-figma-ngoai-2-set-cua-bai",
+          "text": "Component liên quan trong Figma (ngoài 2 set của bài)"
+        },
+        {
+          "id": "gioi-han-va-phan-chua-xac-minh",
+          "text": "Giới hạn và phần chưa xác minh"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/radio-button/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Radio Button",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/components/radio-button.md",
+          "imgs": 6,
+          "text": "components/radio-button.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "playground",
+          "text": "Playground"
+        },
+        {
+          "id": "bien-the",
+          "text": "Biến thể"
+        },
+        {
+          "id": "cau-tao-token",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "id": "huong-dan-dung",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "id": "tro-nang",
+          "text": "Trợ năng"
+        },
+        {
+          "id": "pham-vi-va-nguon",
+          "text": "Phạm vi và nguồn"
+        },
+        {
+          "id": "hai-component-set",
+          "text": "Hai component set"
+        },
+        {
+          "id": "mau-va-token-doi-chieu-live",
+          "text": "Màu và token đối chiếu live"
+        },
+        {
+          "id": "trang-thai-va-ngoai-le-giu-theo-thiet-ke",
+          "text": "Trạng thái và ngoại lệ giữ theo thiết kế"
+        },
+        {
+          "id": "trien-khai-html-css-javascript",
+          "text": "Triển khai HTML / CSS / JavaScript"
+        },
+        {
+          "id": "pham-vi-hanh-vi-va-responsive",
+          "text": "Phạm vi hành vi và responsive"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/switch/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/alert/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/avatar/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 1440,
+      "h1": "Avatar",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/components/avatar.md",
+          "imgs": 6,
+          "text": "components/avatar.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "playground",
+          "text": "Playground"
+        },
+        {
+          "id": "bien-the",
+          "text": "Biến thể"
+        },
+        {
+          "id": "cau-tao-token",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "id": "huong-dan-dung",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "id": "tro-nang",
+          "text": "Trợ năng"
+        },
+        {
+          "id": "trang-thai-va-nguon",
+          "text": "Trạng thái và nguồn"
+        },
+        {
+          "id": "muc-dich",
+          "text": "Mục đích"
+        },
+        {
+          "id": "bon-component-set",
+          "text": "Bốn component set"
+        },
+        {
+          "id": "anatomy",
+          "text": "Anatomy"
+        },
+        {
+          "id": "primitive-avatar",
+          "text": "primitive-avatar"
+        },
+        {
+          "id": "primitive-avatar-online-indicator",
+          "text": "primitive-avatar-online-indicator"
+        },
+        {
+          "id": "generic-avatar",
+          "text": "_generic-avatar"
+        },
+        {
+          "id": "avatar-group",
+          "text": "_avatar-group"
+        },
+        {
+          "id": "code-ban-giao",
+          "text": "Code bàn giao"
+        },
+        {
+          "id": "accessibility",
+          "text": "Accessibility"
+        },
+        {
+          "id": "bang-component-token",
+          "text": "Bảng component ↔ token"
+        },
+        {
+          "id": "kiem-tra",
+          "text": "Kiểm tra"
+        },
+        {
+          "id": "component-lien-quan-trong-figma-ngoai-4-set-cua-bai",
+          "text": "Component liên quan trong Figma (ngoài 4 set của bài)"
+        },
+        {
+          "id": "gioi-han-va-phan-chua-xac-minh",
+          "text": "Giới hạn và phần chưa xác minh"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/tooltips/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/patterns/forms/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/patterns/data-tables/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/patterns/navigation/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 1440,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "SmartAds Design System",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/index.md",
+          "imgs": 6,
+          "text": "index.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "mot-he-thong-cho-doi-ngu-smartads",
+          "text": "Một hệ thống cho đội ngũ SmartAds"
+        },
+        {
+          "id": "bat-dau-tu-day",
+          "text": "Bắt đầu từ đây"
+        },
+        {
+          "id": "tai-lieu-hien-co",
+          "text": "Tài liệu hiện có"
+        },
+        {
+          "id": "pham-vi-hien-tai",
+          "text": "Phạm vi hiện tại"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/design-system/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Design System?",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/design-system.md",
+          "imgs": 6,
+          "text": "introduction/design-system.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sds-la-gi",
+          "text": "SDS là gì?"
+        },
+        {
+          "id": "ai-su-dung-sds",
+          "text": "Ai sử dụng SDS?"
+        },
+        {
+          "id": "cac-phan-cua-he-thong",
+          "text": "Các phần của hệ thống"
+        },
+        {
+          "id": "nguon-thiet-ke",
+          "text": "Nguồn thiết kế"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/principles/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Principles",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/principles.md",
+          "imgs": 6,
+          "text": "introduction/principles.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "giup-nguoi-dung-hieu-quyet-dinh",
+          "text": "Giúp người dùng hiểu quyết định"
+        },
+        {
+          "id": "nhat-quan-tu-thiet-ke-den-code",
+          "text": "Nhất quán từ thiết kế đến code"
+        },
+        {
+          "id": "the-hien-ro-trang-thai-va-phan-hoi",
+          "text": "Thể hiện rõ trạng thái và phản hồi"
+        },
+        {
+          "id": "phat-trien-tu-nguon-da-kiem-chung",
+          "text": "Phát triển từ nguồn đã kiểm chứng"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/getting-started/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Getting Started",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/getting-started.md",
+          "imgs": 6,
+          "text": "introduction/getting-started.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "neu-ban-la-designer",
+          "text": "Nếu bạn là designer"
+        },
+        {
+          "id": "neu-ban-la-developer",
+          "text": "Nếu bạn là developer"
+        },
+        {
+          "id": "neu-ban-review-san-pham",
+          "text": "Nếu bạn review sản phẩm"
+        },
+        {
+          "id": "neu-ban-lam-viec-voi-ai",
+          "text": "Nếu bạn làm việc với AI"
+        },
+        {
+          "id": "neu-ban-lam-viec-voi-ai-1",
+          "text": "Nếu bạn làm việc với AI"
+        },
+        {
+          "id": "doc-tiep",
+          "text": "Đọc tiếp"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/ai-agents/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "AI Agents",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/ai-agents.md",
+          "imgs": 6,
+          "text": "introduction/ai-agents.mdMở file Markdown gốc của trang này."
+        },
+        {
+          "href": "/source/AGENTS.md",
+          "imgs": 6,
+          "text": "AGENTS.mdĐiểm vào duy nhất: việc nào đọc file nào, cấu trúc, quyết định đã chốt, lệnh và quy tắc Figma chỉ đọc."
+        },
+        {
+          "href": "/source/SDS-docs/content/rules/SDS-rules.md",
+          "imgs": 6,
+          "text": "SDS-docs/content/rules/SDS-rules.mdQuy tắc về nguồn, Figma, token và website."
+        },
+        {
+          "href": "/source/SDS-docs/content/guides/workspace-guide.md",
+          "imgs": 6,
+          "text": "SDS-docs/content/guides/workspace-guide.mdCấu trúc thư mục, quy trình và lệnh kiểm tra."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-ai-usage-title",
+          "text": "Cách sử dụng"
+        },
+        {
+          "id": "giao-mot-task",
+          "text": "Giao một task"
+        },
+        {
+          "id": "chon-huong-dan",
+          "text": "Chọn hướng dẫn"
+        },
+        {
+          "id": "prompt-mau",
+          "text": "Prompt mẫu"
+        },
+        {
+          "id": "kiem-tra-ket-qua",
+          "text": "Kiểm tra kết quả"
+        },
+        {
+          "id": "bat-dau-o-day",
+          "text": "Bắt đầu ở đây"
+        },
+        {
+          "id": "lam-viec-qua-agent-core",
+          "text": "Làm việc qua Agent Core"
+        },
+        {
+          "id": "file-nao-lam-viec-gi",
+          "text": "File nào làm việc gì?"
+        },
+        {
+          "id": "chon-dung-skill-theo-task",
+          "text": "Chọn đúng skill theo task"
+        },
+        {
+          "id": "mot-task-di-qua-nhung-buoc-nao",
+          "text": "Một task đi qua những bước nào?"
+        },
+        {
+          "id": "quy-trinh-cu-the-cho-tung-viec-thuong-gap",
+          "text": "Quy trình cụ thể cho từng việc thường gặp"
+        },
+        {
+          "id": "khi-folder-thay-doi-website-duoc-dong-bo-the-nao",
+          "text": "Khi folder thay đổi, website được đồng bộ thế nào?"
+        },
+        {
+          "id": "prompt-co-the-dung-ngay",
+          "text": "Prompt có thể dùng ngay"
+        },
+        {
+          "id": "chay-va-kiem-tra-website",
+          "text": "Chạy và kiểm tra website"
+        },
+        {
+          "id": "kiem-tra-ket-qua-ai-agent-truoc-khi-chap-nhan",
+          "text": "Kiểm tra kết quả AI agent trước khi chấp nhận"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/faq/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "FAQ",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/faq.md",
+          "imgs": 6,
+          "text": "introduction/faq.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "smartads-va-sds-co-quan-he-nhu-the-nao",
+          "text": "SmartAds và SDS có quan hệ như thế nào?"
+        },
+        {
+          "id": "da-co-thu-vien-code-chua",
+          "text": "Đã có thư viện code chưa?"
+        },
+        {
+          "id": "code-component-dung-gi",
+          "text": "Code component dùng gì?"
+        },
+        {
+          "id": "them-bai-cho-mot-muc-sidebar-nhu-the-nao",
+          "text": "Thêm bài cho một mục sidebar như thế nào?"
+        },
+        {
+          "id": "tra-gia-tri-o-dau",
+          "text": "Tra giá trị ở đâu?"
+        },
+        {
+          "id": "tim-va-dung-icon-smartads-o-dau",
+          "text": "Tìm và dùng icon SmartAds ở đâu?"
+        },
+        {
+          "id": "ten-viet-tat-va-tien-to-css-la-gi",
+          "text": "Tên viết tắt và tiền tố CSS là gì?"
+        },
+        {
+          "id": "ban-nhap-co-nghia-la-gi",
+          "text": "Bản nháp có nghĩa là gì?"
+        },
+        {
+          "id": "khi-figma-va-tai-lieu-khac-nhau-thi-lam-gi",
+          "text": "Khi Figma và tài liệu khác nhau thì làm gì?"
+        },
+        {
+          "id": "co-can-goi-nhieu-agent-de-su-dung-sds-khong",
+          "text": "Có cần gọi nhiều agent để sử dụng SDS không?"
+        },
+        {
+          "id": "khi-quy-tac-hoac-file-trong-du-an-thay-doi-website-docs-co-tu-cap-nhat-khong",
+          "text": "Khi quy tắc hoặc file trong dự án thay đổi, website docs có tự cập nhật không?"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/introduction/glossary/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Glossary",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/introduction/glossary.md",
+          "imgs": 6,
+          "text": "introduction/glossary.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "cach-tra-cuu",
+          "text": "Cách tra cứu"
+        },
+        {
+          "id": "product-design-va-nghien-cuu",
+          "text": "Product Design và nghiên cứu"
+        },
+        {
+          "id": "cau-truc-va-dau-ra-thiet-ke",
+          "text": "Cấu trúc và đầu ra thiết kế"
+        },
+        {
+          "id": "design-system-va-component",
+          "text": "Design System và component"
+        },
+        {
+          "id": "token-va-du-lieu-figma",
+          "text": "Token và dữ liệu Figma"
+        },
+        {
+          "id": "naming-va-anh-xa-sang-code",
+          "text": "Naming và ánh xạ sang code"
+        },
+        {
+          "id": "layout-chu-va-accessibility",
+          "text": "Layout, chữ và accessibility"
+        },
+        {
+          "id": "ban-giao-va-quan-tri-sds",
+          "text": "Bàn giao và quản trị SDS"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/resource/figma/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Figma files",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/resource/figma.md",
+          "imgs": 6,
+          "text": "resource/figma.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/colors/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Colors",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/sds-color.md",
+          "imgs": 6,
+          "text": "foundation/sds-color.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-color-studio-title",
+          "text": "Bảng màu SmartAds"
+        },
+        {
+          "id": "_R_dpjav5ubtb_-title",
+          "text": "Tra cứu Color Alias · Light"
+        },
+        {
+          "id": "pham-vi-va-trang-thai",
+          "text": "Phạm vi và trạng thái"
+        },
+        {
+          "id": "cach-chon-mau-khi-thiet-ke-va-lap-trinh",
+          "text": "Cách chọn màu khi thiết kế và lập trình"
+        },
+        {
+          "id": "mau-thuong-hieu-va-trang-thai-chinh",
+          "text": "Màu thương hiệu và trạng thái chính"
+        },
+        {
+          "id": "nen-chu-va-duong-vien-theo-vai-tro",
+          "text": "Nền, chữ và đường viền theo vai trò"
+        },
+        {
+          "id": "contrast-va-kha-nang-doc",
+          "text": "Contrast và khả năng đọc"
+        },
+        {
+          "id": "gradient",
+          "text": "Gradient"
+        },
+        {
+          "id": "danh-muc-mau-goc",
+          "text": "Danh mục màu gốc"
+        },
+        {
+          "id": "danh-muc-alias-trong-snapshot-figma",
+          "text": "Danh mục Alias trong snapshot Figma"
+        },
+        {
+          "id": "diem-can-review",
+          "text": "Điểm cần review"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/typography/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Typography",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/typography.md",
+          "imgs": 6,
+          "text": "foundation/typography.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "wf-catalog-title",
+          "text": "Catalog 77 specimen"
+        },
+        {
+          "id": "wf-fonts-title",
+          "text": "Font trong snapshot"
+        },
+        {
+          "id": "wf-choose-title",
+          "text": "Chọn từ style trên node"
+        },
+        {
+          "id": "wf-styles-title",
+          "text": "Text styles và binding"
+        },
+        {
+          "id": "wf-code-title",
+          "text": "Dùng trong code"
+        },
+        {
+          "id": "_R_tpjav5ubtb_-title",
+          "text": "Tra cứu Text variables"
+        },
+        {
+          "id": "wf-sizes-title",
+          "text": "Text variables và font size"
+        },
+        {
+          "id": "wf-review-title",
+          "text": "Điểm cần review"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/spacing/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Spacing",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/spacing.md",
+          "imgs": 6,
+          "text": "foundation/spacing.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-spacing-overview-title",
+          "text": "Tra cứu khoảng cách trước khi triển khai"
+        },
+        {
+          "id": "sa-spacing-scale-title",
+          "text": "Spacing scale"
+        },
+        {
+          "id": "sa-spacing-rule-title",
+          "text": "Luôn đọc được cả px và rem"
+        },
+        {
+          "id": "_R_ppjav5ubtb_-title",
+          "text": "Tra cứu spacing Figma"
+        },
+        {
+          "id": "sa-spacing-exceptions-title",
+          "text": "Giá trị Figma ngoài bảng chính"
+        },
+        {
+          "id": "sa-spacing-application-title",
+          "text": "Khoảng cách trong Table Cell"
+        },
+        {
+          "id": "sa-spacing-implementation-title",
+          "text": "Dùng trong code"
+        },
+        {
+          "id": "sa-spacing-source-title",
+          "text": "Nguồn và giới hạn"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/layout/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Layout",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/layout.md",
+          "imgs": 6,
+          "text": "foundation/layout.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "pham-vi-va-muc-do-xac-minh",
+          "text": "Phạm vi và mức độ xác minh"
+        },
+        {
+          "id": "khung-trang-va-viewport-tham-chieu",
+          "text": "Khung trang và viewport tham chiếu"
+        },
+        {
+          "id": "luoi-cot-trong-grid-body-layout",
+          "text": "Lưới cột trong Grid/Body Layout"
+        },
+        {
+          "id": "viewport-mau-khong-phai-breakpoint-css",
+          "text": "Viewport mẫu không phải breakpoint CSS"
+        },
+        {
+          "id": "drawer-ten-variant-va-kich-thuoc-do-duoc",
+          "text": "Drawer: tên variant và kích thước đo được"
+        },
+        {
+          "id": "create-campaign-cac-khung-duoc-quan-sat",
+          "text": "Create Campaign: các khung được quan sát"
+        },
+        {
+          "id": "dashboard-container-va-nhip-doc",
+          "text": "Dashboard: container và nhịp dọc"
+        },
+        {
+          "id": "phu-thuoc-component-va-token",
+          "text": "Phụ thuộc component và token"
+        },
+        {
+          "id": "can-xac-nhan-truoc-khi-phat-hanh-quy-tac-layout",
+          "text": "Cần xác nhận trước khi phát hành quy tắc Layout"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/icons/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Icons",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/icons.md",
+          "imgs": 6,
+          "text": "foundation/icons.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "danh-muc-tim-kiem-va-tai-icon",
+          "text": "Danh mục tìm kiếm và tải icon"
+        },
+        {
+          "id": "pham-vi-thu-vien",
+          "text": "Phạm vi thư viện"
+        },
+        {
+          "id": "ket-noi-thu-vien-tu-github",
+          "text": "Kết nối thư viện từ GitHub"
+        },
+        {
+          "id": "dung-trong-html",
+          "text": "Dùng trong HTML"
+        },
+        {
+          "id": "ten-asset-va-token-smartads",
+          "text": "Tên asset và token SmartAds"
+        },
+        {
+          "id": "nguyen-tac-truy-cap-va-gioi-han",
+          "text": "Nguyên tắc truy cập và giới hạn"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/foundation/logo/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Logo",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/foundation/logo.md",
+          "imgs": 6,
+          "text": "foundation/logo.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "sa-logo-code-title",
+          "text": "Logo SmartAds · Preview / Code"
+        },
+        {
+          "id": "tong-quan",
+          "text": "Tổng quan"
+        },
+        {
+          "id": "ban-logo-smartads-day-du",
+          "text": "Bản logo SmartAds đầy đủ"
+        },
+        {
+          "id": "danh-muc-bien-the",
+          "text": "Danh mục biến thể"
+        },
+        {
+          "id": "nguon-va-gioi-han",
+          "text": "Nguồn và giới hạn"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/button/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/badge/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/card/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/input/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/dialog/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/select/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/checkbox/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Checkbox",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/components/checkbox.md",
+          "imgs": 6,
+          "text": "components/checkbox.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "playground",
+          "text": "Playground"
+        },
+        {
+          "id": "bien-the",
+          "text": "Biến thể"
+        },
+        {
+          "id": "cau-tao-token",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "id": "huong-dan-dung",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "id": "tro-nang",
+          "text": "Trợ năng"
+        },
+        {
+          "id": "trang-thai-va-nguon",
+          "text": "Trạng thái và nguồn"
+        },
+        {
+          "id": "muc-dich",
+          "text": "Mục đích"
+        },
+        {
+          "id": "hai-component-set",
+          "text": "Hai component set"
+        },
+        {
+          "id": "anatomy",
+          "text": "Anatomy"
+        },
+        {
+          "id": "primitive-checkbox",
+          "text": "primitive-checkbox"
+        },
+        {
+          "id": "input-checkbox",
+          "text": "_input-checkbox"
+        },
+        {
+          "id": "code-ban-giao",
+          "text": "Code bàn giao"
+        },
+        {
+          "id": "accessibility",
+          "text": "Accessibility"
+        },
+        {
+          "id": "bang-component-token",
+          "text": "Bảng component ↔ token"
+        },
+        {
+          "id": "kiem-tra",
+          "text": "Kiểm tra"
+        },
+        {
+          "id": "component-lien-quan-trong-figma-ngoai-2-set-cua-bai",
+          "text": "Component liên quan trong Figma (ngoài 2 set của bài)"
+        },
+        {
+          "id": "gioi-han-va-phan-chua-xac-minh",
+          "text": "Giới hạn và phần chưa xác minh"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/radio-button/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Radio Button",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/components/radio-button.md",
+          "imgs": 6,
+          "text": "components/radio-button.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "playground",
+          "text": "Playground"
+        },
+        {
+          "id": "bien-the",
+          "text": "Biến thể"
+        },
+        {
+          "id": "cau-tao-token",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "id": "huong-dan-dung",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "id": "tro-nang",
+          "text": "Trợ năng"
+        },
+        {
+          "id": "pham-vi-va-nguon",
+          "text": "Phạm vi và nguồn"
+        },
+        {
+          "id": "hai-component-set",
+          "text": "Hai component set"
+        },
+        {
+          "id": "mau-va-token-doi-chieu-live",
+          "text": "Màu và token đối chiếu live"
+        },
+        {
+          "id": "trang-thai-va-ngoai-le-giu-theo-thiet-ke",
+          "text": "Trạng thái và ngoại lệ giữ theo thiết kế"
+        },
+        {
+          "id": "trien-khai-html-css-javascript",
+          "text": "Triển khai HTML / CSS / JavaScript"
+        },
+        {
+          "id": "pham-vi-hanh-vi-va-responsive",
+          "text": "Phạm vi hành vi và responsive"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/switch/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/alert/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/components/avatar/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": true,
+      "scroll": 390,
+      "h1": "Avatar",
+      "sourceCount": 1,
+      "nextAfterTitle": true,
+      "sourceH2": "Mở file Markdown",
+      "sourceH2Style": [
+        "20px",
+        "600",
+        "40px"
+      ],
+      "sourceBox": [
+        "0px",
+        "0px",
+        "rgba(0, 0, 0, 0)"
+      ],
+      "cards": [
+        {
+          "href": "/source/docs/components/avatar.md",
+          "imgs": 6,
+          "text": "components/avatar.mdMở file Markdown gốc của trang này."
+        }
+      ],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [
+        {
+          "id": "playground",
+          "text": "Playground"
+        },
+        {
+          "id": "bien-the",
+          "text": "Biến thể"
+        },
+        {
+          "id": "cau-tao-token",
+          "text": "Cấu tạo & token"
+        },
+        {
+          "id": "huong-dan-dung",
+          "text": "Hướng dẫn dùng"
+        },
+        {
+          "id": "tro-nang",
+          "text": "Trợ năng"
+        },
+        {
+          "id": "trang-thai-va-nguon",
+          "text": "Trạng thái và nguồn"
+        },
+        {
+          "id": "muc-dich",
+          "text": "Mục đích"
+        },
+        {
+          "id": "bon-component-set",
+          "text": "Bốn component set"
+        },
+        {
+          "id": "anatomy",
+          "text": "Anatomy"
+        },
+        {
+          "id": "primitive-avatar",
+          "text": "primitive-avatar"
+        },
+        {
+          "id": "primitive-avatar-online-indicator",
+          "text": "primitive-avatar-online-indicator"
+        },
+        {
+          "id": "generic-avatar",
+          "text": "_generic-avatar"
+        },
+        {
+          "id": "avatar-group",
+          "text": "_avatar-group"
+        },
+        {
+          "id": "code-ban-giao",
+          "text": "Code bàn giao"
+        },
+        {
+          "id": "accessibility",
+          "text": "Accessibility"
+        },
+        {
+          "id": "bang-component-token",
+          "text": "Bảng component ↔ token"
+        },
+        {
+          "id": "kiem-tra",
+          "text": "Kiểm tra"
+        },
+        {
+          "id": "component-lien-quan-trong-figma-ngoai-4-set-cua-bai",
+          "text": "Component liên quan trong Figma (ngoài 4 set của bài)"
+        },
+        {
+          "id": "gioi-han-va-phan-chua-xac-minh",
+          "text": "Giới hạn và phần chưa xác minh"
+        }
+      ],
+      "sourceIcons": [
+        [
+          "32px",
+          "40px",
+          "6px",
+          "2px"
+        ],
+        [
+          "12px",
+          "12px",
+          "30px",
+          "2px"
+        ],
+        [
+          "16px",
+          "16px",
+          "14px",
+          "18px"
+        ]
+      ]
+    },
+    {
+      "route": "/components/tooltips/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/patterns/forms/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/patterns/data-tables/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "route": "/patterns/navigation/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "populated": false,
+      "scroll": 390,
+      "sourceCount": 0,
+      "nextAfterTitle": false,
+      "sourceH2Style": [
+        null,
+        null,
+        null
+      ],
+      "sourceBox": [
+        null,
+        null,
+        null
+      ],
+      "cards": [],
+      "forbidden": 0,
+      "brokenImages": [],
+      "headings": [],
+      "sourceIcons": []
+    },
+    {
+      "sharedShell": true,
+      "theme": "light",
+      "scroll": 1920,
+      "width": 1920,
+      "menu": "none",
+      "sidebar": "flex"
+    },
+    {
+      "sharedShell": true,
+      "theme": "light",
+      "scroll": 1440,
+      "width": 1440,
+      "menu": "none",
+      "sidebar": "flex"
+    },
+    {
+      "sharedShell": true,
+      "theme": "light",
+      "scroll": 1280,
+      "width": 1280,
+      "menu": "none",
+      "sidebar": "flex"
+    },
+    {
+      "sharedShell": true,
+      "theme": "light",
+      "scroll": 960,
+      "width": 960,
+      "menu": "none",
+      "sidebar": "flex"
+    },
+    {
+      "sharedShell": true,
+      "theme": "light",
+      "scroll": 768,
+      "width": 768,
+      "menu": "none",
+      "sidebar": "flex"
+    },
+    {
+      "sharedShell": true,
+      "theme": "light",
+      "scroll": 390,
+      "width": 390,
+      "menu": "flex",
+      "sidebar": "none"
+    },
+    {
+      "sharedShell": true,
+      "theme": "light",
+      "scroll": 320,
+      "width": 320,
+      "menu": "flex",
+      "sidebar": "none"
+    },
+    {
+      "sharedShell": true,
+      "theme": "dark",
+      "scroll": 1920,
+      "width": 1920,
+      "menu": "none",
+      "sidebar": "flex"
+    },
+    {
+      "sharedShell": true,
+      "theme": "dark",
+      "scroll": 1440,
+      "width": 1440,
+      "menu": "none",
+      "sidebar": "flex"
+    },
+    {
+      "sharedShell": true,
+      "theme": "dark",
+      "scroll": 1280,
+      "width": 1280,
+      "menu": "none",
+      "sidebar": "flex"
+    },
+    {
+      "sharedShell": true,
+      "theme": "dark",
+      "scroll": 960,
+      "width": 960,
+      "menu": "none",
+      "sidebar": "flex"
+    },
+    {
+      "sharedShell": true,
+      "theme": "dark",
+      "scroll": 768,
+      "width": 768,
+      "menu": "none",
+      "sidebar": "flex"
+    },
+    {
+      "sharedShell": true,
+      "theme": "dark",
+      "scroll": 390,
+      "width": 390,
+      "menu": "flex",
+      "sidebar": "none"
+    },
+    {
+      "sharedShell": true,
+      "theme": "dark",
+      "scroll": 320,
+      "width": 320,
+      "menu": "flex",
+      "sidebar": "none"
+    }
+  ]
+}

@@ -1,7 +1,12 @@
 import '../styles/public-sans.css';
 import '../styles/figma.generated.css';
 import '../styles/globals.css';
+import '../styles/docs-primitives.css';
+import '../styles/docs-explorers.css';
 import '../styles/color-showcase.css';
+import '../styles/sidebar-tags.css';
+import '../styles/approved-docs.css';
+import '../styles/page-toc.css';
 
 export const metadata = {
   title: { default: 'SDS — SmartAds Design System', template: '%s · SDS' },

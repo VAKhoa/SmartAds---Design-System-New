@@ -1,0 +1,32 @@
+/* Approved documentation structure, 26/11/2026. SourceFileLinks is unchanged. */
+.sa-main article { min-width:0; }
+.sa-main :is(.sa-docs-section-head, .sa-spacing-section-head) { border:0; padding-bottom:0; }
+.sa-main :is(.sa-docs-section-head h2, .sa-prose h2) { letter-spacing:normal; }
+.sa-main .sa-prose :is(h2,h3) + p { margin-top:8px; }
+.sa-main .sa-prose details { margin:16px 0 28px; }
+.sa-main .sa-prose details > summary, .sa-foundation-source > summary, .sa-spacing-source > summary { cursor:pointer; font-size:13px; font-weight:600; color:var(--sa-docs-link); }
+.sa-main :is(details > summary):focus-visible { outline:2px solid var(--sa-docs-primary); outline-offset:3px; }
+.sa-foundation-source { margin:32px 0; padding:20px 0; border-top:1px solid var(--sa-docs-border); }
+.sa-article-meta { display:block; }
+.sa-article-meta > summary { cursor:pointer; font-size:12px; color:var(--sa-docs-muted); }
+.sa-article-meta > span { display:block; margin-top:8px; }
+.sa-color-studio { margin:8px 0 32px; }
+.sa-color-studio-heading { padding:0; border:0; border-radius:0; background:transparent; gap:20px; }
+.sa-color-studio-heading h2 { font-size:24px; }
+.sa-color-eyebrow, .sa-color-status, .sa-color-count { display:none; }
+.sa-color-mode { border-radius:8px; }
+.sa-spacing-hero { padding:0; border:0; border-radius:0; background:transparent; }
+.sa-spacing-hero-copy h2 { font-size:24px; }
+.sa-spacing-kicker, .sa-spacing-section-index { display:none; }
+.sa-spacing-hero-source { font-size:12px; }
+.sa-spacing-section { margin-top:48px; }
+.sa-spacing-highlights { margin-top:32px; }
+.sa-spacing-highlight { min-height:0; padding:16px; border-radius:8px; }
+.sa-spacing-highlight .sa-spacing-value-main, .sa-spacing-formula { font-size:24px; }
+.sa-spacing-highlight > span { letter-spacing:normal; font-weight:600; }
+.sa-spacing-practices > div:first-child { background:var(--sa-color-green-50); border:1px solid var(--sa-color-green-200); border-radius:8px; padding:20px; }
+.sa-spacing-practices > div:last-child { background:var(--sa-surface-danger-muted); border:1px solid var(--sa-border-error-muted); border-radius:8px; padding:20px; }
+[data-theme='dark'] .sa-spacing-practices > div:first-child { background:var(--sa-color-opacity-green-8); border-color:var(--sa-color-green-500); }
+[data-theme='dark'] .sa-spacing-practices > div:last-child { background:var(--sa-color-opacity-red-10); border-color:var(--sa-border-error); }
+.sa-wf-count-line { font-size:12px; }
+@media(max-width:767px) { .sa-color-studio-heading h2, .sa-spacing-hero-copy h2 { font-size:20px; } }

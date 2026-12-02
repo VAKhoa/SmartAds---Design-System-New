@@ -1,0 +1,90 @@
+{
+  "at": "2026-12-02T07:20:34.637Z",
+  "verdict": "PASS",
+  "build": "57430,19docs/32staticpages",
+  "inventory": {
+    "navigation": 30,
+    "populated": 19,
+    "empty": 11
+  },
+  "coverage": {
+    "initialRouteThemeObservations": 60,
+    "populatedObservations": 38,
+    "emptyObservations": 22,
+    "initialActions": 246,
+    "radioSearchClosureActions": 34,
+    "contextClosureActions": 112,
+    "finalGroupCSSthemes": 2,
+    "buttonCases": 4,
+    "buttonStateSnapshots": 28,
+    "rawSourceHTTPChecks": 22,
+    "independentGeneratedHTML": 19,
+    "typedOpaqueReferences": 30,
+    "typedUniqueHashes": 26,
+    "actualRatioValueChecks": 2
+  },
+  "gates": [
+    {
+      "name": "All30navigation routes Light/Dark",
+      "pass": true,
+      "artifact": "ui-sweep-first.json",
+      "attribution": "Initial60 route observations; residual Radio surfaces were subsequently corrected, not a clean full rerun."
+    },
+    {
+      "name": "Radio/search closure",
+      "pass": true,
+      "artifact": "ui-closure.json"
+    },
+    {
+      "name": "Typed Group/Avatar/Checkbox/Radio context",
+      "pass": true,
+      "artifact": "ui-context-closure.json",
+      "attribution": "8bounded cases/112actions; remaining Group CSS comments replaced by final CSS closure."
+    },
+    {
+      "name": "Final GroupCSS/readable values/current165overlay",
+      "pass": true,
+      "artifact": "group-css-final.json"
+    },
+    {
+      "name": "Independent all19HTML/rawMD typed/context/value scan",
+      "pass": true,
+      "artifact": "generated-html-scan.json"
+    },
+    {
+      "name": "Button current native/copy/Boolean regression",
+      "pass": true,
+      "artifact": "regression-before-box-fixture-correction.json",
+      "attribution": "Only four Button PASS rows used; subsequent Checkbox click-target fixture failure was corrected without app edits."
+    },
+    {
+      "name": "Checkbox/Radio/search final controls",
+      "pass": true,
+      "artifact": "regression-controls.json"
+    },
+    {
+      "name": "Source/assets/native/rules preservation",
+      "pass": true,
+      "artifact": "preservation.json"
+    },
+    {
+      "name": "Canonical public source links exact bytes",
+      "pass": true,
+      "artifact": "final-source-smoke.json"
+    },
+    {
+      "name": "Current helper caller review",
+      "pass": true,
+      "artifact": "caller-review.json"
+    }
+  ],
+  "unresolvedFindings": [],
+  "limitations": [
+    "No full60browser rerun is claimed; unchanged observations are retained with affected surfaces rechecked.",
+    "An early numeric/qualified-ID detector missed opaque imageHash; rawMD typed provenance and generatedHTML scan were added.",
+    "Current1654dbc map is first-seen concurrent state, not proven old63479 byte restoration.",
+    "Raw href/data/nativeclipboard IDs remain intentionally allowed; valid product IDs/classes/values are not Figma metadata.",
+    "ButtonGroup source completeness/draft status was not newly approved; no Figma API or3045scene reread.",
+    "Task token scan0files is N/A, not token quality PASS."
+  ]
+}

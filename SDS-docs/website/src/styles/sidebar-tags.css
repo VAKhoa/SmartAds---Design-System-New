@@ -1,0 +1,29 @@
+/* Tag trạng thái cạnh tên tab trong sidebar (desktop và menu mobile): In Review, BETA, New, Error.
+   Quy tắc: content/rules/website-ui-rules.md (mục Tag sidebar). Chữ và giá trị hợp lệ: src/lib/sidebar-tags.js.
+   Màu lấy từ token SDS đã sinh trong figma.generated.css (gate A/B, danh sách ở scripts/theme-tokens.mjs):
+   chỉ In Review được gắn cho bài thật; BETA, New, Error có sẵn style, dùng khi người dùng yêu cầu cụ thể.
+   Tag là phần tử anh em của link (không nằm trong thẻ a), đặt tuyệt đối ở cuối dòng và không nhận chuột. */
+.sa-nav-item { position: relative; }
+.sa-nav-item:has(.sa-nav-tag) > a { padding-right: 84px; }
+.sa-nav-tag {
+  position: absolute; top: 50%; right: 10px; transform: translateY(-50%);
+  display: inline-flex; align-items: center; box-sizing: border-box; max-width: 72px;
+  padding: 2px 6px; border: 1px solid var(--sa-tag-border); border-radius: var(--sa-radius-lg);
+  background: var(--sa-tag-bg); color: var(--sa-tag-text);
+  font-family: 'Public Sans', sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; letter-spacing: 0; white-space: nowrap;
+  pointer-events: none; user-select: none;
+}
+
+/* Light: nền nhạt, viền nhạt, chữ color/neutral/950 cho cả 4 tag (tương phản 14.39 đến 15.74).
+   In Review, BETA, New dùng Base bậc 50/200; Error dùng Semantic surface/danger-muted + border/error-muted (Base red light/* là gate E). */
+.sa-nav-tag[data-tag='in-review'] { --sa-tag-bg: var(--sa-color-yellow-50); --sa-tag-border: var(--sa-color-yellow-200); --sa-tag-text: var(--sa-color-neutral-950); }
+.sa-nav-tag[data-tag='beta'] { --sa-tag-bg: var(--sa-color-blue-50); --sa-tag-border: var(--sa-color-blue-200); --sa-tag-text: var(--sa-color-neutral-950); }
+.sa-nav-tag[data-tag='new'] { --sa-tag-bg: var(--sa-color-green-50); --sa-tag-border: var(--sa-color-green-200); --sa-tag-text: var(--sa-color-neutral-950); }
+.sa-nav-tag[data-tag='error'] { --sa-tag-bg: var(--sa-surface-danger-muted); --sa-tag-border: var(--sa-border-error-muted); --sa-tag-text: var(--sa-color-neutral-950); }
+
+/* Dark: nền color/opacity/* (8-10%), viền Base (Error: border/error, Light và Dark cùng #E33E32), chữ bậc 100 (Error: color/base/white).
+   Chữ tối thiểu 9.73 trên nền hover/selected; số đo ở website-ui-rules.md, mục Tag sidebar. */
+[data-theme='dark'] .sa-nav-tag[data-tag='in-review'] { --sa-tag-bg: var(--sa-color-opacity-yellow-10); --sa-tag-border: var(--sa-color-yellow-600); --sa-tag-text: var(--sa-color-yellow-100); }
+[data-theme='dark'] .sa-nav-tag[data-tag='beta'] { --sa-tag-bg: var(--sa-color-opacity-blue-10); --sa-tag-border: var(--sa-color-blue-400); --sa-tag-text: var(--sa-color-blue-100); }
+[data-theme='dark'] .sa-nav-tag[data-tag='new'] { --sa-tag-bg: var(--sa-color-opacity-green-8); --sa-tag-border: var(--sa-color-green-500); --sa-tag-text: var(--sa-color-green-100); }
+[data-theme='dark'] .sa-nav-tag[data-tag='error'] { --sa-tag-bg: var(--sa-color-opacity-red-10); --sa-tag-border: var(--sa-border-error); --sa-tag-text: var(--sa-color-base-white); }

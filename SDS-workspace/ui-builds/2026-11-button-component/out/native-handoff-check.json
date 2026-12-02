@@ -1,0 +1,309 @@
+{
+  "status": "NATIVE-HANDOFF-GENERATED-RUNTIME-CHECK-SEPARATE",
+  "sourceSha256": "a489e225f4ed212b41c8e7021ff5ee9fccd3e2d1414ff61f8a35ce5589341580",
+  "canonicalModule": "SDS-docs/website/src/lib/button-component.js",
+  "canonicalModuleSha256": "b0b58df97b6b2e445cfdfe36aea6ea9dd588319bbbca480a813bec178f55156d",
+  "generatedModuleSha256": "b0b58df97b6b2e445cfdfe36aea6ea9dd588319bbbca480a813bec178f55156d",
+  "variantIds": [
+    "4772:61266",
+    "4900:2858",
+    "5680:61180",
+    "11120:388565",
+    "11074:26282"
+  ],
+  "recipeVariantIds": [
+    "4772:61266",
+    "4919:8352",
+    "4900:2858"
+  ],
+  "cssCoverageVariantIds": [
+    "4772:61266",
+    "4900:2858",
+    "5680:61180",
+    "11120:388565",
+    "11074:26282",
+    "4919:8352"
+  ],
+  "recipeDependenciesIncluded": true,
+  "files": [
+    "native/index.html",
+    "native/button.html",
+    "native/button.css",
+    "native/demo.css",
+    "native/button-component.js"
+  ],
+  "assets": [
+    {
+      "nodeId": "4772:61161",
+      "renderTargetNodeId": "4772:61161",
+      "sourceImageNodeId": "4772:61161",
+      "publicPath": "/figma/button/asset-0.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-0"
+    },
+    {
+      "nodeId": "4772:61164",
+      "renderTargetNodeId": "4772:61164",
+      "sourceImageNodeId": "4772:61164",
+      "publicPath": "/figma/button/asset-1.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-1"
+    },
+    {
+      "nodeId": "4772:61213",
+      "renderTargetNodeId": "4772:61213",
+      "sourceImageNodeId": "4772:61161",
+      "publicPath": "/figma/button/asset-0.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-0"
+    },
+    {
+      "nodeId": "4772:61216",
+      "renderTargetNodeId": "4772:61216",
+      "sourceImageNodeId": "4772:61164",
+      "publicPath": "/figma/button/asset-1.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-1"
+    },
+    {
+      "nodeId": "4772:61364",
+      "renderTargetNodeId": "4772:61364",
+      "sourceImageNodeId": "4772:61161",
+      "publicPath": "/figma/button/asset-0.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-0"
+    },
+    {
+      "nodeId": "4772:61367",
+      "renderTargetNodeId": "4772:61367",
+      "sourceImageNodeId": "4772:61164",
+      "publicPath": "/figma/button/asset-1.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-1"
+    },
+    {
+      "nodeId": "4780:61383",
+      "renderTargetNodeId": "4780:61383",
+      "sourceImageNodeId": "4772:61161",
+      "publicPath": "/figma/button/asset-0.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-0"
+    },
+    {
+      "nodeId": "4780:61386",
+      "renderTargetNodeId": "4780:61386",
+      "sourceImageNodeId": "4772:61164",
+      "publicPath": "/figma/button/asset-1.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-1"
+    },
+    {
+      "nodeId": "4873:49719",
+      "renderTargetNodeId": "4873:49719",
+      "sourceImageNodeId": "4772:61161",
+      "publicPath": "/figma/button/asset-0.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-0"
+    },
+    {
+      "nodeId": "4873:49722",
+      "renderTargetNodeId": "4873:49722",
+      "sourceImageNodeId": "4772:61164",
+      "publicPath": "/figma/button/asset-1.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-1"
+    },
+    {
+      "nodeId": "4900:2859",
+      "renderTargetNodeId": "4900:2859",
+      "sourceImageNodeId": "I4900:2843;1:8189",
+      "publicPath": "/figma/button/asset-8.svg",
+      "width": 20,
+      "height": 20,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-8"
+    },
+    {
+      "nodeId": "4900:2907",
+      "renderTargetNodeId": "4900:2907",
+      "sourceImageNodeId": "I4912:6623;1:8189",
+      "publicPath": "/figma/button/asset-13.svg",
+      "width": 20,
+      "height": 20,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-13"
+    },
+    {
+      "nodeId": "4900:2945",
+      "renderTargetNodeId": "4900:2945",
+      "sourceImageNodeId": "I4912:6623;1:8189",
+      "publicPath": "/figma/button/asset-13.svg",
+      "width": 20,
+      "height": 20,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-13"
+    },
+    {
+      "nodeId": "4900:2983",
+      "renderTargetNodeId": "4900:2983",
+      "sourceImageNodeId": "I5061:8634;1:8189",
+      "publicPath": "/figma/button/asset-22.svg",
+      "width": 20,
+      "height": 20,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-22"
+    },
+    {
+      "nodeId": "4900:3021",
+      "renderTargetNodeId": "4900:3021",
+      "sourceImageNodeId": "I4912:6623;1:8189",
+      "publicPath": "/figma/button/asset-13.svg",
+      "width": 20,
+      "height": 20,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-13"
+    },
+    {
+      "nodeId": "5680:55960",
+      "renderTargetNodeId": "5680:55960",
+      "sourceImageNodeId": "4772:61161",
+      "publicPath": "/figma/button/asset-0.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-0"
+    },
+    {
+      "nodeId": "5680:55963",
+      "renderTargetNodeId": "5680:55963",
+      "sourceImageNodeId": "4772:61164",
+      "publicPath": "/figma/button/asset-1.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-1"
+    },
+    {
+      "nodeId": "5680:56077",
+      "renderTargetNodeId": "5680:56077",
+      "sourceImageNodeId": "4772:61161",
+      "publicPath": "/figma/button/asset-0.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-0"
+    },
+    {
+      "nodeId": "5680:56080",
+      "renderTargetNodeId": "5680:56080",
+      "sourceImageNodeId": "4772:61164",
+      "publicPath": "/figma/button/asset-1.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-1"
+    },
+    {
+      "nodeId": "5680:56057",
+      "renderTargetNodeId": "5680:56057",
+      "sourceImageNodeId": "4772:61161",
+      "publicPath": "/figma/button/asset-0.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-0"
+    },
+    {
+      "nodeId": "5680:56060",
+      "renderTargetNodeId": "5680:56060",
+      "sourceImageNodeId": "4772:61164",
+      "publicPath": "/figma/button/asset-1.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-1"
+    },
+    {
+      "nodeId": "5680:56188",
+      "renderTargetNodeId": "5680:56188",
+      "sourceImageNodeId": "4772:61161",
+      "publicPath": "/figma/button/asset-0.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-0"
+    },
+    {
+      "nodeId": "5680:56191",
+      "renderTargetNodeId": "5680:56191",
+      "sourceImageNodeId": "4772:61164",
+      "publicPath": "/figma/button/asset-1.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-1"
+    },
+    {
+      "nodeId": "5680:56264",
+      "renderTargetNodeId": "5680:56264",
+      "sourceImageNodeId": "4772:61161",
+      "publicPath": "/figma/button/asset-0.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-0"
+    },
+    {
+      "nodeId": "5680:56267",
+      "renderTargetNodeId": "5680:56267",
+      "sourceImageNodeId": "4772:61164",
+      "publicPath": "/figma/button/asset-1.svg",
+      "width": 24,
+      "height": 24,
+      "mode": "mask",
+      "proofId": "asset-proof-asset-1"
+    }
+  ],
+  "fonts": [
+    {
+      "family": "Public Sans",
+      "weight": 600,
+      "style": "normal",
+      "format": "truetype",
+      "file": "fonts/public-sans/public-sans-600-normal.ttf",
+      "publicPath": "/fonts/public-sans/public-sans-600-normal.ttf",
+      "sha256": "b463fd85acc683d2bb5066f222c0a56152ceab1301e80051bcc65755db6872f0",
+      "licenseFile": "fonts/public-sans/OFL.txt",
+      "source": "Existing repository Public Sans600normal, source.json provenance"
+    }
+  ],
+  "htmlSha256": "88ec3fb69fd471d3ca71eabf3c3210e32c2296fadff514090fe9182478e0f651",
+  "cssSha256": "c26ddd36e0176e30a777a39e0348949a1938509abf642a84d405a191a2638af9",
+  "noFrameworkRuntime": true,
+  "demoHost": {
+    "cssSha256": "c7ba75128013dbf4e459585e65c60a2c937c98c7508a82c1613679bd1564e468",
+    "borderValue": "#EAECF0",
+    "sourceRole": "--sa-docs-border Light -> border/gray-muted -> color/neutral/300",
+    "scope": "standalone demo only; product CSS, renderer and production unchanged"
+  }
+}

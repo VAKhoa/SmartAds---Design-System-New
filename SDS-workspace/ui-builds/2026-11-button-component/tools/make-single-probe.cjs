@@ -1,0 +1,2 @@
+const fs=require('fs'),path=require('path');const c=require('../source/checkpoint.json');const v=c.variants.find(v=>v.status==='tool-error');
+fs.writeFileSync(path.join(__dirname,'single-probe-request.json'),JSON.stringify({tool:'get_design_context',arguments:{fileKey:c.fileKey,nodeId:v.id,sessionId:c.figmaSessionId,clientLanguages:'html,css,javascript',clientFrameworks:'none',skillNames:'figma-design-to-code',excludeScreenshot:true},output:'probe/'+v.id.replace(':','-')+'.json'},null,2));console.log(JSON.stringify({probeId:v.id,previousErrorEvidence:v.evidence}));

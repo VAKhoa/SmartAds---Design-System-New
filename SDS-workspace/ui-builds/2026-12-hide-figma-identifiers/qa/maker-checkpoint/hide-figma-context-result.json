@@ -1,0 +1,477 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/figma-presentation.spec.js",
+      "tests/avatar-reference.spec.js",
+      "tests/radio-reference.spec.js",
+      "-g",
+      "Figma text|overlay merges|actual Avatar|Avatar hides|presentation keeps|all Radio pane|Radio Playground|Button readable|Avatar controls|Radio controls",
+      "--reporter=json"
+    ],
+    "configFile": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\playwright.config.js",
+    "rootDir": "E:/Test-Codex/Docs-SMA-27102026/SmartAds - SDS/SDS-docs/website/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "E:/Test-Codex/Docs-SMA-27102026/SmartAds - SDS/SDS-docs/website/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/Test-Codex/Docs-SMA-27102026/SmartAds - SDS/SDS-docs/website/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\tests",
+        "snapshotDir": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4322",
+          "browserName": "chromium",
+          "channel": "chrome",
+          "headless": true,
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "colorScheme": "light",
+          "screenshot": "only-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run preview -- --port 4322",
+      "url": "http://127.0.0.1:4322",
+      "reuseExistingServer": true
+    }
+  },
+  "suites": [
+    {
+      "title": "avatar-reference.spec.js",
+      "file": "avatar-reference.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Avatar controls and keyboard tabs copy original vanilla CSS/JS and verified SVG",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2534,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T06:59:14.490Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1ac3746d8443ef907a6e-9d21d1bbdf809a711994",
+          "file": "avatar-reference.spec.js",
+          "line": 23,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "figma-presentation.spec.js",
+      "file": "figma-presentation.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Figma text projection preserves ratios, times, colors, measures and unknown colon pairs",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T06:59:18.550Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "70c05683bbd3b16676cf-832dff1e67527fd34ee0",
+          "file": "figma-presentation.spec.js",
+          "line": 12,
+          "column": 1
+        },
+        {
+          "title": "presentation overlay merges additively, rejects conflicts and prevents required mapping loss",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T06:59:18.573Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "70c05683bbd3b16676cf-53c99e37aaf4014111bd",
+          "file": "figma-presentation.spec.js",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "actual Avatar and Checkbox prose keeps Figma one-to-one ratios, and Group audit references stay readable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2351,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T06:59:18.589Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "70c05683bbd3b16676cf-e434cb5ed35206cb61c2",
+          "file": "figma-presentation.spec.js",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "Avatar hides the exact typed imageHash in both themes while original Markdown and image stay available",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1656,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T06:59:20.963Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "70c05683bbd3b16676cf-dca53b3de9bcb254bd00",
+          "file": "figma-presentation.spec.js",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "presentation keeps hrefs and legitimate HTML IDs while code panes project diagnostics only",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T06:59:22.641Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "70c05683bbd3b16676cf-eab1e6fa3ecc3f580c8c",
+          "file": "figma-presentation.spec.js",
+          "line": 67,
+          "column": 1
+        },
+        {
+          "title": "all Radio pane source hooks and source input values have readable aliases without changing general values",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 113,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T06:59:22.668Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "70c05683bbd3b16676cf-093ff2f33e697bec9b87",
+          "file": "figma-presentation.spec.js",
+          "line": 85,
+          "column": 1
+        },
+        {
+          "title": "Radio Playground and examples show readable panes while copy preserves canonical variant values",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1247,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T06:59:22.789Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "70c05683bbd3b16676cf-7a502236831f336efb28",
+          "file": "figma-presentation.spec.js",
+          "line": 98,
+          "column": 1
+        },
+        {
+          "title": "Button readable panes omit diagnostics while clipboard and live native content retain source",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1595,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T06:59:24.050Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "70c05683bbd3b16676cf-5de2ed8e6c29beb5eea8",
+          "file": "figma-presentation.spec.js",
+          "line": 114,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "radio-reference.spec.js",
+      "file": "radio-reference.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Radio controls use known combinations and copied source matches preview",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1191,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T06:59:25.682Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2c01759eb5ae7c036df8-6bc361cacbd0d0075782",
+          "file": "radio-reference.spec.js",
+          "line": 20,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T06:59:12.469Z",
+    "duration": 15100.155,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

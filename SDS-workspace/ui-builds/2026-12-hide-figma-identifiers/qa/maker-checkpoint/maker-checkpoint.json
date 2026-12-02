@@ -1,0 +1,43 @@
+{
+  "task": "2026-12-hide-figma-identifiers",
+  "makerStatus": "passed; awaiting independent UI report",
+  "build": {
+    "exitCode": 0,
+    "docs": 19,
+    "pages": 32,
+    "compileSeconds": 17.7,
+    "staticSeconds": 5.1,
+    "log": "hide-figma-build.log"
+  },
+  "canaries": {
+    "startTime": "2026-12-02T01:47:51.239Z",
+    "duration": 3809.933,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "targetedRegression": {
+    "startTime": "2026-12-02T01:50:23.758Z",
+    "duration": 38624.028000000006,
+    "expected": 13,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "registry": {
+    "entries": 1052,
+    "bytes": 52182,
+    "input": "src/data/figma-presentation-labels.json",
+    "inputSha256": "63479f363033ea3159235c47839dc4469f6cb69fc93526b9faced9006a7b2568",
+    "scope": "Known typed source IDs and explicit contextual audit mapping; no arbitrary numeric pattern redaction."
+  },
+  "preserved": {
+    "buttonRendererSha256": "66b20743b9fbe935e31f9470ead853d34120f3497f203999754aaa4acd98d229",
+    "buttonSourceSha256": "a489e225f4ed212b41c8e7021ff5ee9fccd3e2d1414ff61f8a35ce5589341580",
+    "clipboard": "Canonical source unchanged, readable pane projection only",
+    "hrefs": "Figma targets unchanged",
+    "rawMarkdown": "Retained in docs.generated and public/source"
+  },
+  "preview": "http://127.0.0.1:4321/"
+}

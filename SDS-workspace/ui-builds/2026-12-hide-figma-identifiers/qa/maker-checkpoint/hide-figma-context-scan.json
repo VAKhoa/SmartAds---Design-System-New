@@ -1,0 +1,15 @@
+{
+  "verdict": "PASS",
+  "counts": {
+    "documents": 19,
+    "rawOpaqueReferences": 30,
+    "uniqueTypedHashes": 26,
+    "residuals": 0,
+    "unclassifiedOpaque": 0,
+    "preservedValueChecks": 2,
+    "preservedValueFailures": 0
+  },
+  "residuals": [],
+  "valueFailures": [],
+  "unclassifiedOpaque": []
+}

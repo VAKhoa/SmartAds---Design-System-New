@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "kind": "docs-illustrative-recipe-overlay",
+    "updated": "2026-12-01",
+    "baseSource": "2026-11-button-component/out/button-source.json",
+    "baseSourceSha256": "a489e225f4ed212b41c8e7021ff5ee9fccd3e2d1414ff61f8a35ce5589341580",
+    "sourceDates": {
+      "full": "2026-11-27",
+      "supplement": "2026-11-30"
+    },
+    "note": "Text-slot examples for documentation only; no change to Figma values/variant IDs/assets or product workflow approval. ID4919:8352 is Ghost Border; earlier Secondary Gray prose was incorrect."
+  },
+  "examples": [
+    {
+      "title": "Lưu hoặc hủy thay đổi",
+      "caption": "Ví dụ minh họa · Biểu mẫu chỉnh sửa; Lưu thực hiện lưu, Hủy bỏ thay đổi.",
+      "items": [
+        {
+          "id": "4772:61266",
+          "label": "Lưu",
+          "instanceValues": {
+            "<- Icon left#4876:0": false,
+            "Icon right ->#4876:6": false
+          }
+        },
+        {
+          "id": "4919:8352",
+          "label": "Hủy",
+          "instanceValues": {
+            "<- Icon left#4876:0": false,
+            "Icon right ->#4876:6": false
+          }
+        }
+      ]
+    },
+    {
+      "title": "Quay lại bằng icon",
+      "caption": "Ví dụ minh họa · Icon-only có tên truy cập nêu rõ hành động.",
+      "items": [
+        {
+          "id": "4900:2858",
+          "accessibleName": "Quay lại (ví dụ minh họa)"
+        }
+      ]
+    }
+  ],
+  "guidelines": {
+    "do": [
+      {
+        "id": "4772:61266",
+        "label": "Lưu thay đổi",
+        "instanceValues": {
+          "<- Icon left#4876:0": false,
+          "Icon right ->#4876:6": false
+        }
+      }
+    ],
+    "dont": [
+      {
+        "id": "4772:61266",
+        "label": "OK",
+        "instanceValues": {
+          "<- Icon left#4876:0": false,
+          "Icon right ->#4876:6": false
+        }
+      }
+    ]
+  },
+  "guidelineCaptions": {
+    "context": "Ví dụ minh họa · Trong biểu mẫu chỉnh sửa",
+    "do": "Lưu thay đổi cho biết rõ thao tác sẽ thực hiện.",
+    "dont": "OK không cho biết nút sẽ lưu thay đổi hay chỉ đóng màn hình."
+  }
+}

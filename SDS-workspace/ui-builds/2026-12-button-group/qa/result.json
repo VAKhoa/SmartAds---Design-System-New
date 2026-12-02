@@ -1,0 +1,1384 @@
+{
+ "meta": {
+  "screen": "Button Group — handoff native + website /components/button-group/ (vòng 1)",
+  "figma": "cRZ5kIi4kD6j9lh1dbh5mh · node 11666:23704 + 6831:117605 (đọc live 01/12/2026, info@smartads.tech)",
+  "code": "SDS-workspace/ui-builds/2026-12-button-group/out/native/button-group.{css,html,js} (= SDS-docs/website/src/lib/button-group/native/*, sha256 trùng) · http://127.0.0.1:4391/native/ · http://127.0.0.1:4392/components/button-group/",
+  "viewport": "1024×768 (DPR 1.25 — viền 1px đo ra 0.8px)",
+  "snapshot": "2026-11-02"
+ },
+ "counts": {
+  "critical": 4,
+  "major": 2,
+  "minor": 0,
+  "note": 6
+ },
+ "checked": 64,
+ "matched": 58,
+ "score": 90.6,
+ "comps": [
+  {
+   "name": "Segmented › khung (Text Only lg)",
+   "figmaNode": "6836:5133",
+   "figmaName": "_segmented-button-group Text Only lg",
+   "codeSelector": "[data-figma-node=\"6836:5133\"]",
+   "match": {
+    "method": "data-figma-node + cấu trúc 3 nhãn + 1 icon add",
+    "confidence": "cao"
+   },
+   "props": [
+    {
+     "prop": "border-radius",
+     "figma": 8,
+     "figmaToken": "radius/md",
+     "code": "8px",
+     "codeAuthored": "var(--sa-radius-md, 8px)",
+     "file": "button-group.css:62"
+    },
+    {
+     "prop": "box-shadow",
+     "figma": "0 1px 3px -1px rgba(0,0,0,0.05), 0 1px 2px 0 rgba(16,24,40,0.05)",
+     "figmaStyle": "Shadow/elevation-light/100",
+     "code": "rgba(0, 0, 0, 0.05) 0px 1px 3px -1px, rgba(16, 24, 40, 0.05) 0px 1px 2px 0px",
+     "codeAuthored": "0 1px 3px -1px rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(16, 24, 40, 0.05)",
+     "file": "button-group.css:64"
+    },
+    {
+     "prop": "width",
+     "figma": 376,
+     "code": "375.1px",
+     "codeAuthored": null,
+     "note": "render chữ"
+    }
+   ],
+   "rows": [
+    {
+     "prop": "border-radius",
+     "figma": "8px<br>`radius/md`",
+     "code": "8px<br>`var(--sa-radius-md, 8px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "box-shadow",
+     "figma": "0px 1px 3px -1px #0000000d, 0px 1px 2px 0px #1018280d",
+     "code": "0px 1px 3px -1px #0000000d, 0px 1px 2px 0px #1018280d<br>`0 1px 3px -1px rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(16, 24, 40, 0.05)`",
+     "diff": "—",
+     "token": "🎨 style `Shadow/elevation-light/100`",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "width",
+     "figma": "376px",
+     "code": "375.1px",
+     "diff": "−0.9px",
+     "token": "❔ không có khai báo trực tiếp (kế thừa / không đọc được)",
+     "sev": "note",
+     "fix": "",
+     "note": "render chữ"
+    }
+   ]
+  },
+  {
+   "name": "Ô _actions › Default lg None",
+   "figmaNode": "6507:177806",
+   "figmaName": "_actions Button Group Default lg None",
+   "codeSelector": "[data-figma-node=\"6836:5133\"] .sa-button-group__item:first-child",
+   "match": {
+    "method": "text 'Button Group' + vị trí ô đầu + kích thước 40",
+    "confidence": "cao"
+   },
+   "fontSize": 14,
+   "props": [
+    {
+     "prop": "height",
+     "figma": 40,
+     "code": "40px",
+     "codeAuthored": "var(--_bg-h)"
+    },
+    {
+     "prop": "padding-left",
+     "figma": 12,
+     "figmaToken": "spacing/md",
+     "code": "12px",
+     "codeAuthored": "var(--sa-spacing-md, 12px)",
+     "file": "button-group.css:23"
+    },
+    {
+     "prop": "font-family",
+     "figma": "Public Sans",
+     "figmaToken": "typography/family/display",
+     "code": "\"Public Sans\", sans-serif",
+     "codeAuthored": "var(--sa-typography-family-display, \"Public Sans\")"
+    },
+    {
+     "prop": "font-weight",
+     "figma": 500,
+     "figmaStyle": "Brand/Body-xs/Medium",
+     "code": "500",
+     "codeAuthored": "500"
+    },
+    {
+     "prop": "line-height",
+     "figma": {
+      "unit": "PERCENT",
+      "value": 120
+     },
+     "figmaStyle": "Brand/Body-xs/Medium",
+     "code": "16.8px",
+     "codeAuthored": "1.2"
+    },
+    {
+     "prop": "font-size",
+     "figma": 14,
+     "figmaStyle": "Brand/Body-xs/Medium",
+     "code": "14px",
+     "codeAuthored": "14px",
+     "note": "typography/size/fs-2xl gate E — literal có comment đúng (button-group.css:22)"
+    },
+    {
+     "prop": "color",
+     "figma": "#3c4043",
+     "code": "rgb(60, 64, 67)",
+     "codeAuthored": null,
+     "note": "component/button group/group-text gate E — literal #3c4043 + comment đúng (css:102)"
+    },
+    {
+     "prop": "background-color",
+     "figma": "#ffffff",
+     "code": "rgb(255, 255, 255)",
+     "codeAuthored": null,
+     "note": "surface/neutral-white gate E — literal + comment đúng (css:101)"
+    },
+    {
+     "prop": "background-color",
+     "state": "hover",
+     "figma": "#f7f7f8",
+     "code": "#f7f7f8",
+     "codeAuthored": null,
+     "note": "surface/primary-default gate E (css:171)"
+    },
+    {
+     "prop": "background-color",
+     "state": "active",
+     "figma": "#f4fff4",
+     "figmaToken": "surface/box",
+     "code": "#f4fff4",
+     "codeAuthored": "var(--sa-surface-box, #f4fff4)",
+     "file": "button-group.css:174"
+    },
+    {
+     "prop": "background-color",
+     "state": "disabled",
+     "figma": "#fcfcfd",
+     "figmaToken": "surface/elevation",
+     "code": "#fcfcfd",
+     "codeAuthored": "var(--sa-surface-elevation, #fcfcfd)",
+     "file": "button-group.css:195"
+    },
+    {
+     "prop": "outline-color",
+     "state": "focus",
+     "figma": "#8cc8a9",
+     "figmaToken": "component/button/border/focus/focus",
+     "code": "#8cc8a9",
+     "codeAuthored": "var(--sa-component-button-border-focus-focus, #8cc8a9)",
+     "file": "button-group.css:189"
+    }
+   ],
+   "rows": [
+    {
+     "prop": "height",
+     "figma": "40px",
+     "code": "40px<br>`var(--_bg-h)`",
+     "diff": "—",
+     "token": "⚠ Figma chưa bind token (gần nhất: `spacing/4xl` (khác vai trò — cân nhắc thêm token đúng vai trò))",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "padding-left",
+     "figma": "12px<br>`spacing/md`",
+     "code": "12px<br>`var(--sa-spacing-md, 12px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "font-family",
+     "figma": "Public Sans<br>`typography/family/display`",
+     "code": "\"Public Sans\", sans-serif<br>`var(--sa-typography-family-display, \"Public Sans\")`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "font-weight",
+     "figma": "500",
+     "code": "500",
+     "diff": "—",
+     "token": "🎨 style `Brand/Body-xs/Medium`",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "line-height",
+     "figma": "16.8px",
+     "code": "16.8px<br>`1.2`",
+     "diff": "—",
+     "token": "🎨 style `Brand/Body-xs/Medium`",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "font-size",
+     "figma": "14px",
+     "code": "14px",
+     "diff": "—",
+     "token": "🎨 style `Brand/Body-xs/Medium`",
+     "sev": "pass",
+     "fix": "",
+     "note": "typography/size/fs-2xl gate E — literal có comment đúng (button-group.css:22)"
+    },
+    {
+     "prop": "color",
+     "figma": "#3c4043",
+     "code": "#3c4043",
+     "diff": "—",
+     "token": "❔ không có khai báo trực tiếp (kế thừa / không đọc được)",
+     "sev": "pass",
+     "fix": "",
+     "note": "component/button group/group-text gate E — literal #3c4043 + comment đúng (css:102)"
+    },
+    {
+     "prop": "background-color",
+     "figma": "#ffffff",
+     "code": "#ffffff",
+     "diff": "—",
+     "token": "❔ không có khai báo trực tiếp (kế thừa / không đọc được)",
+     "sev": "pass",
+     "fix": "",
+     "note": "surface/neutral-white gate E — literal + comment đúng (css:101)"
+    },
+    {
+     "prop": "background-color :hover",
+     "figma": "#f7f7f8",
+     "code": "#f7f7f8",
+     "diff": "—",
+     "token": "❔ không có khai báo trực tiếp (kế thừa / không đọc được)",
+     "sev": "pass",
+     "fix": "",
+     "note": "surface/primary-default gate E (css:171)"
+    },
+    {
+     "prop": "background-color :active",
+     "figma": "#f4fff4<br>`surface/box`",
+     "code": "#f4fff4<br>`var(--sa-surface-box, #f4fff4)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "background-color :disabled",
+     "figma": "#fcfcfd<br>`surface/elevation`",
+     "code": "#fcfcfd<br>`var(--sa-surface-elevation, #fcfcfd)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "outline-color :focus",
+     "figma": "#8cc8a9<br>`component/button/border/focus/focus`",
+     "code": "#8cc8a9<br>`var(--sa-component-button-border-focus-focus, #8cc8a9)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "name": "Ô _actions › Icon left lg (Segmented Icon + Text)",
+   "figmaNode": "6837:5135",
+   "figmaName": "_segmented-button-group Icon + Text lg",
+   "codeSelector": "[data-figma-node=\"6837:5135\"] .sa-button-group__item:first-child",
+   "match": {
+    "method": "nhãn Grid + icon grid",
+    "confidence": "cao"
+   },
+   "props": [
+    {
+     "prop": "padding-left",
+     "figma": 10,
+     "figmaToken": "spacing/sm-plus",
+     "code": "10px",
+     "codeAuthored": "var(--sa-spacing-sm-plus, 10px)"
+    },
+    {
+     "prop": "padding-right",
+     "figma": 12,
+     "figmaToken": "spacing/md",
+     "code": "12px",
+     "codeAuthored": "var(--sa-spacing-md, 12px)"
+    },
+    {
+     "prop": "gap",
+     "figma": 6,
+     "figmaToken": "spacing/xs-plus",
+     "code": "6px",
+     "codeAuthored": "var(--sa-spacing-xs-plus, 6px)"
+    },
+    {
+     "prop": "width",
+     "figma": 20,
+     "code": "20px",
+     "codeAuthored": "var(--_bg-icon)",
+     "note": "icon"
+    }
+   ],
+   "rows": [
+    {
+     "prop": "padding-left",
+     "figma": "10px<br>`spacing/sm-plus`",
+     "code": "10px<br>`var(--sa-spacing-sm-plus, 10px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "padding-right",
+     "figma": "12px<br>`spacing/md`",
+     "code": "12px<br>`var(--sa-spacing-md, 12px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "gap",
+     "figma": "6px<br>`spacing/xs-plus`",
+     "code": "6px<br>`var(--sa-spacing-xs-plus, 6px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "width",
+     "figma": "20px",
+     "code": "20px<br>`var(--_bg-icon)`",
+     "diff": "—",
+     "token": "⚠ Figma chưa bind token (gần nhất: `spacing/xl` (khác vai trò — cân nhắc thêm token đúng vai trò))",
+     "sev": "pass",
+     "fix": "",
+     "note": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Orientation H lg",
+   "figmaNode": "6860:19803",
+   "figmaName": "_orientation-button-group lg Horizontal",
+   "codeSelector": "[data-figma-node=\"6860:19803\"]",
+   "match": {
+    "method": "data-figma-node + 2 ô plus/minus",
+    "confidence": "cao"
+   },
+   "props": [
+    {
+     "prop": "border-radius",
+     "figma": 12,
+     "figmaToken": "radius/lg",
+     "code": "12px",
+     "codeAuthored": "var(--sa-radius-lg, 12px)"
+    },
+    {
+     "prop": "gap",
+     "figma": 1,
+     "code": "1px",
+     "codeAuthored": "1px",
+     "note": "literal gap-px trong Figma"
+    },
+    {
+     "prop": "width",
+     "figma": 81,
+     "code": "81px",
+     "codeAuthored": null
+    }
+   ],
+   "rows": [
+    {
+     "prop": "border-radius",
+     "figma": "12px<br>`radius/lg`",
+     "code": "12px<br>`var(--sa-radius-lg, 12px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "gap",
+     "figma": "1px",
+     "code": "1px",
+     "diff": "—",
+     "token": "⚠ Figma chưa bind token (gần nhất: `spacing/hairline`)",
+     "sev": "pass",
+     "fix": "",
+     "note": "literal gap-px trong Figma"
+    },
+    {
+     "prop": "width",
+     "figma": "81px",
+     "code": "81px",
+     "diff": "—",
+     "token": "❔ không có khai báo trực tiếp (kế thừa / không đọc được)",
+     "sev": "pass",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "name": "Split Default (lg / sm)",
+   "figmaNode": "6864:20050",
+   "figmaName": "_split-button-group lg Default",
+   "codeSelector": "[data-figma-node=\"6864:20050\"]",
+   "match": {
+    "method": "data-figma-node + Archive + more",
+    "confidence": "cao"
+   },
+   "props": [
+    {
+     "prop": "border-radius",
+     "figma": 10,
+     "figmaToken": "radius/md-plus",
+     "code": "10px",
+     "codeAuthored": "var(--sa-radius-md-plus, 10px)",
+     "file": "button-group.css:76"
+    },
+    {
+     "prop": "border-radius",
+     "state": "size sm (6864:20048)",
+     "figma": 8,
+     "figmaToken": "radius/md",
+     "code": "8px",
+     "codeAuthored": "var(--sa-radius-md, 8px)",
+     "file": "button-group.css:77"
+    },
+    {
+     "prop": "width",
+     "figma": 138,
+     "code": "137.6px",
+     "codeAuthored": null
+    },
+    {
+     "prop": "background-color",
+     "state": "open (6870:804)",
+     "figma": "#f7f7f8",
+     "code": "#f7f7f8",
+     "codeAuthored": null,
+     "note": "surface/primary-default gate E (css:170-171)"
+    }
+   ],
+   "rows": [
+    {
+     "prop": "border-radius",
+     "figma": "10px<br>`radius/md-plus`",
+     "code": "10px<br>`var(--sa-radius-md-plus, 10px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "border-radius :size sm (6864:20048)",
+     "figma": "8px<br>`radius/md`",
+     "code": "8px<br>`var(--sa-radius-md, 8px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "width",
+     "figma": "138px",
+     "code": "137.6px",
+     "diff": "−0.4px",
+     "token": "❔ không có khai báo trực tiếp (kế thừa / không đọc được)",
+     "sev": "note",
+     "fix": ""
+    },
+    {
+     "prop": "background-color :open (6870:804)",
+     "figma": "#f7f7f8",
+     "code": "#f7f7f8",
+     "diff": "—",
+     "token": "❔ không có khai báo trực tiếp (kế thừa / không đọc được)",
+     "sev": "pass",
+     "fix": "",
+     "note": "surface/primary-default gate E (css:170-171)"
+    }
+   ]
+  },
+  {
+   "name": "Split Filter lg Open=true › ô chevron",
+   "figmaNode": "6879:5361",
+   "figmaName": "_split-button-group lg Open=true Filter",
+   "codeSelector": "[aria-label=\"Bộ lọc\"] [aria-expanded=\"true\"] .sa-button-group__img",
+   "match": {
+    "method": "website matrix ô Filter Open=true (model.js split())",
+    "confidence": "cao"
+   },
+   "props": [
+    {
+     "prop": "transform",
+     "group": "enum",
+     "figma": "scaleY(-1) (-scale-y-100)",
+     "code": "none",
+     "codeAuthored": null,
+     "selector": "button-group.css:310 chỉ áp cho --primary-toggle",
+     "fix": "Thêm `.sa-button-group__item[aria-expanded=\"true\"] > .sa-button-group__img { transform: scaleY(-1); }` cho chevron Filter, hoặc đánh dấu [UNVERIFIED]",
+     "note": "Lệch hướng icon ở state Open"
+    },
+    {
+     "prop": "width",
+     "figma": 123,
+     "code": "122.7px",
+     "codeAuthored": null,
+     "note": "120 trong metadata là khung ngoài (split + dropdown, flex-col items-end w-120), không phải cụm nút; cụm nút bên trong tự co ≈123 → PASS"
+    }
+   ],
+   "rows": [
+    {
+     "prop": "transform",
+     "figma": "scaleY(-1) (-scale-y-100)",
+     "code": "none",
+     "diff": "scaleY(-1) (-scale-y-100) ≠ none",
+     "token": "—",
+     "sev": "major",
+     "fix": "Thêm `.sa-button-group__item[aria-expanded=\"true\"] > .sa-button-group__img { transform: scaleY(-1); }` cho chevron Filter, hoặc đánh dấu [UNVERIFIED]",
+     "note": "Lệch hướng icon ở state Open"
+    },
+    {
+     "prop": "width",
+     "figma": "123px",
+     "code": "122.7px",
+     "diff": "−0.3px",
+     "token": "❔ không có khai báo trực tiếp (kế thừa / không đọc được)",
+     "sev": "note",
+     "fix": "",
+     "note": "120 trong metadata là khung ngoài (split + dropdown, flex-col items-end w-120), không phải cụm nút; cụm nút bên trong tự co ≈123 → PASS"
+    }
+   ]
+  },
+  {
+   "name": "Split Type=Group sm",
+   "figmaNode": "12959:179672",
+   "figmaName": "_split-button-group sm Group",
+   "codeSelector": "[data-figma-node=\"12959:179672\"]",
+   "match": {
+    "method": "data-figma-node + Archive|Report, Snooze|more",
+    "confidence": "cao"
+   },
+   "props": [
+    {
+     "prop": "element",
+     "figma": "INSTANCE button-main-system 5128:7887 (Ghost Border, xs, only rounded, arrow-left 16) ở đầu toolbar",
+     "code": "missing",
+     "codeAuthored": null,
+     "note": "Chỉ có comment HTML (button-group.html:61, model.js:80); ô ma trận không có ghi chú hiển thị"
+    },
+    {
+     "prop": "width",
+     "figma": 286,
+     "code": "244.1px",
+     "codeAuthored": null,
+     "note": "thiếu 28px Button + 8px gap + ~6px"
+    },
+    {
+     "prop": "gap",
+     "figma": 8,
+     "figmaToken": "spacing/sm",
+     "code": "8px",
+     "codeAuthored": "var(--sa-spacing-sm, 8px)"
+    }
+   ],
+   "rows": [
+    {
+     "prop": "element",
+     "figma": "INSTANCE button-main-system 5128:7887 (Ghost Border, xs, only rounded, arrow-left 16) ở đầu toolbar",
+     "code": "missing",
+     "diff": "thiếu trong code",
+     "token": "—",
+     "sev": "critical",
+     "fix": "Bổ sung: INSTANCE button-main-system 5128:7887 (Ghost Border, xs, only rounded, arrow-left 16) ở đầu toolbar",
+     "note": "Chỉ có comment HTML (button-group.html:61, model.js:80); ô ma trận không có ghi chú hiển thị"
+    },
+    {
+     "prop": "width",
+     "figma": "286px",
+     "code": "244.1px",
+     "diff": "−41.9px",
+     "token": "❔ không có khai báo trực tiếp (kế thừa / không đọc được)",
+     "sev": "major",
+     "fix": "`width: 286px`",
+     "note": "thiếu 28px Button + 8px gap + ~6px"
+    },
+    {
+     "prop": "gap",
+     "figma": "8px<br>`spacing/sm`",
+     "code": "8px<br>`var(--sa-spacing-sm, 8px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "name": "Split primary › Add Product",
+   "figmaNode": "6214:149266",
+   "figmaName": "_split-button-group-primary Enable Add Product",
+   "codeSelector": "[data-figma-node=\"6214:149266\"]",
+   "match": {
+    "method": "data-figma-node + nhãn Add products",
+    "confidence": "cao"
+   },
+   "fontSize": 14,
+   "props": [
+    {
+     "prop": "background-color",
+     "figma": "#048845",
+     "figmaToken": "component/button/surface/primary-accent/default",
+     "code": "rgb(4, 136, 69)",
+     "codeAuthored": "var(--sa-component-button-surface-primary-accent-default, #048845)",
+     "file": "button-group.css:278"
+    },
+    {
+     "prop": "border-radius",
+     "figma": 8,
+     "figmaToken": "radius/md",
+     "code": "8px",
+     "codeAuthored": "var(--sa-radius-md, 8px)"
+    },
+    {
+     "prop": "padding-left",
+     "figma": 10,
+     "figmaToken": "spacing/sm-plus",
+     "code": "10px",
+     "codeAuthored": "var(--sa-spacing-sm-plus, 10px)"
+    },
+    {
+     "prop": "font-weight",
+     "figma": 600,
+     "figmaStyle": "Brand/Body-xs/Semi",
+     "code": "600",
+     "codeAuthored": "600"
+    },
+    {
+     "prop": "width",
+     "figma": 179,
+     "code": "178.9px",
+     "codeAuthored": null
+    },
+    {
+     "prop": "width",
+     "state": "toggle",
+     "figma": 40,
+     "code": "40px",
+     "codeAuthored": "40px"
+    },
+    {
+     "prop": "border-left-color",
+     "state": "toggle",
+     "figma": "#36a06a",
+     "code": "#36a06a",
+     "codeAuthored": null,
+     "note": "component/button/split button/opacity-line gate E (css:291)"
+    },
+    {
+     "prop": "background-color",
+     "state": "hover main",
+     "figma": "#047c3f",
+     "code": "#047c3f",
+     "codeAuthored": null,
+     "note": "split button/surface-hover gate E (css:299)"
+    },
+    {
+     "prop": "background-color",
+     "state": "hover + open toggle (6214:149294)",
+     "figma": "#047c3f",
+     "brand": true,
+     "code": "#047a3e",
+     "codeAuthored": "linear-gradient(var(--sa-color-opacity-black-10…)), var(--sa-component-button-surface-primary-accent-default)",
+     "selector": "button-group.css:302 (0,4,0) thắng :307 (0,3,0)",
+     "fix": "Thêm `:not([aria-expanded=\"true\"])` vào rule hover toggle (css:302) hoặc nâng rule css:307 lên cùng/specificity cao hơn",
+     "note": "Đo bằng hover thật trên browser: background-image linear-gradient rgba(0,0,0,.1) + #048845"
+    },
+    {
+     "prop": "opacity",
+     "state": "disabled (6214:149273)",
+     "figma": 0.3,
+     "code": "0.3",
+     "codeAuthored": "0.3",
+     "note": "literal trong Figma"
+    }
+   ],
+   "rows": [
+    {
+     "prop": "background-color",
+     "figma": "#048845<br>`component/button/surface/primary-accent/default`",
+     "code": "#048845<br>`var(--sa-component-button-surface-primary-accent-default, #048845)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "border-radius",
+     "figma": "8px<br>`radius/md`",
+     "code": "8px<br>`var(--sa-radius-md, 8px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "padding-left",
+     "figma": "10px<br>`spacing/sm-plus`",
+     "code": "10px<br>`var(--sa-spacing-sm-plus, 10px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "font-weight",
+     "figma": "600",
+     "code": "600",
+     "diff": "—",
+     "token": "🎨 style `Brand/Body-xs/Semi`",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "width",
+     "figma": "179px",
+     "code": "178.9px",
+     "diff": "−0.1px",
+     "token": "❔ không có khai báo trực tiếp (kế thừa / không đọc được)",
+     "sev": "note",
+     "fix": ""
+    },
+    {
+     "prop": "width :toggle",
+     "figma": "40px",
+     "code": "40px",
+     "diff": "—",
+     "token": "⚠ Figma chưa bind token (gần nhất: `spacing/4xl` (khác vai trò — cân nhắc thêm token đúng vai trò))",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "border-left-color :toggle",
+     "figma": "#36a06a",
+     "code": "#36a06a",
+     "diff": "—",
+     "token": "❔ không có khai báo trực tiếp (kế thừa / không đọc được)",
+     "sev": "pass",
+     "fix": "",
+     "note": "component/button/split button/opacity-line gate E (css:291)"
+    },
+    {
+     "prop": "background-color :hover main",
+     "figma": "#047c3f",
+     "code": "#047c3f",
+     "diff": "—",
+     "token": "❔ không có khai báo trực tiếp (kế thừa / không đọc được)",
+     "sev": "pass",
+     "fix": "",
+     "note": "split button/surface-hover gate E (css:299)"
+    },
+    {
+     "prop": "background-color :hover + open toggle (6214:149294)",
+     "figma": "#047c3f",
+     "code": "#047a3e<br>`linear-gradient(var(--sa-color-opacity-black-10…)), var(--sa-component-button-surface-primary-accent-default)`",
+     "diff": "#047c3f ≠ #047a3e (màu thương hiệu)",
+     "token": "⚠ Figma chưa bind token (gần nhất: `surface/primary-hover`)",
+     "sev": "critical",
+     "fix": "Thêm `:not([aria-expanded=\"true\"])` vào rule hover toggle (css:302) hoặc nâng rule css:307 lên cùng/specificity cao hơn",
+     "note": "Đo bằng hover thật trên browser: background-image linear-gradient rgba(0,0,0,.1) + #048845"
+    },
+    {
+     "prop": "opacity :disabled (6214:149273)",
+     "figma": "0.3",
+     "code": "0.3",
+     "diff": "—",
+     "token": "⚠ Figma chưa bind token",
+     "sev": "pass",
+     "fix": "",
+     "note": "literal trong Figma"
+    }
+   ]
+  },
+  {
+   "name": "Sync/Fetch Full › ô Fetch Loading",
+   "figmaNode": "14204:414919",
+   "figmaName": "_button-group-sync-fetch Full Fetch Loading",
+   "codeSelector": "[data-figma-node=\"14204:414919\"] [aria-busy=\"true\"]",
+   "match": {
+    "method": "data-figma-node + nhãn Fetch data + aria-busy",
+    "confidence": "cao"
+   },
+   "props": [
+    {
+     "prop": "background-color",
+     "figma": "#f4fff4",
+     "figmaToken": "surface/box",
+     "code": "rgb(244, 255, 244)",
+     "codeAuthored": "var(--sa-surface-box, #f4fff4)"
+    },
+    {
+     "prop": "border-top-color",
+     "figma": "#048845",
+     "figmaToken": "border/primary",
+     "brand": true,
+     "code": "#dfe3e8",
+     "codeAuthored": "var(--sa-border-primary, #048845)",
+     "selector": ".sa-button-group__item[aria-busy=true]::before (css:205-213) bị ::after của nhóm (z-index 2, css:41-49) phủ vì ô có z-index:0 (css:89)",
+     "fix": "Cho ô busy `z-index: 3` (như :focus-visible css:180) để ::before nằm trên viền nhóm",
+     "note": "Ảnh phóng 5× trên browser: viền xanh chỉ còn cạnh trái; cạnh trên/phải/dưới là xám #dfe3e8. Figma: xanh đủ 4 cạnh"
+    },
+    {
+     "prop": "width",
+     "figma": 267,
+     "code": "266.1px",
+     "codeAuthored": null
+    }
+   ],
+   "rows": [
+    {
+     "prop": "background-color",
+     "figma": "#f4fff4<br>`surface/box`",
+     "code": "#f4fff4<br>`var(--sa-surface-box, #f4fff4)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "border-top-color",
+     "figma": "#048845<br>`border/primary`",
+     "code": "#dfe3e8<br>`var(--sa-border-primary, #048845)`",
+     "diff": "#048845 ≠ #dfe3e8 (màu thương hiệu)",
+     "token": "✅ đúng token",
+     "sev": "critical",
+     "fix": "Cho ô busy `z-index: 3` (như :focus-visible css:180) để ::before nằm trên viền nhóm",
+     "note": "Ảnh phóng 5× trên browser: viền xanh chỉ còn cạnh trái; cạnh trên/phải/dưới là xám #dfe3e8. Figma: xanh đủ 4 cạnh"
+    },
+    {
+     "prop": "width",
+     "figma": "267px",
+     "code": "266.1px",
+     "diff": "−0.9px",
+     "token": "❔ không có khai báo trực tiếp (kế thừa / không đọc được)",
+     "sev": "note",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "name": "Action Single lg / 2xs",
+   "figmaNode": "12959:237167",
+   "figmaName": "_actions Button Group Action Single",
+   "codeSelector": ".sa-button-group__item--single",
+   "match": {
+    "method": "class --single + kích thước 40/16",
+    "confidence": "cao"
+   },
+   "props": [
+    {
+     "prop": "border-radius",
+     "figma": 10,
+     "figmaToken": "radius/md-plus",
+     "code": "10px",
+     "codeAuthored": "var(--sa-radius-md-plus, 10px)"
+    },
+    {
+     "prop": "border-radius",
+     "state": "2xs",
+     "figma": 4,
+     "figmaToken": "radius/sm",
+     "code": "4px",
+     "codeAuthored": "var(--sa-radius-sm, 4px)"
+    },
+    {
+     "prop": "border-color",
+     "state": "active (13707:212234 lg, 14926:567957 2xs)",
+     "figma": "#048845",
+     "figmaToken": "border/primary",
+     "brand": true,
+     "code": "#dfe3e8",
+     "codeAuthored": "#dfe3e8",
+     "selector": ".sa-button-group__item--single (css:230) — không có rule :active riêng",
+     "fix": "`.sa-button-group__item--single:active:not(:disabled) { box-shadow: inset 0 0 0 1px var(--sa-border-primary, #048845); }`"
+    },
+    {
+     "prop": "background-color",
+     "state": "hover (12959:237171)",
+     "figma": "#f7f7f8",
+     "code": "#f7f7f8",
+     "codeAuthored": null,
+     "note": "gate E surface/primary-default"
+    },
+    {
+     "prop": "background-color",
+     "state": "disabled (12959:237178)",
+     "figma": "#fcfcfd",
+     "figmaToken": "surface/elevation",
+     "code": "#fcfcfd",
+     "codeAuthored": "var(--sa-surface-elevation, #fcfcfd)"
+    },
+    {
+     "prop": "top",
+     "state": "focus ring (12959:237174, 14926:567961)",
+     "figma": -3,
+     "code": "-2px",
+     "codeAuthored": "-2px",
+     "note": "Action Single dùng inset -3px đều 4 cạnh; code dùng -2/-3/-2/-2 của ô Group (css:188)"
+    }
+   ],
+   "rows": [
+    {
+     "prop": "border-radius",
+     "figma": "10px<br>`radius/md-plus`",
+     "code": "10px<br>`var(--sa-radius-md-plus, 10px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "border-radius :2xs",
+     "figma": "4px<br>`radius/sm`",
+     "code": "4px<br>`var(--sa-radius-sm, 4px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "border-color :active (13707:212234 lg, 14926:567957 2xs)",
+     "figma": "#048845<br>`border/primary`",
+     "code": "#dfe3e8",
+     "diff": "#048845 ≠ #dfe3e8 (màu thương hiệu)",
+     "token": "❌ hard-code",
+     "sev": "critical",
+     "fix": "`.sa-button-group__item--single:active:not(:disabled) { box-shadow: inset 0 0 0 1px var(--sa-border-primary, #048845); }`"
+    },
+    {
+     "prop": "background-color :hover (12959:237171)",
+     "figma": "#f7f7f8",
+     "code": "#f7f7f8",
+     "diff": "—",
+     "token": "❔ không có khai báo trực tiếp (kế thừa / không đọc được)",
+     "sev": "pass",
+     "fix": "",
+     "note": "gate E surface/primary-default"
+    },
+    {
+     "prop": "background-color :disabled (12959:237178)",
+     "figma": "#fcfcfd<br>`surface/elevation`",
+     "code": "#fcfcfd<br>`var(--sa-surface-elevation, #fcfcfd)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "top :focus ring (12959:237174, 14926:567961)",
+     "figma": "-3px",
+     "code": "-2px",
+     "diff": "+1px",
+     "token": "⚠ Figma chưa bind token",
+     "sev": "note",
+     "fix": "",
+     "note": "Action Single dùng inset -3px đều 4 cạnh; code dùng -2/-3/-2/-2 của ô Group (css:188)"
+    }
+   ]
+  },
+  {
+   "name": "Nút xóa đơn lg Strong",
+   "figmaNode": "9001:26813",
+   "figmaName": "_primitives-single-button-delete Default lg Strong",
+   "codeSelector": "[data-figma-node=\"14200:348554\"] .sa-button-group__item--delete",
+   "match": {
+    "method": "aria-label Xóa + icon delete + 40×40",
+    "confidence": "cao"
+   },
+   "props": [
+    {
+     "prop": "border-radius",
+     "figma": 8,
+     "figmaToken": "radius/md",
+     "code": "8px",
+     "codeAuthored": "var(--sa-radius-md, 8px)"
+    },
+    {
+     "prop": "width",
+     "figma": 40,
+     "code": "40px",
+     "codeAuthored": "var(--_bg-h)"
+    },
+    {
+     "prop": "background-color",
+     "state": "hover (9001:26818)",
+     "figma": "rgba(255,0,0,0.06)",
+     "code": "rgba(255, 0, 0, 0.06)",
+     "codeAuthored": "rgba(255, 0, 0, 0.06)",
+     "note": "literal trong Figma (needs-value)"
+    },
+    {
+     "prop": "fill",
+     "state": "hover",
+     "figma": "#e33e32",
+     "figmaToken": "component/icon/common/danger",
+     "code": "#e33e32",
+     "codeAuthored": "var(--sa-component-icon-common-danger, #e33e32)",
+     "note": "token Figma của icon chỉ suy từ asset #E33E32 [UNVERIFIED tên bind]"
+    },
+    {
+     "prop": "background-color",
+     "state": "active (9001:26820)",
+     "figma": "rgba(255,0,0,0.08)",
+     "code": "rgba(255, 0, 0, 0.08)",
+     "codeAuthored": "rgba(255, 0, 0, 0.08)",
+     "note": "literal Figma"
+    },
+    {
+     "prop": "background-color",
+     "state": "disabled (9249:38839)",
+     "figma": "#fcfcfd",
+     "figmaToken": "surface/elevation",
+     "code": "#fcfcfd",
+     "codeAuthored": "var(--sa-surface-elevation, #fcfcfd)"
+    },
+    {
+     "prop": "fill",
+     "state": "Weak (14202:410994)",
+     "figma": "#7b7d80",
+     "figmaToken": "component/icon/common/on-primary",
+     "code": "#7b7d80",
+     "codeAuthored": "var(--sa-component-icon-common-on-primary, #7b7d80)"
+    }
+   ],
+   "rows": [
+    {
+     "prop": "border-radius",
+     "figma": "8px<br>`radius/md`",
+     "code": "8px<br>`var(--sa-radius-md, 8px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "width",
+     "figma": "40px",
+     "code": "40px<br>`var(--_bg-h)`",
+     "diff": "—",
+     "token": "⚠ Figma chưa bind token (gần nhất: `spacing/4xl` (khác vai trò — cân nhắc thêm token đúng vai trò))",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "background-color :hover (9001:26818)",
+     "figma": "#ff00000f",
+     "code": "#ff00000f",
+     "diff": "—",
+     "token": "⚠ Figma chưa bind token",
+     "sev": "pass",
+     "fix": "",
+     "note": "literal trong Figma (needs-value)"
+    },
+    {
+     "prop": "fill :hover",
+     "figma": "#e33e32<br>`component/icon/common/danger`",
+     "code": "#e33e32<br>`var(--sa-component-icon-common-danger, #e33e32)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": "",
+     "note": "token Figma của icon chỉ suy từ asset #E33E32 [UNVERIFIED tên bind]"
+    },
+    {
+     "prop": "background-color :active (9001:26820)",
+     "figma": "#ff000014",
+     "code": "#ff000014",
+     "diff": "—",
+     "token": "⚠ Figma chưa bind token",
+     "sev": "pass",
+     "fix": "",
+     "note": "literal Figma"
+    },
+    {
+     "prop": "background-color :disabled (9249:38839)",
+     "figma": "#fcfcfd<br>`surface/elevation`",
+     "code": "#fcfcfd<br>`var(--sa-surface-elevation, #fcfcfd)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "fill :Weak (14202:410994)",
+     "figma": "#7b7d80<br>`component/icon/common/on-primary`",
+     "code": "#7b7d80<br>`var(--sa-component-icon-common-on-primary, #7b7d80)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "name": "Ô _actions › Focus xs Icon left",
+   "figmaNode": "6538:37691",
+   "figmaName": "_actions Button Group Focus xs Icon left",
+   "codeSelector": ".sa-button-group--xs .sa-button-group__item--icon-start:focus-visible",
+   "match": {
+    "method": "suy từ CSS state + size",
+    "confidence": "trung bình"
+   },
+   "props": [
+    {
+     "prop": "padding-left",
+     "figma": 6,
+     "figmaToken": "spacing/xs-plus",
+     "code": "6px",
+     "codeAuthored": "var(--sa-spacing-xs-plus, 6px)"
+    },
+    {
+     "prop": "padding-right",
+     "figma": 8,
+     "figmaToken": "spacing/sm",
+     "code": "8px",
+     "codeAuthored": "var(--sa-spacing-sm, 8px)"
+    },
+    {
+     "prop": "top",
+     "state": "focus ring",
+     "figma": -2,
+     "code": "-2px",
+     "codeAuthored": "-2px"
+    },
+    {
+     "prop": "border-radius",
+     "state": "focus ring",
+     "figma": 4,
+     "figmaToken": "radius/sm",
+     "code": "4px",
+     "codeAuthored": "var(--sa-radius-sm, 4px)"
+    }
+   ],
+   "rows": [
+    {
+     "prop": "padding-left",
+     "figma": "6px<br>`spacing/xs-plus`",
+     "code": "6px<br>`var(--sa-spacing-xs-plus, 6px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "padding-right",
+     "figma": "8px<br>`spacing/sm`",
+     "code": "8px<br>`var(--sa-spacing-sm, 8px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "top :focus ring",
+     "figma": "-2px",
+     "code": "-2px",
+     "diff": "—",
+     "token": "⚠ Figma chưa bind token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "border-radius :focus ring",
+     "figma": "4px<br>`radius/sm`",
+     "code": "4px<br>`var(--sa-radius-sm, 4px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "name": "Ô _actions › Press md Icon left",
+   "figmaNode": "13707:215100",
+   "figmaName": "_actions Button Group Press md Icon left",
+   "codeSelector": ".sa-button-group--md .sa-button-group__item--icon-start:active",
+   "match": {
+    "method": "suy từ CSS state + size",
+    "confidence": "trung bình"
+   },
+   "props": [
+    {
+     "prop": "background-color",
+     "state": "active",
+     "figma": "#f4fff4",
+     "figmaToken": "surface/box",
+     "code": "#f4fff4",
+     "codeAuthored": "var(--sa-surface-box, #f4fff4)"
+    },
+    {
+     "prop": "padding-left",
+     "figma": 10,
+     "figmaToken": "spacing/sm-plus",
+     "code": "10px",
+     "codeAuthored": "var(--sa-spacing-sm-plus, 10px)"
+    },
+    {
+     "prop": "height",
+     "figma": 36,
+     "code": "36px",
+     "codeAuthored": "36px"
+    }
+   ],
+   "rows": [
+    {
+     "prop": "background-color :active",
+     "figma": "#f4fff4<br>`surface/box`",
+     "code": "#f4fff4<br>`var(--sa-surface-box, #f4fff4)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "padding-left",
+     "figma": "10px<br>`spacing/sm-plus`",
+     "code": "10px<br>`var(--sa-spacing-sm-plus, 10px)`",
+     "diff": "—",
+     "token": "✅ đúng token",
+     "sev": "pass",
+     "fix": ""
+    },
+    {
+     "prop": "height",
+     "figma": "36px",
+     "code": "36px",
+     "diff": "—",
+     "token": "⚠ Figma chưa bind token",
+     "sev": "pass",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "tokenErrors": [
+  {
+   "comp": "Action Single lg / 2xs",
+   "prop": "border-color",
+   "state": "active (13707:212234 lg, 14926:567957 2xs)",
+   "selector": ".sa-button-group__item--single (css:230) — không có rule :active riêng",
+   "authored": "#dfe3e8",
+   "kind": "hardcode",
+   "fix": "var(--sa-border-primary)",
+   "figmaToken": "border/primary"
+  }
+ ],
+ "designer": [
+  {
+   "comp": "Ô _actions › Default lg None",
+   "prop": "height",
+   "value": "40px",
+   "hint": "spacing/4xl",
+   "hintNote": " (khác vai trò — cân nhắc thêm token đúng vai trò)"
+  },
+  {
+   "comp": "Ô _actions › Icon left lg (Segmented Icon + Text)",
+   "prop": "width",
+   "value": "20px",
+   "hint": "spacing/xl",
+   "hintNote": " (khác vai trò — cân nhắc thêm token đúng vai trò)"
+  },
+  {
+   "comp": "Orientation H lg",
+   "prop": "gap",
+   "value": "1px",
+   "hint": "spacing/hairline",
+   "hintNote": ""
+  },
+  {
+   "comp": "Split primary › Add Product",
+   "prop": "width",
+   "value": "40px",
+   "hint": "spacing/4xl",
+   "hintNote": " (khác vai trò — cân nhắc thêm token đúng vai trò)"
+  },
+  {
+   "comp": "Split primary › Add Product",
+   "prop": "background-color",
+   "value": "#047c3f",
+   "hint": "surface/primary-hover",
+   "hintNote": ""
+  },
+  {
+   "comp": "Split primary › Add Product",
+   "prop": "opacity",
+   "value": 0.3,
+   "hintNote": ""
+  },
+  {
+   "comp": "Action Single lg / 2xs",
+   "prop": "top",
+   "value": "-3px",
+   "hintNote": ""
+  },
+  {
+   "comp": "Nút xóa đơn lg Strong",
+   "prop": "width",
+   "value": "40px",
+   "hint": "spacing/4xl",
+   "hintNote": " (khác vai trò — cân nhắc thêm token đúng vai trò)"
+  },
+  {
+   "comp": "Nút xóa đơn lg Strong",
+   "prop": "background-color",
+   "value": "#ff00000f",
+   "hintNote": ""
+  },
+  {
+   "comp": "Nút xóa đơn lg Strong",
+   "prop": "background-color",
+   "value": "#ff000014",
+   "hintNote": ""
+  },
+  {
+   "comp": "Ô _actions › Focus xs Icon left",
+   "prop": "top",
+   "value": "-2px",
+   "hintNote": ""
+  },
+  {
+   "comp": "Ô _actions › Press md Icon left",
+   "prop": "height",
+   "value": "36px",
+   "hintNote": ""
+  }
+ ]
+}

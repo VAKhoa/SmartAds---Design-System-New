@@ -1,0 +1,365 @@
+[
+  {
+    "index": 0,
+    "metrics": [
+      {
+        "name": "Lưu",
+        "variant": "4772:61266",
+        "width": 69.703125,
+        "height": 48,
+        "text": [
+          {
+            "text": "Lưu",
+            "slotWidth": 29.703125,
+            "glyphWidth": 29.703125,
+            "inkLeft": 20,
+            "inkRight": 20,
+            "chain": [
+              {
+                "tag": "SPAN",
+                "className": "sa-button-node sa-button-g-4772-61266-7vmq9f-n2",
+                "id": "4772:61163",
+                "width": 29.703125,
+                "height": 19,
+                "left": 20,
+                "right": 20,
+                "padding": [
+                  "0px",
+                  "0px",
+                  "0px",
+                  "0px"
+                ],
+                "gap": "normal",
+                "display": "flex"
+              },
+              {
+                "tag": "SPAN",
+                "className": "sa-button-node sa-button-g-4772-61266-7vmq9f-n1",
+                "id": "4772:61162",
+                "width": 45.703125,
+                "height": 19,
+                "left": 12,
+                "right": 12,
+                "padding": [
+                  "0px",
+                  "8px",
+                  "0px",
+                  "8px"
+                ],
+                "gap": "0px",
+                "display": "flex"
+              },
+              {
+                "tag": "SPAN",
+                "className": "sa-button-node sa-button-g-4772-61266-7vmq9f-n0",
+                "id": "4772:61266",
+                "width": 69.703125,
+                "height": 48,
+                "left": 0,
+                "right": 0,
+                "padding": [
+                  "12px",
+                  "12px",
+                  "12px",
+                  "12px"
+                ],
+                "gap": "0px",
+                "display": "flex"
+              },
+              {
+                "tag": "SPAN",
+                "className": "sa-button-content",
+                "width": 69.703125,
+                "height": 48,
+                "left": 0,
+                "right": 0,
+                "padding": [
+                  "0px",
+                  "0px",
+                  "0px",
+                  "0px"
+                ],
+                "gap": "normal",
+                "display": "flex"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hủy",
+        "variant": "4919:8352",
+        "width": 70.515625,
+        "height": 48,
+        "text": [
+          {
+            "text": "Hủy",
+            "slotWidth": 30.515625,
+            "glyphWidth": 30.515625,
+            "inkLeft": 20,
+            "inkRight": 20,
+            "chain": [
+              {
+                "tag": "SPAN",
+                "className": "sa-button-node sa-button-g-4919-8352-wooekc-n2",
+                "id": "4919:8355",
+                "width": 30.515625,
+                "height": 19,
+                "left": 20,
+                "right": 20,
+                "padding": [
+                  "0px",
+                  "0px",
+                  "0px",
+                  "0px"
+                ],
+                "gap": "normal",
+                "display": "flex"
+              },
+              {
+                "tag": "SPAN",
+                "className": "sa-button-node sa-button-g-4919-8352-wooekc-n1",
+                "id": "4919:8354",
+                "width": 46.515625,
+                "height": 19,
+                "left": 12,
+                "right": 12,
+                "padding": [
+                  "0px",
+                  "8px",
+                  "0px",
+                  "8px"
+                ],
+                "gap": "0px",
+                "display": "flex"
+              },
+              {
+                "tag": "SPAN",
+                "className": "sa-button-node sa-button-g-4919-8352-wooekc-n0",
+                "id": "4919:8352",
+                "width": 70.515625,
+                "height": 48,
+                "left": 0,
+                "right": 0,
+                "padding": [
+                  "12px",
+                  "12px",
+                  "12px",
+                  "12px"
+                ],
+                "gap": "0px",
+                "display": "flex"
+              },
+              {
+                "tag": "SPAN",
+                "className": "sa-button-content",
+                "width": 70.515625,
+                "height": 48,
+                "left": 0,
+                "right": 0,
+                "padding": [
+                  "0px",
+                  "0px",
+                  "0px",
+                  "0px"
+                ],
+                "gap": "normal",
+                "display": "flex"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "metrics": [
+      {
+        "name": "Quay lại (ví dụ minh họa)",
+        "variant": "4900:2858",
+        "width": 40,
+        "height": 40,
+        "text": []
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "metrics": [
+      {
+        "name": "Lưu thay đổi",
+        "variant": "4772:61266",
+        "width": 132.90625,
+        "height": 48,
+        "text": [
+          {
+            "text": "Lưu thay đổi",
+            "slotWidth": 92.90625,
+            "glyphWidth": 92.90625,
+            "inkLeft": 20,
+            "inkRight": 20,
+            "chain": [
+              {
+                "tag": "SPAN",
+                "className": "sa-button-node sa-button-g-4772-61266-79bum-n2",
+                "id": "4772:61163",
+                "width": 92.90625,
+                "height": 19,
+                "left": 20,
+                "right": 20,
+                "padding": [
+                  "0px",
+                  "0px",
+                  "0px",
+                  "0px"
+                ],
+                "gap": "normal",
+                "display": "flex"
+              },
+              {
+                "tag": "SPAN",
+                "className": "sa-button-node sa-button-g-4772-61266-79bum-n1",
+                "id": "4772:61162",
+                "width": 108.90625,
+                "height": 19,
+                "left": 12,
+                "right": 12,
+                "padding": [
+                  "0px",
+                  "8px",
+                  "0px",
+                  "8px"
+                ],
+                "gap": "0px",
+                "display": "flex"
+              },
+              {
+                "tag": "SPAN",
+                "className": "sa-button-node sa-button-g-4772-61266-79bum-n0",
+                "id": "4772:61266",
+                "width": 132.90625,
+                "height": 48,
+                "left": 0,
+                "right": 0,
+                "padding": [
+                  "12px",
+                  "12px",
+                  "12px",
+                  "12px"
+                ],
+                "gap": "0px",
+                "display": "flex"
+              },
+              {
+                "tag": "SPAN",
+                "className": "sa-button-content",
+                "width": 132.90625,
+                "height": 48,
+                "left": 0,
+                "right": 0,
+                "padding": [
+                  "0px",
+                  "0px",
+                  "0px",
+                  "0px"
+                ],
+                "gap": "normal",
+                "display": "flex"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "metrics": [
+      {
+        "name": "OK",
+        "variant": "4772:61266",
+        "width": 63.203125,
+        "height": 48,
+        "text": [
+          {
+            "text": "OK",
+            "slotWidth": 23.203125,
+            "glyphWidth": 23.203125,
+            "inkLeft": 20,
+            "inkRight": 20,
+            "chain": [
+              {
+                "tag": "SPAN",
+                "className": "sa-button-node sa-button-g-4772-61266-mfb4ca-n2",
+                "id": "4772:61163",
+                "width": 23.203125,
+                "height": 19,
+                "left": 20,
+                "right": 20,
+                "padding": [
+                  "0px",
+                  "0px",
+                  "0px",
+                  "0px"
+                ],
+                "gap": "normal",
+                "display": "flex"
+              },
+              {
+                "tag": "SPAN",
+                "className": "sa-button-node sa-button-g-4772-61266-mfb4ca-n1",
+                "id": "4772:61162",
+                "width": 39.203125,
+                "height": 19,
+                "left": 12,
+                "right": 12,
+                "padding": [
+                  "0px",
+                  "8px",
+                  "0px",
+                  "8px"
+                ],
+                "gap": "0px",
+                "display": "flex"
+              },
+              {
+                "tag": "SPAN",
+                "className": "sa-button-node sa-button-g-4772-61266-mfb4ca-n0",
+                "id": "4772:61266",
+                "width": 63.203125,
+                "height": 48,
+                "left": 0,
+                "right": 0,
+                "padding": [
+                  "12px",
+                  "12px",
+                  "12px",
+                  "12px"
+                ],
+                "gap": "0px",
+                "display": "flex"
+              },
+              {
+                "tag": "SPAN",
+                "className": "sa-button-content",
+                "width": 63.203125,
+                "height": 48,
+                "left": 0,
+                "right": 0,
+                "padding": [
+                  "0px",
+                  "0px",
+                  "0px",
+                  "0px"
+                ],
+                "gap": "normal",
+                "display": "flex"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

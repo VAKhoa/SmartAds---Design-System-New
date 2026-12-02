@@ -1,0 +1,246 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/button-native-interaction.spec.js",
+      "--reporter=json"
+    ],
+    "configFile": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\playwright.config.js",
+    "rootDir": "E:/Test-Codex/Docs-SMA-27102026/SmartAds - SDS/SDS-docs/website/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "E:/Test-Codex/Docs-SMA-27102026/SmartAds - SDS/SDS-docs/website/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/Test-Codex/Docs-SMA-27102026/SmartAds - SDS/SDS-docs/website/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\tests",
+        "snapshotDir": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4322",
+          "browserName": "chromium",
+          "channel": "chrome",
+          "headless": true,
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "colorScheme": "light",
+          "screenshot": "only-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run preview -- --port 4322",
+      "url": "http://127.0.0.1:4322",
+      "reuseExistingServer": true
+    }
+  },
+  "suites": [
+    {
+      "title": "button-native-interaction.spec.js",
+      "file": "button-native-interaction.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "native Button uses one persistent content through overlapping mouse and keyboard states",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2699,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-01T02:36:52.754Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "40ab73860ec211b279cf-7481201ae07c775dcbd7",
+          "file": "button-native-interaction.spec.js",
+          "line": 22,
+          "column": 1
+        },
+        {
+          "title": "replacement labels hug text while keeping measured Figma padding and source matrix exact",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 30077,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\tests\\button-native-interaction.spec.js",
+                        "column": 34,
+                        "line": 66
+                      },
+                      "message": "Error: locator.evaluate: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Lưu', exact: true })\u001b[22m\n\n\n  64 |   for (const name of ['Lưu', 'Hủy', 'Lưu thay đổi', 'OK']) {\n  65 |     const button = page.getByRole('button', { name, exact: true });\n> 66 |     const metrics = await button.evaluate(element => {\n     |                                  ^\n  67 |       const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);\n  68 |       const text = walker.nextNode();\n  69 |       const range = document.createRange(); range.selectNodeContents(text);\n    at E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\tests\\button-native-interaction.spec.js:66:34"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-01T02:36:56.470Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\test-results\\button-native-interaction--83cfa-ing-and-source-matrix-exact\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\test-results\\button-native-interaction--83cfa-ing-and-source-matrix-exact\\error-context.md"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "40ab73860ec211b279cf-1f6906a06fef3584aca7",
+          "file": "button-native-interaction.spec.js",
+          "line": 62,
+          "column": 1
+        },
+        {
+          "title": "all real native groups compile single content; source data and helper counts remain intact",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 989,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-01T02:37:27.544Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "40ab73860ec211b279cf-eb9a4dd35a8277ac02eb",
+          "file": "button-native-interaction.spec.js",
+          "line": 93,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-01T02:36:49.520Z",
+    "duration": 39518.931,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

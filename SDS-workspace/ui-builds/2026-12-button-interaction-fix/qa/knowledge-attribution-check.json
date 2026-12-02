@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-01T06:04:01.3671507Z",
+  "verdict": "PASS",
+  "scope": "Read-only final Knowledge/source attribution, no runtime retest",
+  "files": [
+    {
+      "path": "SDS-docs/docs/_knowledge/INDEX.md",
+      "sha256": "d6d73183c04526b483f78f0e251ef7ac0fdee8faad82dec7d16cc2f7d6eae66f"
+    },
+    {
+      "path": "SDS-docs/docs/_knowledge/CHANGELOG.md",
+      "sha256": "80a875628897c1ce286dbb387c97944650bb2e5eeff2915996f346a701e7398c"
+    },
+    {
+      "path": "SDS-docs/docs/_knowledge/topics/components.md",
+      "sha256": "3ab05a0a16196fb20de9928058faa5733b1d3e84e78de5c9b41257704c75d28a"
+    },
+    {
+      "path": "SDS-docs/docs/_knowledge/topics/website.md",
+      "sha256": "3467fee63774f24ba388218c77d8ce7bc473253739f5968b783d65b3362c6eaa"
+    },
+    {
+      "path": "SDS-workspace/ui-builds/2026-12-button-interaction-fix/source/DIAGNOSIS.md",
+      "sha256": "64d79f3132a558dd07b6d9c88c4421f3362e749ff6c671e5bf26f9a8cf7a1984"
+    }
+  ],
+  "checks": [
+    "66b2 final renderer and a489 immutable source /8e002 overlay attributed correctly",
+    "8 docs cases +2clipboard +catalog sample;35snapshots at5enabled handoff recipes distinguished from Disabled/deep71 at2ab4",
+    "optionKey-only final diff independently checked; no claim of all3045dynamic coverage",
+    "68findings=15A/B+46observed(31E10NOT_FOUND5UNBOUND)+6host+1FP;0allowlist;old50historical",
+    "Source dates27/30 separate from01/12article/acceptance",
+    "ProductLight/in-review/0releasedpackages and Maker versus Verifier ownership clear"
+  ],
+  "findings": []
+}

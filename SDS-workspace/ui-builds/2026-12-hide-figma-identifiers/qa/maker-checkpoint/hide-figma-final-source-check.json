@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "expected": "aac129cbd189f9d6577813d662c0f05916f77e8a86c2b377afc4c3690fb4d55c",
+  "actual": "aac129cbd189f9d6577813d662c0f05916f77e8a86c2b377afc4c3690fb4d55c",
+  "match": true,
+  "registryEntries": 1129,
+  "registryBytes": 57755,
+  "preview": "http://127.0.0.1:4321/",
+  "rendererSha256": "66b20743b9fbe935e31f9470ead853d34120f3497f203999754aaa4acd98d229",
+  "sourceSha256": "a489e225f4ed212b41c8e7021ff5ee9fccd3e2d1414ff61f8a35ce5589341580"
+}

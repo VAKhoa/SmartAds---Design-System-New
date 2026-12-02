@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-02T06:45:01.682Z",
+  "readOnlyRecovery": true,
+  "rows": [
+    {
+      "file": "E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\.next\\dev\\server\\chunks\\ssr\\src_data_1r5e0ns0aiyx6._.js",
+      "source": "JSON.parse literal from cached dev registry",
+      "keys": 1130,
+      "sha256": "1bfef14e6db26aa55a88b241d124c910ae667fac5311cdc23a6e691681380cae",
+      "saved": "recovered-cached-registry.json"
+    },
+    {
+      "source": "Current permanent overlay read-only first seen; do not claim recovery of old byte formatting",
+      "bytes": 7563,
+      "keys": 165,
+      "sha256": "4dbc381213347274dcc35beb0c9a8c2f2d45a1511da2c570130d536fbff3ebbf",
+      "saved": "current-overlay-first-seen.json"
+    }
+  ]
+}

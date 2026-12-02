@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-11-30T02:14:37.379Z",
+  "verdict": "PASS",
+  "sha256": "a489e225f4ed212b41c8e7021ff5ee9fccd3e2d1414ff61f8a35ce5589341580",
+  "scope": "Final source input only. Canonical renderer, native handoff and docs UI still require implementation verification.",
+  "checks": [
+    {
+      "name": "final manifest hash checkpoint",
+      "pass": true,
+      "detail": "a489e225f4ed212b41c8e7021ff5ee9fccd3e2d1414ff61f8a35ce5589341580"
+    },
+    {
+      "name": "source identity and dates retained",
+      "pass": true,
+      "detail": {
+        "nodeValues": "2026-11-27",
+        "variables": "2026-11-27",
+        "layoutSupplement": "2026-11-30",
+        "additionalAssetContexts": "2026-11-30"
+      }
+    },
+    {
+      "name": "all actual variants/properties/geometry retained",
+      "pass": true
+    },
+    {
+      "name": "38 unique SVG assets and proofs only",
+      "pass": true
+    },
+    {
+      "name": "every final asset/proof binds exact browser and drawing evidence",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "all direct binding records retained",
+      "pass": true
+    },
+    {
+      "name": "all layout and slot records retained",
+      "pass": true
+    },
+    {
+      "name": "no PNG candidate ships",
+      "pass": true
+    }
+  ]
+}

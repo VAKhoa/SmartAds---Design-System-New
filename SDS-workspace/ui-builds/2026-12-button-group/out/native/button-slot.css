@@ -1,0 +1,151 @@
+/*
+ * Nút Button có sẵn nhúng trong component khác — CSS của COMPONENT BUTTON (không phải CSS của component chứa nó).
+ * Mỗi nút là MỘT <button>; trạng thái viết bằng :hover / :focus-visible / :active / :disabled / [aria-disabled="true"].
+ * Giá trị lấy từ dữ liệu Button đã đọc từ Figma (renderer + button-source.json của task Button, chỉ đọc), sinh bằng tools/build-button-slot.mjs.
+ * Token qua gate A/B: var(--sa-…, giá trị Light); gate E / không có trong snapshot: giữ giá trị + comment tên Figma.
+ */
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/public-sans/public-sans-600-normal.ttf") format("truetype"); }
+.sa-button {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  margin: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  vertical-align: middle;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+}
+.sa-button:focus { outline: none; }
+.sa-button:disabled,
+.sa-button[aria-disabled="true"] { cursor: default; }
+/* Lớp trạng thái (state-layer trong Figma) */
+.sa-button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  pointer-events: none;
+}
+/* Vòng focus (chỉ có ở trạng thái Focus của Figma) */
+.sa-button::after {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+}
+.sa-button__label {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+.sa-button__icon {
+  position: relative;
+  z-index: 2;
+  display: block;
+  flex-shrink: 0;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: 0 0;
+  mask-position: 0 0;
+}
+/* button-main-system · Ghost Border · xs · chỉ icon (split Type=Group) — dữ liệu Button đã đọc từ Figma (truy vết: source/button-slot.json) */
+.sa-button.sa-button--ghost-border.sa-button--xs .sa-button__icon {
+  width: 16px;
+  height: 16px;
+  -webkit-mask-size: 16px 16px;
+  mask-size: 16px 16px;
+}
+.sa-button.sa-button--ghost-border.sa-button--xs {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-secondary-default, #ffffff);
+  box-shadow: inset 0 0 0 1px var(--sa-component-button-border-secondary-default, #dfe3e8);
+  opacity: 1;
+}
+.sa-button.sa-button--ghost-border.sa-button--xs::before {
+  background-color: rgba(255, 255, 255, 0); /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--ghost-border.sa-button--xs .sa-button__icon {
+  background-color: var(--sa-component-icon-common-on-primary, #7b7d80);
+  -webkit-mask-image: url("../figma/button/asset-10.svg");
+  mask-image: url("../figma/button/asset-10.svg");
+}
+.sa-button.sa-button--ghost-border.sa-button--xs:hover:where(:not(:disabled):not([aria-disabled="true"])) {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-secondary-default, #ffffff);
+  box-shadow: inset 0 0 0 1px var(--sa-component-button-border-secondary-default, #dfe3e8);
+  opacity: 1;
+}
+.sa-button.sa-button--ghost-border.sa-button--xs:hover:where(:not(:disabled):not([aria-disabled="true"]))::before {
+  background-color: var(--sa-color-opacity-black-2, rgba(0, 0, 0, 0.02));
+}
+.sa-button.sa-button--ghost-border.sa-button--xs:hover:where(:not(:disabled):not([aria-disabled="true"])) .sa-button__icon {
+  background-color: var(--sa-component-icon-common-on-primary, #7b7d80);
+  -webkit-mask-image: url("../figma/button/asset-14.svg");
+  mask-image: url("../figma/button/asset-14.svg");
+}
+.sa-button.sa-button--ghost-border.sa-button--xs:focus-visible {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-secondary-default, #ffffff);
+  box-shadow: inset 0 0 0 1px var(--sa-component-button-border-secondary-default, #dfe3e8);
+  opacity: 1;
+}
+.sa-button.sa-button--ghost-border.sa-button--xs:focus-visible::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--ghost-border.sa-button--xs:focus-visible .sa-button__icon {
+  background-color: var(--sa-component-icon-common-on-primary, #7b7d80);
+  -webkit-mask-image: url("../figma/button/asset-14.svg");
+  mask-image: url("../figma/button/asset-14.svg");
+}
+.sa-button.sa-button--ghost-border.sa-button--xs:focus-visible::after {
+  content: "";
+  inset: -2px;
+  border-radius: var(--sa-radius-md, 8px);
+  box-shadow: 0 0 0 3px var(--sa-component-button-border-focus-focus, #8cc8a9);
+}
+.sa-button.sa-button--ghost-border.sa-button--xs:active:where(:not(:disabled):not([aria-disabled="true"])) {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-primary-subdued-select, #f4fff4);
+  box-shadow: inset 0 0 0 1px var(--sa-component-button-border-primary-default, #048845);
+  opacity: 1;
+}
+.sa-button.sa-button--ghost-border.sa-button--xs:active:where(:not(:disabled):not([aria-disabled="true"]))::before {
+  background-color: var(--sa-color-opacity-black-0, rgba(0, 0, 0, 0));
+}
+.sa-button.sa-button--ghost-border.sa-button--xs:active:where(:not(:disabled):not([aria-disabled="true"])) .sa-button__icon {
+  background-color: #048845; /* literal Figma, không bind variable */
+  -webkit-mask-image: url("../figma/button/asset-23.svg");
+  mask-image: url("../figma/button/asset-23.svg");
+}
+.sa-button.sa-button--ghost-border.sa-button--xs:disabled,
+.sa-button.sa-button--ghost-border.sa-button--xs[aria-disabled="true"] {
+  padding: var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-md, 8px);
+  background-color: var(--sa-component-button-surface-secondary-default, #ffffff);
+  box-shadow: inset 0 0 0 1px var(--sa-component-button-border-secondary-sub, #cbcfd3);
+  opacity: 0.3;
+}
+.sa-button.sa-button--ghost-border.sa-button--xs:disabled::before,
+.sa-button.sa-button--ghost-border.sa-button--xs[aria-disabled="true"]::before {
+  background-color: rgba(255, 255, 255, 0); /* literal Figma, không bind variable */
+}
+.sa-button.sa-button--ghost-border.sa-button--xs:disabled .sa-button__icon,
+.sa-button.sa-button--ghost-border.sa-button--xs[aria-disabled="true"] .sa-button__icon {
+  background-color: var(--sa-component-icon-common-on-primary, #7b7d80);
+  -webkit-mask-image: url("../figma/button/asset-14.svg");
+  mask-image: url("../figma/button/asset-14.svg");
+}

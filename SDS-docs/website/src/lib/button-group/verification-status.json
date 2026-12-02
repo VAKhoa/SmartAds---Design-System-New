@@ -1,0 +1,1623 @@
+{
+ "generated": "2026-12-01",
+ "figmaReadDate": "2026-12-01",
+ "legend": {
+  "read": "có design context Figma (đọc 01/12/2026)",
+  "inferred": "suy từ biến thể cùng bộ, chưa đối chiếu Figma",
+  "unverified": "[UNVERIFIED] chưa có nguồn style, website hiện ghi chú thay vì mẫu",
+  "helper": "helper thiết kế, không phải nút"
+ },
+ "counts": {
+  "read": 60,
+  "inferred": 106,
+  "unverified": 88,
+  "helper": 3
+ },
+ "bySet": {
+  "_actions Button Group": {
+   "read": 34,
+   "inferred": 91,
+   "unverified": 0,
+   "helper": 0
+  },
+  "_primitives-single-button-delete": {
+   "read": 6,
+   "inferred": 0,
+   "unverified": 58,
+   "helper": 0
+  },
+  "_border-on-surface": {
+   "read": 0,
+   "inferred": 0,
+   "unverified": 0,
+   "helper": 2
+  },
+  "_Internal/Slot": {
+   "read": 0,
+   "inferred": 0,
+   "unverified": 0,
+   "helper": 1
+  },
+  "_segmented-button-group": {
+   "read": 3,
+   "inferred": 7,
+   "unverified": 0,
+   "helper": 0
+  },
+  "_orientation-button-group": {
+   "read": 2,
+   "inferred": 6,
+   "unverified": 0,
+   "helper": 0
+  },
+  "_split-button-group": {
+   "read": 7,
+   "inferred": 2,
+   "unverified": 9,
+   "helper": 0
+  },
+  "_split-button-group-primary": {
+   "read": 6,
+   "inferred": 0,
+   "unverified": 4,
+   "helper": 0
+  },
+  "_button-group-sync-fetch": {
+   "read": 2,
+   "inferred": 0,
+   "unverified": 17,
+   "helper": 0
+  }
+ },
+ "variants": {
+  "6507:177806": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=lg, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6538:37645": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=xs, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6827:100148": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=sm, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100510": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=md, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6532:145128": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=lg, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6538:37649": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=xs, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6827:100152": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=sm, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100514": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=md, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6532:145270": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=lg, Only icon=false, Icon Position=Default, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6538:37654": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=xs, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6827:100157": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=sm, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6827:100519": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=md, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6532:145362": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=lg, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "8717:29301": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=lg, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:213622": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=lg, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6538:37659": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=xs, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6827:100162": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=sm, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6827:100524": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=md, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6532:145546": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=lg, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "12959:237167": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=lg, Only icon=true, Icon Position=Default, Type=Action Single, Border=false",
+   "status": "read",
+   "designRead": true
+  },
+  "6538:37665": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=xs, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "12960:237371": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "14926:567950": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=2xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6827:100168": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=sm, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "12960:237303": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=sm, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6827:100530": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=md, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "12960:237235": {
+   "set": "_actions Button Group",
+   "name": "State=Default, Size=md, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6507:177808": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=lg, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "13707:213628": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=lg, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6538:37669": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=xs, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:216552": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=xs, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100171": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=sm, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:216477": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=sm, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100533": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=md, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:215097": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=md, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6532:145132": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=lg, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "13707:213631": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=lg, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6538:37672": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=xs, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:216555": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=xs, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100174": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=sm, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:216480": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=sm, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100536": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=md, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:215100": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=md, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true,
+   "note": "đọc bởi ui-qa-auditor vòng 1 (qa/ui-qa-round1.md)"
+  },
+  "6532:145275": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=lg, Only icon=false, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:213635": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=lg, Only icon=false, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6538:37676": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=xs, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:216559": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=xs, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100178": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=sm, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:216484": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=sm, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100540": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=md, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:215104": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=md, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6538:37680": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=xs, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:216563": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=xs, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100182": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=sm, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:216488": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=sm, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100544": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=md, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:215108": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=md, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6532:145552": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=lg, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:212231": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=lg, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "12959:237171": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=lg, Only icon=true, Icon Position=Default, Type=Action Single, Border=false",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:212234": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=lg, Only icon=true, Icon Position=Default, Type=Action Single, Border=false",
+   "status": "read",
+   "designRead": true,
+   "note": "đọc bởi ui-qa-auditor vòng 1 (qa/ui-qa-round1.md)"
+  },
+  "6538:37685": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=xs, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:212265": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=xs, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "12960:237374": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "14926:567953": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=2xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:212269": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "14926:567957": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=2xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "read",
+   "designRead": true,
+   "note": "đọc bởi ui-qa-auditor vòng 1 (qa/ui-qa-round1.md)"
+  },
+  "6827:100187": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=sm, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13628:174042": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=sm, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "12960:237306": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=sm, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13628:185666": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=sm, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100549": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=md, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:165650": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=md, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "12960:237238": {
+   "set": "_actions Button Group",
+   "name": "State=Hover, Size=md, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "13707:165654": {
+   "set": "_actions Button Group",
+   "name": "State=Press, Size=md, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6507:177815": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=lg, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6538:37688": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=xs, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100191": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=sm, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100553": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=md, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6532:145135": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=lg, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6538:37691": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=xs, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true,
+   "note": "đọc bởi ui-qa-auditor vòng 1 (qa/ui-qa-round1.md)"
+  },
+  "6827:100194": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=sm, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100556": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=md, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6532:145279": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=lg, Only icon=false, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6538:37695": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=xs, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100198": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=sm, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100560": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=md, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6532:145371": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=lg, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6538:37699": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=xs, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100202": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=sm, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100564": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=md, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6532:145557": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=lg, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "12959:237174": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=lg, Only icon=true, Icon Position=Default, Type=Action Single, Border=false",
+   "status": "read",
+   "designRead": true,
+   "note": "đọc bởi ui-qa-auditor vòng 1 (qa/ui-qa-round1.md)"
+  },
+  "6538:37704": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=xs, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "12960:237378": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "14926:567961": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=2xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "read",
+   "designRead": true,
+   "note": "đọc bởi ui-qa-auditor vòng 1 (qa/ui-qa-round1.md)"
+  },
+  "6827:100207": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=sm, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "12960:237310": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=sm, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100569": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=md, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "12960:237242": {
+   "set": "_actions Button Group",
+   "name": "State=Focus, Size=md, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6507:177819": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=lg, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6538:37707": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=xs, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100210": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=sm, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100572": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=md, Only icon=false, Icon Position=None, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6532:145138": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=lg, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6538:37710": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=xs, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100213": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=sm, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100575": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=md, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6532:145283": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=lg, Only icon=false, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6538:37714": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=xs, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100217": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=sm, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100579": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=md, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6532:145375": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=lg, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6538:37718": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=xs, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100221": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=sm, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100583": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=md, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6532:145562": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=lg, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "12959:237178": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=lg, Only icon=true, Icon Position=Default, Type=Action Single, Border=false",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6538:37723": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=xs, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "12960:237382": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "14926:567965": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=2xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100226": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=sm, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "12960:237314": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=sm, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6827:100588": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=md, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "12960:237246": {
+   "set": "_actions Button Group",
+   "name": "State=Disable, Size=md, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "9001:26813": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=lg, backgroud=false, Nuance=Strong",
+   "status": "read",
+   "designRead": true
+  },
+  "14202:410994": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=lg, backgroud=false, Nuance=Weak",
+   "status": "read",
+   "designRead": true
+  },
+  "14202:388673": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=lg, backgroud=true, Nuance=Strong",
+   "status": "read",
+   "designRead": true
+  },
+  "14202:410880": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=lg, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "12361:98103": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=sm, backgroud=false, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:140048": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=xs, backgroud=false, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:410996": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=sm, backgroud=false, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:132258": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=xs, backgroud=false, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:388675": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=sm, backgroud=true, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:140050": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=xs, backgroud=true, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:410882": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=sm, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:132260": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=xs, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14127:663311": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=md, backgroud=false, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:410998": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=md, backgroud=false, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:388677": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=md, backgroud=true, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:410884": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Default, Tooltip=false, Size=md, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "9001:26818": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=lg, backgroud=false, Nuance=Strong",
+   "status": "read",
+   "designRead": true
+  },
+  "14202:411000": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=lg, backgroud=false, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:388679": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=lg, backgroud=true, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:410886": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=lg, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "12361:98105": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=sm, backgroud=false, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:140052": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=xs, backgroud=false, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:411002": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=sm, backgroud=false, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:132262": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=xs, backgroud=false, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:388681": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=sm, backgroud=true, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:140055": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=xs, backgroud=true, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:410888": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=sm, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:132265": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=xs, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14127:663313": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=md, backgroud=false, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:411004": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=md, backgroud=false, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:388683": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=md, backgroud=true, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:410890": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Hover, Tooltip=false, Size=md, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "9001:26820": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=lg, backgroud=false, Nuance=Strong",
+   "status": "read",
+   "designRead": true
+  },
+  "14202:411006": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=lg, backgroud=false, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:388685": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=lg, backgroud=true, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:410892": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=lg, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "12361:98107": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=sm, backgroud=false, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:140058": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=xs, backgroud=false, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:411008": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=sm, backgroud=false, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:132268": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=xs, backgroud=false, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:388687": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=sm, backgroud=true, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:140060": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=xs, backgroud=true, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:410894": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=sm, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:132270": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=xs, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14127:663315": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=md, backgroud=false, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:411010": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=md, backgroud=false, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:388689": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=md, backgroud=true, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:410896": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=press, Tooltip=false, Size=md, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "9249:38839": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=lg, backgroud=false, Nuance=Strong",
+   "status": "read",
+   "designRead": true
+  },
+  "14202:411021": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=lg, backgroud=false, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:388700": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=lg, backgroud=true, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:410907": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=lg, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "12361:98112": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=sm, backgroud=false, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:140062": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=xs, backgroud=false, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:411023": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=sm, backgroud=false, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:132272": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=xs, backgroud=false, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:388702": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=sm, backgroud=true, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:140064": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=xs, backgroud=true, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:410909": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=sm, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "15365:132274": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=xs, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14127:663320": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=md, backgroud=false, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:411025": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=md, backgroud=false, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:388704": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=md, backgroud=true, Nuance=Strong",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:410911": {
+   "set": "_primitives-single-button-delete",
+   "name": "State=Disable, Tooltip=false, Size=md, backgroud=true, Nuance=Weak",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14200:294064": {
+   "set": "_border-on-surface",
+   "name": "Position=Left",
+   "status": "helper",
+   "designRead": true
+  },
+  "14200:294066": {
+   "set": "_border-on-surface",
+   "name": "Position=Right",
+   "status": "helper",
+   "designRead": true,
+   "note": "Position=Right đọc qua instance I14204:414921 trong 14204:414919"
+  },
+  "6879:6629": {
+   "set": "_Internal/Slot",
+   "name": "Slot Content=Empty Slot",
+   "status": "helper",
+   "designRead": true
+  },
+  "6836:5133": {
+   "set": "_segmented-button-group",
+   "name": "Type=Text Only, Size=lg, Slots=false",
+   "status": "read",
+   "designRead": true
+  },
+  "15767:361523": {
+   "set": "_segmented-button-group",
+   "name": "Type=Text Only, Size=lg, Slots=true",
+   "status": "read",
+   "designRead": true
+  },
+  "6836:5132": {
+   "set": "_segmented-button-group",
+   "name": "Type=Text Only, Size=md, Slots=false",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6836:5131": {
+   "set": "_segmented-button-group",
+   "name": "Type=Text Only, Size=sm, Slots=false",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6836:5130": {
+   "set": "_segmented-button-group",
+   "name": "Type=Text Only, Size=xs, Slots=false",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6837:5135": {
+   "set": "_segmented-button-group",
+   "name": "Type=Icon + Text, Size=lg, Slots=false",
+   "status": "read",
+   "designRead": true
+  },
+  "15767:361528": {
+   "set": "_segmented-button-group",
+   "name": "Type=Icon + Text, Size=lg, Slots=true",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6837:5188": {
+   "set": "_segmented-button-group",
+   "name": "Type=Icon + Text, Size=md, Slots=false",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6837:5292": {
+   "set": "_segmented-button-group",
+   "name": "Type=Icon + Text, Size=sm, Slots=false",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6837:5396": {
+   "set": "_segmented-button-group",
+   "name": "Type=Icon + Text, Size=xs, Slots=false",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6860:19803": {
+   "set": "_orientation-button-group",
+   "name": "Size=lg, Position=Horizontal",
+   "status": "read",
+   "designRead": true
+  },
+  "6862:19860": {
+   "set": "_orientation-button-group",
+   "name": "Size=lg, Position=Vertical",
+   "status": "read",
+   "designRead": true
+  },
+  "6860:19802": {
+   "set": "_orientation-button-group",
+   "name": "Size=md, Position=Horizontal",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6862:19863": {
+   "set": "_orientation-button-group",
+   "name": "Size=md, Position=Vertical",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6860:19800": {
+   "set": "_orientation-button-group",
+   "name": "Size=sm, Position=Horizontal",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6862:19866": {
+   "set": "_orientation-button-group",
+   "name": "Size=sm, Position=Vertical",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6860:19801": {
+   "set": "_orientation-button-group",
+   "name": "Size=xs, Position=Horizontal",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6862:19869": {
+   "set": "_orientation-button-group",
+   "name": "Size=xs, Position=Vertical",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6864:20050": {
+   "set": "_split-button-group",
+   "name": "Size=lg, Open=false, Type=Default",
+   "status": "read",
+   "designRead": true
+  },
+  "6864:20049": {
+   "set": "_split-button-group",
+   "name": "Size=md, Open=false, Type=Default",
+   "status": "read",
+   "designRead": true
+  },
+  "6864:20048": {
+   "set": "_split-button-group",
+   "name": "Size=sm, Open=false, Type=Default",
+   "status": "read",
+   "designRead": true
+  },
+  "6864:20047": {
+   "set": "_split-button-group",
+   "name": "Size=xs, Open=false, Type=Default",
+   "status": "read",
+   "designRead": true
+  },
+  "6870:804": {
+   "set": "_split-button-group",
+   "name": "Size=lg, Open=true, Type=Default",
+   "status": "read",
+   "designRead": true
+  },
+  "6870:1164": {
+   "set": "_split-button-group",
+   "name": "Size=md, Open=true, Type=Default",
+   "status": "unverified",
+   "designRead": false
+  },
+  "6870:1517": {
+   "set": "_split-button-group",
+   "name": "Size=sm, Open=true, Type=Default",
+   "status": "unverified",
+   "designRead": false
+  },
+  "6870:1695": {
+   "set": "_split-button-group",
+   "name": "Size=xs, Open=true, Type=Default",
+   "status": "unverified",
+   "designRead": false
+  },
+  "6879:4948": {
+   "set": "_split-button-group",
+   "name": "Size=lg, Open=false, Type=Filter",
+   "status": "read",
+   "designRead": true
+  },
+  "6879:4947": {
+   "set": "_split-button-group",
+   "name": "Size=sm, Open=false, Type=Filter",
+   "status": "unverified",
+   "designRead": false
+  },
+  "6879:4946": {
+   "set": "_split-button-group",
+   "name": "Size=xs, Open=false, Type=Filter",
+   "status": "unverified",
+   "designRead": false
+  },
+  "6879:4945": {
+   "set": "_split-button-group",
+   "name": "Size=md, Open=false, Type=Filter",
+   "status": "unverified",
+   "designRead": false
+  },
+  "6879:5361": {
+   "set": "_split-button-group",
+   "name": "Size=lg, Open=true, Type=Filter",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6879:5618": {
+   "set": "_split-button-group",
+   "name": "Size=md, Open=true, Type=Filter",
+   "status": "unverified",
+   "designRead": false
+  },
+  "6879:6113": {
+   "set": "_split-button-group",
+   "name": "Size=sm, Open=true, Type=Filter",
+   "status": "unverified",
+   "designRead": false
+  },
+  "6879:6279": {
+   "set": "_split-button-group",
+   "name": "Size=sm, Open=true, Type=Filter",
+   "status": "unverified",
+   "designRead": false
+  },
+  "12959:179672": {
+   "set": "_split-button-group",
+   "name": "Size=sm, Open=false, Type=Group",
+   "status": "read",
+   "designRead": true
+  },
+  "12963:266644": {
+   "set": "_split-button-group",
+   "name": "Size=sm, Open=true, Type=Group",
+   "status": "inferred",
+   "designRead": false
+  },
+  "6214:149266": {
+   "set": "_split-button-group-primary",
+   "name": "State=Enable, Dropdown=false, Type=Add Product",
+   "status": "read",
+   "designRead": true
+  },
+  "14206:418340": {
+   "set": "_split-button-group-primary",
+   "name": "State=Enable, Dropdown=false, Type=Published",
+   "status": "read",
+   "designRead": true
+  },
+  "6214:149287": {
+   "set": "_split-button-group-primary",
+   "name": "State=Hover Icon right, Dropdown=false, Type=Add Product",
+   "status": "read",
+   "designRead": true
+  },
+  "14206:418552": {
+   "set": "_split-button-group-primary",
+   "name": "State=Hover Icon right, Dropdown=false, Type=Published",
+   "status": "unverified",
+   "designRead": false
+  },
+  "6214:149280": {
+   "set": "_split-button-group-primary",
+   "name": "State=Hover, Dropdown=false, Type=Add Product",
+   "status": "read",
+   "designRead": true
+  },
+  "14206:418597": {
+   "set": "_split-button-group-primary",
+   "name": "State=Hover, Dropdown=false, Type=Published",
+   "status": "unverified",
+   "designRead": false
+  },
+  "6214:149294": {
+   "set": "_split-button-group-primary",
+   "name": "State=Hover Icon right, Dropdown=true, Type=Add Product",
+   "status": "read",
+   "designRead": true
+  },
+  "14206:418659": {
+   "set": "_split-button-group-primary",
+   "name": "State=Hover Icon right, Dropdown=true, Type=Published",
+   "status": "unverified",
+   "designRead": false
+  },
+  "6214:149273": {
+   "set": "_split-button-group-primary",
+   "name": "State=Disable, Dropdown=false, Type=Add Product",
+   "status": "read",
+   "designRead": true
+  },
+  "14206:419041": {
+   "set": "_split-button-group-primary",
+   "name": "State=Disable, Dropdown=false, Type=Published",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14200:348554": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Short, State=Default",
+   "status": "read",
+   "designRead": true
+  },
+  "14202:413937": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Short, State=Delete Hover",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:414007": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Short, State=Delete Press",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:414064": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Short, State=Delete Disabled",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14201:349278": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Short, State=Disabled",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14200:348550": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Short, State=Fetch Hover",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14200:348551": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Short, State=Fetch Press",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14201:349054": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Short, State=Fetch Loading",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14200:348553": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Short, State=Sync Hover",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14200:348549": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Short, State=Sync Press",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14200:348548": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=true, Type=Short, State=Default",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14200:348930": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Full, State=Default",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14204:415198": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Full, State=Disabled",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14204:415047": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Full, State=Sync Hover",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14204:415125": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Full, State=Sync Press",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:413690": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Full, State=Fetch Hover",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14202:413740": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Full, State=Fetch Press",
+   "status": "unverified",
+   "designRead": false
+  },
+  "14204:414919": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=false, Type=Full, State=Fetch Loading",
+   "status": "read",
+   "designRead": true
+  },
+  "14200:348929": {
+   "set": "_button-group-sync-fetch",
+   "name": "Open=true, Type=Full, State=Default",
+   "status": "unverified",
+   "designRead": false
+  }
+ }
+}

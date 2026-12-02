@@ -1,0 +1,334 @@
+/*
+ * SmartAds Button Group — CSS bàn giao (HTML/CSS/JS thuần, chỉ Light theo D9).
+ * Nguồn: Figma cRZ5kIi4kD6j9lh1dbh5mh, đọc 01/12/2026 (info@smartads.tech).
+ * Độc lập với Button (`sa-button`) và với CSS của website tài liệu.
+ *
+ * Quy ước token:
+ * - Token qua gate A/B: dùng tên CSS canonical (SDS-docs/scripts/css-name.mjs) dạng var(--sa-…, giá trị Light).
+ * - Token gate E (naming/value-named/duplicate/scale-order…): chưa được dùng làm tên CSS; giữ giá trị Figma,
+ * ghi tên variable gốc trong comment để truy vết. Danh sách: source/token-map.json.
+ * - Giá trị không bind variable trong Figma: ghi "literal".
+ * Phục vụ thư mục out/ qua HTTP (mask-image và @font-face không chạy ổn định qua file://).
+ */
+
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/public-sans/public-sans-500-normal.ttf") format("truetype"); }
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/public-sans/public-sans-600-normal.ttf") format("truetype"); }
+
+/* ---------- Khối nhóm ---------- */
+.sa-button-group {
+  /* Kích thước mặc định = lg */
+  --_bg-h: 40px;
+  --_bg-icon: 20px;
+  --_bg-fs: 14px; /* typography/size/fs-2xl (gate E: scale-order) */
+  --_bg-pad-none: var(--sa-spacing-md, 12px);
+  --_bg-pad-start: var(--sa-spacing-sm-plus, 10px); /* icon trái: pl */
+  --_bg-pad-end: var(--sa-spacing-md, 12px); /* icon trái: pr */
+  --_bg-pad-both: var(--sa-spacing-sm-plus, 10px);
+  position: relative;
+  display: inline-flex;
+  flex-direction: row;
+  align-items: stretch;
+  isolation: isolate;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  vertical-align: middle;
+  background: #ffffff; /* surface/neutral-white (gate E: value-named) */
+  font-family: var(--sa-typography-family-display, "Public Sans"), sans-serif;
+}
+
+/* Viền ngoài vẽ bên trong khung (Figma stroke inside) → không cộng thêm kích thước */
+.sa-button-group::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border: 1px solid #dfe3e8; /* border/gray-stronger (gate E: value-named+duplicate) */
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.sa-button-group--md { --_bg-h: 36px; --_bg-icon: 16px; --_bg-fs: 13px; /* typography/size/fs-xl (gate E: scale-order) */ }
+.sa-button-group--sm { --_bg-h: 32px; --_bg-icon: 16px; --_bg-fs: 13px; /* typography/size/fs-xl (gate E: scale-order) */ }
+.sa-button-group--xs {
+  --_bg-h: 28px; --_bg-icon: 16px; --_bg-fs: 13px; /* typography/size/fs-xl (gate E: scale-order) */
+  --_bg-pad-start: var(--sa-spacing-xs-plus, 6px);
+  --_bg-pad-end: var(--sa-spacing-sm, 8px);
+  --_bg-pad-both: var(--sa-spacing-xs-plus, 6px); 
+}
+
+/* Segmented (_segmented-button-group) */
+.sa-button-group--segmented {
+  border-radius: var(--sa-radius-md, 8px);
+  /* Effect style Shadow/elevation-light/100 (chưa có tên CSS cho effect style) */
+  box-shadow: 0 1px 3px -1px rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(16, 24, 40, 0.05);
+}
+
+/* Orientation (_orientation-button-group) */
+.sa-button-group--orientation {
+  border-radius: var(--sa-radius-lg, 12px);
+  background: transparent; /* root không có fill */
+  gap: 1px; /* literal gap-px (Horizontal) */
+}
+.sa-button-group--vertical { flex-direction: column; gap: 0; }
+
+/* Split (_split-button-group): lg bo radius/md-plus; md, sm, xs bo radius/md */
+.sa-button-group--split { border-radius: var(--sa-radius-md-plus, 10px); }
+.sa-button-group--split:is(.sa-button-group--md, .sa-button-group--sm, .sa-button-group--xs) { border-radius: var(--sa-radius-md, 8px); }
+
+/* Thanh công cụ ghép nhiều cụm (split Type=Group · sync-fetch) */
+.sa-button-group-toolbar {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sa-spacing-sm, 8px);
+}
+
+/* ---------- Phần tử nút (_actions Button Group) ---------- */
+.sa-button-group__item {
+  position: relative;
+  z-index: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sa-spacing-xs-plus, 6px);
+  box-sizing: border-box;
+  height: var(--_bg-h);
+  min-width: 0;
+  margin: 0;
+  padding: 0 var(--_bg-pad-none);
+  border: 0;
+  border-radius: 0;
+  background: #ffffff; /* surface/neutral-white (gate E) */
+  color: #3c4043; /* component/button group/group-text (gate E: naming) */
+  /* Divider bên phải nằm trong ô (Figma border-r inside) */
+  box-shadow: inset -1px 0 0 #dfe3e8; /* border/gray-stronger (gate E) */
+  /* 500 = typography/weight/Medium (gate E: naming), style Brand/Body-xs/Medium · Brand/Microscope/Medium */
+  font: 500 var(--_bg-fs) / 1.2 var(--sa-typography-family-display, "Public Sans"), sans-serif;
+  white-space: nowrap;
+  text-align: center;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.sa-button-group--vertical > .sa-button-group__item { box-shadow: inset 0 -1px 0 #dfe3e8; }
+
+/* Bo góc ô đầu/cuối theo khung nhóm (thay cho overflow:clip để vòng focus không bị cắt) */
+.sa-button-group > .sa-button-group__item:first-child { border-top-left-radius: inherit; border-bottom-left-radius: inherit; }
+.sa-button-group > .sa-button-group__item:last-child { border-top-right-radius: inherit; border-bottom-right-radius: inherit; }
+.sa-button-group--vertical > .sa-button-group__item:first-child { border-radius: inherit; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.sa-button-group--vertical > .sa-button-group__item:last-child { border-radius: inherit; border-top-left-radius: 0; border-top-right-radius: 0; }
+
+/* Vị trí icon */
+.sa-button-group__item--icon-start { padding-left: var(--_bg-pad-start); padding-right: var(--_bg-pad-end); }
+.sa-button-group__item--icon-end { padding-left: var(--_bg-pad-end); padding-right: var(--_bg-pad-start); }
+.sa-button-group__item--icon-both { padding-left: var(--_bg-pad-both); padding-right: var(--_bg-pad-both); }
+.sa-button-group__item--icon-only { width: var(--_bg-h); padding: 0; gap: var(--sa-spacing-sm, 8px); }
+
+/* Icon: SVG gốc từ Figma làm mask, màu theo state (Figma đổi màu icon theo state, hình học giữ nguyên) */
+.sa-button-group__icon {
+  flex-shrink: 0;
+  display: block;
+  width: var(--_bg-icon);
+  height: var(--_bg-icon);
+  background-color: var(--_bg-icon-color, #3c3c3c); /* component/button group/group-icon-default (gate E: naming) */
+  -webkit-mask: var(--_bg-icon-src) center / contain no-repeat;
+  mask: var(--_bg-icon-src) center / contain no-repeat;
+  pointer-events: none;
+}
+.sa-button-group__label { display: block; }
+/* Ô icon thông tin 16px (_tooltips · Shape 14px) trong nút Sync — chỉ trang trí */
+.sa-button-group__info { flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: 16px; height: 16px; }
+
+/* Ảnh icon nhiều màu hoặc màu cố định: dùng <img> nguyên bản */
+.sa-button-group__img { flex-shrink: 0; display: block; pointer-events: none; }
+
+/* Asset theo kích thước (đúng file Figma cho từng cỡ) */
+.sa-button-group__icon--arrow-left { --_bg-icon-src: url("../assets/arrow-left-20.svg"); }
+.sa-button-group__icon--arrow-right { --_bg-icon-src: url("../assets/arrow-right-20.svg"); }
+.sa-button-group--md .sa-button-group__icon--arrow-left,
+.sa-button-group--sm .sa-button-group__icon--arrow-left,
+.sa-button-group--xs .sa-button-group__icon--arrow-left { --_bg-icon-src: url("../assets/arrow-left-16.svg"); }
+.sa-button-group--md .sa-button-group__icon--arrow-right,
+.sa-button-group--sm .sa-button-group__icon--arrow-right,
+.sa-button-group--xs .sa-button-group__icon--arrow-right { --_bg-icon-src: url("../assets/arrow-right-16.svg"); }
+.sa-button-group__icon--add { --_bg-icon-src: url("../assets/add-20.svg"); }
+.sa-button-group__icon--plus { --_bg-icon-src: url("../assets/plus-20.svg"); }
+.sa-button-group__icon--minus { --_bg-icon-src: url("../assets/minus-20.svg"); }
+.sa-button-group__icon--grid { --_bg-icon-src: url("../assets/grid-20.svg"); }
+.sa-button-group__icon--list { --_bg-icon-src: url("../assets/list-20.svg"); }
+.sa-button-group__icon--card { --_bg-icon-src: url("../assets/grid-card-20.svg"); }
+.sa-button-group__icon--save { --_bg-icon-src: url("../assets/save-20.svg"); }
+.sa-button-group__icon--more { --_bg-icon-src: url("../assets/more-20.svg"); }
+.sa-button-group--sm .sa-button-group__icon--save { --_bg-icon-src: url("../assets/save-16.svg"); }
+.sa-button-group--sm .sa-button-group__icon--more { --_bg-icon-src: url("../assets/more-16.svg"); }
+.sa-button-group__icon--filter { --_bg-icon-src: url("../assets/filter-light-20.svg"); }
+.sa-button-group__icon--refresh { --_bg-icon-src: url("../assets/refresh-20.svg"); }
+.sa-button-group__icon--crawl { --_bg-icon-src: url("../assets/crawl-data-20.svg"); }
+.sa-button-group__icon--delete { --_bg-icon-src: url("../assets/delete-20.svg"); }
+
+/* ---------- State (nguồn: các variant Hover, Press, Focus, Disable — xem source/) ---------- */
+/* Ô đang tải (aria-busy) không đổi nền khi hover: Figma không có state hover-khi-tải → quyết định triển khai giữ trạng thái tải [UNVERIFIED theo Figma] */
+.sa-button-group__item:hover:not(:disabled):not(:where([aria-busy="true"])), /* :where giữ specificity cũ để rule hover riêng (nút xóa, split primary) vẫn thắng */
+.sa-button-group__item[aria-expanded="true"] {
+  background: #f7f7f8; /* surface/primary-default (gate E: duplicate+misleading) */
+}
+.sa-button-group__item:active:not(:disabled) {
+  background: var(--sa-surface-box, #f4fff4);
+  color: #048845; /* text/primary-green (gate E: value-named) */
+  --_bg-icon-color: var(--sa-component-icon-common-primary-green, #048845);
+}
+.sa-button-group__item:focus { outline: none; }
+.sa-button-group__item:focus-visible {
+  z-index: 3;
+  background: #f7f7f8; /* surface/primary-default (gate E) */
+  color: #3c4043; /* text/on-primary-black-weak (gate E: value-named) */
+  --_bg-icon-color: #1f1f1f; /* component/icon/common/secondary-black (main) (gate E: naming) */
+}
+.sa-button-group__item:focus-visible::after {
+  content: "";
+  position: absolute;
+  inset: -2px -3px -2px -2px; /* literal Figma */
+  border: 3px solid var(--sa-component-button-border-focus-focus, #8cc8a9);
+  border-radius: var(--sa-radius-sm, 4px);
+  pointer-events: none;
+}
+.sa-button-group__item:disabled {
+  cursor: default;
+  background: var(--sa-surface-elevation, #fcfcfd);
+  color: #cbcfd3; /* text/disable (gate E: duplicate) */
+  --_bg-icon-color: var(--sa-component-icon-common-primary-disable, #cbcfd3);
+}
+
+/* Đang tải (sync-fetch State=Fetch Loading): nền + chữ như Press, viền _border-on-surface */
+.sa-button-group__item[aria-busy="true"] {
+  z-index: 3; /* viền border/primary nằm trên viền khung nhóm, đủ 4 cạnh */
+  background: var(--sa-surface-box, #f4fff4);
+  color: #048845; /* text/primary-green (gate E) */
+}
+.sa-button-group__item[aria-busy="true"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border: 1px solid var(--sa-border-primary, #048845); /* _border-on-surface Left/Right */
+  border-radius: inherit; /* ô đầu: bo trái, ô cuối: bo phải theo khung (radius/md-plus ở lg) */
+  pointer-events: none;
+}
+
+/* ---------- Ô đứng riêng (Action Single, nút xóa): kích thước đặt trên chính ô ---------- */
+.sa-button-group__item--single,
+.sa-button-group__item--delete { --_bg-h: 40px; --_bg-icon: 20px; --_bg-fs: 14px; }
+.sa-button-group__item--md { --_bg-h: 36px; --_bg-icon: 16px; }
+.sa-button-group__item--sm { --_bg-h: 32px; --_bg-icon: 16px; }
+.sa-button-group__item--xs { --_bg-h: 28px; --_bg-icon: 16px; }
+.sa-button-group__item--md .sa-button-group__icon--arrow-left,
+.sa-button-group__item--sm .sa-button-group__icon--arrow-left,
+.sa-button-group__item--xs .sa-button-group__icon--arrow-left { --_bg-icon-src: url("../assets/arrow-left-16.svg"); }
+
+/* Action Single: viền 4 cạnh */
+.sa-button-group__item--single {
+  width: var(--_bg-h);
+  padding: 0;
+  border-radius: var(--sa-radius-md, 8px);
+  box-shadow: inset 0 0 0 1px #dfe3e8; /* border/gray-stronger (gate E) */
+}
+.sa-button-group__item--single.sa-button-group__item--lg { border-radius: var(--sa-radius-md-plus, 10px); }
+/* Press Action Single: viền border/primary ; md/sm/xs suy cùng mẫu */
+.sa-button-group__item--single:active:not(:disabled) { box-shadow: inset 0 0 0 1px var(--sa-border-primary, #048845); }
+/* Focus Action Single: vòng focus tràn đều 3px */
+.sa-button-group__item--single:focus-visible::after { inset: -3px; }
+.sa-button-group__item--single.sa-button-group__item--2xs {
+  --_bg-h: 16px;
+  --_bg-icon: 10px;
+  border-radius: var(--sa-radius-sm, 4px);
+}
+.sa-button-group__item--2xs .sa-button-group__icon--plus { --_bg-icon-src: url("../assets/plus-10.svg"); }
+/* md/sm Action Single cũng radius/md */
+
+/* ---------- Nút xóa đơn (_primitives-single-button-delete) ---------- */
+.sa-button-group__item--delete {
+  width: var(--_bg-h);
+  padding: 0;
+  border-radius: var(--sa-radius-md, 8px);
+  box-shadow: inset 0 0 0 1px #dfe3e8; /* border/gray-stronger (gate E) */
+}
+.sa-button-group__item--delete:hover:not(:disabled) {
+  background: rgba(255, 0, 0, 0.06); /* literal trong Figma — needs-value: chưa có token */
+  box-shadow: none;
+  --_bg-icon-color: var(--sa-component-icon-common-danger, #e33e32);
+}
+.sa-button-group__item--delete:active:not(:disabled) {
+  background: rgba(255, 0, 0, 0.08); /* literal — needs-value */
+  box-shadow: inset 0 0 0 1px rgba(255, 0, 0, 0.32); /* literal — needs-value */
+  color: inherit;
+  --_bg-icon-color: var(--sa-component-icon-common-danger, #e33e32);
+}
+.sa-button-group__item--delete:disabled {
+  background: var(--sa-surface-elevation, #fcfcfd); 
+  box-shadow: inset 0 0 0 1px #dfe3e8; /* border/gray-stronger (gate E) */
+}
+/* Nuance=Weak : icon 16px màu component/icon/common/on-primary */
+.sa-button-group__item--delete-weak { --_bg-icon: 16px; --_bg-icon-color: var(--sa-component-icon-common-on-primary, #7b7d80); }
+.sa-button-group__item--delete-weak .sa-button-group__icon--delete { --_bg-icon-src: url("../assets/delete-16.svg"); }
+/* backgroud=true : không nền, không viền ở Default */
+.sa-button-group__item--delete-plain { background: transparent; box-shadow: none; }
+/* Weak/backgroud=true ở Hover/Press/Disable và size md/sm/xs: [UNVERIFIED] chưa đọc design context */
+
+/* ---------- Split primary (_split-button-group-primary) ---------- */
+.sa-button-group--split-primary {
+  border-radius: var(--sa-radius-md, 8px);
+  background: var(--sa-component-button-surface-primary-accent-default, #048845);
+}
+.sa-button-group--split-primary::after { display: none; }
+.sa-button-group--split-primary > .sa-button-group__item {
+  height: 40px;
+  background: var(--sa-component-button-surface-primary-accent-default, #048845);
+  box-shadow: none;
+  color: #ffffff; /* text/primary-white (gate E: value-named) */
+  font-weight: 600; /* typography/weight/Semi (gate E: naming), style Brand/Body-xs/Semi */
+}
+.sa-button-group__item--primary-main {
+  gap: 0;
+  padding: 0 var(--sa-spacing-md, 12px) 0 var(--sa-spacing-sm-plus, 10px);
+}
+.sa-button-group__item--primary-main .sa-button-group__label { padding-left: var(--sa-spacing-sm, 8px); }
+.sa-button-group__item--primary-toggle {
+  width: 40px; /* : 40×40, viền trái nằm trong ô */
+  padding: 0;
+  border-left: 1px solid #36a06a; /* component/button/split button/opacity-line (gate E: naming) */
+}
+/* Giữ nền primary cho các state chưa có nguồn riêng (không kế thừa hover/press xám-xanh của ô thường) */
+.sa-button-group--split-primary > .sa-button-group__item:is(:hover, :active, :focus-visible, [aria-expanded="true"]) {
+  background: var(--sa-component-button-surface-primary-accent-default, #048845);
+  color: #ffffff; /* text/primary-white (gate E) */
+}
+.sa-button-group--split-primary > .sa-button-group__item--primary-main:hover:not(:disabled) {
+  background: #047c3f; /* component/button/split button/surface-hover (gate E: naming) */
+}
+/* Hover Icon right : lớp phủ color/opacity/black/10 trên ô mở menu */
+.sa-button-group--split-primary > .sa-button-group__item--primary-toggle:hover:not(:disabled):not([aria-expanded="true"]) {
+  background: linear-gradient(var(--sa-color-opacity-black-10, rgba(0, 0, 0, 0.1)), var(--sa-color-opacity-black-10, rgba(0, 0, 0, 0.1))),
+              var(--sa-component-button-surface-primary-accent-default, #048845);
+}
+/* Dropdown=true : ô mở menu nền surface-hover, chevron lật dọc */
+.sa-button-group--split-primary > .sa-button-group__item--primary-toggle[aria-expanded="true"] {
+  background: #047c3f; /* component/button/split button/surface-hover (gate E) */
+}
+/* Chevron lật dọc khi mở: split primary và split Filter (; Figma dùng asset 10×6 khác, chưa tải — [UNVERIFIED]) */
+.sa-button-group__item[aria-expanded="true"] > .sa-button-group__img { transform: scaleY(-1); }
+/* Figma đổi icon icon-plus (Enable) → add (Hover, Hover Icon right, Disable) */
+.sa-button-group__img--hover { display: none; }
+.sa-button-group--split-primary:hover .sa-button-group__img--rest,
+.sa-button-group--split-primary:has(.sa-button-group__item:disabled) .sa-button-group__img--rest { display: none; }
+.sa-button-group--split-primary:hover .sa-button-group__img--hover,
+.sa-button-group--split-primary:has(.sa-button-group__item:disabled) .sa-button-group__img--hover { display: block; }
+/* Disable : cả khối opacity 0.3 literal */
+.sa-button-group--split-primary:has(.sa-button-group__item:disabled) { opacity: 0.3; }
+.sa-button-group--split-primary > .sa-button-group__item:disabled { cursor: default; }
+/* Type=Published : cùng khung, icon check trắng 20px. Published ở Hover/Disable: [UNVERIFIED] */
+
+/* Ô giữ chỗ Slot (_Internal/Slot) chỉ là khung Figma; trong code chèn nút thật vào nhóm. */
+
+@media (prefers-reduced-motion: no-preference) {
+  .sa-button-group__item { transition: background-color 0.12s ease; }
+}

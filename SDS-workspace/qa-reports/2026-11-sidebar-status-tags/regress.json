@@ -1,0 +1,554 @@
+{
+ "pages": [
+  {
+   "theme": "light",
+   "vw": 1440,
+   "n": "overview",
+   "sw": 1440,
+   "cw": 1440,
+   "h1": "SmartAds Design System",
+   "title": "SDS — SmartAds Design System",
+   "wide": [],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 1440,
+   "n": "faq",
+   "sw": 1440,
+   "cw": 1440,
+   "h1": "FAQ",
+   "title": "FAQ · SDS",
+   "wide": [],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 1440,
+   "n": "avatar",
+   "sw": 1440,
+   "cw": 1440,
+   "h1": "Avatar",
+   "title": "Avatar · SDS",
+   "wide": [
+    "CODE.language-html",
+    "CODE.language-css"
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 1440,
+   "n": "checkbox",
+   "sw": 1440,
+   "cw": 1440,
+   "h1": "Checkbox",
+   "title": "Checkbox · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 1440,
+   "n": "radio",
+   "sw": 1440,
+   "cw": 1440,
+   "h1": "Radio Button",
+   "title": "Radio Button · SDS",
+   "wide": [],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 1440,
+   "n": "colors",
+   "sw": 1440,
+   "cw": 1440,
+   "h1": "Colors",
+   "title": "Colors · SDS",
+   "wide": [
+    "UL.sa-color-scale-track",
+    "LI.sa-color-scale-tile",
+    "SPAN.sa-color-scale-step"
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 768,
+   "n": "overview",
+   "sw": 768,
+   "cw": 768,
+   "h1": "SmartAds Design System",
+   "title": "SDS — SmartAds Design System",
+   "wide": [],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 768,
+   "n": "faq",
+   "sw": 768,
+   "cw": 768,
+   "h1": "FAQ",
+   "title": "FAQ · SDS",
+   "wide": [],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 768,
+   "n": "avatar",
+   "sw": 768,
+   "cw": 768,
+   "h1": "Avatar",
+   "title": "Avatar · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 768,
+   "n": "checkbox",
+   "sw": 768,
+   "cw": 768,
+   "h1": "Checkbox",
+   "title": "Checkbox · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 768,
+   "n": "radio",
+   "sw": 768,
+   "cw": 768,
+   "h1": "Radio Button",
+   "title": "Radio Button · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 768,
+   "n": "colors",
+   "sw": 768,
+   "cw": 768,
+   "h1": "Colors",
+   "title": "Colors · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 390,
+   "n": "overview",
+   "sw": 390,
+   "cw": 390,
+   "h1": "SmartAds Design System",
+   "title": "SDS — SmartAds Design System",
+   "wide": [],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 390,
+   "n": "faq",
+   "sw": 390,
+   "cw": 390,
+   "h1": "FAQ",
+   "title": "FAQ · SDS",
+   "wide": [],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 390,
+   "n": "avatar",
+   "sw": 390,
+   "cw": 390,
+   "h1": "Avatar",
+   "title": "Avatar · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 390,
+   "n": "checkbox",
+   "sw": 390,
+   "cw": 390,
+   "h1": "Checkbox",
+   "title": "Checkbox · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 390,
+   "n": "radio",
+   "sw": 390,
+   "cw": 390,
+   "h1": "Radio Button",
+   "title": "Radio Button · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 390,
+   "n": "colors",
+   "sw": 390,
+   "cw": 390,
+   "h1": "Colors",
+   "title": "Colors · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 320,
+   "n": "overview",
+   "sw": 320,
+   "cw": 320,
+   "h1": "SmartAds Design System",
+   "title": "SDS — SmartAds Design System",
+   "wide": [],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 320,
+   "n": "faq",
+   "sw": 320,
+   "cw": 320,
+   "h1": "FAQ",
+   "title": "FAQ · SDS",
+   "wide": [],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 320,
+   "n": "avatar",
+   "sw": 320,
+   "cw": 320,
+   "h1": "Avatar",
+   "title": "Avatar · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 320,
+   "n": "checkbox",
+   "sw": 320,
+   "cw": 320,
+   "h1": "Checkbox",
+   "title": "Checkbox · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 320,
+   "n": "radio",
+   "sw": 320,
+   "cw": 320,
+   "h1": "Radio Button",
+   "title": "Radio Button · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "light",
+   "vw": 320,
+   "n": "colors",
+   "sw": 320,
+   "cw": 320,
+   "h1": "Colors",
+   "title": "Colors · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "dark",
+   "vw": 1440,
+   "n": "overview",
+   "sw": 1440,
+   "cw": 1440,
+   "h1": "SmartAds Design System",
+   "title": "SDS — SmartAds Design System",
+   "wide": [],
+   "overflowX": false
+  },
+  {
+   "theme": "dark",
+   "vw": 1440,
+   "n": "faq",
+   "sw": 1440,
+   "cw": 1440,
+   "h1": "FAQ",
+   "title": "FAQ · SDS",
+   "wide": [],
+   "overflowX": false
+  },
+  {
+   "theme": "dark",
+   "vw": 1440,
+   "n": "avatar",
+   "sw": 1440,
+   "cw": 1440,
+   "h1": "Avatar",
+   "title": "Avatar · SDS",
+   "wide": [
+    "CODE.language-html",
+    "CODE.language-css"
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "dark",
+   "vw": 1440,
+   "n": "checkbox",
+   "sw": 1440,
+   "cw": 1440,
+   "h1": "Checkbox",
+   "title": "Checkbox · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "dark",
+   "vw": 1440,
+   "n": "radio",
+   "sw": 1440,
+   "cw": 1440,
+   "h1": "Radio Button",
+   "title": "Radio Button · SDS",
+   "wide": [],
+   "overflowX": false
+  },
+  {
+   "theme": "dark",
+   "vw": 1440,
+   "n": "colors",
+   "sw": 1440,
+   "cw": 1440,
+   "h1": "Colors",
+   "title": "Colors · SDS",
+   "wide": [
+    "UL.sa-color-scale-track",
+    "LI.sa-color-scale-tile",
+    "SPAN.sa-color-scale-step"
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "dark",
+   "vw": 390,
+   "n": "overview",
+   "sw": 390,
+   "cw": 390,
+   "h1": "SmartAds Design System",
+   "title": "SDS — SmartAds Design System",
+   "wide": [],
+   "overflowX": false
+  },
+  {
+   "theme": "dark",
+   "vw": 390,
+   "n": "faq",
+   "sw": 390,
+   "cw": 390,
+   "h1": "FAQ",
+   "title": "FAQ · SDS",
+   "wide": [],
+   "overflowX": false
+  },
+  {
+   "theme": "dark",
+   "vw": 390,
+   "n": "avatar",
+   "sw": 390,
+   "cw": 390,
+   "h1": "Avatar",
+   "title": "Avatar · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "dark",
+   "vw": 390,
+   "n": "checkbox",
+   "sw": 390,
+   "cw": 390,
+   "h1": "Checkbox",
+   "title": "Checkbox · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "dark",
+   "vw": 390,
+   "n": "radio",
+   "sw": 390,
+   "cw": 390,
+   "h1": "Radio Button",
+   "title": "Radio Button · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  },
+  {
+   "theme": "dark",
+   "vw": 390,
+   "n": "colors",
+   "sw": 390,
+   "cw": 390,
+   "h1": "Colors",
+   "title": "Colors · SDS",
+   "wide": [
+    "TABLE.",
+    "THEAD.",
+    "TR."
+   ],
+   "overflowX": false
+  }
+ ],
+ "ax": [
+  {
+   "name": "Radio Button",
+   "desc": "In Review"
+  },
+  {
+   "name": "Avatar",
+   "desc": "In Review"
+  },
+  {
+   "name": "Overview",
+   "desc": "In Review"
+  }
+ ],
+ "console": [
+  {
+   "theme": "light",
+   "vw": 1440,
+   "errs": [],
+   "bad": []
+  },
+  {
+   "theme": "light",
+   "vw": 768,
+   "errs": [],
+   "bad": []
+  },
+  {
+   "theme": "light",
+   "vw": 390,
+   "errs": [],
+   "bad": []
+  },
+  {
+   "theme": "light",
+   "vw": 320,
+   "errs": [],
+   "bad": []
+  },
+  {
+   "theme": "dark",
+   "vw": 1440,
+   "errs": [],
+   "bad": []
+  },
+  {
+   "theme": "dark",
+   "vw": 390,
+   "errs": [],
+   "bad": []
+  }
+ ],
+ "axNoTag": [
+  {
+   "name": "Button",
+   "desc": null
+  },
+  {
+   "name": "Badge",
+   "desc": null
+  },
+  {
+   "name": "Data Tables",
+   "desc": null
+  }
+ ],
+ "axTagNodes": 0,
+ "axLinkCount": 17
+}

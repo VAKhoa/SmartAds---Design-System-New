@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-02T02:02:15.536Z",
+  "verdict": "PASS",
+  "checks": [
+    {
+      "name": "checkbox:native example keyboard/toggle unchanged",
+      "pass": true
+    },
+    {
+      "name": "radio-button:native example keyboard/toggle unchanged",
+      "pass": true
+    },
+    {
+      "name": "Native search input Escape first-step diagnostic; dialog keyboard closes",
+      "pass": true,
+      "firstEscape": {
+        "open": true,
+        "value": ""
+      }
+    }
+  ],
+  "errors": [],
+  "scope": "Current build regression only: Button66b2 actual mouse/key, raw Boolean keys and canonical clipboard retained while readable pane hides metadata; Checkbox/Radio native examples"
+}

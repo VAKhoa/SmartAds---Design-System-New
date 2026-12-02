@@ -1,0 +1,166 @@
+{
+  "at": "2026-12-02T01:45:33.279Z",
+  "source": "Current navigation exports + Resource/Figma route + canonical Markdown presence; read-only, not build/QA verdict",
+  "routes": 30,
+  "populated": 19,
+  "empty": 11,
+  "componentArticles": [
+    "components/button.md",
+    "components/button-group.md",
+    "components/checkbox.md",
+    "components/radio-button.md",
+    "components/avatar.md"
+  ],
+  "records": [
+    {
+      "href": "/",
+      "file": "index.md",
+      "populated": true
+    },
+    {
+      "href": "/introduction/design-system/",
+      "file": "introduction/design-system.md",
+      "populated": true
+    },
+    {
+      "href": "/introduction/principles/",
+      "file": "introduction/principles.md",
+      "populated": true
+    },
+    {
+      "href": "/introduction/getting-started/",
+      "file": "introduction/getting-started.md",
+      "populated": true
+    },
+    {
+      "href": "/introduction/ai-agents/",
+      "file": "introduction/ai-agents.md",
+      "populated": true
+    },
+    {
+      "href": "/introduction/faq/",
+      "file": "introduction/faq.md",
+      "populated": true
+    },
+    {
+      "href": "/introduction/glossary/",
+      "file": "introduction/glossary.md",
+      "populated": true
+    },
+    {
+      "href": "/foundation/colors/",
+      "file": "foundation/sds-color.md",
+      "populated": true
+    },
+    {
+      "href": "/foundation/typography/",
+      "file": "foundation/typography.md",
+      "populated": true
+    },
+    {
+      "href": "/foundation/spacing/",
+      "file": "foundation/spacing.md",
+      "populated": true
+    },
+    {
+      "href": "/foundation/layout/",
+      "file": "foundation/layout.md",
+      "populated": true
+    },
+    {
+      "href": "/foundation/icons/",
+      "file": "foundation/icons.md",
+      "populated": true
+    },
+    {
+      "href": "/foundation/logo/",
+      "file": "foundation/logo.md",
+      "populated": true
+    },
+    {
+      "href": "/components/button/",
+      "file": "components/button.md",
+      "populated": true
+    },
+    {
+      "href": "/components/button-group/",
+      "file": "components/button-group.md",
+      "populated": true
+    },
+    {
+      "href": "/components/badge/",
+      "file": "components/badge.md",
+      "populated": false
+    },
+    {
+      "href": "/components/card/",
+      "file": "components/card.md",
+      "populated": false
+    },
+    {
+      "href": "/components/input/",
+      "file": "components/input.md",
+      "populated": false
+    },
+    {
+      "href": "/components/dialog/",
+      "file": "components/dialog.md",
+      "populated": false
+    },
+    {
+      "href": "/components/select/",
+      "file": "components/select.md",
+      "populated": false
+    },
+    {
+      "href": "/components/checkbox/",
+      "file": "components/checkbox.md",
+      "populated": true
+    },
+    {
+      "href": "/components/radio-button/",
+      "file": "components/radio-button.md",
+      "populated": true
+    },
+    {
+      "href": "/components/switch/",
+      "file": "components/switch.md",
+      "populated": false
+    },
+    {
+      "href": "/components/alert/",
+      "file": "components/alert.md",
+      "populated": false
+    },
+    {
+      "href": "/components/avatar/",
+      "file": "components/avatar.md",
+      "populated": true
+    },
+    {
+      "href": "/components/tooltips/",
+      "file": "components/tooltips.md",
+      "populated": false
+    },
+    {
+      "href": "/patterns/forms/",
+      "file": "patterns/forms.md",
+      "populated": false
+    },
+    {
+      "href": "/patterns/data-tables/",
+      "file": "patterns/data-tables.md",
+      "populated": false
+    },
+    {
+      "href": "/patterns/navigation/",
+      "file": "patterns/navigation.md",
+      "populated": false
+    },
+    {
+      "href": "/resource/figma/",
+      "file": "resource/figma.md",
+      "populated": true
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+<!-- get_metadata (Figma MCP, chỉ đọc), file cRZ5kIi4kD6j9lh1dbh5mh, node 11799:50007, đọc 02/12/2026, whoami info@smartads.tech. Chép nguyên văn phần frame set và symbol; bỏ 4 frame nhãn "icon/componet" (tiêu đề trên canvas). -->
+<frame id="11799:50007" name="body" x="0" y="406" width="5898" height="6849">
+  <frame id="2219:6598" name="inline-alert" x="66" y="2504" width="4754" height="2231">
+    <symbol id="2219:6599" name="State=Info, Style=Border Outlined, Requirement Info=false, Has Description=true, Button Action=false" x="20" y="20" width="414" height="62" />
+    <symbol id="3610:27928" name="State=Info, Style=Filled Tinted, Requirement Info=false, Has Description=true, Button Action=false" x="1300" y="20" width="414" height="62" />
+    <symbol id="3611:38374" name="State=Info, Style=Filled Subtle (Main), Requirement Info=false, Has Description=true, Button Action=false" x="1900" y="20" width="414" height="62" />
+    <symbol id="8466:142921" name="State=Info, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=false" x="1900" y="444" width="414" height="48" />
+    <symbol id="14470:286082" name="State=Info, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=true" x="3008" y="444" width="583" height="44" />
+    <symbol id="14470:286242" name="State=Info, Style=System Banner, Requirement Info=false, Has Description=false, Button Action=true" x="3688" y="444" width="583" height="44" />
+    <symbol id="12933:714877" name="State=Info, Style=Filled Neutral, Requirement Info=false, Has Description=false, Button Action=false" x="2522" y="444" width="414" height="44" />
+    <symbol id="5731:84303" name="State=Info, Style=Filled Neutral, Requirement Info=false, Has Description=true, Button Action=false" x="2522" y="20" width="414" height="62" />
+    <symbol id="3532:90" name="State=Info, Style=Border Outlined, Requirement Info=true, Has Description=true, Button Action=false" x="20" y="901" width="486" height="290" />
+    <symbol id="3611:38221" name="State=Info, Style=Filled Subtle (Main), Requirement Info=true, Has Description=true, Button Action=false" x="1900" y="901" width="486" height="290" />
+    <symbol id="5737:93173" name="State=Info, Style=Filled Neutral, Requirement Info=true, Has Description=true, Button Action=false" x="2522" y="901" width="486" height="290" />
+    <symbol id="3504:12041" name="State=Info, Style=Border Left Outline, Requirement Info=false, Has Description=true, Button Action=false" x="620" y="20" width="414" height="62" />
+    <symbol id="3532:1267" name="State=Info, Style=Border Left Outline, Requirement Info=true, Has Description=true, Button Action=false" x="620" y="901" width="494" height="290" />
+    <symbol id="2219:6603" name="State=Success, Style=Border Outlined, Requirement Info=false, Has Description=true, Button Action=false" x="20" y="113" width="414" height="62" />
+    <symbol id="3610:27932" name="State=Success, Style=Filled Tinted, Requirement Info=false, Has Description=true, Button Action=false" x="1300" y="109" width="414" height="62" />
+    <symbol id="3611:38378" name="State=Success, Style=Filled Subtle (Main), Requirement Info=false, Has Description=true, Button Action=false" x="1900" y="109" width="414" height="62" />
+    <symbol id="8466:142929" name="State=Success, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=false" x="1900" y="508" width="414" height="44" />
+    <symbol id="14470:286088" name="State=Success, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=true" x="3008" y="508" width="583" height="44" />
+    <symbol id="14470:286251" name="State=Success, Style=System Banner, Requirement Info=false, Has Description=false, Button Action=true" x="3688" y="508" width="583" height="44" />
+    <symbol id="12933:714883" name="State=Success, Style=Filled Neutral, Requirement Info=false, Has Description=false, Button Action=false" x="2522" y="508" width="414" height="44" />
+    <symbol id="5731:84308" name="State=Success, Style=Filled Neutral, Requirement Info=false, Has Description=true, Button Action=false" x="2522" y="109" width="414" height="62" />
+    <symbol id="3532:931" name="State=Success, Style=Border Outlined, Requirement Info=true, Has Description=true, Button Action=false" x="20" y="1231" width="486" height="290" />
+    <symbol id="3611:38242" name="State=Success, Style=Filled Subtle (Main), Requirement Info=true, Has Description=true, Button Action=false" x="1900" y="1231" width="486" height="290" />
+    <symbol id="5737:93194" name="State=Success, Style=Filled Neutral, Requirement Info=true, Has Description=true, Button Action=false" x="2522" y="1231" width="486" height="290" />
+    <symbol id="3504:12045" name="State=Success, Style=Border Left Outline, Requirement Info=false, Has Description=true, Button Action=false" x="620" y="109" width="414" height="62" />
+    <symbol id="3532:1271" name="State=Success, Style=Border Left Outline, Requirement Info=true, Has Description=true, Button Action=false" x="620" y="1231" width="486" height="290" />
+    <symbol id="2219:6606" name="State=Error, Style=Border Outlined, Requirement Info=false, Has Description=true, Button Action=false" x="20" y="205" width="414" height="62" />
+    <symbol id="3610:27935" name="State=Error, Style=Filled Tinted, Requirement Info=false, Has Description=true, Button Action=false" x="1300" y="205" width="414" height="62" />
+    <symbol id="3611:38381" name="State=Error, Style=Filled Subtle (Main), Requirement Info=false, Has Description=true, Button Action=false" x="1900" y="205" width="414" height="62" />
+    <symbol id="8466:142936" name="State=Error, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=false" x="1900" y="579" width="414" height="44" />
+    <symbol id="12933:714888" name="State=Error, Style=Filled Neutral, Requirement Info=false, Has Description=false, Button Action=false" x="2522" y="579" width="414" height="44" />
+    <symbol id="5731:84312" name="State=Error, Style=Filled Neutral, Requirement Info=false, Has Description=true, Button Action=false" x="2522" y="205" width="414" height="62" />
+    <symbol id="3532:934" name="State=Error, Style=Border Outlined, Requirement Info=true, Has Description=true, Button Action=false" x="20" y="1561" width="486" height="290" />
+    <symbol id="3611:38262" name="State=Error, Style=Filled Subtle (Main), Requirement Info=true, Has Description=true, Button Action=false" x="1900" y="1561" width="486" height="290" />
+    <symbol id="5737:93214" name="State=Error, Style=Filled Neutral, Requirement Info=true, Has Description=true, Button Action=false" x="2522" y="1561" width="486" height="290" />
+    <symbol id="3504:12048" name="State=Error, Style=Border Left Outline, Requirement Info=false, Has Description=true, Button Action=false" x="620" y="207" width="414" height="62" />
+    <symbol id="3532:1274" name="State=Error, Style=Border Left Outline, Requirement Info=true, Has Description=true, Button Action=false" x="620" y="1561" width="486" height="290" />
+    <symbol id="2219:6609" name="State=Waring, Style=Border Outlined, Requirement Info=false, Has Description=true, Button Action=false" x="20" y="308" width="414" height="62" />
+    <symbol id="3610:27938" name="State=Waring, Style=Filled Tinted, Requirement Info=false, Has Description=true, Button Action=false" x="1300" y="305" width="414" height="62" />
+    <symbol id="3611:38384" name="State=Waring, Style=Filled Subtle (Main), Requirement Info=false, Has Description=true, Button Action=false" x="1900" y="312" width="414" height="62" />
+    <symbol id="14470:207736" name="State=Waring, Style=Filled Subtle (Main), Requirement Info=false, Has Description=true, Button Action=true" x="3008" y="645" width="583" height="44" />
+    <symbol id="14470:286259" name="State=Waring, Style=System Banner, Requirement Info=false, Has Description=true, Button Action=true" x="3688" y="645" width="583" height="44" />
+    <symbol id="7467:217706" name="State=Waring, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=false" x="1900" y="645" width="414" height="44" />
+    <symbol id="12933:714893" name="State=Waring, Style=Filled Neutral, Requirement Info=false, Has Description=false, Button Action=false" x="2522" y="645" width="414" height="44" />
+    <symbol id="5731:84316" name="State=Waring, Style=Filled Neutral, Requirement Info=false, Has Description=true, Button Action=false" x="2522" y="308" width="414" height="62" />
+    <symbol id="3532:937" name="State=Waring, Style=Border Outlined, Requirement Info=true, Has Description=true, Button Action=false" x="20" y="1891" width="494" height="290" />
+    <symbol id="3611:38282" name="State=Waring, Style=Filled Subtle (Main), Requirement Info=true, Has Description=true, Button Action=false" x="1900" y="1891" width="494" height="290" />
+    <symbol id="5737:93234" name="State=Waring, Style=Filled Neutral, Requirement Info=true, Has Description=true, Button Action=false" x="2522" y="1891" width="494" height="290" />
+    <symbol id="3504:12051" name="State=Waring, Style=Border Left Outline, Requirement Info=false, Has Description=true, Button Action=false" x="620" y="308" width="414" height="62" />
+    <symbol id="3532:1277" name="State=Waring, Style=Border Left Outline, Requirement Info=true, Has Description=true, Button Action=false" x="620" y="1891" width="494" height="290" />
+    <symbol id="14007:173958" name="State=Error, Style=Filled Subtle (Main), Requirement Info=false, Has Description=false, Button Action=true" x="3008" y="579" width="583" height="44" />
+    <symbol id="14470:286267" name="State=Error, Style=System Banner, Requirement Info=false, Has Description=false, Button Action=true" x="3688" y="579" width="583" height="44" />
+  </frame>
+  <frame id="5747:108768" name="alert-plain-inline" x="66" y="121" width="1229" height="646">
+    <symbol id="5747:108767" name="Alignment=Left, State=alt_info, Text Color=Color State" x="57" y="38" width="358" height="20" />
+    <symbol id="5747:108796" name="Alignment=Center, State=alt_info, Text Color=Color State" x="435" y="38" width="358" height="20" />
+    <symbol id="5747:108904" name="Alignment=Right, State=alt_info, Text Color=Color State" x="813" y="38" width="358" height="20" />
+    <symbol id="5747:108765" name="Alignment=Left, State=alt_sucess, Text Color=Color State" x="57" y="98" width="358" height="20" />
+    <symbol id="5747:108799" name="Alignment=Center, State=alt_sucess, Text Color=Color State" x="435" y="98" width="358" height="20" />
+    <symbol id="5747:108907" name="Alignment=Right, State=alt_sucess, Text Color=Color State" x="813" y="98" width="358" height="20" />
+    <symbol id="5747:108766" name="Alignment=Left, State=alt_error, Text Color=Color State" x="57" y="158" width="358" height="20" />
+    <symbol id="5747:108802" name="Alignment=Center, State=alt_error, Text Color=Color State" x="435" y="158" width="358" height="20" />
+    <symbol id="5747:108910" name="Alignment=Right, State=alt_error, Text Color=Color State" x="813" y="158" width="358" height="20" />
+    <symbol id="5747:108764" name="Alignment=Left, State=alt_waring, Text Color=Color State" x="57" y="218" width="358" height="20" />
+    <symbol id="5747:108805" name="Alignment=Center, State=alt_waring, Text Color=Color State" x="435" y="218" width="358" height="20" />
+    <symbol id="5747:108913" name="Alignment=Right, State=alt_waring, Text Color=Color State" x="813" y="218" width="358" height="20" />
+    <symbol id="7646:152793" name="Alignment=Left, State=alt_info_gray, Text Color=Color Default" x="57" y="347" width="358" height="20" />
+    <symbol id="7646:152799" name="Alignment=Center, State=alt_info_gray, Text Color=Color Default" x="435" y="347" width="358" height="20" />
+    <symbol id="7646:152796" name="Alignment=Right, State=alt_info_gray, Text Color=Color Default" x="813" y="347" width="358" height="20" />
+    <symbol id="7646:151821" name="Alignment=Left, State=alt_info, Text Color=Color Default" x="57" y="407" width="358" height="20" />
+    <symbol id="7646:151827" name="Alignment=Center, State=alt_info, Text Color=Color Default" x="435" y="407" width="358" height="20" />
+    <symbol id="7646:151824" name="Alignment=Right, State=alt_info, Text Color=Color Default" x="813" y="407" width="358" height="20" />
+    <symbol id="7646:151830" name="Alignment=Left, State=alt_sucess, Text Color=Color Default" x="57" y="467" width="358" height="20" />
+    <symbol id="7646:151836" name="Alignment=Center, State=alt_sucess, Text Color=Color Default" x="435" y="467" width="358" height="20" />
+    <symbol id="7646:151833" name="Alignment=Right, State=alt_sucess, Text Color=Color Default" x="813" y="467" width="358" height="20" />
+    <symbol id="7646:151839" name="Alignment=Left, State=alt_error, Text Color=Color Default" x="57" y="527" width="358" height="20" />
+    <symbol id="7646:151845" name="Alignment=Center, State=alt_error, Text Color=Color Default" x="435" y="527" width="358" height="20" />
+    <symbol id="7646:151842" name="Alignment=Right, State=alt_error, Text Color=Color Default" x="813" y="527" width="358" height="20" />
+    <symbol id="7646:151848" name="Alignment=Left, State=alt_waring, Text Color=Color Default" x="57" y="587" width="358" height="20" />
+    <symbol id="7646:151854" name="Alignment=Center, State=alt_waring, Text Color=Color Default" x="435" y="587" width="358" height="20" />
+    <symbol id="7646:151851" name="Alignment=Right, State=alt_waring, Text Color=Color Default" x="813" y="587" width="358" height="20" />
+  </frame>
+  <frame id="5652:54036" name="toast-alert" x="69" y="870" width="2535" height="1508">
+    <symbol id="5652:54037" name="Type=Single line, State=Sucess, Animation=Active run" x="20" y="20" width="314" height="48" />
+    <symbol id="12141:170679" name="Type=Single line, State=Warning, Animation=Active run" x="712" y="20" width="314" height="48" />
+    <symbol id="12141:170770" name="Type=Single line, State=Error, Animation=Active run" x="1452" y="20" width="340" height="48" />
+    <symbol id="12151:770" name="Type=Single line, State=Info, Animation=Active run" x="2050" y="20" width="314" height="48" />
+    <symbol id="12110:341811" name="Type=Multi line, State=Sucess, Animation=Active run" x="20" y="376" width="426" height="96" />
+    <symbol id="12154:248987" name="Type=Interactive, State=Sucess, Animation=Active run" x="20" y="930" width="418" height="140" />
+    <symbol id="12134:170276" name="Type=Multi line, State=Warning, Animation=Active run" x="712" y="376" width="426" height="96" />
+    <symbol id="12934:717659" name="Type=Interactive, State=Warning, Animation=Active run" x="712" y="930" width="426" height="140" />
+    <symbol id="12134:170392" name="Type=Multi line, State=Error, Animation=Active run" x="1452" y="376" width="426" height="96" />
+    <symbol id="12933:717070" name="Type=Interactive, State=Error, Animation=Active run" x="1452" y="930" width="426" height="140" />
+    <symbol id="12134:170509" name="Type=Multi line, State=Info, Animation=Active run" x="2050" y="376" width="426" height="96" />
+    <symbol id="12933:717371" name="Type=Interactive, State=Info, Animation=Active run" x="2050" y="930" width="426" height="140" />
+    <symbol id="5652:54048" name="Type=Single line, State=Sucess, Animation=Active overtime" x="20" y="88" width="314" height="48" />
+    <symbol id="12141:170685" name="Type=Single line, State=Warning, Animation=Active overtime" x="712" y="88" width="314" height="48" />
+    <symbol id="12141:170776" name="Type=Single line, State=Error, Animation=Active overtime" x="1452" y="88" width="340" height="48" />
+    <symbol id="12151:776" name="Type=Single line, State=Info, Animation=Active overtime" x="2050" y="88" width="314" height="48" />
+    <symbol id="12110:341817" name="Type=Multi line, State=Sucess, Animation=Active overtime" x="20" y="521" width="426" height="96" />
+    <symbol id="12154:249019" name="Type=Interactive, State=Sucess, Animation=Active overtime" x="20" y="1129" width="418" height="140" />
+    <symbol id="12134:170284" name="Type=Multi line, State=Warning, Animation=Active overtime" x="712" y="521" width="426" height="96" />
+    <symbol id="12934:717667" name="Type=Interactive, State=Warning, Animation=Active overtime" x="712" y="1129" width="426" height="140" />
+    <symbol id="12134:170400" name="Type=Multi line, State=Error, Animation=Active overtime" x="1452" y="521" width="426" height="96" />
+    <symbol id="12933:717078" name="Type=Interactive, State=Error, Animation=Active overtime" x="1452" y="1129" width="426" height="140" />
+    <symbol id="12134:170517" name="Type=Multi line, State=Info, Animation=Active overtime" x="2050" y="521" width="426" height="96" />
+    <symbol id="12933:717379" name="Type=Interactive, State=Info, Animation=Active overtime" x="2050" y="1129" width="426" height="140" />
+    <symbol id="5652:54059" name="Type=Single line, State=Sucess, Animation=Hidden" x="20" y="156" width="314" height="48" />
+    <symbol id="12141:170691" name="Type=Single line, State=Warning, Animation=Hidden" x="712" y="156" width="310" height="48" />
+    <symbol id="12141:170782" name="Type=Single line, State=Error, Animation=Hidden" x="1452" y="156" width="340" height="48" />
+    <symbol id="12151:782" name="Type=Single line, State=Info, Animation=Hidden" x="2050" y="156" width="314" height="48" />
+    <symbol id="12110:341823" name="Type=Multi line, State=Sucess, Animation=Hidden" x="20" y="676" width="426" height="96" />
+    <symbol id="12154:249051" name="Type=Interactive, State=Sucess, Animation=Hidden" x="20" y="1328" width="418" height="140" />
+    <symbol id="12134:170292" name="Type=Multi line, State=Warning, Animation=Hidden" x="712" y="676" width="426" height="96" />
+    <symbol id="12934:717675" name="Type=Interactive, State=Warning, Animation=Hidden" x="712" y="1328" width="426" height="140" />
+    <symbol id="12134:170408" name="Type=Multi line, State=Error, Animation=Hidden" x="1452" y="676" width="426" height="96" />
+    <symbol id="12933:717086" name="Type=Interactive, State=Error, Animation=Hidden" x="1452" y="1328" width="426" height="140" />
+    <symbol id="12134:170525" name="Type=Multi line, State=Info, Animation=Hidden" x="2050" y="676" width="426" height="96" />
+    <symbol id="12933:717387" name="Type=Interactive, State=Info, Animation=Hidden" x="2050" y="1323" width="426" height="140" />
+  </frame>
+  <frame id="14478:315231" name="_notification-alert" x="66" y="4999" width="1156" height="249">
+    <symbol id="14478:315230" name="Line=2" x="20" y="20" width="1116" height="109" />
+    <symbol id="14478:315229" name="Line=1" x="20" y="181" width="1116" height="48" />
+  </frame>
+</frame>

@@ -1,0 +1,108 @@
+{
+  "time": "2026-11-26T08:53:29.843Z",
+  "base": "http://127.0.0.1:4321",
+  "results": [
+    {
+      "name": "Avatar: Do Don't boxes and plain accessibility",
+      "status": "PASS",
+      "details": [
+        {
+          "borders": [
+            "1px",
+            "1px",
+            "1px",
+            "1px"
+          ],
+          "bg": "rgb(236, 255, 234)",
+          "padding": "20px",
+          "visual": true
+        },
+        {
+          "borders": [
+            "1px",
+            "1px",
+            "1px",
+            "1px"
+          ],
+          "bg": "rgb(252, 236, 235)",
+          "padding": "20px",
+          "visual": true
+        }
+      ]
+    },
+    {
+      "name": "Checkbox: Do Don't boxes and plain accessibility",
+      "status": "PASS",
+      "details": [
+        {
+          "borders": [
+            "1px",
+            "1px",
+            "1px",
+            "1px"
+          ],
+          "bg": "rgb(236, 255, 234)",
+          "padding": "20px",
+          "visual": true
+        },
+        {
+          "borders": [
+            "1px",
+            "1px",
+            "1px",
+            "1px"
+          ],
+          "bg": "rgb(252, 236, 235)",
+          "padding": "20px",
+          "visual": true
+        }
+      ]
+    },
+    {
+      "name": "Radio Button: Do Don't boxes and plain accessibility",
+      "status": "PASS",
+      "details": [
+        {
+          "borders": [
+            "1px",
+            "1px",
+            "1px",
+            "1px"
+          ],
+          "bg": "rgb(236, 255, 234)",
+          "padding": "20px",
+          "visual": true
+        },
+        {
+          "borders": [
+            "1px",
+            "1px",
+            "1px",
+            "1px"
+          ],
+          "bg": "rgb(252, 236, 235)",
+          "padding": "20px",
+          "visual": true
+        }
+      ]
+    },
+    {
+      "name": "Checkbox examples native independent selection",
+      "status": "PASS",
+      "details": {
+        "checkboxes": 2,
+        "labelAndKeyboard": true
+      }
+    },
+    {
+      "name": "Foundation Icons source search/filter/clipboard/download",
+      "status": "PASS",
+      "details": {
+        "search": "home-1",
+        "download": true,
+        "styles": 2
+      }
+    }
+  ],
+  "failures": []
+}

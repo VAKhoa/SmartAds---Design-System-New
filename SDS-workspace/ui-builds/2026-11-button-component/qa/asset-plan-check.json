@@ -1,0 +1,99 @@
+{
+  "checkedAt": "2026-11-30T02:10:20.575Z",
+  "verdict": "PASS",
+  "scope": "Conditional source equivalence only; original SVG bytes/intrinsics, every group browser alpha/render and native slot callsites still pending",
+  "slots": 3800,
+  "groups": 38,
+  "maskGroups": 38,
+  "exactImageGroups": 0,
+  "summaries": [
+    {
+      "family": "main",
+      "slots": 1800,
+      "identitySHA256": "eeeaf6164b9ccde9a82bf757e045cf2760cfe95b0122bec8b552df7d7172acf1",
+      "nonShapePaints": []
+    },
+    {
+      "family": "state",
+      "slots": 2000,
+      "identitySHA256": "7a5bd3b25bb1f0cfbbad58c1a961512950b66a8ad0dfade31df3306c0ec6a4ff",
+      "nonShapePaints": [
+        {
+          "slot": "12929:15964",
+          "node": "12929:15964",
+          "role": "strokes",
+          "color": {
+            "b": 0.9411764740943909,
+            "g": 0.38823530077934265,
+            "r": 0.239215686917305
+          }
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "main identity chunk 0",
+      "pass": true
+    },
+    {
+      "name": "main identity chunk 1",
+      "pass": true
+    },
+    {
+      "name": "main identity transport exact",
+      "pass": true
+    },
+    {
+      "name": "main identity records/counts",
+      "pass": true
+    },
+    {
+      "name": "main complete independently classified slots",
+      "pass": true
+    },
+    {
+      "name": "main source identity/slot/geometry/paint safety",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "state identity chunk 0",
+      "pass": true
+    },
+    {
+      "name": "state identity chunk 1",
+      "pass": true
+    },
+    {
+      "name": "state identity transport exact",
+      "pass": true
+    },
+    {
+      "name": "state identity records/counts",
+      "pass": true
+    },
+    {
+      "name": "state complete independently classified slots",
+      "pass": true
+    },
+    {
+      "name": "state source identity/slot/geometry/paint safety",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "all and only slots assigned once",
+      "pass": true
+    },
+    {
+      "name": "every group preserves full visual equivalence except uniform RGB",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "mask paint alpha remains one",
+      "pass": true
+    }
+  ]
+}

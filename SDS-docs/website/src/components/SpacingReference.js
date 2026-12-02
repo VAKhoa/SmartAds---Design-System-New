@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import documents from '../data/docs.generated.json';
 import DocsShell from './DocsShell';
 import SpacingExplorer from './SpacingExplorer';
@@ -36,6 +37,7 @@ export default async function SpacingReference() {
   if (!original) throw new Error('Missing foundation/spacing Markdown source');
 
   const snapshot = JSON.parse(await readFile(join(process.cwd(), '..', 'variable-figma-export', 'variables.spacing.json'), 'utf8'));
+  const { cssVarName } = await import(/* webpackIgnore: true */ pathToFileURL(join(process.cwd(), '..', 'scripts', 'css-name.mjs')).href);
   const byName = new Map(snapshot.variables.filter(variable => variable.name.startsWith('spacing/')).map(variable => [variable.name, variable]));
   const rows = scale.map(([key, px, figmaName, usage]) => {
     const source = byName.get(figmaName);
@@ -47,10 +49,12 @@ export default async function SpacingReference() {
     .filter(variable => !included.has(variable.name))
     .sort((a, b) => a.resolvedValues.sm - b.resolvedValues.sm)
     .map(variable => ({ name: variable.name, px: variable.resolvedValues.sm, id: variable.id }));
-  const document = { ...original, headings };
+  const document = { ...original, headings: headings.flatMap(heading => heading.id === 'scale' ? [{ id: 'spacing-token-catalog', text: 'Tra cứu spacing Figma', level: 2 }, heading] : [heading]) };
+  const catalogTokens = [...byName.values()].map(variable => ({ id: variable.id, name: variable.name, cssName: cssVarName('sa', variable.name), value: `${variable.resolvedValues.sm}px · ${variable.resolvedValues.sm / 16}rem`, group: variable.resolvedValues.sm <= 8 ? 'Micro · đến 8px' : variable.resolvedValues.sm <= 24 ? 'Component · 10–24px' : 'Layout · từ 32px', note: 'Collection Spacing · mode sm · snapshot 02/11/2026' }));
+  for (const token of catalogTokens) token.collision = catalogTokens.filter(item => item.cssName === token.cssName).length > 1;
   const searchIndex = documents.map(({ id, title, href, description, searchText, icon }) => ({ id, title, href, description, searchText, icon }));
 
   return <DocsShell document={document} searchIndex={searchIndex}>
-    <SpacingExplorer rows={rows} exceptions={exceptions} readDate={snapshot.readDate} />
+    <SpacingExplorer rows={rows} exceptions={exceptions} readDate={snapshot.readDate} catalogTokens={catalogTokens} />
   </DocsShell>;
 }

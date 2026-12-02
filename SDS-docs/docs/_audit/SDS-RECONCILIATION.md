@@ -1,6 +1,6 @@
 # SDS-RECONCILIATION — Đối chiếu Figma ↔ Repo · v3 (14/11/2026)
 
-> **Cập nhật 16/11/2026 (Figma đã đổi, đọc lại cùng ngày):** (1) `color/gray` + `color/secondary dark` gộp thành `color/neutral/{50,100,200,300,350,400,500,600,650,700,800,900,950}` (D3); 9 token `color/secondary dark/{10,30,50,100,200,300,400,600,700}` còn tồn tại với ghi chú `DEPRECATED`, không còn tham chiếu. (2) Người dùng **xóa 30 primitive**: `color/secondary light/*`, `color/red dark/*`, `color/orange/*`. Còn **660 variable** (Primitives 226). Gate: **A 17 · B 219 · E 424** (236/660 = 36% qua gate; E gồm 309 không dùng + 115 đang dùng nhưng lỗi). 3 alias mode Dark đang treo vào màu đã xóa: `border/primary-press`, `component/button/border/danger/default`, `component/button/border/danger/subtle`. Chi tiết: `FIGMA-CHANGELOG.md`, `NEUTRAL-MERGE.md`, `UNUSED-TOKENS.md`. Các số đếm khác trong file này vẫn là của ngày 14/11/2026.
+> **Cập nhật 16/11/2026 (Figma đã đổi, đọc lại cùng ngày):** (1) `color/gray` + `color/secondary dark` gộp thành `color/neutral/{50,100,200,300,350,400,500,600,650,700,800,900,950}` (D3); 9 token `color/secondary dark/{10,30,50,100,200,300,400,600,700}` còn tồn tại với ghi chú `DEPRECATED`, không còn tham chiếu. (2) Người dùng **xóa 30 primitive**: `color/secondary light/*`, `color/red dark/*`, `color/orange/*`. Còn **660 variable** (Primitives 226). Gate: **A 36 · B 200 · E 424** (236/660 = 36% qua gate; E gồm 309 không dùng + 115 đang dùng nhưng lỗi). Cập nhật số liệu gate 25/11/2026: ngày 16/11 là A 17 · B 219; A tăng 17 → 36 và B giảm 219 → 200 (tổng qua gate 236 và E 424 không đổi) vì `website/scripts/theme-tokens.mjs` thêm 19 token cho tag trạng thái sidebar (3 Alias `surface/danger-muted`, `border/error`, `border/error-muted` và 16 primitive màu vàng, xanh dương, xanh lá, opacity); Figma và snapshot không đổi, `tokens/generated/tokens.json` sinh lại 25/11/2026. Nhóm A gồm cả token chỉ website docs dùng qua `website/scripts/theme-tokens.mjs` (không phải token sản phẩm; AGENTS.md mục 4). 3 alias mode Dark đang treo vào màu đã xóa: `border/primary-press`, `component/button/border/danger/default`, `component/button/border/danger/subtle`. Chi tiết: `FIGMA-CHANGELOG.md`, `NEUTRAL-MERGE.md`, `UNUSED-TOKENS.md`. Các số đếm khác trong file này vẫn là của ngày 14/11/2026.
 
 > Figma = root; repo = tham khảo phụ. Figma đọc live 14/11 bằng `info@smartads.tech` (script chỉ đọc), khớp 100% snapshot repo 02/11. Repo: `VAKhoa/SmartAds---Design-System-New`, `main`, commit `5571e94`. Phạm vi đã chốt 14/11/2026: **Light mode only** (dark mode loại khỏi phạm vi) và **component bàn giao = HTML/CSS/JS thuần**. Quality gate và cách tính: §3.
 
@@ -50,21 +50,22 @@
 
 | Nhóm | Token | Component | Ghi chú |
 |---|---:|---:|---|
-| A. Khớp cả hai | **16** | 0 | `background/neutral`, `border/primary`, `spacing/{xs,sm,md,xl}`, `radius/{sm,md,lg}`, `typography/family/display`, `color/{primary/200,primary/300,primary/500,neutral/400,neutral/700,base/white}` |
-| B. Chỉ Figma (qua gate) | **219** | **77** (75 set + 2 component đơn) | chưa có code |
+| A. Khớp cả hai | **36** (25/11/2026; 14/11: 16) | 0 | `background/neutral`, `border/primary`, `surface/danger-muted`, `border/error`, `border/error-muted`, `spacing/{xs,sm,md,xl}`, `radius/{sm,md,lg}`, `typography/family/display`, `color/{primary/200,primary/300,primary/500,neutral/400,neutral/700,neutral/950,base/white}`, `color/{green/{50,100,200,500},blue/{50,100,200,400},yellow/{50,100,200,600}}`, `color/opacity/{red/10,yellow/10,blue/10,green/8}`. Gồm cả token chỉ website docs dùng qua `website/scripts/theme-tokens.mjs` (không phải token sản phẩm; AGENTS.md mục 4) |
+| B. Chỉ Figma (qua gate) | **200** (25/11/2026; 14/11: 219) | **77** (75 set + 2 component đơn) | chưa có code |
 | C. Chỉ repo | **37** (25 C-docs · 12 C-reject) | 20 (docs shell) | không đề xuất đưa vào Figma, trừ ghi chú D-01 |
 | D. Mâu thuẫn | **13** + 10 cấu trúc (§4) | — | `--sa-space-*` ↔ `spacing/*` |
 | E. Không qua gate | **455** (121 đang dùng · 334 không dùng) | **68** | chi tiết ở Audit |
-| Tổng | 690 Figma + 50 repo-only | 145 Figma + 13 asset + 20 repo | Token Figma: A+B = 235 = **34%**, E = **66%** |
+| Tổng | 690 Figma + 50 repo-only | 145 Figma + 13 asset + 20 repo | Token Figma (14/11): A+B = 235 = **34%**, E = **66%**. Tính lại 25/11/2026 trên 660 token: A+B = 236 = **36%**, E = 424 = 64% (hàng E 455 ở trên và các lý do E bên dưới vẫn là số 14/11) |
 
-Theo collection (A/B/E): Primitives 0/85/171 · Spacing 7/18/73 · Alias 2/122/169 · Text 1/0/20 · Viewport Desktop 0/0/19 · Viewport Mobile Tablet 0/0/3.
-Lý do E (một token có thể nhiều lý do): orphan 334 · naming 188 · tier 63 · scale-order 15 · value-named 21 · a11y 19 · hardcode 17 · duplicate 15 · value 2 · misleading 1.
+Theo collection (A/B/E, 14/11): Primitives 0/85/171 · Spacing 7/18/73 · Alias 2/122/169 · Text 1/0/20 · Viewport Desktop 0/0/19 · Viewport Mobile Tablet 0/0/3.
+Theo collection (A/B/E, 25/11/2026, 660 token): Primitives 23/64/139 · Spacing 7/18/73 · Alias 5/118/170 · Text 1/0/20 · Viewport Desktop 0/0/19 · Viewport Mobile Tablet 0/0/3.
+Lý do E (14/11; một token có thể nhiều lý do): orphan 334 · naming 188 · tier 63 · scale-order 15 · value-named 21 · a11y 19 · hardcode 17 · duplicate 15 · value 2 · misleading 1.
 Style: 60/132 qua gate (đang dùng, không lỗi) · 70 không được component dùng · 1 sai chính tả (`pannel-left`) · 1 line-height AUTO (`Body-xl/Medium`); 36 style remote đang được dùng.
 
 ### 3.3 Chi tiết theo nhóm
-**A (16):** xem bảng 3.2. 12 biến khác repo đang sinh ra lại thuộc **E**: `background/secondary`, `background/gray`, `background/primary-selected`, `border/primary-hover`, `border/secondary-hover`, `text/accent-hover` (orphan) · `text/primary-white`, `text/primary-green`, `text/on-primary-black-inverse`, `text/on-primary-black-weak`, `border/gray-muted` (value-named) · `text/secondary` (duplicate + 4.13:1).
+**A (36; 14/11: 16):** xem bảng 3.2. 19 token thêm so với 17 của 16/11 do `website/scripts/theme-tokens.mjs` thêm cho tag trạng thái sidebar (25/11/2026); mỗi token vẫn qua gate, không đổi trạng thái Figma. 12 biến khác repo đang sinh ra lại thuộc **E**: `background/secondary`, `background/gray`, `background/primary-selected`, `border/primary-hover`, `border/secondary-hover`, `text/accent-hover` (orphan) · `text/primary-white`, `text/primary-green`, `text/on-primary-black-inverse`, `text/on-primary-black-weak`, `border/gray-muted` (value-named) · `text/secondary` (duplicate + 4.13:1).
 
-**B (219):** toàn bộ liệt kê trong `SDS-CONTEXT.md` §4 và `tokens/generated/tokens.json` (sinh bằng `node scripts/build-tokens.mjs`) (`gate: "B"`): 85 primitive (primary, gray, green, blue, yellow, base, opacity đang dùng, `space/*` đang dùng), 18 Spacing (radius/spacing đang dùng, `component/table/cell/*`), 122 Alias.
+**B (200; 14/11: 219; cơ cấu dưới đây là của 14/11):** toàn bộ liệt kê trong `SDS-CONTEXT.md` §4 và `tokens/generated/tokens.json` (sinh bằng `node scripts/build-tokens.mjs`) (`gate: "B"`): 85 primitive (primary, gray, green, blue, yellow, base, opacity đang dùng, `space/*` đang dùng), 18 Spacing (radius/spacing đang dùng, `component/table/cell/*`), 122 Alias.
 
 **C (37):**
 | Biến | Loại | Lý do |

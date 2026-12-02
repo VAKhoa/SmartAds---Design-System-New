@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-02T07:23:42.1578990Z",
+  "verdict": "PASS",
+  "scope": "Final read-only Knowledge attribution, no new tests",
+  "files": [
+    {
+      "path": "SDS-docs/docs/_knowledge/INDEX.md",
+      "sha256": "ebfa1a8ea6d876eb36961926159ffb5ba7938794bb1bcf0b3eb127481417d9d7"
+    },
+    {
+      "path": "SDS-docs/docs/_knowledge/CHANGELOG.md",
+      "sha256": "1fa98b4e682ddf9d50e647be1c27e0544d3e0d49c68c6024c57af31874581117"
+    },
+    {
+      "path": "SDS-docs/docs/_knowledge/topics/website.md",
+      "sha256": "d1e23a62612748a64698e77cf94e60ed94d33d7eba63707af1b713e6a8bbbfb8"
+    },
+    {
+      "path": "SDS-workspace/ui-builds/2026-12-hide-figma-identifiers/source/RULES-CONTENT.md",
+      "sha256": "6cac9fb66a30f05dc63eaa9700f30a20755e27fc8b6603a475162182b7b63c7e"
+    }
+  ],
+  "checks": [
+    "Final57430PASS current; earlier HOLD/pending explicitly historical",
+    "30nav19populated11empty and19docs32staticpages separated",
+    "Initial60route observations and bounded Radio/context/GroupCSS closures attributed separately; no full60cleanrerun claim",
+    "Opaque imageHash and actual1:1value/comment coverage gaps disclosed thenclosed",
+    "19independentHTML0residual0unclassified2values;5013preservation22HTTP7rules evidence accurate",
+    "Current1654dbc firstseenunknownexternal/no63479restorationclaim;known89vs76extensions clear",
+    "Rawsource/clipboard/href/data permitted and readablepanes projectmetadata; no Figma/native/data/asset mutation claims"
+  ],
+  "findings": []
+}

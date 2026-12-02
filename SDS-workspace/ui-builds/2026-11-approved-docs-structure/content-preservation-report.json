@@ -1,0 +1,121 @@
+{
+  "SDS-docs\\content\\pages\\components\\avatar.md": {
+    "sha256": "46b1b75649036543a2cf9052a046eaa14662835eb1856b14cb9468075d0c58bd",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\components\\checkbox.md": {
+    "sha256": "af9f7e6d1aeecfaa943c4241c9c7be0bb3a9270ee4917b34cf2605f92e42dfb4",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\components\\radio-button.md": {
+    "sha256": "cefed09e11cdced8903a31390d3493eb54e821ae853b2a16b5edd94f5c92ee7f",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\foundation\\icons.md": {
+    "sha256": "d55ad1fc54f6d672ab199756ccb9e83addf924d8164ee629d158832a63cd1706",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\foundation\\layout.md": {
+    "sha256": "2f8176dc498171b4f8f596c7fc8d3f8b893151aa77d249a13de21cd11c869441",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\foundation\\logo.md": {
+    "sha256": "938f0122461fccc1fb2e00fb0a3de670b00f37cf221f78019578d362b7bb215c",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\foundation\\sds-color.md": {
+    "sha256": "1404d1ed099ba3a6fa0997bb86acd802129d75582a5e18307b3a2322d86ff971",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\foundation\\spacing.md": {
+    "sha256": "dda277db56f3c41693b905243e00dfba018b2d196643dc97cb72044a3201fbff",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\foundation\\typography.md": {
+    "sha256": "e666cfc8ff0137643608017d8529f373d9dbd4def3860a76bc523361511377b5",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\index.md": {
+    "sha256": "1d34896493f4acf04532322f7692bd4e3bb6974ee1f03b6ae0050e4fdc2d0425",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\introduction\\ai-agents.md": {
+    "sha256": "f257c03426bb319e398ec7299175a2ba05f4c9318c8605c7fd1d055653944e3b",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\introduction\\design-system.md": {
+    "sha256": "28b04a254348bdb22c81133a8e8d042586f42efb94f6e1f4a222d80c719cc908",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\introduction\\faq.md": {
+    "sha256": "eb7220b92c97d96295a929212e84cbff2a0c73df4666809304869191bd7c7119",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\introduction\\getting-started.md": {
+    "sha256": "39d354d61a6e26beb9b45d79f2ca70a837c223603c37d759af98020129262bf1",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\introduction\\glossary.md": {
+    "sha256": "2ce478c840c65a7e870323fbf984b23bdb75a15d9f5c5a7dab08c7bcfaf776ff",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\introduction\\principles.md": {
+    "sha256": "78f71e4df1c542990bbbd9e649a1db97bf81b8dd7d8ddfee26dfdd8dceac503e",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  },
+  "SDS-docs\\content\\pages\\resource\\figma.md": {
+    "sha256": "c67c2372f99fe1ed7003c8b2079c1ae160a6e8fbd3a43e018c7aa37525f80ee7",
+    "fencesUnchanged": true,
+    "missingOriginalTableRows": [],
+    "missingOriginalSourceIds": [],
+    "updated": true
+  }
+}

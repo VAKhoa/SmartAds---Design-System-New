@@ -1,0 +1,2789 @@
+{
+  "at": "2026-12-02T01:52:34.092Z",
+  "verdict": "FAIL",
+  "inventory": {
+    "navigation": 30,
+    "populated": 19,
+    "empty": 11,
+    "protectedFiles": 5013
+  },
+  "counts": {
+    "routeObservations": 60,
+    "populated": 38,
+    "empty": 22,
+    "actions": 246,
+    "residuals": 24
+  },
+  "observations": [
+    {
+      "route": "/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 23,
+          "iframeSurfaces": 0,
+          "textChars": 1827,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 23,
+          "iframeSurfaces": 0,
+          "textChars": 2802,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 2
+        }
+      ],
+      "figmaLinkCount": 2,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 23,
+          "iframeSurfaces": 0,
+          "textChars": 1827,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 23,
+          "iframeSurfaces": 0,
+          "textChars": 2802,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 2
+        }
+      ],
+      "figmaLinkCount": 2,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/introduction/design-system/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 24,
+          "iframeSurfaces": 0,
+          "textChars": 2123,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 24,
+          "iframeSurfaces": 0,
+          "textChars": 2211,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 1
+        }
+      ],
+      "figmaLinkCount": 1,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/introduction/design-system/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 24,
+          "iframeSurfaces": 0,
+          "textChars": 2123,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 24,
+          "iframeSurfaces": 0,
+          "textChars": 2211,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 1
+        }
+      ],
+      "figmaLinkCount": 1,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/introduction/principles/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 23,
+          "iframeSurfaces": 0,
+          "textChars": 1960,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 23,
+          "iframeSurfaces": 0,
+          "textChars": 2048,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 1
+        }
+      ],
+      "figmaLinkCount": 1,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/introduction/principles/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 23,
+          "iframeSurfaces": 0,
+          "textChars": 1960,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 23,
+          "iframeSurfaces": 0,
+          "textChars": 2048,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 1
+        }
+      ],
+      "figmaLinkCount": 1,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/introduction/getting-started/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 24,
+          "iframeSurfaces": 0,
+          "textChars": 2062,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 24,
+          "iframeSurfaces": 0,
+          "textChars": 2128,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 1
+        }
+      ],
+      "figmaLinkCount": 1,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/introduction/getting-started/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 24,
+          "iframeSurfaces": 0,
+          "textChars": 2062,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 24,
+          "iframeSurfaces": 0,
+          "textChars": 2128,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 1
+        }
+      ],
+      "figmaLinkCount": 1,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/introduction/ai-agents/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 36,
+          "iframeSurfaces": 0,
+          "textChars": 6686,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 36,
+          "iframeSurfaces": 0,
+          "textChars": 6791,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 1
+        }
+      ],
+      "figmaLinkCount": 1,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/introduction/ai-agents/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 36,
+          "iframeSurfaces": 0,
+          "textChars": 6686,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 36,
+          "iframeSurfaces": 0,
+          "textChars": 6791,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 1
+        }
+      ],
+      "figmaLinkCount": 1,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/introduction/faq/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 30,
+          "iframeSurfaces": 0,
+          "textChars": 3209,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 30,
+          "iframeSurfaces": 0,
+          "textChars": 3297,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 1
+        }
+      ],
+      "figmaLinkCount": 1,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/introduction/faq/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 30,
+          "iframeSurfaces": 0,
+          "textChars": 3209,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 30,
+          "iframeSurfaces": 0,
+          "textChars": 3297,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 1
+        }
+      ],
+      "figmaLinkCount": 1,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/introduction/glossary/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 40,
+          "iframeSurfaces": 0,
+          "textChars": 11499,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 40,
+          "iframeSurfaces": 0,
+          "textChars": 11755,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 1
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/introduction/glossary/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 40,
+          "iframeSurfaces": 0,
+          "textChars": 11499,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 40,
+          "iframeSurfaces": 0,
+          "textChars": 11755,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 1
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/foundation/colors/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 470,
+          "iframeSurfaces": 0,
+          "textChars": 25229,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 470,
+          "iframeSurfaces": 0,
+          "textChars": 64925,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 34
+        },
+        {
+          "action": "catalog search0/primary",
+          "surfaces": 470,
+          "iframeSurfaces": 0,
+          "textChars": 64252,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 438,
+          "iframeSurfaces": 0,
+          "textChars": 60864,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "load more catalog",
+          "surfaces": 518,
+          "iframeSurfaces": 0,
+          "textChars": 67297,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/foundation/colors/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 470,
+          "iframeSurfaces": 0,
+          "textChars": 25229,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 470,
+          "iframeSurfaces": 0,
+          "textChars": 64925,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 34
+        },
+        {
+          "action": "catalog search0/primary",
+          "surfaces": 470,
+          "iframeSurfaces": 0,
+          "textChars": 64252,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 438,
+          "iframeSurfaces": 0,
+          "textChars": 60864,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "load more catalog",
+          "surfaces": 518,
+          "iframeSurfaces": 0,
+          "textChars": 67297,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/foundation/typography/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 157,
+          "iframeSurfaces": 0,
+          "textChars": 25051,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 157,
+          "iframeSurfaces": 0,
+          "textChars": 37626,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 116
+        },
+        {
+          "action": "catalog search0/primary",
+          "surfaces": 115,
+          "iframeSurfaces": 0,
+          "textChars": 32871,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 119,
+          "iframeSurfaces": 0,
+          "textChars": 33151,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 4,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/foundation/typography/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 157,
+          "iframeSurfaces": 0,
+          "textChars": 25051,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 157,
+          "iframeSurfaces": 0,
+          "textChars": 37626,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 116
+        },
+        {
+          "action": "catalog search0/primary",
+          "surfaces": 115,
+          "iframeSurfaces": 0,
+          "textChars": 32871,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 119,
+          "iframeSurfaces": 0,
+          "textChars": 33151,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 4,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/foundation/spacing/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 190,
+          "iframeSurfaces": 0,
+          "textChars": 11823,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 190,
+          "iframeSurfaces": 0,
+          "textChars": 13949,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 23
+        },
+        {
+          "action": "catalog search0/primary",
+          "surfaces": 150,
+          "iframeSurfaces": 0,
+          "textChars": 9943,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 164,
+          "iframeSurfaces": 0,
+          "textChars": 10759,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 1,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/foundation/spacing/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 190,
+          "iframeSurfaces": 0,
+          "textChars": 11823,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 190,
+          "iframeSurfaces": 0,
+          "textChars": 13949,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 23
+        },
+        {
+          "action": "catalog search0/primary",
+          "surfaces": 150,
+          "iframeSurfaces": 0,
+          "textChars": 9943,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 164,
+          "iframeSurfaces": 0,
+          "textChars": 10759,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 1,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/foundation/layout/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 58,
+          "iframeSurfaces": 0,
+          "textChars": 16302,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 58,
+          "iframeSurfaces": 0,
+          "textChars": 18523,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 2
+        },
+        {
+          "action": "select0",
+          "surfaces": 58,
+          "iframeSurfaces": 0,
+          "textChars": 18525,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 58,
+          "iframeSurfaces": 0,
+          "textChars": 18632,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 58,
+          "iframeSurfaces": 0,
+          "textChars": 18523,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 58,
+          "iframeSurfaces": 0,
+          "textChars": 18640,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 16,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/foundation/layout/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 58,
+          "iframeSurfaces": 0,
+          "textChars": 16302,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 58,
+          "iframeSurfaces": 0,
+          "textChars": 18523,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 2
+        },
+        {
+          "action": "select0",
+          "surfaces": 58,
+          "iframeSurfaces": 0,
+          "textChars": 18525,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 58,
+          "iframeSurfaces": 0,
+          "textChars": 18632,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 58,
+          "iframeSurfaces": 0,
+          "textChars": 18523,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 58,
+          "iframeSurfaces": 0,
+          "textChars": 18640,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 16,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/foundation/icons/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 368,
+          "iframeSurfaces": 0,
+          "textChars": 22208,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 368,
+          "iframeSurfaces": 0,
+          "textChars": 23382,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 8
+        },
+        {
+          "action": "catalog search0/arrow",
+          "surfaces": 368,
+          "iframeSurfaces": 0,
+          "textChars": 24744,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 368,
+          "iframeSurfaces": 0,
+          "textChars": 24864,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 368,
+          "iframeSurfaces": 0,
+          "textChars": 23382,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 1,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/foundation/icons/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 368,
+          "iframeSurfaces": 0,
+          "textChars": 22208,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 368,
+          "iframeSurfaces": 0,
+          "textChars": 23382,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 8
+        },
+        {
+          "action": "catalog search0/arrow",
+          "surfaces": 368,
+          "iframeSurfaces": 0,
+          "textChars": 24744,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 368,
+          "iframeSurfaces": 0,
+          "textChars": 24864,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 368,
+          "iframeSurfaces": 0,
+          "textChars": 23382,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 1,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/foundation/logo/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 201,
+          "iframeSurfaces": 6,
+          "textChars": 12509,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 201,
+          "iframeSurfaces": 6,
+          "textChars": 16611,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 6
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 200,
+          "iframeSurfaces": 1,
+          "textChars": 17219,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 200,
+          "iframeSurfaces": 1,
+          "textChars": 17223,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 200,
+          "iframeSurfaces": 1,
+          "textChars": 16657,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "catalog search0/SmartAds",
+          "surfaces": 117,
+          "iframeSurfaces": 6,
+          "textChars": 11050,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 201,
+          "iframeSurfaces": 6,
+          "textChars": 16611,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/foundation/logo/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 201,
+          "iframeSurfaces": 6,
+          "textChars": 12509,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 201,
+          "iframeSurfaces": 6,
+          "textChars": 16611,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 6
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 200,
+          "iframeSurfaces": 1,
+          "textChars": 17219,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 200,
+          "iframeSurfaces": 1,
+          "textChars": 17223,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 200,
+          "iframeSurfaces": 1,
+          "textChars": 16657,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "catalog search0/SmartAds",
+          "surfaces": 117,
+          "iframeSurfaces": 6,
+          "textChars": 11050,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 201,
+          "iframeSurfaces": 6,
+          "textChars": 16611,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/button/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 9426,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23524,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 83
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 68,
+          "iframeSurfaces": 35,
+          "textChars": 24234,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 68,
+          "iframeSurfaces": 35,
+          "textChars": 43291,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 68,
+          "iframeSurfaces": 35,
+          "textChars": 23562,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 68,
+          "iframeSurfaces": 35,
+          "textChars": 24732,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 68,
+          "iframeSurfaces": 36,
+          "textChars": 24181,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "catalog search0/primary",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23523,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 64,
+          "iframeSurfaces": 36,
+          "textChars": 22953,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23524,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23524,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23524,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23524,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select5",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23524,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select6",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23524,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select7",
+          "surfaces": 70,
+          "iframeSurfaces": 37,
+          "textChars": 24059,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select8",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23523,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select9",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23523,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select10",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23522,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select11",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23522,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/button/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 9426,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23524,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 83
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 68,
+          "iframeSurfaces": 35,
+          "textChars": 24234,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 68,
+          "iframeSurfaces": 35,
+          "textChars": 43291,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 68,
+          "iframeSurfaces": 35,
+          "textChars": 23562,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 68,
+          "iframeSurfaces": 35,
+          "textChars": 24732,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 68,
+          "iframeSurfaces": 36,
+          "textChars": 24181,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "catalog search0/primary",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23523,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 64,
+          "iframeSurfaces": 36,
+          "textChars": 22953,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23524,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23524,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23524,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23524,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select5",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23524,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select6",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23524,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select7",
+          "surfaces": 70,
+          "iframeSurfaces": 37,
+          "textChars": 24059,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select8",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23523,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select9",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23523,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select10",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23522,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select11",
+          "surfaces": 69,
+          "iframeSurfaces": 37,
+          "textChars": 23522,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 74,
+          "iframeSurfaces": 46,
+          "textChars": 13301,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 74,
+          "iframeSurfaces": 46,
+          "textChars": 18928,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 2
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 19725,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 39526,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 21152,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 45,
+          "textChars": 19773,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 19580,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer3/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 42,
+          "textChars": 19838,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "catalog search0/primary",
+          "surfaces": 73,
+          "iframeSurfaces": 18,
+          "textChars": 18936,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 77,
+          "iframeSurfaces": 46,
+          "textChars": 19082,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 74,
+          "iframeSurfaces": 47,
+          "textChars": 18965,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 74,
+          "iframeSurfaces": 46,
+          "textChars": 18928,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 74,
+          "iframeSurfaces": 47,
+          "textChars": 18928,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 82,
+          "iframeSurfaces": 47,
+          "textChars": 19786,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select5",
+          "surfaces": 74,
+          "iframeSurfaces": 48,
+          "textChars": 18927,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select6",
+          "surfaces": 74,
+          "iframeSurfaces": 48,
+          "textChars": 18927,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select7",
+          "surfaces": 74,
+          "iframeSurfaces": 44,
+          "textChars": 18927,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select8",
+          "surfaces": 74,
+          "iframeSurfaces": 40,
+          "textChars": 18927,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select9",
+          "surfaces": 74,
+          "iframeSurfaces": 48,
+          "textChars": 18928,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select10",
+          "surfaces": 74,
+          "iframeSurfaces": 47,
+          "textChars": 18928,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 74,
+          "iframeSurfaces": 46,
+          "textChars": 13301,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 74,
+          "iframeSurfaces": 46,
+          "textChars": 18928,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 2
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 19725,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 39526,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 21152,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 45,
+          "textChars": 19773,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 19580,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer3/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 42,
+          "textChars": 19838,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "catalog search0/primary",
+          "surfaces": 73,
+          "iframeSurfaces": 18,
+          "textChars": 18936,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 77,
+          "iframeSurfaces": 46,
+          "textChars": 19082,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 74,
+          "iframeSurfaces": 47,
+          "textChars": 18965,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 74,
+          "iframeSurfaces": 46,
+          "textChars": 18928,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 74,
+          "iframeSurfaces": 47,
+          "textChars": 18928,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 82,
+          "iframeSurfaces": 47,
+          "textChars": 19786,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select5",
+          "surfaces": 74,
+          "iframeSurfaces": 48,
+          "textChars": 18927,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select6",
+          "surfaces": 74,
+          "iframeSurfaces": 48,
+          "textChars": 18927,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select7",
+          "surfaces": 74,
+          "iframeSurfaces": 44,
+          "textChars": 18927,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select8",
+          "surfaces": 74,
+          "iframeSurfaces": 40,
+          "textChars": 18927,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select9",
+          "surfaces": 74,
+          "iframeSurfaces": 48,
+          "textChars": 18928,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select10",
+          "surfaces": 74,
+          "iframeSurfaces": 47,
+          "textChars": 18928,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/badge/",
+      "theme": "light",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/components/badge/",
+      "theme": "dark",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/components/card/",
+      "theme": "light",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/components/card/",
+      "theme": "dark",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/components/input/",
+      "theme": "light",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/components/input/",
+      "theme": "dark",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/components/dialog/",
+      "theme": "light",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/components/dialog/",
+      "theme": "dark",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/components/select/",
+      "theme": "light",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/components/select/",
+      "theme": "dark",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/components/checkbox/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 6928,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40089,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 2
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 88,
+          "iframeSurfaces": 112,
+          "textChars": 40630,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 88,
+          "iframeSurfaces": 112,
+          "textChars": 49761,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 88,
+          "iframeSurfaces": 112,
+          "textChars": 41841,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 88,
+          "iframeSurfaces": 113,
+          "textChars": 41447,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 88,
+          "iframeSurfaces": 113,
+          "textChars": 41483,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 87,
+          "iframeSurfaces": 114,
+          "textChars": 40097,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40089,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40089,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 91,
+          "iframeSurfaces": 113,
+          "textChars": 40142,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40089,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/checkbox/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 6928,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40089,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 2
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 88,
+          "iframeSurfaces": 112,
+          "textChars": 40630,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 88,
+          "iframeSurfaces": 112,
+          "textChars": 49761,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 88,
+          "iframeSurfaces": 112,
+          "textChars": 41841,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 88,
+          "iframeSurfaces": 113,
+          "textChars": 41447,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 88,
+          "iframeSurfaces": 113,
+          "textChars": 41483,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 87,
+          "iframeSurfaces": 114,
+          "textChars": 40097,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40089,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40089,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 91,
+          "iframeSurfaces": 113,
+          "textChars": 40142,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40089,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 5877,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 2
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 14532,
+          "candidates": 2,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 70737,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 14373,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 143,
+          "textChars": 16283,
+          "candidates": 6,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 145,
+          "textChars": 15559,
+          "candidates": 4,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 66,
+          "iframeSurfaces": 148,
+          "textChars": 13776,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 68,
+          "iframeSurfaces": 148,
+          "textChars": 13816,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select5",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 2,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 5877,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 2
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 14532,
+          "candidates": 2,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 70737,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 14373,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 143,
+          "textChars": 16283,
+          "candidates": 6,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 145,
+          "textChars": 15559,
+          "candidates": 4,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 66,
+          "iframeSurfaces": 148,
+          "textChars": 13776,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 68,
+          "iframeSurfaces": 148,
+          "textChars": 13816,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select5",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13828,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 2,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/switch/",
+      "theme": "light",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/components/switch/",
+      "theme": "dark",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/components/alert/",
+      "theme": "light",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/components/alert/",
+      "theme": "dark",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/components/avatar/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 7224,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 43798,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 2
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 91,
+          "iframeSurfaces": 131,
+          "textChars": 43901,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 91,
+          "iframeSurfaces": 131,
+          "textChars": 55740,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 91,
+          "iframeSurfaces": 131,
+          "textChars": 47761,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 91,
+          "iframeSurfaces": 132,
+          "textChars": 43909,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 91,
+          "iframeSurfaces": 128,
+          "textChars": 44584,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 91,
+          "iframeSurfaces": 132,
+          "textChars": 43725,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 43798,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 43798,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 43798,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 5,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/avatar/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 7224,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 43798,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 2
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 91,
+          "iframeSurfaces": 131,
+          "textChars": 43901,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 91,
+          "iframeSurfaces": 131,
+          "textChars": 55740,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 91,
+          "iframeSurfaces": 131,
+          "textChars": 47761,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 91,
+          "iframeSurfaces": 132,
+          "textChars": 43909,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 91,
+          "iframeSurfaces": 128,
+          "textChars": 44584,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 91,
+          "iframeSurfaces": 132,
+          "textChars": 43725,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 43798,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 43798,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 43798,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 5,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/tooltips/",
+      "theme": "light",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/components/tooltips/",
+      "theme": "dark",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/patterns/forms/",
+      "theme": "light",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/patterns/forms/",
+      "theme": "dark",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/patterns/data-tables/",
+      "theme": "light",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/patterns/data-tables/",
+      "theme": "dark",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/patterns/navigation/",
+      "theme": "light",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/patterns/navigation/",
+      "theme": "dark",
+      "populated": false,
+      "pass": true,
+      "checks": []
+    },
+    {
+      "route": "/resource/figma/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 24,
+          "iframeSurfaces": 0,
+          "textChars": 652,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 24,
+          "iframeSurfaces": 0,
+          "textChars": 652,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 0
+        }
+      ],
+      "figmaLinkCount": 2,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/resource/figma/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 24,
+          "iframeSurfaces": 0,
+          "textChars": 652,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 24,
+          "iframeSurfaces": 0,
+          "textChars": 652,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 0
+        }
+      ],
+      "figmaLinkCount": 2,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "http://127.0.0.1:4321/",
+      "pass": false,
+      "error": "Error: expect(locator).not.toBeVisible() failed\n\nLocator:  getByRole('dialog')\nExpected: not visible\nReceived: visible\nTimeout:  5000ms\n\nCall log:\n  - Expect \"not toBeVisible\" getByRole('dialog') with timeout 5000ms\n  - waiting for getByRole('dialog')\n    14 × locator resolved to <dialog open=\"\" class=\"sa-search-dialog\" aria-label=\"Tìm kiếm tài liệu\">…</dialog>\n       - unexpected value \"visible\"\n\n    at captureRawStack (E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\node_modules\\playwright-core\\lib\\coreBundle.js:9282:17)\n    at callMatcherAsStep (E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\node_modules\\playwright\\lib\\matchers\\expect.js:13316:57)\n    at Object.toBeVisible (E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-docs\\website\\node_modules\\playwright\\lib\\matchers\\expect.js:13308:23)\n    at E:\\Test-Codex\\Docs-SMA-27102026\\SmartAds - SDS\\SDS-workspace\\ui-builds\\2026-12-hide-figma-identifiers\\qa\\sweep-ui.mjs:44:585"
+    }
+  ],
+  "residuals": [
+    {
+      "route": "/components/radio-button/",
+      "theme": "light",
+      "action": "viewer0/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1596",
+      "context": "mple.html 1 <label class=\"sa-radio sa-radio--md\" data-sa-source=\"479:1596\"> 2 <span class=\"sa-radio__control\"> 3 <input class=\"sa-ra"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "light",
+      "action": "viewer0/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1596",
+      "context": "\"sa-radio__input\" type=\"radio\" name=\"playground-479-1596\" value=\"479:1596\" aria-labelledby=\"playground-479-1596-title\" aria-describedby=\"p"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "light",
+      "action": "viewer1/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1596",
+      "context": "ax-content\"><label class=\"sa-radio sa-radio--md\" data-sa-source=\"479:1596\"> 4 <span class=\"sa-radio__control\"> 5 <input class=\"sa-ra"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "light",
+      "action": "viewer1/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1596",
+      "context": "put class=\"sa-radio__input\" type=\"radio\" name=\"example-0\" value=\"479:1596\" aria-labelledby=\"playground-479-1596-title\" aria-describedby=\"p"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "light",
+      "action": "viewer1/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1606",
+      "context": "ax-content\"><label class=\"sa-radio sa-radio--md\" data-sa-source=\"479:1606\"> 14 <span class=\"sa-radio__control\"> 15 <input class=\"sa-"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "light",
+      "action": "viewer1/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1606",
+      "context": "put class=\"sa-radio__input\" type=\"radio\" name=\"example-0\" value=\"479:1606\" aria-labelledby=\"playground-479-1606-title\" aria-describedby=\"p"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "light",
+      "action": "viewer1/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1716",
+      "context": "ax-content\"><label class=\"sa-radio sa-radio--md\" data-sa-source=\"479:1716\"> 24 <span class=\"sa-radio__control\"> 25 <input class=\"sa-"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "light",
+      "action": "viewer1/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1716",
+      "context": "put class=\"sa-radio__input\" type=\"radio\" name=\"example-0\" value=\"479:1716\" aria-labelledby=\"playground-479-1716-title\" aria-describedby=\"p"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "light",
+      "action": "viewer2/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "6110:115189",
+      "context": "el class=\"sa-radio sa-radio--lg sa-radio--right\" data-sa-source=\"6110:115189\"> 4 <span class=\"sa-radio__control\"> 5 <input class=\"sa-ra"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "light",
+      "action": "viewer2/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "6110:115189",
+      "context": "put class=\"sa-radio__input\" type=\"radio\" name=\"example-1\" value=\"6110:115189\" aria-labelledby=\"playground-6110-115189-title\" aria-describedby"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "light",
+      "action": "viewer2/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "6110:115193",
+      "context": "el class=\"sa-radio sa-radio--lg sa-radio--right\" data-sa-source=\"6110:115193\"> 14 <span class=\"sa-radio__control\"> 15 <input class=\"sa-"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "light",
+      "action": "viewer2/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "6110:115193",
+      "context": "put class=\"sa-radio__input\" type=\"radio\" name=\"example-1\" value=\"6110:115193\" aria-labelledby=\"playground-6110-115193-title\" aria-describedby"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "dark",
+      "action": "viewer0/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1596",
+      "context": "mple.html 1 <label class=\"sa-radio sa-radio--md\" data-sa-source=\"479:1596\"> 2 <span class=\"sa-radio__control\"> 3 <input class=\"sa-ra"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "dark",
+      "action": "viewer0/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1596",
+      "context": "\"sa-radio__input\" type=\"radio\" name=\"playground-479-1596\" value=\"479:1596\" aria-labelledby=\"playground-479-1596-title\" aria-describedby=\"p"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "dark",
+      "action": "viewer1/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1596",
+      "context": "ax-content\"><label class=\"sa-radio sa-radio--md\" data-sa-source=\"479:1596\"> 4 <span class=\"sa-radio__control\"> 5 <input class=\"sa-ra"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "dark",
+      "action": "viewer1/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1596",
+      "context": "put class=\"sa-radio__input\" type=\"radio\" name=\"example-0\" value=\"479:1596\" aria-labelledby=\"playground-479-1596-title\" aria-describedby=\"p"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "dark",
+      "action": "viewer1/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1606",
+      "context": "ax-content\"><label class=\"sa-radio sa-radio--md\" data-sa-source=\"479:1606\"> 14 <span class=\"sa-radio__control\"> 15 <input class=\"sa-"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "dark",
+      "action": "viewer1/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1606",
+      "context": "put class=\"sa-radio__input\" type=\"radio\" name=\"example-0\" value=\"479:1606\" aria-labelledby=\"playground-479-1606-title\" aria-describedby=\"p"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "dark",
+      "action": "viewer1/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1716",
+      "context": "ax-content\"><label class=\"sa-radio sa-radio--md\" data-sa-source=\"479:1716\"> 24 <span class=\"sa-radio__control\"> 25 <input class=\"sa-"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "dark",
+      "action": "viewer1/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "479:1716",
+      "context": "put class=\"sa-radio__input\" type=\"radio\" name=\"example-0\" value=\"479:1716\" aria-labelledby=\"playground-479-1716-title\" aria-describedby=\"p"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "dark",
+      "action": "viewer2/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "6110:115189",
+      "context": "el class=\"sa-radio sa-radio--lg sa-radio--right\" data-sa-source=\"6110:115189\"> 4 <span class=\"sa-radio__control\"> 5 <input class=\"sa-ra"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "dark",
+      "action": "viewer2/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "6110:115189",
+      "context": "put class=\"sa-radio__input\" type=\"radio\" name=\"example-1\" value=\"6110:115189\" aria-labelledby=\"playground-6110-115189-title\" aria-describedby"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "dark",
+      "action": "viewer2/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "6110:115193",
+      "context": "el class=\"sa-radio sa-radio--lg sa-radio--right\" data-sa-source=\"6110:115193\"> 14 <span class=\"sa-radio__control\"> 15 <input class=\"sa-"
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "dark",
+      "action": "viewer2/HTML",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "6110:115193",
+      "context": "put class=\"sa-radio__input\" type=\"radio\" name=\"example-1\" value=\"6110:115193\" aria-labelledby=\"playground-6110-115193-title\" aria-describedby"
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "allowedExceptions": [
+    "Unrendered href/data attributes/native source/clipboard may retain audit identifiers",
+    "Functional HTML IDs/classes/CSS variables/HEX/ratios/time values are retained",
+    "Original public Markdown served byte-for-byte; visible code pane is a projection"
+  ]
+}

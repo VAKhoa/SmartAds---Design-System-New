@@ -13,7 +13,6 @@
 .sa-logo-catalog-controls { margin: 32px 0 16px; }
 .sa-logo-search-label { display: block; margin-bottom: 10px; color: var(--sa-docs-heading); font-size: 14px; font-weight: 600; line-height: 2; }
 .sa-logo-control-row { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; }
-.sa-logo-control-row input, .sa-logo-control-row select { min-height: 42px; border: 1px solid var(--sa-docs-border); border-radius: 8px; padding: 0 12px; color: var(--sa-docs-text); background: var(--sa-docs-bg); font: inherit; font-size: 13px; }
 .sa-logo-control-row input { flex: 1 1 240px; min-width: 0; }
 .sa-logo-preview-select { display: flex; flex-direction: column; gap: 4px; color: var(--sa-docs-muted); font-size: 11px; line-height: 1.2; }
 .sa-logo-preview-select select { min-width: 130px; }
@@ -40,11 +39,8 @@
 .sa-logo-asset-body dl { margin: 0 0 16px; }
 .sa-logo-asset-body dl > div { display: grid; grid-template-columns: 90px minmax(0,1fr); gap: 4px; padding: 5px 0; border-top: 1px solid var(--sa-docs-border); font-size: 11px; line-height: 2; }
 .sa-logo-asset-body dt { color: var(--sa-docs-muted); }
-.sa-logo-asset-body dd { min-width: 0; margin: 0; overflow-wrap: anywhere; color: var(--sa-docs-text); font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+.sa-logo-asset-body dd { min-width: 0; margin: 0; overflow-wrap: anywhere; color: var(--sa-docs-text); font-family: inherit; }
 .sa-logo-asset-body .sa-logo-download { flex: 1; }
-.sa-logo-more { display: block; margin: 24px auto 0; min-height: 40px; border: 1px solid var(--sa-docs-border); border-radius: 8px; padding: 0 20px; color: var(--sa-docs-primary); background: var(--sa-docs-bg); font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
-.sa-logo-more:hover { border-color: var(--sa-docs-primary); background: var(--sa-docs-panel); }
-.sa-logo-render-note, .sa-logo-no-results { margin: 20px 0; color: var(--sa-docs-muted); font-size: 12px; line-height: 2; }
-.sa-logo-no-results { padding: 30px; border: 1px dashed var(--sa-docs-border); border-radius: 10px; text-align: center; }
+.sa-logo-render-note { margin: 20px 0; color: var(--sa-docs-muted); font-size: 12px; line-height: 2; }
 @media (max-width: 1600px) { .sa-logo-asset-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
 @media (max-width: 760px) { .sa-logo-feature { grid-template-columns: 1fr; } .sa-logo-asset-grid { grid-template-columns: 1fr; } .sa-logo-feature-detail { padding: 20px; } }

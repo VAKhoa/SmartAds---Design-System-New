@@ -1,0 +1,1373 @@
+{
+  "at": "2026-12-02T07:04:02.117Z",
+  "verdict": "FAIL",
+  "inventory": {
+    "navigation": 30,
+    "populated": 19,
+    "empty": 11,
+    "protectedFiles": 5013
+  },
+  "mode": "targeted Group/Avatar/ratio/Radio typed-context closure",
+  "counts": {
+    "routeObservations": 8,
+    "populated": 8,
+    "empty": 0,
+    "actions": 112,
+    "residuals": 40
+  },
+  "observations": [
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 74,
+          "iframeSurfaces": 46,
+          "textChars": 13301,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 74,
+          "iframeSurfaces": 46,
+          "textChars": 19084,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 11
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 19881,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 39381,
+          "candidates": 20,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 21308,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 45,
+          "textChars": 19929,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 19736,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer3/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 42,
+          "textChars": 19994,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "catalog search0/primary",
+          "surfaces": 73,
+          "iframeSurfaces": 18,
+          "textChars": 19092,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 77,
+          "iframeSurfaces": 46,
+          "textChars": 19238,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 74,
+          "iframeSurfaces": 47,
+          "textChars": 19121,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 74,
+          "iframeSurfaces": 46,
+          "textChars": 19084,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 74,
+          "iframeSurfaces": 47,
+          "textChars": 19084,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 82,
+          "iframeSurfaces": 47,
+          "textChars": 19942,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select5",
+          "surfaces": 74,
+          "iframeSurfaces": 48,
+          "textChars": 19083,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select6",
+          "surfaces": 74,
+          "iframeSurfaces": 48,
+          "textChars": 19083,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select7",
+          "surfaces": 74,
+          "iframeSurfaces": 44,
+          "textChars": 19083,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select8",
+          "surfaces": 74,
+          "iframeSurfaces": 40,
+          "textChars": 19083,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select9",
+          "surfaces": 74,
+          "iframeSurfaces": 48,
+          "textChars": 19084,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select10",
+          "surfaces": 74,
+          "iframeSurfaces": 47,
+          "textChars": 19084,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 74,
+          "iframeSurfaces": 46,
+          "textChars": 13301,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 74,
+          "iframeSurfaces": 46,
+          "textChars": 19084,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 11
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 19881,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 39381,
+          "candidates": 20,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 21308,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 45,
+          "textChars": 19929,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 44,
+          "textChars": 19736,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer3/HTML",
+          "surfaces": 73,
+          "iframeSurfaces": 42,
+          "textChars": 19994,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "catalog search0/primary",
+          "surfaces": 73,
+          "iframeSurfaces": 18,
+          "textChars": 19092,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 77,
+          "iframeSurfaces": 46,
+          "textChars": 19238,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 74,
+          "iframeSurfaces": 47,
+          "textChars": 19121,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 74,
+          "iframeSurfaces": 46,
+          "textChars": 19084,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 74,
+          "iframeSurfaces": 47,
+          "textChars": 19084,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 82,
+          "iframeSurfaces": 47,
+          "textChars": 19942,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select5",
+          "surfaces": 74,
+          "iframeSurfaces": 48,
+          "textChars": 19083,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select6",
+          "surfaces": 74,
+          "iframeSurfaces": 48,
+          "textChars": 19083,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select7",
+          "surfaces": 74,
+          "iframeSurfaces": 44,
+          "textChars": 19083,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select8",
+          "surfaces": 74,
+          "iframeSurfaces": 40,
+          "textChars": 19083,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select9",
+          "surfaces": 74,
+          "iframeSurfaces": 48,
+          "textChars": 19084,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select10",
+          "surfaces": 74,
+          "iframeSurfaces": 47,
+          "textChars": 19084,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/checkbox/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 6928,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40709,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 37
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 88,
+          "iframeSurfaces": 112,
+          "textChars": 41250,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 88,
+          "iframeSurfaces": 112,
+          "textChars": 50381,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 88,
+          "iframeSurfaces": 112,
+          "textChars": 42461,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 88,
+          "iframeSurfaces": 113,
+          "textChars": 42067,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 88,
+          "iframeSurfaces": 113,
+          "textChars": 42103,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 87,
+          "iframeSurfaces": 114,
+          "textChars": 40717,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40709,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40709,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 91,
+          "iframeSurfaces": 113,
+          "textChars": 40762,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40709,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/checkbox/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 6928,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40709,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 37
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 88,
+          "iframeSurfaces": 112,
+          "textChars": 41250,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 88,
+          "iframeSurfaces": 112,
+          "textChars": 50381,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 88,
+          "iframeSurfaces": 112,
+          "textChars": 42461,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 88,
+          "iframeSurfaces": 113,
+          "textChars": 42067,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 88,
+          "iframeSurfaces": 113,
+          "textChars": 42103,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 87,
+          "iframeSurfaces": 114,
+          "textChars": 40717,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40709,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40709,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 91,
+          "iframeSurfaces": 113,
+          "textChars": 40762,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 89,
+          "iframeSurfaces": 113,
+          "textChars": 40709,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 3,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 5877,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13859,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 4
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 14683,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 70768,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 14404,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 143,
+          "textChars": 16672,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 145,
+          "textChars": 15820,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 66,
+          "iframeSurfaces": 148,
+          "textChars": 13807,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13859,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13859,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13859,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 68,
+          "iframeSurfaces": 148,
+          "textChars": 13847,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select5",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13859,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 2,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/radio-button/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 5877,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13859,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 4
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 14683,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 70768,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 67,
+          "iframeSurfaces": 146,
+          "textChars": 14404,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 143,
+          "textChars": 16672,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 67,
+          "iframeSurfaces": 145,
+          "textChars": 15820,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 66,
+          "iframeSurfaces": 148,
+          "textChars": 13807,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13859,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13859,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13859,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select4",
+          "surfaces": 68,
+          "iframeSurfaces": 148,
+          "textChars": 13847,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select5",
+          "surfaces": 68,
+          "iframeSurfaces": 149,
+          "textChars": 13859,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 2,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/avatar/",
+      "theme": "light",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 7224,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 44259,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 30
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 91,
+          "iframeSurfaces": 131,
+          "textChars": 44362,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 91,
+          "iframeSurfaces": 131,
+          "textChars": 56201,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 91,
+          "iframeSurfaces": 131,
+          "textChars": 48222,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 91,
+          "iframeSurfaces": 132,
+          "textChars": 44370,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 91,
+          "iframeSurfaces": 128,
+          "textChars": 45045,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 91,
+          "iframeSurfaces": 132,
+          "textChars": 44186,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 44259,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 44259,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 44259,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 5,
+      "rawMarkdownExact": true
+    },
+    {
+      "route": "/components/avatar/",
+      "theme": "dark",
+      "populated": true,
+      "pass": true,
+      "checks": [
+        {
+          "action": "initial",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 7224,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "expanded details",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 44259,
+          "candidates": 0,
+          "ratioExceptions": 0,
+          "details": 30
+        },
+        {
+          "action": "viewer0/HTML",
+          "surfaces": 91,
+          "iframeSurfaces": 131,
+          "textChars": 44362,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/CSS",
+          "surfaces": 91,
+          "iframeSurfaces": 131,
+          "textChars": 56201,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer0/JavaScript",
+          "surfaces": 91,
+          "iframeSurfaces": 131,
+          "textChars": 48222,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer1/HTML",
+          "surfaces": 91,
+          "iframeSurfaces": 132,
+          "textChars": 44370,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "viewer2/HTML",
+          "surfaces": 91,
+          "iframeSurfaces": 128,
+          "textChars": 45045,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select0",
+          "surfaces": 91,
+          "iframeSurfaces": 132,
+          "textChars": 44186,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select1",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 44259,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select2",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 44259,
+          "candidates": 0,
+          "ratioExceptions": 0
+        },
+        {
+          "action": "select3",
+          "surfaces": 92,
+          "iframeSurfaces": 133,
+          "textChars": 44259,
+          "candidates": 0,
+          "ratioExceptions": 0
+        }
+      ],
+      "figmaLinkCount": 5,
+      "rawMarkdownExact": true
+    }
+  ],
+  "residuals": [
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "6538:37659",
+      "context": ", 8px); 57 --_bg-pad-both: var(--sa-spacing-xs-plus, 6px); /* 6538:37659 */ 58 } 59 60 /* Segmented (_segmented-button-group _segmented"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "12959:179672",
+      "context": "px); } 78 79 /* Thanh công cụ ghép nhiều cụm (split Type=Group 12959:179672, sync-fetch 14200:348555) */ 80 .sa-button-group-toolbar { 81 "
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "14200:348555",
+      "context": "ông cụ ghép nhiều cụm (split Type=Group 12959:179672, sync-fetch 14200:348555) */ 80 .sa-button-group-toolbar { 81 display: inline-flex; 82 "
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "7396:234736",
+      "context": "abel { display: block; } 139 /* Ô icon thông tin 16px (_tooltips 7396:234736, Shape 14px) trong nút Sync — chỉ trang trí */ 140 .sa-button-gr"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "11122:1232",
+      "context": "on: absolute; 190 inset: -2px -3px -2px -2px; /* literal theo 11122:1232 */ 191 border: 3px solid var(--sa-component-button-border-focu"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "14204:414919",
+      "context": " /* viền border/primary nằm trên viền khung nhóm, đủ 4 cạnh (14204:414919) */ 205 background: var(--sa-surface-box, #f4fff4); 206 colo"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "12959:237167",
+      "context": "/arrow-left-16.svg\"); } 227 228 /* Action Single: viền 4 cạnh (12959:237167, 12960:237371, 14926:567950) */ 229 .sa-button-group__item--sing"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "12960:237371",
+      "context": ".svg\"); } 227 228 /* Action Single: viền 4 cạnh (12959:237167, 12960:237371, 14926:567950) */ 229 .sa-button-group__item--single { 230 wid"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "14926:567950",
+      "context": " 228 /* Action Single: viền 4 cạnh (12959:237167, 12960:237371, 14926:567950) */ 229 .sa-button-group__item--single { 230 width: var(--_bg-"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "12959:237174",
+      "context": "#048845); } 238 /* Focus Action Single: vòng focus tràn đều 3px (12959:237174 lg, 14926:567961 2xs) */ 239 .sa-button-group__item--single:focu"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "14926:567961",
+      "context": "* Focus Action Single: vòng focus tràn đều 3px (12959:237174 lg, 14926:567961 2xs) */ 239 .sa-button-group__item--single:focus-visible::after "
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "12960:237235",
+      "context": "sets/plus-10.svg\"); } 246 /* md/sm Action Single cũng radius/md (12960:237235, 12960:237303) */ 247 248 /* ---------- Nút xóa đơn (_primitiv"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "12960:237303",
+      "context": "vg\"); } 246 /* md/sm Action Single cũng radius/md (12960:237235, 12960:237303) */ 247 248 /* ---------- Nút xóa đơn (_primitives-single-butt"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "9001:26820",
+      "context": "61 background: rgba(255, 0, 0, 0.08); /* literal 9001:26820 — needs-value */ 262 box-shadow: inset 0 0 0 1px rgba(255, 0, "
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "9001:26820",
+      "context": " box-shadow: inset 0 0 0 1px rgba(255, 0, 0, 0.32); /* literal 9001:26820 — needs-value */ 263 color: inherit; 264 --_bg-icon-color: v"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "9249:38839",
+      "context": "led { 267 background: var(--sa-surface-elevation, #fcfcfd); /* 9249:38839 */ 268 box-shadow: inset 0 0 0 1px #dfe3e8; /* bo"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "14202:388673",
+      "context": "(\"/button-group/assets/delete-16.svg\"); } 273 /* backgroud=true (14202:388673): không nền, không viền ở Default */ 274 .sa-button-group__item-"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "6214:149294",
+      "context": "ce-primary-accent-default, #048845); 312 } 313 /* Dropdown=true (6214:149294): ô mở menu nền surface-hover, chevron lật dọc */ 314 .sa-button"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "6214:149273",
+      "context": ".sa-button-group__img--hover { display: block; } 325 /* Disable (6214:149273): cả khối opacity 0.3 literal */ 326 .sa-button-group--split-pri"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "light",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "14206:418340",
+      "context": "group__item:disabled { cursor: default; } 328 /* Type=Published (14206:418340): cùng khung, icon check trắng 20px. Published ở Hover/Disable: "
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "6538:37659",
+      "context": ", 8px); 57 --_bg-pad-both: var(--sa-spacing-xs-plus, 6px); /* 6538:37659 */ 58 } 59 60 /* Segmented (_segmented-button-group _segmented"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "12959:179672",
+      "context": "px); } 78 79 /* Thanh công cụ ghép nhiều cụm (split Type=Group 12959:179672, sync-fetch 14200:348555) */ 80 .sa-button-group-toolbar { 81 "
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "14200:348555",
+      "context": "ông cụ ghép nhiều cụm (split Type=Group 12959:179672, sync-fetch 14200:348555) */ 80 .sa-button-group-toolbar { 81 display: inline-flex; 82 "
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "7396:234736",
+      "context": "abel { display: block; } 139 /* Ô icon thông tin 16px (_tooltips 7396:234736, Shape 14px) trong nút Sync — chỉ trang trí */ 140 .sa-button-gr"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "11122:1232",
+      "context": "on: absolute; 190 inset: -2px -3px -2px -2px; /* literal theo 11122:1232 */ 191 border: 3px solid var(--sa-component-button-border-focu"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "14204:414919",
+      "context": " /* viền border/primary nằm trên viền khung nhóm, đủ 4 cạnh (14204:414919) */ 205 background: var(--sa-surface-box, #f4fff4); 206 colo"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "12959:237167",
+      "context": "/arrow-left-16.svg\"); } 227 228 /* Action Single: viền 4 cạnh (12959:237167, 12960:237371, 14926:567950) */ 229 .sa-button-group__item--sing"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "12960:237371",
+      "context": ".svg\"); } 227 228 /* Action Single: viền 4 cạnh (12959:237167, 12960:237371, 14926:567950) */ 229 .sa-button-group__item--single { 230 wid"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "14926:567950",
+      "context": " 228 /* Action Single: viền 4 cạnh (12959:237167, 12960:237371, 14926:567950) */ 229 .sa-button-group__item--single { 230 width: var(--_bg-"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "12959:237174",
+      "context": "#048845); } 238 /* Focus Action Single: vòng focus tràn đều 3px (12959:237174 lg, 14926:567961 2xs) */ 239 .sa-button-group__item--single:focu"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "14926:567961",
+      "context": "* Focus Action Single: vòng focus tràn đều 3px (12959:237174 lg, 14926:567961 2xs) */ 239 .sa-button-group__item--single:focus-visible::after "
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "12960:237235",
+      "context": "sets/plus-10.svg\"); } 246 /* md/sm Action Single cũng radius/md (12960:237235, 12960:237303) */ 247 248 /* ---------- Nút xóa đơn (_primitiv"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "12960:237303",
+      "context": "vg\"); } 246 /* md/sm Action Single cũng radius/md (12960:237235, 12960:237303) */ 247 248 /* ---------- Nút xóa đơn (_primitives-single-butt"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "9001:26820",
+      "context": "61 background: rgba(255, 0, 0, 0.08); /* literal 9001:26820 — needs-value */ 262 box-shadow: inset 0 0 0 1px rgba(255, 0, "
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "9001:26820",
+      "context": " box-shadow: inset 0 0 0 1px rgba(255, 0, 0, 0.32); /* literal 9001:26820 — needs-value */ 263 color: inherit; 264 --_bg-icon-color: v"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "9249:38839",
+      "context": "led { 267 background: var(--sa-surface-elevation, #fcfcfd); /* 9249:38839 */ 268 box-shadow: inset 0 0 0 1px #dfe3e8; /* bo"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "14202:388673",
+      "context": "(\"/button-group/assets/delete-16.svg\"); } 273 /* backgroud=true (14202:388673): không nền, không viền ở Default */ 274 .sa-button-group__item-"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "6214:149294",
+      "context": "ce-primary-accent-default, #048845); 312 } 313 /* Dropdown=true (6214:149294): ô mở menu nền surface-hover, chevron lật dọc */ 314 .sa-button"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "6214:149273",
+      "context": ".sa-button-group__img--hover { display: block; } 325 /* Disable (6214:149273): cả khối opacity 0.3 literal */ 326 .sa-button-group--split-pri"
+    },
+    {
+      "route": "/components/button-group/",
+      "theme": "dark",
+      "action": "viewer0/CSS",
+      "surface": "visible text",
+      "type": "node-like source identifier",
+      "value": "14206:418340",
+      "context": "group__item:disabled { cursor: default; } 328 /* Type=Published (14206:418340): cùng khung, icon check trắng 20px. Published ở Hover/Disable: "
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "allowedExceptions": [
+    "Unrendered href/data attributes/native source/clipboard may retain audit identifiers",
+    "Functional HTML IDs/classes/CSS variables/HEX/ratios/time values are retained",
+    "Original public Markdown served byte-for-byte; visible code pane is a projection"
+  ]
+}

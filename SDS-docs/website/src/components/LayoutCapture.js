@@ -99,7 +99,7 @@ export default function LayoutCapture({ kind }) {
     <figcaption>
       <p>{capture.note}</p>
       {annotated && <ol className="sa-layout-capture-key">{capture.regions.map((region, index) => <li key={region.label}><span>{String(index + 1).padStart(2, '0')}</span><strong>{region.label}</strong><small>{region.detail}</small></li>)}</ol>}
-      <div className="sa-layout-capture-source"><span>Figma node <code>{capture.nodeId}</code></span><a href={figmaHref} target="_blank" rel="noopener noreferrer">Mở node Dev Mode</a>{kind !== 'drawer' && <a href={capture.src} target="_blank" rel="noopener noreferrer">Mở ảnh xuất gốc</a>}</div>
+      <div className="sa-layout-capture-source"><a href={figmaHref} target="_blank" rel="noopener noreferrer">Mở thiết kế trong Figma</a>{kind !== 'drawer' && <a href={capture.src} target="_blank" rel="noopener noreferrer">Mở ảnh xuất gốc</a>}</div>
     </figcaption>
   </figure>;
 }

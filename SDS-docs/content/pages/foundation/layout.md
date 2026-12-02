@@ -1,25 +1,28 @@
 ---
 title: Layout
-description: Khung trang, lưới cột, viewport tham chiếu và các điểm cần xác nhận cho bố cục SmartAds.
+description: Xem lưới, viewport mẫu và bố cục đã đo trong Figma.
 section: Foundation
-updated: 13/11/2026
+updated: 01/12/2026
 status: draft
 sources:
   - label: SmartAds Design System — Grid/Body Layout và Viewport variables, snapshot 02/11/2026
     url: https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?m=dev
-  - label: SmartAds Design System — Drawer, node 8454:44595
+  - label: SmartAds Design System — Drawer
     url: https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=8454-44595&m=dev
-  - label: SmartAds Design System — Create Campaign desktop, node 12055:243217
+  - label: SmartAds Design System — Create Campaign desktop
     url: https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=12055-243217&m=dev
-  - label: SmartAds Design System — Create Campaign chat/collapsed, node 14637:386593
+  - label: SmartAds Design System — Create Campaign chat/collapsed
     url: https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=14637-386593&m=dev
-  - label: SmartAds Design System — Dashboard sidebar mở, node 3926:89558
+  - label: SmartAds Design System — Dashboard sidebar mở
     url: https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=3926-89558&m=dev
-  - label: SmartAds Design System — Dashboard sidebar thu gọn, node 14416:263856
+  - label: SmartAds Design System — Dashboard sidebar thu gọn
     url: https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=14416-263856&m=dev
 ---
 
 ## Phạm vi và mức độ xác minh
+
+<details>
+<summary>Chi tiết nguồn</summary>
 
 **Bản nháp của Foundation / Layout.** Các số đo dưới đây đến từ bản xuất variables/styles của đúng file SmartAds Design System ngày **02/11/2026** hoặc từ những node được chỉ rõ. Trang tách ba khái niệm: **kích thước viewport mẫu**, **giá trị lưới trong Figma** và **CSS breakpoint triển khai**. Chúng không mặc nhiên bằng nhau. Trang này chưa phát hành token layout, bộ breakpoint hoặc API component cho sản phẩm.
 
@@ -33,6 +36,8 @@ Các ví dụ trực quan ở phần Drawer, Create Campaign và Dashboard dùng
 | Drawer | Component set node `8454:44595` có các tên variant `40%`, `70%`, `90%` | Cơ sở tính phần trăm và hành vi responsive chưa rõ. |
 | Create Campaign | Node desktop `12055:243217` và chat/collapsed `14637:386593` | Là ví dụ theo node, không tự nâng thành luật cho Dashboard hoặc toàn sản phẩm. |
 | Dashboard | Node sidebar mở `3926:89558`, thu gọn `14416:263856` và dải KPI `5627:300576` | Có số đo desktop và cấu trúc dải KPI; chưa có frame mobile/tablet để xác nhận reflow. |
+
+</details>
 
 ## Khung trang và viewport tham chiếu
 
@@ -94,7 +99,7 @@ Component set **Drawer** tại node `8454:44595` có các variant mang nhãn `40
 
 **Xung đột cần làm rõ:** riêng variant `40%` không khớp phép tính trên canvas 1920px; tên variant có thể dựa trên một vùng khác hoặc geometry chưa đồng bộ. Không bàn giao `width: 40vw`, không tự sửa node Figma và không suy ra quy tắc responsive chỉ từ ba nhãn. Chưa xác minh ràng buộc mép, overlay, scroll, focus, state đóng/mở hoặc API component.
 
-Ảnh `drawer-variants.png` là bản xuất chỉ đọc của node [Drawer `8454:44595`](https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=8454-44595&m=dev). Bản xuất gồm cả nội dung khác trên bảng Figma, nên website chỉ hiển thị vùng Drawer được cắt bằng khung xem; lớp viền là chú thích của tài liệu. Bảng số đo và xung đột ở trên vẫn là nguồn đối chiếu khi đọc ảnh.
+Ảnh `drawer-variants.png` là bản xuất chỉ đọc của thiết kế [Drawer](https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=8454-44595&m=dev). Bản xuất gồm cả nội dung khác trên bảng Figma, nên website chỉ hiển thị vùng Drawer được cắt bằng khung xem; lớp viền là chú thích của tài liệu. Bảng số đo và xung đột ở trên vẫn là nguồn đối chiếu khi đọc ảnh.
 
 <!-- smartads-layout-drawer -->
 

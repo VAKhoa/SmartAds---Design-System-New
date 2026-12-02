@@ -1,8 +1,8 @@
 ---
 title: Icons
-description: Tra cứu MingCute Core Regular và Core Filled, sao chép SVG, tải asset và đối chiếu token icon SmartAds.
+description: Tìm, sao chép và tải SVG MingCute.
 section: Foundation
-updated: 13/11/2026
+updated: 01/12/2026
 status: draft
 sources:
   - label: MingCute Icons — thư viện chính thức
@@ -13,11 +13,23 @@ sources:
     url: https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?m=dev
 ---
 
+
+## Danh mục tìm kiếm và tải icon
+
+Catalog hỗ trợ tìm theo tên, lọc nhóm, đổi Regular/Filled, xem trước các kích thước và sao chép/tải trực tiếp từng SVG. Tên `sa-icon-*` là tên asset trong tài liệu, không phải variable Figma.
+
+<!-- smartads-icon-catalog -->
+
 ## Phạm vi thư viện
+
+<details>
+<summary>Chi tiết nguồn</summary>
 
 SmartAds dùng **MingCute** làm nguồn icon cho giao diện sản phẩm. Danh mục dưới đây được tạo từ gói public **`@mingcute/svg@3.1.0`**: **2.263 tên icon**, mỗi tên có **Core Regular** và **Core Filled**, tổng **4.526 SVG** thuộc **26 nhóm**. Đây là toàn bộ bộ public ở phiên bản đã khóa, **không phải danh sách icon đã xuất hiện trong từng màn SmartAds**. Chưa có node Figma chỉ ra subset đang dùng, cách chọn Regular/Filled theo trạng thái hay ánh xạ từng glyph sang component sản phẩm; không suy các thông tin đó từ tên gói. MingCute Pro không có trong gói public này.
 
 Các SVG được lấy từ gói npm chính thức và phục vụ cục bộ trên website SDS; tìm kiếm, sao chép và tải file không phụ thuộc vào việc website MingCute đang mở. Giữ tên file nguồn, `viewBox` và đường vector. Bản public được phát hành theo [Apache-2.0](https://github.com/mingcute-design/mingcute-icons/blob/main/LICENSE); file giấy phép được kèm trong thư mục asset của website.
+
+</details>
 
 ## Kết nối thư viện từ GitHub
 
@@ -33,15 +45,10 @@ Sơ đồ dưới đây đi từ **repository GitHub → gói SVG → asset tron
 
 Nếu cần xem cấu trúc nguồn trên máy, có thể clone repository bằng `git clone https://github.com/mingcute-design/mingcute-icons.git`; bước clone chỉ để tra cứu nguồn, **không thay** phiên bản npm đã khóa cho sản phẩm. [README MingCute](https://github.com/mingcute-design/mingcute-icons/blob/main/README.md) mô tả đường dẫn `@mingcute/svg/core-regular/home-1.svg` và các package khác.
 
-## Danh mục tìm kiếm và tải icon
 
-Catalog hỗ trợ tìm theo tên, lọc nhóm, đổi Regular/Filled, xem trước các kích thước và sao chép/tải trực tiếp từng SVG. ID `sa-icon-*` chỉ là tên asset trong tài liệu, không phải variable Figma.
+## Dùng trong HTML
 
-<!-- smartads-icon-catalog -->
-
-## Sử dụng icon trong HTML/CSS/JS
-
-1. Trên website SDS, tìm theo tên tiếng Anh hoặc lọc theo nhóm và chọn **Core Regular / Core Filled**. Chọn **Sao chép SVG** để lấy nguyên vector, **Sao chép mã HTML** để lấy đoạn HTML thuần, hoặc **Tải SVG** để lưu file. Nút **Sao chép tên** trả về ID ổn định của asset, ví dụ `sa-icon-home-1-regular`.
+1. Trên website SDS, tìm theo tên tiếng Anh hoặc lọc theo nhóm và chọn **Core Regular / Core Filled**. Chọn **Sao chép SVG** để lấy nguyên vector, **Sao chép mã HTML** để lấy đoạn HTML thuần, hoặc **Tải SVG** để lưu file. Nút **Sao chép tên** trả về tên ổn định của asset, ví dụ `sa-icon-home-1-regular`.
 2. Trong code sản phẩm HTML/CSS/JavaScript thuần, dán SVG **inline** để `currentColor` nhận màu chữ/token của phần tử chứa. Dùng kích thước hộp từ `--sa-icon-size`; thêm tên truy cập cho nút chỉ có icon, hoặc đặt `aria-hidden="true"` khi chữ bên cạnh đã mô tả chức năng. Không dùng `stroke-width` CSS để sửa đường vector MingCute đã đóng thành path.
 
 Với dự án có bundler, có thể import asset theo đường dẫn `@mingcute/svg/core-regular/home-1.svg` như [ví dụ chính thức](https://github.com/mingcute-design/mingcute-icons/blob/main/README.md#standalone-svg). Đây là cách lấy file trong bước build, không phải phụ thuộc runtime của snippet HTML/CSS/JS bàn giao. Muốn cập nhật phiên bản, kiểm tra thay đổi và giấy phép trên [GitHub MingCute](https://github.com/mingcute-design/mingcute-icons) trước khi sinh lại catalog.
@@ -60,6 +67,7 @@ Ví dụ HTML thuần với file SVG tải về (nếu dùng `<img>`, màu `curr
 
 Đoạn HTML trên chỉ minh họa nơi đặt SVG; nút **Sao chép mã HTML** trên từng thẻ tạo mã chứa SVG thật. Giá trị CSS ở bảng dưới là **ánh xạ đề xuất từ snapshot Figma**, chưa phải gói token sản phẩm được duyệt.
 
+
 ## Tên asset và token SmartAds
 
 Tách ba lớp tên để Dev không nhầm glyph với variable: **tên file MingCute** giữ nguyên (`home-1.svg`), **ID asset SDS đề xuất** là `sa-icon-{tên-kebab}-{regular|filled}` (ví dụ `sa-icon-home-1-regular`), còn **CSS custom property** dùng cho kích thước và màu đã có nguồn Figma. Prefix `sa` là quyết định đã duyệt; tên ID/CSS ở bảng là ánh xạ tài liệu đang chờ duyệt, không đổi tên Figma.
@@ -74,6 +82,7 @@ Tách ba lớp tên để Dev không nhầm glyph với variable: **tên file Mi
 | `component/icon/common/accent` | `VariableID:44:55` | Light/Dark `#3D63F0` | `--sa-icon-color-accent` | Vai trò accent, chỉ dùng đúng ngữ cảnh. |
 
 **Điểm cần đối chiếu:** MingCute Core Regular có nét nguồn tương ứng 2px trên lưới 24 × 24. Khi thu hộp xuống 16px, hình cũng co theo tỷ lệ; token `icon/stroke ≈ 1.4px` trong snapshot không biến đường path thành nét 1.4px chính xác. Cần node icon SmartAds và binding trước khi chuẩn hóa quy tắc stroke/radius hoặc chuyển một glyph thành token sản phẩm.
+
 
 ## Nguyên tắc truy cập và giới hạn
 

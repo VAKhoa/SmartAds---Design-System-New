@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-01T02:05:28.4780550Z",
+  "verdict": "PASS",
+  "scope": "Read-only final attribution review; no browser/Figma rerun",
+  "files": [
+    {
+      "path": "SDS-docs/docs/_knowledge/INDEX.md",
+      "sha256": "971aad5c6bea00b35d272fddcda2dd36154e977d9402f1e2deaa4d052e11ce71"
+    },
+    {
+      "path": "SDS-docs/docs/_knowledge/topics/components.md",
+      "sha256": "48f340777dde0ff903ea2b5b58ea36b5196f21d75369712b1b7e2e0a94d5dcbd"
+    },
+    {
+      "path": "SDS-docs/docs/_knowledge/topics/website.md",
+      "sha256": "9948209666bc455bf7f745b7c554e5a4af610a76067d9a01f0fd810cd13e9ad1"
+    },
+    {
+      "path": "SDS-docs/docs/_audit/BUTTON-SOURCE-2026-11-27.md",
+      "sha256": "d03385264b3247333e9bdbc67eaba59816370ae4d9a5410a28c76ba72583c593"
+    }
+  ],
+  "checks": [
+    "Source dates27/30 retained; final acceptance01/12 distinguished",
+    "Maker31+1 targeted attribution separate; no fabricated32-suite rerun",
+    "Verifier3045 computed scenes,3800 callsites,10UI,9interactions,PageToc and10closure linked correctly",
+    "Latest50 findings=26definitions+18observed+5host+1parserFP;0allowlist; no zero-findings claim",
+    "ProductLight/in-review/0releasedpackages and source/native hashes unchanged",
+    "No current HOLD dependency gap; historical checkpoints clearly retained"
+  ],
+  "findings": []
+}

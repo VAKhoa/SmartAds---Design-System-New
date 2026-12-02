@@ -1,0 +1,23 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "const imgVuesaxLinearArrowLeft = \"https://www.figma.com/api/mcp/asset/5eb29b74-5a82-42cf-b7db-29a5c93f277b.svg\";\n\ntype ArrowLeftProps = {\n  className?: string;\n  property1?: \"linear\";\n};\n\nfunction ArrowLeft({ className, property1 = \"linear\" }: ArrowLeftProps) {\n  return (\n    <div className={className || \"relative size-[24px]\"} data-node-id=\"16133:59735\">\n      <div className=\"absolute contents inset-0\" data-node-id=\"16133:59741\" data-name=\"vuesax/linear/arrow-left\">\n        <img alt=\"\" className=\"absolute block inset-0 max-w-none size-full\" src={imgVuesaxLinearArrowLeft} />\n      </div>\n    </div>\n  );\n}\n\nexport default function ArrowLeft1() {\n  return <ArrowLeft className=\"relative size-full\" />;\n}"
+    },
+    {
+      "type": "text",
+      "text": "SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.\n1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens\n2. Convert React syntax to the target framework/library\n3. Transform all Tailwind classes to the target styling system while preserving exact visual design\n4. Follow the project's existing patterns and conventions\nDO NOT install any Tailwind as a dependency unless the user instructs you to do so.\n"
+    },
+    {
+      "type": "text",
+      "text": "Node ids have been added to the code as data attributes, e.g. `data-node-id=\"1:2\"`."
+    },
+    {
+      "type": "text",
+      "text": "The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources."
+    }
+  ],
+  "_meta": {
+    "mcpRequestId": "0fe2c104-94e6-4da9-9b0c-e6c2b01f9420"
+  }
+}

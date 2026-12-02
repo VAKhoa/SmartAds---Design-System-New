@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-11-30T07:20:01.812Z",
+  "url": "http://127.0.0.1:4321/components/button/",
+  "examplesOnlyContinuation": true,
+  "verdict": "PASS",
+  "checks": [
+    {
+      "name": "Original Markdown source is available with complete source marker",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Keyboard tabs and HTML/CSS/JS copy use canonical native source and feedback",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Boolean controls remove exactly mapped glyph wrappers and copied HTML matches",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Four exact source sets have correct counts, bounded pages and keyboard-native paging",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Rare stroke, zero-area-fill and 28/33px source exceptions remain searchable; empty/reset works",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "320px helper preserves 255px source width with keyboard-reachable scroll origin/end",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Right PageToc clicks update hash, active location and heading focus",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Current Header Search Ctrl+K/Escape remains functional",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Script-blocked examples retain keyboard Focus/Space Press and accessible native copy text; click callbacks belong to standalone checks",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "errors": []
+}

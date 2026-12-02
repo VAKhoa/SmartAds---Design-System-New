@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-02",
+  "scope": "working-tree candidates, not staged manifest",
+  "files": 3970,
+  "totalBytes": 227439226,
+  "large": [],
+  "cache": [],
+  "sensitiveNames": [],
+  "links": [],
+  "missing": [],
+  "credentialPatternFiles": [],
+  "signedUrlFiles": [],
+  "byRoot": {
+    ".agents": 2,
+    ".claude": 11,
+    ".gitattributes": 1,
+    ".gitignore": 1,
+    "AGENTS.md": 1,
+    "CLAUDE.md": 1,
+    "SDS-docs": 710,
+    "SDS-workspace": 3202,
+    "skills-source": 41
+  }
+}

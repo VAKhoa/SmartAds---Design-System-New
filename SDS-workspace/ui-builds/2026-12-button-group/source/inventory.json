@@ -1,0 +1,3710 @@
+{
+ "readDate": "2026-12-01",
+ "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+ "account": "info@smartads.tech",
+ "method": "get_metadata (MCP Figma, chỉ đọc) trên 2 root; set = frame cấp 1 có symbol",
+ "note": "Metadata hiển thị container dạng <frame>; việc các frame này là COMPONENT_SET suy từ tên property=value của symbol con [UNVERIFIED loại node]",
+ "sets": [
+  {
+   "root": "11666:23704",
+   "setId": "6507:177807",
+   "setName": "_actions Button Group",
+   "count": 125,
+   "properties": {
+    "State": [
+     "Default",
+     "Hover",
+     "Press",
+     "Focus",
+     "Disable"
+    ],
+    "Size": [
+     "lg",
+     "xs",
+     "sm",
+     "md",
+     "2xs"
+    ],
+    "Only icon": [
+     "false",
+     "true"
+    ],
+    "Icon Position": [
+     "None",
+     "Icon left",
+     "Default",
+     "Icon right",
+     "left & right"
+    ],
+    "Type": [
+     "Group",
+     "Action Single"
+    ],
+    "Border": [
+     "true",
+     "false"
+    ]
+   },
+   "cartesianIfFull": 1000,
+   "actualCombos": 125,
+   "duplicateNames": [],
+   "heightsBySize": {
+    "lg": [
+     "112x40",
+     "136x40",
+     "160x40",
+     "40x40"
+    ],
+    "xs": [
+     "106x28",
+     "118x28",
+     "138x28",
+     "28x28"
+    ],
+    "sm": [
+     "106x32",
+     "126x32",
+     "146x32",
+     "32x32"
+    ],
+    "md": [
+     "106x36",
+     "126x36",
+     "146x36",
+     "36x36"
+    ],
+    "2xs": [
+     "16x16"
+    ]
+   },
+   "variants": [
+    {
+     "id": "6507:177806",
+     "name": "State=Default, Size=lg, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 112,
+     "h": 40
+    },
+    {
+     "id": "6538:37645",
+     "name": "State=Default, Size=xs, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 106,
+     "h": 28
+    },
+    {
+     "id": "6827:100148",
+     "name": "State=Default, Size=sm, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 106,
+     "h": 32
+    },
+    {
+     "id": "6827:100510",
+     "name": "State=Default, Size=md, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 106,
+     "h": 36
+    },
+    {
+     "id": "6532:145128",
+     "name": "State=Default, Size=lg, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 136,
+     "h": 40
+    },
+    {
+     "id": "6538:37649",
+     "name": "State=Default, Size=xs, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 118,
+     "h": 28
+    },
+    {
+     "id": "6827:100152",
+     "name": "State=Default, Size=sm, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 32
+    },
+    {
+     "id": "6827:100514",
+     "name": "State=Default, Size=md, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 36
+    },
+    {
+     "id": "6532:145270",
+     "name": "State=Default, Size=lg, Only icon=false, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 136,
+     "h": 40
+    },
+    {
+     "id": "6538:37654",
+     "name": "State=Default, Size=xs, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "Icon right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 118,
+     "h": 28
+    },
+    {
+     "id": "6827:100157",
+     "name": "State=Default, Size=sm, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "Icon right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 32
+    },
+    {
+     "id": "6827:100519",
+     "name": "State=Default, Size=md, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "Icon right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 36
+    },
+    {
+     "id": "6532:145362",
+     "name": "State=Default, Size=lg, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 160,
+     "h": 40
+    },
+    {
+     "id": "8717:29301",
+     "name": "State=Hover, Size=lg, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 160,
+     "h": 40
+    },
+    {
+     "id": "13707:213622",
+     "name": "State=Press, Size=lg, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 160,
+     "h": 40
+    },
+    {
+     "id": "6538:37659",
+     "name": "State=Default, Size=xs, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 138,
+     "h": 28
+    },
+    {
+     "id": "6827:100162",
+     "name": "State=Default, Size=sm, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 146,
+     "h": 32
+    },
+    {
+     "id": "6827:100524",
+     "name": "State=Default, Size=md, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 146,
+     "h": 36
+    },
+    {
+     "id": "6532:145546",
+     "name": "State=Default, Size=lg, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "lg",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "12959:237167",
+     "name": "State=Default, Size=lg, Only icon=true, Icon Position=Default, Type=Action Single, Border=false",
+     "props": {
+      "State": "Default",
+      "Size": "lg",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "false"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "6538:37665",
+     "name": "State=Default, Size=xs, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "xs",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "12960:237371",
+     "name": "State=Default, Size=xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "xs",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14926:567950",
+     "name": "State=Default, Size=2xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "2xs",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 16,
+     "h": 16
+    },
+    {
+     "id": "6827:100168",
+     "name": "State=Default, Size=sm, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "sm",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "12960:237303",
+     "name": "State=Default, Size=sm, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "sm",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "6827:100530",
+     "name": "State=Default, Size=md, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "md",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "12960:237235",
+     "name": "State=Default, Size=md, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Default",
+      "Size": "md",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "6507:177808",
+     "name": "State=Hover, Size=lg, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 112,
+     "h": 40
+    },
+    {
+     "id": "13707:213628",
+     "name": "State=Press, Size=lg, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 112,
+     "h": 40
+    },
+    {
+     "id": "6538:37669",
+     "name": "State=Hover, Size=xs, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 106,
+     "h": 28
+    },
+    {
+     "id": "13707:216552",
+     "name": "State=Press, Size=xs, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 106,
+     "h": 28
+    },
+    {
+     "id": "6827:100171",
+     "name": "State=Hover, Size=sm, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 106,
+     "h": 32
+    },
+    {
+     "id": "13707:216477",
+     "name": "State=Press, Size=sm, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 106,
+     "h": 32
+    },
+    {
+     "id": "6827:100533",
+     "name": "State=Hover, Size=md, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 106,
+     "h": 36
+    },
+    {
+     "id": "13707:215097",
+     "name": "State=Press, Size=md, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 106,
+     "h": 36
+    },
+    {
+     "id": "6532:145132",
+     "name": "State=Hover, Size=lg, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 136,
+     "h": 40
+    },
+    {
+     "id": "13707:213631",
+     "name": "State=Press, Size=lg, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 136,
+     "h": 40
+    },
+    {
+     "id": "6538:37672",
+     "name": "State=Hover, Size=xs, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 118,
+     "h": 28
+    },
+    {
+     "id": "13707:216555",
+     "name": "State=Press, Size=xs, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 118,
+     "h": 28
+    },
+    {
+     "id": "6827:100174",
+     "name": "State=Hover, Size=sm, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 32
+    },
+    {
+     "id": "13707:216480",
+     "name": "State=Press, Size=sm, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 32
+    },
+    {
+     "id": "6827:100536",
+     "name": "State=Hover, Size=md, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 36
+    },
+    {
+     "id": "13707:215100",
+     "name": "State=Press, Size=md, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 36
+    },
+    {
+     "id": "6532:145275",
+     "name": "State=Hover, Size=lg, Only icon=false, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 136,
+     "h": 40
+    },
+    {
+     "id": "13707:213635",
+     "name": "State=Press, Size=lg, Only icon=false, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 136,
+     "h": 40
+    },
+    {
+     "id": "6538:37676",
+     "name": "State=Hover, Size=xs, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "Icon right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 118,
+     "h": 28
+    },
+    {
+     "id": "13707:216559",
+     "name": "State=Press, Size=xs, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "Icon right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 118,
+     "h": 28
+    },
+    {
+     "id": "6827:100178",
+     "name": "State=Hover, Size=sm, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "Icon right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 32
+    },
+    {
+     "id": "13707:216484",
+     "name": "State=Press, Size=sm, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "Icon right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 32
+    },
+    {
+     "id": "6827:100540",
+     "name": "State=Hover, Size=md, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "Icon right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 36
+    },
+    {
+     "id": "13707:215104",
+     "name": "State=Press, Size=md, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "Icon right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 36
+    },
+    {
+     "id": "6538:37680",
+     "name": "State=Hover, Size=xs, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 138,
+     "h": 28
+    },
+    {
+     "id": "13707:216563",
+     "name": "State=Press, Size=xs, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 138,
+     "h": 28
+    },
+    {
+     "id": "6827:100182",
+     "name": "State=Hover, Size=sm, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 146,
+     "h": 32
+    },
+    {
+     "id": "13707:216488",
+     "name": "State=Press, Size=sm, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 146,
+     "h": 32
+    },
+    {
+     "id": "6827:100544",
+     "name": "State=Hover, Size=md, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 146,
+     "h": 36
+    },
+    {
+     "id": "13707:215108",
+     "name": "State=Press, Size=md, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 146,
+     "h": 36
+    },
+    {
+     "id": "6532:145552",
+     "name": "State=Hover, Size=lg, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "lg",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "13707:212231",
+     "name": "State=Press, Size=lg, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "lg",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "12959:237171",
+     "name": "State=Hover, Size=lg, Only icon=true, Icon Position=Default, Type=Action Single, Border=false",
+     "props": {
+      "State": "Hover",
+      "Size": "lg",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "false"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "13707:212234",
+     "name": "State=Press, Size=lg, Only icon=true, Icon Position=Default, Type=Action Single, Border=false",
+     "props": {
+      "State": "Press",
+      "Size": "lg",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "false"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "6538:37685",
+     "name": "State=Hover, Size=xs, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "xs",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "13707:212265",
+     "name": "State=Press, Size=xs, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "xs",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "12960:237374",
+     "name": "State=Hover, Size=xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "xs",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14926:567953",
+     "name": "State=Hover, Size=2xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "2xs",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 16,
+     "h": 16
+    },
+    {
+     "id": "13707:212269",
+     "name": "State=Press, Size=xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "xs",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14926:567957",
+     "name": "State=Press, Size=2xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "2xs",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 16,
+     "h": 16
+    },
+    {
+     "id": "6827:100187",
+     "name": "State=Hover, Size=sm, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "sm",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "13628:174042",
+     "name": "State=Press, Size=sm, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "sm",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "12960:237306",
+     "name": "State=Hover, Size=sm, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "sm",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "13628:185666",
+     "name": "State=Press, Size=sm, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "sm",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "6827:100549",
+     "name": "State=Hover, Size=md, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "md",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "13707:165650",
+     "name": "State=Press, Size=md, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "md",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "12960:237238",
+     "name": "State=Hover, Size=md, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Hover",
+      "Size": "md",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "13707:165654",
+     "name": "State=Press, Size=md, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Press",
+      "Size": "md",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "6507:177815",
+     "name": "State=Focus, Size=lg, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 112,
+     "h": 40
+    },
+    {
+     "id": "6538:37688",
+     "name": "State=Focus, Size=xs, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 106,
+     "h": 28
+    },
+    {
+     "id": "6827:100191",
+     "name": "State=Focus, Size=sm, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 106,
+     "h": 32
+    },
+    {
+     "id": "6827:100553",
+     "name": "State=Focus, Size=md, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 106,
+     "h": 36
+    },
+    {
+     "id": "6532:145135",
+     "name": "State=Focus, Size=lg, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 136,
+     "h": 40
+    },
+    {
+     "id": "6538:37691",
+     "name": "State=Focus, Size=xs, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 118,
+     "h": 28
+    },
+    {
+     "id": "6827:100194",
+     "name": "State=Focus, Size=sm, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 32
+    },
+    {
+     "id": "6827:100556",
+     "name": "State=Focus, Size=md, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 36
+    },
+    {
+     "id": "6532:145279",
+     "name": "State=Focus, Size=lg, Only icon=false, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 136,
+     "h": 40
+    },
+    {
+     "id": "6538:37695",
+     "name": "State=Focus, Size=xs, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "Icon right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 118,
+     "h": 28
+    },
+    {
+     "id": "6827:100198",
+     "name": "State=Focus, Size=sm, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "Icon right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 32
+    },
+    {
+     "id": "6827:100560",
+     "name": "State=Focus, Size=md, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "Icon right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 36
+    },
+    {
+     "id": "6532:145371",
+     "name": "State=Focus, Size=lg, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 160,
+     "h": 40
+    },
+    {
+     "id": "6538:37699",
+     "name": "State=Focus, Size=xs, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 138,
+     "h": 28
+    },
+    {
+     "id": "6827:100202",
+     "name": "State=Focus, Size=sm, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 146,
+     "h": 32
+    },
+    {
+     "id": "6827:100564",
+     "name": "State=Focus, Size=md, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 146,
+     "h": 36
+    },
+    {
+     "id": "6532:145557",
+     "name": "State=Focus, Size=lg, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "lg",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "12959:237174",
+     "name": "State=Focus, Size=lg, Only icon=true, Icon Position=Default, Type=Action Single, Border=false",
+     "props": {
+      "State": "Focus",
+      "Size": "lg",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "false"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "6538:37704",
+     "name": "State=Focus, Size=xs, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "xs",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "12960:237378",
+     "name": "State=Focus, Size=xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "xs",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14926:567961",
+     "name": "State=Focus, Size=2xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "2xs",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 16,
+     "h": 16
+    },
+    {
+     "id": "6827:100207",
+     "name": "State=Focus, Size=sm, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "sm",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "12960:237310",
+     "name": "State=Focus, Size=sm, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "sm",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "6827:100569",
+     "name": "State=Focus, Size=md, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "md",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "12960:237242",
+     "name": "State=Focus, Size=md, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Focus",
+      "Size": "md",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "6507:177819",
+     "name": "State=Disable, Size=lg, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 112,
+     "h": 40
+    },
+    {
+     "id": "6538:37707",
+     "name": "State=Disable, Size=xs, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 106,
+     "h": 28
+    },
+    {
+     "id": "6827:100210",
+     "name": "State=Disable, Size=sm, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 106,
+     "h": 32
+    },
+    {
+     "id": "6827:100572",
+     "name": "State=Disable, Size=md, Only icon=false, Icon Position=None, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "None",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 106,
+     "h": 36
+    },
+    {
+     "id": "6532:145138",
+     "name": "State=Disable, Size=lg, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 136,
+     "h": 40
+    },
+    {
+     "id": "6538:37710",
+     "name": "State=Disable, Size=xs, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 118,
+     "h": 28
+    },
+    {
+     "id": "6827:100213",
+     "name": "State=Disable, Size=sm, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 32
+    },
+    {
+     "id": "6827:100575",
+     "name": "State=Disable, Size=md, Only icon=false, Icon Position=Icon left, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "Icon left",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 36
+    },
+    {
+     "id": "6532:145283",
+     "name": "State=Disable, Size=lg, Only icon=false, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 136,
+     "h": 40
+    },
+    {
+     "id": "6538:37714",
+     "name": "State=Disable, Size=xs, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "Icon right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 118,
+     "h": 28
+    },
+    {
+     "id": "6827:100217",
+     "name": "State=Disable, Size=sm, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "Icon right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 32
+    },
+    {
+     "id": "6827:100579",
+     "name": "State=Disable, Size=md, Only icon=false, Icon Position=Icon right, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "Icon right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 126,
+     "h": 36
+    },
+    {
+     "id": "6532:145375",
+     "name": "State=Disable, Size=lg, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "lg",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 160,
+     "h": 40
+    },
+    {
+     "id": "6538:37718",
+     "name": "State=Disable, Size=xs, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "xs",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 138,
+     "h": 28
+    },
+    {
+     "id": "6827:100221",
+     "name": "State=Disable, Size=sm, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "sm",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 146,
+     "h": 32
+    },
+    {
+     "id": "6827:100583",
+     "name": "State=Disable, Size=md, Only icon=false, Icon Position=left & right, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "md",
+      "Only icon": "false",
+      "Icon Position": "left & right",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 146,
+     "h": 36
+    },
+    {
+     "id": "6532:145562",
+     "name": "State=Disable, Size=lg, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "lg",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "12959:237178",
+     "name": "State=Disable, Size=lg, Only icon=true, Icon Position=Default, Type=Action Single, Border=false",
+     "props": {
+      "State": "Disable",
+      "Size": "lg",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "false"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "6538:37723",
+     "name": "State=Disable, Size=xs, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "xs",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "12960:237382",
+     "name": "State=Disable, Size=xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "xs",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14926:567965",
+     "name": "State=Disable, Size=2xs, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "2xs",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 16,
+     "h": 16
+    },
+    {
+     "id": "6827:100226",
+     "name": "State=Disable, Size=sm, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "sm",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "12960:237314",
+     "name": "State=Disable, Size=sm, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "sm",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "6827:100588",
+     "name": "State=Disable, Size=md, Only icon=true, Icon Position=Default, Type=Group, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "md",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Group",
+      "Border": "true"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "12960:237246",
+     "name": "State=Disable, Size=md, Only icon=true, Icon Position=Default, Type=Action Single, Border=true",
+     "props": {
+      "State": "Disable",
+      "Size": "md",
+      "Only icon": "true",
+      "Icon Position": "Default",
+      "Type": "Action Single",
+      "Border": "true"
+     },
+     "w": 36,
+     "h": 36
+    }
+   ]
+  },
+  {
+   "root": "11666:23704",
+   "setId": "9001:26812",
+   "setName": "_primitives-single-button-delete ",
+   "count": 64,
+   "properties": {
+    "State": [
+     "Default",
+     "Hover",
+     "press",
+     "Disable"
+    ],
+    "Tooltip": [
+     "false"
+    ],
+    "Size": [
+     "lg",
+     "sm",
+     "xs",
+     "md"
+    ],
+    "backgroud": [
+     "false",
+     "true"
+    ],
+    "Nuance": [
+     "Strong",
+     "Weak"
+    ]
+   },
+   "cartesianIfFull": 64,
+   "actualCombos": 64,
+   "duplicateNames": [],
+   "heightsBySize": {
+    "lg": [
+     "40x40"
+    ],
+    "sm": [
+     "32x32"
+    ],
+    "xs": [
+     "28x28"
+    ],
+    "md": [
+     "36x36"
+    ]
+   },
+   "variants": [
+    {
+     "id": "9001:26813",
+     "name": "State=Default, Tooltip=false, Size=lg, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "14202:410994",
+     "name": "State=Default, Tooltip=false, Size=lg, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "14202:388673",
+     "name": "State=Default, Tooltip=false, Size=lg, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "14202:410880",
+     "name": "State=Default, Tooltip=false, Size=lg, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "12361:98103",
+     "name": "State=Default, Tooltip=false, Size=sm, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:140048",
+     "name": "State=Default, Tooltip=false, Size=xs, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14202:410996",
+     "name": "State=Default, Tooltip=false, Size=sm, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:132258",
+     "name": "State=Default, Tooltip=false, Size=xs, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14202:388675",
+     "name": "State=Default, Tooltip=false, Size=sm, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:140050",
+     "name": "State=Default, Tooltip=false, Size=xs, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14202:410882",
+     "name": "State=Default, Tooltip=false, Size=sm, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:132260",
+     "name": "State=Default, Tooltip=false, Size=xs, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14127:663311",
+     "name": "State=Default, Tooltip=false, Size=md, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "14202:410998",
+     "name": "State=Default, Tooltip=false, Size=md, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "14202:388677",
+     "name": "State=Default, Tooltip=false, Size=md, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "14202:410884",
+     "name": "State=Default, Tooltip=false, Size=md, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "Default",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "9001:26818",
+     "name": "State=Hover, Tooltip=false, Size=lg, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "14202:411000",
+     "name": "State=Hover, Tooltip=false, Size=lg, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "14202:388679",
+     "name": "State=Hover, Tooltip=false, Size=lg, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "14202:410886",
+     "name": "State=Hover, Tooltip=false, Size=lg, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "12361:98105",
+     "name": "State=Hover, Tooltip=false, Size=sm, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:140052",
+     "name": "State=Hover, Tooltip=false, Size=xs, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14202:411002",
+     "name": "State=Hover, Tooltip=false, Size=sm, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:132262",
+     "name": "State=Hover, Tooltip=false, Size=xs, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14202:388681",
+     "name": "State=Hover, Tooltip=false, Size=sm, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:140055",
+     "name": "State=Hover, Tooltip=false, Size=xs, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14202:410888",
+     "name": "State=Hover, Tooltip=false, Size=sm, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:132265",
+     "name": "State=Hover, Tooltip=false, Size=xs, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14127:663313",
+     "name": "State=Hover, Tooltip=false, Size=md, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "14202:411004",
+     "name": "State=Hover, Tooltip=false, Size=md, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "14202:388683",
+     "name": "State=Hover, Tooltip=false, Size=md, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "14202:410890",
+     "name": "State=Hover, Tooltip=false, Size=md, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "Hover",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "9001:26820",
+     "name": "State=press, Tooltip=false, Size=lg, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "14202:411006",
+     "name": "State=press, Tooltip=false, Size=lg, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "14202:388685",
+     "name": "State=press, Tooltip=false, Size=lg, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "14202:410892",
+     "name": "State=press, Tooltip=false, Size=lg, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "12361:98107",
+     "name": "State=press, Tooltip=false, Size=sm, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:140058",
+     "name": "State=press, Tooltip=false, Size=xs, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14202:411008",
+     "name": "State=press, Tooltip=false, Size=sm, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:132268",
+     "name": "State=press, Tooltip=false, Size=xs, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14202:388687",
+     "name": "State=press, Tooltip=false, Size=sm, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:140060",
+     "name": "State=press, Tooltip=false, Size=xs, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14202:410894",
+     "name": "State=press, Tooltip=false, Size=sm, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:132270",
+     "name": "State=press, Tooltip=false, Size=xs, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14127:663315",
+     "name": "State=press, Tooltip=false, Size=md, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "14202:411010",
+     "name": "State=press, Tooltip=false, Size=md, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "14202:388689",
+     "name": "State=press, Tooltip=false, Size=md, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "14202:410896",
+     "name": "State=press, Tooltip=false, Size=md, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "press",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "9249:38839",
+     "name": "State=Disable, Tooltip=false, Size=lg, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "14202:411021",
+     "name": "State=Disable, Tooltip=false, Size=lg, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "14202:388700",
+     "name": "State=Disable, Tooltip=false, Size=lg, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "14202:410907",
+     "name": "State=Disable, Tooltip=false, Size=lg, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "lg",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 40,
+     "h": 40
+    },
+    {
+     "id": "12361:98112",
+     "name": "State=Disable, Tooltip=false, Size=sm, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:140062",
+     "name": "State=Disable, Tooltip=false, Size=xs, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14202:411023",
+     "name": "State=Disable, Tooltip=false, Size=sm, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:132272",
+     "name": "State=Disable, Tooltip=false, Size=xs, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14202:388702",
+     "name": "State=Disable, Tooltip=false, Size=sm, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:140064",
+     "name": "State=Disable, Tooltip=false, Size=xs, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14202:410909",
+     "name": "State=Disable, Tooltip=false, Size=sm, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "sm",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 32,
+     "h": 32
+    },
+    {
+     "id": "15365:132274",
+     "name": "State=Disable, Tooltip=false, Size=xs, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "xs",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 28,
+     "h": 28
+    },
+    {
+     "id": "14127:663320",
+     "name": "State=Disable, Tooltip=false, Size=md, backgroud=false, Nuance=Strong",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "false",
+      "Nuance": "Strong"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "14202:411025",
+     "name": "State=Disable, Tooltip=false, Size=md, backgroud=false, Nuance=Weak",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "false",
+      "Nuance": "Weak"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "14202:388704",
+     "name": "State=Disable, Tooltip=false, Size=md, backgroud=true, Nuance=Strong",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "true",
+      "Nuance": "Strong"
+     },
+     "w": 36,
+     "h": 36
+    },
+    {
+     "id": "14202:410911",
+     "name": "State=Disable, Tooltip=false, Size=md, backgroud=true, Nuance=Weak",
+     "props": {
+      "State": "Disable",
+      "Tooltip": "false",
+      "Size": "md",
+      "backgroud": "true",
+      "Nuance": "Weak"
+     },
+     "w": 36,
+     "h": 36
+    }
+   ]
+  },
+  {
+   "root": "11666:23704",
+   "setId": "14200:294065",
+   "setName": "_border-on-surface",
+   "count": 2,
+   "properties": {
+    "Position": [
+     "Left",
+     "Right"
+    ]
+   },
+   "cartesianIfFull": 2,
+   "actualCombos": 2,
+   "duplicateNames": [],
+   "heightsBySize": {
+    "-": [
+     "97x40"
+    ]
+   },
+   "variants": [
+    {
+     "id": "14200:294064",
+     "name": "Position=Left",
+     "props": {
+      "Position": "Left"
+     },
+     "w": 97,
+     "h": 40
+    },
+    {
+     "id": "14200:294066",
+     "name": "Position=Right",
+     "props": {
+      "Position": "Right"
+     },
+     "w": 97,
+     "h": 40
+    }
+   ]
+  },
+  {
+   "root": "6831:117605",
+   "setId": "6879:8055",
+   "setName": "_Internal/Slot",
+   "count": 1,
+   "properties": {
+    "Slot Content": [
+     "Empty Slot"
+    ]
+   },
+   "cartesianIfFull": 1,
+   "actualCombos": 1,
+   "duplicateNames": [],
+   "heightsBySize": {
+    "-": [
+     "401x40"
+    ]
+   },
+   "variants": [
+    {
+     "id": "6879:6629",
+     "name": "Slot Content=Empty Slot",
+     "props": {
+      "Slot Content": "Empty Slot"
+     },
+     "w": 401,
+     "h": 40
+    }
+   ]
+  },
+  {
+   "root": "6831:117605",
+   "setId": "6836:5134",
+   "setName": "_segmented-button-group",
+   "count": 10,
+   "properties": {
+    "Type": [
+     "Text Only",
+     "Icon + Text"
+    ],
+    "Size": [
+     "lg",
+     "md",
+     "sm",
+     "xs"
+    ],
+    "Slots": [
+     "false",
+     "true"
+    ]
+   },
+   "cartesianIfFull": 16,
+   "actualCombos": 10,
+   "duplicateNames": [],
+   "heightsBySize": {
+    "lg": [
+     "376x40",
+     "193x40",
+     "229x40",
+     "225x40"
+    ],
+    "md": [
+     "354x36",
+     "211x36"
+    ],
+    "sm": [
+     "350x32",
+     "211x32"
+    ],
+    "xs": [
+     "346x28",
+     "187x28"
+    ]
+   },
+   "variants": [
+    {
+     "id": "6836:5133",
+     "name": "Type=Text Only, Size=lg, Slots=false",
+     "props": {
+      "Type": "Text Only",
+      "Size": "lg",
+      "Slots": "false"
+     },
+     "w": 376,
+     "h": 40
+    },
+    {
+     "id": "15767:361523",
+     "name": "Type=Text Only, Size=lg, Slots=true",
+     "props": {
+      "Type": "Text Only",
+      "Size": "lg",
+      "Slots": "true"
+     },
+     "w": 193,
+     "h": 40
+    },
+    {
+     "id": "6836:5132",
+     "name": "Type=Text Only, Size=md, Slots=false",
+     "props": {
+      "Type": "Text Only",
+      "Size": "md",
+      "Slots": "false"
+     },
+     "w": 354,
+     "h": 36
+    },
+    {
+     "id": "6836:5131",
+     "name": "Type=Text Only, Size=sm, Slots=false",
+     "props": {
+      "Type": "Text Only",
+      "Size": "sm",
+      "Slots": "false"
+     },
+     "w": 350,
+     "h": 32
+    },
+    {
+     "id": "6836:5130",
+     "name": "Type=Text Only, Size=xs, Slots=false",
+     "props": {
+      "Type": "Text Only",
+      "Size": "xs",
+      "Slots": "false"
+     },
+     "w": 346,
+     "h": 28
+    },
+    {
+     "id": "6837:5135",
+     "name": "Type=Icon + Text, Size=lg, Slots=false",
+     "props": {
+      "Type": "Icon + Text",
+      "Size": "lg",
+      "Slots": "false"
+     },
+     "w": 229,
+     "h": 40
+    },
+    {
+     "id": "15767:361528",
+     "name": "Type=Icon + Text, Size=lg, Slots=true",
+     "props": {
+      "Type": "Icon + Text",
+      "Size": "lg",
+      "Slots": "true"
+     },
+     "w": 225,
+     "h": 40
+    },
+    {
+     "id": "6837:5188",
+     "name": "Type=Icon + Text, Size=md, Slots=false",
+     "props": {
+      "Type": "Icon + Text",
+      "Size": "md",
+      "Slots": "false"
+     },
+     "w": 211,
+     "h": 36
+    },
+    {
+     "id": "6837:5292",
+     "name": "Type=Icon + Text, Size=sm, Slots=false",
+     "props": {
+      "Type": "Icon + Text",
+      "Size": "sm",
+      "Slots": "false"
+     },
+     "w": 211,
+     "h": 32
+    },
+    {
+     "id": "6837:5396",
+     "name": "Type=Icon + Text, Size=xs, Slots=false",
+     "props": {
+      "Type": "Icon + Text",
+      "Size": "xs",
+      "Slots": "false"
+     },
+     "w": 187,
+     "h": 28
+    }
+   ]
+  },
+  {
+   "root": "6831:117605",
+   "setId": "6860:19804",
+   "setName": "_orientation-button-group",
+   "count": 8,
+   "properties": {
+    "Size": [
+     "lg",
+     "md",
+     "sm",
+     "xs"
+    ],
+    "Position": [
+     "Horizontal",
+     "Vertical"
+    ]
+   },
+   "cartesianIfFull": 8,
+   "actualCombos": 8,
+   "duplicateNames": [],
+   "heightsBySize": {
+    "lg": [
+     "81x40",
+     "40x80"
+    ],
+    "md": [
+     "73x36",
+     "36x72"
+    ],
+    "sm": [
+     "65x32",
+     "32x64"
+    ],
+    "xs": [
+     "57x28",
+     "28x56"
+    ]
+   },
+   "variants": [
+    {
+     "id": "6860:19803",
+     "name": "Size=lg, Position=Horizontal",
+     "props": {
+      "Size": "lg",
+      "Position": "Horizontal"
+     },
+     "w": 81,
+     "h": 40
+    },
+    {
+     "id": "6862:19860",
+     "name": "Size=lg, Position=Vertical",
+     "props": {
+      "Size": "lg",
+      "Position": "Vertical"
+     },
+     "w": 40,
+     "h": 80
+    },
+    {
+     "id": "6860:19802",
+     "name": "Size=md, Position=Horizontal",
+     "props": {
+      "Size": "md",
+      "Position": "Horizontal"
+     },
+     "w": 73,
+     "h": 36
+    },
+    {
+     "id": "6862:19863",
+     "name": "Size=md, Position=Vertical",
+     "props": {
+      "Size": "md",
+      "Position": "Vertical"
+     },
+     "w": 36,
+     "h": 72
+    },
+    {
+     "id": "6860:19800",
+     "name": "Size=sm, Position=Horizontal",
+     "props": {
+      "Size": "sm",
+      "Position": "Horizontal"
+     },
+     "w": 65,
+     "h": 32
+    },
+    {
+     "id": "6862:19866",
+     "name": "Size=sm, Position=Vertical",
+     "props": {
+      "Size": "sm",
+      "Position": "Vertical"
+     },
+     "w": 32,
+     "h": 64
+    },
+    {
+     "id": "6860:19801",
+     "name": "Size=xs, Position=Horizontal",
+     "props": {
+      "Size": "xs",
+      "Position": "Horizontal"
+     },
+     "w": 57,
+     "h": 28
+    },
+    {
+     "id": "6862:19869",
+     "name": "Size=xs, Position=Vertical",
+     "props": {
+      "Size": "xs",
+      "Position": "Vertical"
+     },
+     "w": 28,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "root": "6831:117605",
+   "setId": "6864:20051",
+   "setName": "_split-button-group",
+   "count": 18,
+   "properties": {
+    "Size": [
+     "lg",
+     "md",
+     "sm",
+     "xs"
+    ],
+    "Open": [
+     "false",
+     "true"
+    ],
+    "Type": [
+     "Default",
+     "Filter",
+     "Group"
+    ]
+   },
+   "cartesianIfFull": 24,
+   "actualCombos": 18,
+   "duplicateNames": [
+    "Size=sm, Open=true, Type=Filter"
+   ],
+   "heightsBySize": {
+    "lg": [
+     "138x40",
+     "123x40",
+     "120x40"
+    ],
+    "md": [
+     "127x36",
+     "113x36"
+    ],
+    "sm": [
+     "123x32",
+     "109x32",
+     "110x32",
+     "97x28",
+     "286x32"
+    ],
+    "xs": [
+     "111x28",
+     "112x28",
+     "97x28"
+    ]
+   },
+   "variants": [
+    {
+     "id": "6864:20050",
+     "name": "Size=lg, Open=false, Type=Default",
+     "props": {
+      "Size": "lg",
+      "Open": "false",
+      "Type": "Default"
+     },
+     "w": 138,
+     "h": 40
+    },
+    {
+     "id": "6864:20049",
+     "name": "Size=md, Open=false, Type=Default",
+     "props": {
+      "Size": "md",
+      "Open": "false",
+      "Type": "Default"
+     },
+     "w": 127,
+     "h": 36
+    },
+    {
+     "id": "6864:20048",
+     "name": "Size=sm, Open=false, Type=Default",
+     "props": {
+      "Size": "sm",
+      "Open": "false",
+      "Type": "Default"
+     },
+     "w": 123,
+     "h": 32
+    },
+    {
+     "id": "6864:20047",
+     "name": "Size=xs, Open=false, Type=Default",
+     "props": {
+      "Size": "xs",
+      "Open": "false",
+      "Type": "Default"
+     },
+     "w": 111,
+     "h": 28
+    },
+    {
+     "id": "6870:804",
+     "name": "Size=lg, Open=true, Type=Default",
+     "props": {
+      "Size": "lg",
+      "Open": "true",
+      "Type": "Default"
+     },
+     "w": 138,
+     "h": 40
+    },
+    {
+     "id": "6870:1164",
+     "name": "Size=md, Open=true, Type=Default",
+     "props": {
+      "Size": "md",
+      "Open": "true",
+      "Type": "Default"
+     },
+     "w": 127,
+     "h": 36
+    },
+    {
+     "id": "6870:1517",
+     "name": "Size=sm, Open=true, Type=Default",
+     "props": {
+      "Size": "sm",
+      "Open": "true",
+      "Type": "Default"
+     },
+     "w": 123,
+     "h": 32
+    },
+    {
+     "id": "6870:1695",
+     "name": "Size=xs, Open=true, Type=Default",
+     "props": {
+      "Size": "xs",
+      "Open": "true",
+      "Type": "Default"
+     },
+     "w": 112,
+     "h": 28
+    },
+    {
+     "id": "6879:4948",
+     "name": "Size=lg, Open=false, Type=Filter",
+     "props": {
+      "Size": "lg",
+      "Open": "false",
+      "Type": "Filter"
+     },
+     "w": 123,
+     "h": 40
+    },
+    {
+     "id": "6879:4947",
+     "name": "Size=sm, Open=false, Type=Filter",
+     "props": {
+      "Size": "sm",
+      "Open": "false",
+      "Type": "Filter"
+     },
+     "w": 109,
+     "h": 32
+    },
+    {
+     "id": "6879:4946",
+     "name": "Size=xs, Open=false, Type=Filter",
+     "props": {
+      "Size": "xs",
+      "Open": "false",
+      "Type": "Filter"
+     },
+     "w": 97,
+     "h": 28
+    },
+    {
+     "id": "6879:4945",
+     "name": "Size=md, Open=false, Type=Filter",
+     "props": {
+      "Size": "md",
+      "Open": "false",
+      "Type": "Filter"
+     },
+     "w": 113,
+     "h": 36
+    },
+    {
+     "id": "6879:5361",
+     "name": "Size=lg, Open=true, Type=Filter",
+     "props": {
+      "Size": "lg",
+      "Open": "true",
+      "Type": "Filter"
+     },
+     "w": 120,
+     "h": 40
+    },
+    {
+     "id": "6879:5618",
+     "name": "Size=md, Open=true, Type=Filter",
+     "props": {
+      "Size": "md",
+      "Open": "true",
+      "Type": "Filter"
+     },
+     "w": 113,
+     "h": 36
+    },
+    {
+     "id": "6879:6113",
+     "name": "Size=sm, Open=true, Type=Filter",
+     "props": {
+      "Size": "sm",
+      "Open": "true",
+      "Type": "Filter"
+     },
+     "w": 110,
+     "h": 32
+    },
+    {
+     "id": "6879:6279",
+     "name": "Size=sm, Open=true, Type=Filter",
+     "props": {
+      "Size": "sm",
+      "Open": "true",
+      "Type": "Filter"
+     },
+     "w": 97,
+     "h": 28
+    },
+    {
+     "id": "12959:179672",
+     "name": "Size=sm, Open=false, Type=Group",
+     "props": {
+      "Size": "sm",
+      "Open": "false",
+      "Type": "Group"
+     },
+     "w": 286,
+     "h": 32
+    },
+    {
+     "id": "12963:266644",
+     "name": "Size=sm, Open=true, Type=Group",
+     "props": {
+      "Size": "sm",
+      "Open": "true",
+      "Type": "Group"
+     },
+     "w": 286,
+     "h": 32
+    }
+   ]
+  },
+  {
+   "root": "6831:117605",
+   "setId": "6214:149265",
+   "setName": "_split-button-group-primary",
+   "count": 10,
+   "properties": {
+    "State": [
+     "Enable",
+     "Hover Icon right",
+     "Hover",
+     "Disable"
+    ],
+    "Dropdown": [
+     "false",
+     "true"
+    ],
+    "Type": [
+     "Add Product",
+     "Published"
+    ]
+   },
+   "cartesianIfFull": 16,
+   "actualCombos": 10,
+   "duplicateNames": [],
+   "heightsBySize": {
+    "-": [
+     "179x40",
+     "156x40"
+    ]
+   },
+   "variants": [
+    {
+     "id": "6214:149266",
+     "name": "State=Enable, Dropdown=false, Type=Add Product",
+     "props": {
+      "State": "Enable",
+      "Dropdown": "false",
+      "Type": "Add Product"
+     },
+     "w": 179,
+     "h": 40
+    },
+    {
+     "id": "14206:418340",
+     "name": "State=Enable, Dropdown=false, Type=Published",
+     "props": {
+      "State": "Enable",
+      "Dropdown": "false",
+      "Type": "Published"
+     },
+     "w": 156,
+     "h": 40
+    },
+    {
+     "id": "6214:149287",
+     "name": "State=Hover Icon right, Dropdown=false, Type=Add Product",
+     "props": {
+      "State": "Hover Icon right",
+      "Dropdown": "false",
+      "Type": "Add Product"
+     },
+     "w": 179,
+     "h": 40
+    },
+    {
+     "id": "14206:418552",
+     "name": "State=Hover Icon right, Dropdown=false, Type=Published",
+     "props": {
+      "State": "Hover Icon right",
+      "Dropdown": "false",
+      "Type": "Published"
+     },
+     "w": 156,
+     "h": 40
+    },
+    {
+     "id": "6214:149280",
+     "name": "State=Hover, Dropdown=false, Type=Add Product",
+     "props": {
+      "State": "Hover",
+      "Dropdown": "false",
+      "Type": "Add Product"
+     },
+     "w": 179,
+     "h": 40
+    },
+    {
+     "id": "14206:418597",
+     "name": "State=Hover, Dropdown=false, Type=Published",
+     "props": {
+      "State": "Hover",
+      "Dropdown": "false",
+      "Type": "Published"
+     },
+     "w": 156,
+     "h": 40
+    },
+    {
+     "id": "6214:149294",
+     "name": "State=Hover Icon right, Dropdown=true, Type=Add Product",
+     "props": {
+      "State": "Hover Icon right",
+      "Dropdown": "true",
+      "Type": "Add Product"
+     },
+     "w": 179,
+     "h": 40
+    },
+    {
+     "id": "14206:418659",
+     "name": "State=Hover Icon right, Dropdown=true, Type=Published",
+     "props": {
+      "State": "Hover Icon right",
+      "Dropdown": "true",
+      "Type": "Published"
+     },
+     "w": 156,
+     "h": 40
+    },
+    {
+     "id": "6214:149273",
+     "name": "State=Disable, Dropdown=false, Type=Add Product",
+     "props": {
+      "State": "Disable",
+      "Dropdown": "false",
+      "Type": "Add Product"
+     },
+     "w": 179,
+     "h": 40
+    },
+    {
+     "id": "14206:419041",
+     "name": "State=Disable, Dropdown=false, Type=Published",
+     "props": {
+      "State": "Disable",
+      "Dropdown": "false",
+      "Type": "Published"
+     },
+     "w": 156,
+     "h": 40
+    }
+   ]
+  },
+  {
+   "root": "6831:117605",
+   "setId": "14200:348555",
+   "setName": "_button-group-sync-fetch",
+   "count": 19,
+   "properties": {
+    "Open": [
+     "false",
+     "true"
+    ],
+    "Type": [
+     "Short",
+     "Full"
+    ],
+    "State": [
+     "Default",
+     "Delete Hover",
+     "Delete Press",
+     "Delete Disabled",
+     "Disabled",
+     "Fetch Hover",
+     "Fetch Press",
+     "Fetch Loading",
+     "Sync Hover",
+     "Sync Press"
+    ]
+   },
+   "cartesianIfFull": 40,
+   "actualCombos": 19,
+   "duplicateNames": [],
+   "heightsBySize": {
+    "-": [
+     "189x40",
+     "185x40",
+     "267x40",
+     "259x40"
+    ]
+   },
+   "variants": [
+    {
+     "id": "14200:348554",
+     "name": "Open=false, Type=Short, State=Default",
+     "props": {
+      "Open": "false",
+      "Type": "Short",
+      "State": "Default"
+     },
+     "w": 189,
+     "h": 40
+    },
+    {
+     "id": "14202:413937",
+     "name": "Open=false, Type=Short, State=Delete Hover",
+     "props": {
+      "Open": "false",
+      "Type": "Short",
+      "State": "Delete Hover"
+     },
+     "w": 189,
+     "h": 40
+    },
+    {
+     "id": "14202:414007",
+     "name": "Open=false, Type=Short, State=Delete Press",
+     "props": {
+      "Open": "false",
+      "Type": "Short",
+      "State": "Delete Press"
+     },
+     "w": 189,
+     "h": 40
+    },
+    {
+     "id": "14202:414064",
+     "name": "Open=false, Type=Short, State=Delete Disabled",
+     "props": {
+      "Open": "false",
+      "Type": "Short",
+      "State": "Delete Disabled"
+     },
+     "w": 189,
+     "h": 40
+    },
+    {
+     "id": "14201:349278",
+     "name": "Open=false, Type=Short, State=Disabled",
+     "props": {
+      "Open": "false",
+      "Type": "Short",
+      "State": "Disabled"
+     },
+     "w": 189,
+     "h": 40
+    },
+    {
+     "id": "14200:348550",
+     "name": "Open=false, Type=Short, State=Fetch Hover",
+     "props": {
+      "Open": "false",
+      "Type": "Short",
+      "State": "Fetch Hover"
+     },
+     "w": 189,
+     "h": 40
+    },
+    {
+     "id": "14200:348551",
+     "name": "Open=false, Type=Short, State=Fetch Press",
+     "props": {
+      "Open": "false",
+      "Type": "Short",
+      "State": "Fetch Press"
+     },
+     "w": 189,
+     "h": 40
+    },
+    {
+     "id": "14201:349054",
+     "name": "Open=false, Type=Short, State=Fetch Loading",
+     "props": {
+      "Open": "false",
+      "Type": "Short",
+      "State": "Fetch Loading"
+     },
+     "w": 189,
+     "h": 40
+    },
+    {
+     "id": "14200:348553",
+     "name": "Open=false, Type=Short, State=Sync Hover",
+     "props": {
+      "Open": "false",
+      "Type": "Short",
+      "State": "Sync Hover"
+     },
+     "w": 189,
+     "h": 40
+    },
+    {
+     "id": "14200:348549",
+     "name": "Open=false, Type=Short, State=Sync Press",
+     "props": {
+      "Open": "false",
+      "Type": "Short",
+      "State": "Sync Press"
+     },
+     "w": 189,
+     "h": 40
+    },
+    {
+     "id": "14200:348548",
+     "name": "Open=true, Type=Short, State=Default",
+     "props": {
+      "Open": "true",
+      "Type": "Short",
+      "State": "Default"
+     },
+     "w": 185,
+     "h": 40
+    },
+    {
+     "id": "14200:348930",
+     "name": "Open=false, Type=Full, State=Default",
+     "props": {
+      "Open": "false",
+      "Type": "Full",
+      "State": "Default"
+     },
+     "w": 267,
+     "h": 40
+    },
+    {
+     "id": "14204:415198",
+     "name": "Open=false, Type=Full, State=Disabled",
+     "props": {
+      "Open": "false",
+      "Type": "Full",
+      "State": "Disabled"
+     },
+     "w": 267,
+     "h": 40
+    },
+    {
+     "id": "14204:415047",
+     "name": "Open=false, Type=Full, State=Sync Hover",
+     "props": {
+      "Open": "false",
+      "Type": "Full",
+      "State": "Sync Hover"
+     },
+     "w": 267,
+     "h": 40
+    },
+    {
+     "id": "14204:415125",
+     "name": "Open=false, Type=Full, State=Sync Press",
+     "props": {
+      "Open": "false",
+      "Type": "Full",
+      "State": "Sync Press"
+     },
+     "w": 267,
+     "h": 40
+    },
+    {
+     "id": "14202:413690",
+     "name": "Open=false, Type=Full, State=Fetch Hover",
+     "props": {
+      "Open": "false",
+      "Type": "Full",
+      "State": "Fetch Hover"
+     },
+     "w": 267,
+     "h": 40
+    },
+    {
+     "id": "14202:413740",
+     "name": "Open=false, Type=Full, State=Fetch Press",
+     "props": {
+      "Open": "false",
+      "Type": "Full",
+      "State": "Fetch Press"
+     },
+     "w": 267,
+     "h": 40
+    },
+    {
+     "id": "14204:414919",
+     "name": "Open=false, Type=Full, State=Fetch Loading",
+     "props": {
+      "Open": "false",
+      "Type": "Full",
+      "State": "Fetch Loading"
+     },
+     "w": 267,
+     "h": 40
+    },
+    {
+     "id": "14200:348929",
+     "name": "Open=true, Type=Full, State=Default",
+     "props": {
+      "Open": "true",
+      "Type": "Full",
+      "State": "Default"
+     },
+     "w": 259,
+     "h": 40
+    }
+   ]
+  }
+ ],
+ "totalVariants": 257,
+ "setCount": 9
+}
