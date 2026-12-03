@@ -1,0 +1,19 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Currently selected nodes:\n- 1537:6857: Type=To date, Months=false, Select=true\n\n"
+    },
+    {
+      "type": "text",
+      "text": "<frame id=\"1537:6861\" name=\"primitive-calendar-cell\" x=\"98\" y=\"3967\" width=\"495\" height=\"222\">\n  <symbol id=\"1537:6860\" name=\"Type=Selected date, Months=false, Select=false\" x=\"114\" y=\"64\" width=\"40\" height=\"40\" />\n  <symbol id=\"1537:6977\" name=\"Type=Start date, Months=false, Select=false\" x=\"67\" y=\"64\" width=\"40\" height=\"40\" />\n  <symbol id=\"1537:6979\" name=\"Type=End date, Months=false, Select=false\" x=\"161\" y=\"64\" width=\"40\" height=\"40\" />\n  <symbol id=\"1537:6859\" name=\"Type=From date, Months=false, Select=true\" x=\"20\" y=\"64\" width=\"40\" height=\"40\" />\n  <symbol id=\"1537:6858\" name=\"Type=Active date, Months=false, Select=false\" x=\"20\" y=\"21\" width=\"40\" height=\"40\" />\n  <symbol id=\"1537:6955\" name=\"Type=Active Last month, Months=false, Select=false\" x=\"67\" y=\"21\" width=\"40\" height=\"40\" />\n  <symbol id=\"1537:6857\" name=\"Type=To date, Months=false, Select=true\" x=\"208\" y=\"64\" width=\"40\" height=\"40\" />\n  <symbol id=\"1538:2256\" name=\"Type=Slected year, Months=true, Select=true\" x=\"115\" y=\"152\" width=\"58\" height=\"40\" />\n  <symbol id=\"1537:7999\" name=\"Type=Active year, Months=true, Select=false\" x=\"20\" y=\"152\" width=\"58\" height=\"40\" />\n  <symbol id=\"1537:8670\" name=\"Type=End week of last month, Months=false, Select=false\" x=\"114\" y=\"109\" width=\"40\" height=\"40\" />\n  <symbol id=\"1537:8673\" name=\"Type=Slected date of last month, Months=false, Select=false\" x=\"67\" y=\"109\" width=\"40\" height=\"40\" />\n  <symbol id=\"1537:8675\" name=\"Type=Start week of last moth, Months=false, Select=false\" x=\"20\" y=\"109\" width=\"40\" height=\"40\" />\n  <symbol id=\"5976:100409\" name=\"Type=List Items, Months=false, Select=false\" x=\"266\" y=\"104\" width=\"111\" height=\"37\" />\n  <symbol id=\"5976:100408\" name=\"Type=List Items, Months=false, Select=true\" x=\"272\" y=\"161\" width=\"92\" height=\"37\" />\n</frame>"
+    },
+    {
+      "type": "text",
+      "text": "IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design."
+    }
+  ],
+  "_meta": {
+    "mcpRequestId": "cb45f13f-1a25-4093-9551-5705beeaa8ee"
+  }
+}

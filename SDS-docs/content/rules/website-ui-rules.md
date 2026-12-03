@@ -20,7 +20,7 @@ Nguồn phê duyệt: brief `SDS-workspace/ui-builds/2026-11-approved-docs-struc
 | Khối | Nội dung |
 | --- | --- |
 | 1 · Header/source | H1, mô tả ngắn, SourceFileLinks gốc; Quick Usage lấy mã thật nếu có, không tạo default/version/package. |
-| 2 · Playground | Preview/HTML/CSS/JavaScript/Copy dùng cùng source; controls bên phải desktop, xếp dọc khi hẹp. |
+| 2 · Playground | Một box theo mục “Playground”: preview và thuộc tính ở trên, mã HTML/CSS/JavaScript và “Copy code” ở dưới; cùng một source. |
 | 3 · Biến thể | Matrix và states có nguồn → bảng Thuộc tính Figma → Ví dụ thực tế với caption “Ví dụ minh họa”, Preview/HTML/Copy khớp nhau. |
 | 4 · Cấu tạo & token | Anatomy đánh số khi có dữ liệu; số đo px/rem (cơ sở 16px); mapping Vai trò / Component Token / Semantic Token / Giá trị. Tier không có ghi —. |
 | 5 · Hướng dẫn dùng | Khi dùng/không dùng; Nên/Không nên là hai box đầy đủ nền, viền, padding, màu xanh/đỏ theo vai trò, tiêu đề chữ và mẫu trực quan. |
@@ -45,10 +45,32 @@ Introduction, FAQ, Glossary và Resource dùng khung chung và copy gọn theo n
 ### Contract Markdown ↔ viewer
 
 - Sau H2 `Playground`: `<!-- sds-playground -->`; sau H2 `Biến thể`: `<!-- sds-variants -->`; sau H3 `Ví dụ thực tế`: `<!-- sds-examples -->`.
+- Date Picker chia catalog thành ba nhóm hiển thị riêng: `sds-variants` cho 11 trigger, `sds-date-picker-panels` cho 10 panel, `sds-date-picker-cells` cho 14 cell. Giữ cùng inventory 35 và source native cho preview/copy; không lặp toàn bộ catalog ở từng marker hoặc chỉ để primitive trong dropdown mặc định ẩn.
 - Khối cuối `Chi tiết nguồn` có `<!-- sds-component-source -->`. FE không render lặp code nguồn trong body chính; helper đọc **toàn bộ Markdown**. Mọi chi tiết nguồn vẫn mở được qua file Markdown gốc.
 - Avatar/Checkbox giữ nguyên fenced `html`, `css`, `js`, đúng thứ tự và nội dung; không thêm fence trước chúng làm sai parser. Không bọc các fence nguồn trong HTML details. Không hardcode vị trí viewer theo heading “Bốn/Hai component set”.
 - Giữ marker catalog Foundation (đặc biệt `<!-- smartads-color-primitives -->`), bảng nguồn và anchor còn được consumer sử dụng; phối hợp content/FE trước khi đổi.
 
+
+## Playground
+
+**Người dùng duyệt ngày 03/12/2026.** Áp dụng cho section Playground của mọi trang component đang có (Button, Button Group, Alert, Avatar, Checkbox, Radio Button, Date Picker) và **mọi trang component mới**. Trang mới dùng `ComponentPlayground` → `PlaygroundBox`, không dựng viewer riêng, và được thêm vào danh sách trang của `tests/playground.spec.js`. Khung “Ví dụ thực tế” và các viewer khác không thuộc quy tắc này.
+
+- **Một box, rộng 100% cột nội dung.** Đầu box: tên mẫu; icon “Phát lại” (chỉ trang có hành vi cần chạy lại, có `aria-label` và tooltip). Không có thanh tab Preview ở đầu và không có nút “Xem song song / Xem từng tab”.
+- **Hàng trên:** preview chiếm phần lớn bên trái; thuộc tính bên phải trong box (cột 280px), mỗi dòng gồm nhãn và select, có đường kẻ ngăn; cột cuộn riêng khi dài. Cao tối thiểu 360px, cao hơn khi mẫu cần.
+- **Từ 768px trở xuống:** thuộc tính chuyển xuống dưới preview (cao tối đa 360px, cuộn trong).
+- **Cuối box là vùng mã:** tab HTML / CSS / JavaScript (mũi tên, Home, End chuyển tab) và **một** nút “Copy code” cho tab đang mở. Vùng mã nền xám, **cao cố định 240px**, cuộn bên trong, không làm trang cuộn ngang. Kết quả sao chép báo bằng vùng `aria-live`.
+- **Mã viết như mã của Dev:** thụt lề 2 khoảng trắng; HTML mỗi phần tử con một dòng, thẻ dài tách mỗi thuộc tính một dòng (phần tử trộn chữ với thẻ con giữ trên một dòng để không đổi khoảng trắng hiển thị); CSS mỗi khai báo một dòng; JavaScript giữ định dạng nguồn. Chỉ định dạng ở bản hiển thị và sao chép (`src/lib/code-format.js`); không sửa file native. Mã đổi theo thuộc tính đang chọn.
+- **“Copy code” sao chép đúng nội dung đang hiển thị:** đã định dạng và đã qua lớp che định danh (mục dưới); preview và source native vẫn giữ nguyên hook nguồn.
+- Giữ nhãn xác minh, ghi chú nguồn, link Figma, theme sản phẩm Light, nhãn cho mọi select và focus nhìn thấy được.
+
+## Căn giữa component trong preview
+
+**Người dùng yêu cầu ngày 03/12/2026.** Áp dụng cho vùng preview của Playground/workbench, ví dụ và catalog ở mọi trang component hiện có và mới; dùng wrapper chung của viewer, giữ bố cục Playground và vùng mã theo mục trên.
+
+- Mẫu vừa vùng xem được căn giữa theo cả chiều ngang và chiều dọc. Tính theo toàn bộ footprint hiển thị, gồm panel đang mở, không chỉ kích thước trigger hoặc frame gốc có nội dung tràn.
+- Mẫu rộng hoặc cao hơn vùng xem giữ nguyên kích thước nguồn và có vùng cuộn focus được; cạnh trái, cạnh trên và phần cuối nội dung đều phải tới được bằng cuộn/bàn phím. Chỉ căn giữa ở trục còn đủ chỗ; không tạo offset âm làm mất nội dung khi quá khổ.
+- Chỉ điều chỉnh wrapper/body của tài liệu preview; không đổi căn lề, thứ tự icon, khoảng cách, kích thước hoặc bố cục bên trong component sản phẩm. State và source native vẫn theo Figma. Theme Light/Dark của docs không thay mode sản phẩm.
+- Kiểm cả mẫu đóng/mở và mẫu nhỏ/quá khổ, ở viewport rộng/hẹp; không dùng ảnh screenshot làm component hoặc scale mẫu để giả căn giữa.
 
 ## Định danh Figma và bản hiển thị
 
@@ -58,7 +80,7 @@ Introduction, FAQ, Glossary và Resource dùng khung chung và copy gọn theo n
 - Giữ tên token Figma dễ hiểu, tên CSS variable/class, giá trị màu/kích thước/tỷ lệ/thời gian, state và tên thuộc tính hữu ích. Nhãn property chỉ bỏ hậu tố định danh nội bộ; raw key dùng cho binding không đổi. DOM/HTML id và reference thực sự phục vụ component vẫn được giữ; không coi mọi số hoặc chuỗi trông giống ID là định danh Figma.
 - Giữ nguyên đầy đủ Figma href, kể cả node-id trong URL, để mở đúng thiết kế; nhãn link dùng tên thiết kế hoặc vai trò dễ đọc. Giữ khối Tài liệu nguồn, SourceFileLinks và link Markdown gốc. URL hoặc data attribute không hiển thị được phép chứa định danh truy vết.
 - Snapshot, manifest, Markdown gốc, comment và source audit được giữ raw IDs cho AI/kiểm chứng. Bản render FE phải có projection theo ngữ nghĩa, tách rõ display label và raw source key/ref. Không sửa hàng loạt source tables, code fences, dữ liệu compiler/parser hoặc generated outputs chỉ để che ID.
-- Preview và code bàn giao phải cùng hành vi/style/asset. Code pane dùng display projection không in metadata Figma; clipboard, download và native source được giữ audit attributes/wire keys phục vụ AI/debug hoặc runtime. Không buộc pane và raw clipboard giống nhau từng byte, không ép strip thuộc tính native; giữ selector, DOM reference và mã chức năng thật. Không in raw source key/ID trong feedback copy, toast, tooltip, thông báo lỗi, empty state hoặc fallback text. Không xóa vector, asset, giá trị hay đổi token để đáp ứng quy tắc này.
+- Preview và code bàn giao phải cùng hành vi/style/asset. Code pane dùng display projection không in metadata Figma; clipboard, download và native source được giữ audit attributes/wire keys phục vụ AI/debug hoặc runtime (riêng “Copy code” của Playground chép đúng bản hiển thị, xem mục “Playground”). Không buộc pane và raw clipboard giống nhau từng byte, không ép strip thuộc tính native; giữ selector, DOM reference và mã chức năng thật. Không in raw source key/ID trong feedback copy, toast, tooltip, thông báo lỗi, empty state hoặc fallback text. Không xóa vector, asset, giá trị hay đổi token để đáp ứng quy tắc này.
 - Viết hướng dẫn tra cứu theo tên token/style/component, thuộc tính, giá trị và link thiết kế. Kiểm toàn bộ route có bài ở light/dark, mở details/code tabs và các kết quả tìm kiếm; kiểm text, tooltip, accessible names và iframe. Không yêu cầu raw source/URL mất ID hoặc biến route trống thành bài mới.
 
 ## Thứ tự nguồn khi làm UI
@@ -168,10 +190,11 @@ Mục menu sidebar có **tag trạng thái** nhỏ (pill, chỉ chữ, không ic
 
 - Theo yêu cầu cập nhật ngày 20/11/2026, không hiển thị thanh tab “Tra cứu Foundation theo nhiệm vụ” (`FoundationJourney`) trên bất kỳ trang nào. Điều hướng bằng sidebar, liên kết trong nội dung và mục lục trang “On this page” ở cột phải (cập nhật 27/11/2026 theo lời duyệt người dùng, thay quyết định bỏ cột mục lục ngày 26/11/2026; vẫn không có TOC trong body). Khối Markdown nguồn vẫn ngay dưới title/subtitle; giữ cấu trúc đặc thù của specimen, ảnh, catalog và các tab Preview/Code. Không tự thêm lại một thanh tab điều hướng Foundation tương đương.
 - `TokenCatalog` đặt tìm kiếm, bộ lọc và số kết quả ở đầu vùng tra cứu. Mỗi token Figma dùng **Token badge (nhãn token)** nền xám: tên nguồn 13px và CSS custom property 11px trong cùng box; tên CSS do `scripts/css-name.mjs` tạo. `--sa-*` là tên biến, khác selector `.class-name`. Hành động copy có tên truy cập, focus và thông báo thành công/thất bại; không trình bày tên suy ra như một API đã phát hành. Catalog chỉ tra dữ liệu snapshot; không phải công cụ tạo token hoặc calculator.
-- `CodeSnippetTabs` là khung đọc mã với các tab Preview/HTML/CSS/JavaScript, tên file, số dòng, màu cú pháp, copy và xem song song; màn nhỏ xếp preview/code theo chiều dọc. Hỗ trợ điều hướng tab bằng bàn phím. Đây là viewer chỉ đọc, không gọi là editor hoặc code runner. Preview phải dùng cùng source HTML/CSS/JS với nội dung copy, được cách ly khỏi style của docs; không đưa wrapper React vào code bàn giao.
+- Section Playground của trang component dùng `PlaygroundBox` (mục “Playground”). Ở các nơi khác, `CodeSnippetTabs` là khung đọc mã với các tab Preview/HTML/CSS/JavaScript, tên file, số dòng, màu cú pháp, copy và xem song song; màn nhỏ xếp preview/code theo chiều dọc. Hỗ trợ điều hướng tab bằng bàn phím. Đây là viewer chỉ đọc, không gọi là editor hoặc code runner. Preview phải dùng cùng source HTML/CSS/JS với nội dung copy, được cách ly khỏi style của docs; không đưa wrapper React vào code bàn giao.
 - Viewer đầu tiên dùng một component đã có nguồn: Logo SmartAds đầy đủ từ các SVG gốc, Light node `123:497` (export 02/11/2026) và Dark node `15828:129796` (metadata không ghi ngày export riêng). Giữ kích thước nội tại từng SVG, scale đồng nhất nhóm 294.75 × 90px. Logo tĩnh không cần JavaScript; tab JS giải thích điều đó, còn nút chọn variant thuộc viewer. Không gọi đây là đối chiếu Figma live hoặc phê duyệt toàn bộ thư viện component.
 - `DocsTableControls` cung cấp mật độ **Thoáng/Gọn** và sticky header cho bảng dài (từ tám hàng dữ liệu), trong vùng cuộn nội bộ có thể focus; bảng ngắn không cần toolbar. Cột, nội dung, min-width và tỷ lệ riêng của từng bảng giữ theo dữ liệu. Không lưu lựa chọn mật độ như token thiết kế hoặc thay giá trị Figma.
 - `SourceDetails` chỉ trình bày ngày nguồn, ngữ cảnh, tên/binding dễ hiểu và ngoại lệ hữu ích; không render định danh kỹ thuật. Raw IDs vẫn đầy đủ trong source Markdown/snapshot theo mục “Định danh Figma và bản hiển thị”.
+- **Color Alias (03/12/2026):** catalog “Tra cứu Color Alias · Light” không render dropdown “Chi tiết nguồn” trên từng thẻ. Giữ metadata truy vết trong snapshot/source cho Agent. Mỗi giá trị HEX hợp lệ có swatch vuông 20×20px ngay cạnh, viền theo theme để màu trắng/đen vẫn phân biệt được; swatch lấy chính giá trị đang hiển thị, không tự đổi theo theme docs. Giá trị chưa resolve hoặc không phải HEX giữ text, không tạo màu giả. Các catalog khác giữ hành vi chi tiết nguồn hiện có.
 
 ### Mục lục trang (On this page)
 

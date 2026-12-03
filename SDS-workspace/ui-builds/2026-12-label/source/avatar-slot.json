@@ -1,0 +1,23 @@
+{
+  "generated": "2026-12-03",
+  "from": "SDS-docs/content/pages/components/avatar.md (khối ```css, chỉ đọc; bài updated 01/12/2026)",
+  "avatarFigma": {
+    "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+    "frame": "11667:52598",
+    "image": {
+      "file": "SDS-docs/website/public/figma/avatar/avatar.png",
+      "imageHash": "85d4b947ec9772d4555bb13547f15687c74caa79",
+      "note": "Ảnh mẫu của chính file Figma, dùng chung cho mọi primitive-avatar (source.json của Avatar liệt kê ellipse xs 1044:446 cùng hash); _content-label dùng instance primitive-avatar lg 519:3247, sm 2634:3972, xs 1044:445 (Enable, Online=false)."
+    }
+  },
+  "rulesBodySha256_16": "39640eda06a39b10",
+  "outSha256_16": "3a9477813bb764a9",
+  "headerReplaced": "/* sa-avatar.css · SmartAds Design System · Avatar · chỉ Light mode (D9)\n   Nguồn Figma: file cRZ5kIi4kD6j9lh1dbh5mh, node 11667:52598 (đọc 25/11/2026).\n   Tên token theo scripts/css-name.mjs (prefix sa). Giá trị sau dấu phẩy là bản chụp\n   Figma, chỉ dùng khi dự án chưa nạp token SDS; không phụ thuộc CSS của docs shell. */",
+  "usage": {
+    "Avatar Default lg": "_generic-avatar Style=Text Color=Green Size=lg Type=Default → <span class=\"sa-avatar sa-avatar--lg sa-avatar--green\" aria-hidden=\"true\"><span class=\"sa-avatar__initials\">AJ</span></span>",
+    "Avatar Default md": "_generic-avatar Text Green sm → sa-avatar--sm sa-avatar--green",
+    "Avatar Default md Switch Account": "_generic-avatar Text Green xs → sa-avatar--xs sa-avatar--green, đặt giữa vòng Union 31px trong khung 32px của Label",
+    "Avatar image lg / md / md Switch Account": "primitive-avatar lg / sm / xs, State=Enable, Online=false → <span class=\"sa-avatar sa-avatar--lg\" aria-hidden=\"true\"><img class=\"sa-avatar__image\" src=\"../assets/avatar.png\" alt=\"\"></span>"
+  },
+  "a11y": "Tên người dùng hiển thị ngay cạnh avatar nên avatar là trang trí: aria-hidden=\"true\", alt=\"\" (không lặp tên cho trình đọc màn hình)."
+}

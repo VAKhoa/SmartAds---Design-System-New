@@ -1,0 +1,90 @@
+{
+  "checkpoint": "giai đoạn 1 — nguồn, spec, native handoff, bài Markdown (chờ kiểm)",
+  "date": "2026-12-03",
+  "figma": {
+    "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+    "root": "5991:56758",
+    "account": "info@smartads.tech",
+    "readDate": "2026-12-03",
+    "calls": 17,
+    "writes": 0,
+    "byTool": {
+      "whoami": 1,
+      "get_metadata": 3,
+      "get_design_context": 10,
+      "get_screenshot": 3
+    }
+  },
+  "inventory": {
+    "sets": 5,
+    "variants": 72,
+    "perSet": [
+      {
+        "id": "5990:62069",
+        "name": "primitive-label",
+        "internal": false,
+        "count": 20
+      },
+      {
+        "id": "5991:56782",
+        "name": "_content-label",
+        "internal": true,
+        "count": 10
+      },
+      {
+        "id": "6011:112726",
+        "name": "_count-character",
+        "internal": true,
+        "count": 12
+      },
+      {
+        "id": "5999:137736",
+        "name": "_hint-text",
+        "internal": true,
+        "count": 22
+      },
+      {
+        "id": "6002:108383",
+        "name": "_password-strength",
+        "internal": true,
+        "count": 8
+      }
+    ]
+  },
+  "verification": {
+    "read": 72,
+    "inferred": 0,
+    "unverified": 0
+  },
+  "tokens": {
+    "A": 5,
+    "E": 15,
+    "B": 12
+  },
+  "embeds": {
+    "avatar": "component Avatar có sẵn, out/native/avatar.css sinh từ avatar.md (tools/build-avatar-slot.mjs), mỗi avatar một phần tử .sa-avatar",
+    "badge": "Badge TẠM sa-label__badge--draft (spec §9), thay bằng component Badge khi có"
+  },
+  "outputs": [
+    "out/native/label.css",
+    "out/native/label.html",
+    "out/native/label.js",
+    "out/native/avatar.css",
+    "out/native/index.html",
+    "out/native/demo.css",
+    "out/assets/* (30: 29 SVG Figma + avatar.png)",
+    "out/fonts/public-sans/ (400,500,600,700, OFL)",
+    "out/README.md",
+    "SDS-docs/content/pages/components/label.md"
+  ],
+  "checks": {
+    "checkTokens": "104 phát hiện (exit 1), không allowlist: label.css 51 HARDCODED (gate E: 30 màu, 21 cỡ chữ) · avatar.css 38 UNKNOWN-VAR (biến nội bộ --sa-avatar-*) + 2 NOT-IN-TOKEN (gradient Avatar, needs-value sẵn) · demo.css 13 (khung demo)",
+    "browser": "http://127.0.0.1:4392/native/ — 0 lỗi console, 0 HTTP 4xx, 0 ảnh hỏng, font 400/500/600/700 loaded; chiều cao 72/72 lệch ≤1px; độ rộng bộ cố định khớp; primitive-label/_count-character hẹp 1.2–2.5px do Figma làm tròn lên từng khối chữ (mỗi khối <1px)",
+    "idGrep": "0 chuỗi số:số trong out/native/*.html|css"
+  },
+  "pending": [
+    "ui-qa-auditor + rules-verifier",
+    "website-builder giai đoạn 2",
+    "thay Badge TẠM khi có component Badge"
+  ]
+}

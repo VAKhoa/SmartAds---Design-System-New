@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { readFile } from 'node:fs/promises';
-import { component, copied } from './component-test-utils.js';
+import { component, copied, shown } from './component-test-utils.js';
 const source = JSON.parse(await readFile(new URL('../src/data/radio-figma.json', import.meta.url), 'utf8'));
 test('Radio matrix preserves 80 exact source IDs, sizes, SVG, typography and focus exceptions', async ({ page }) => {
   const { frame } = await component(page, 'radio', 'radio-button');
@@ -24,7 +24,7 @@ test('Radio controls use known combinations and copied source matches preview', 
   await expect(viewer.getByRole('combobox', { name: 'Size', exact: true })).not.toContainText('sm');
   const frame = viewer.frameLocator('iframe');
   await expect(frame.locator('.sa-radio--right')).toHaveCount(1);
-  expect(await copied(page, viewer, 'CSS')).toBe(await frame.locator('head style').last().textContent());
+  expect(await copied(page, viewer, 'CSS')).toBe(shown(await frame.locator('head style').last().textContent(), 'css', 'radio'));
   const html = await copied(page, viewer, 'HTML');
   expect(html).toContain('type="radio"');
   expect(html).not.toContain('data-sa-state');

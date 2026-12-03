@@ -14,7 +14,7 @@ export default function ColorReference({ document, searchIndex }) {
   return <DocsShell document={document} searchIndex={searchIndex}>
     <ColorShowcase />
     <PrimitiveScaleGallery />
-    <TokenCatalog id="color-token-catalog" title="Tra cứu Color Alias · Light" tokens={catalog.aliases.map(token => ({ id: token.id, name: token.name, cssName: token.cssName, value: token.resolvedValues['Accessible (Light Mode)'], group: token.name.split('/')[0], note: 'Alias · Light · snapshot cập nhật 16/11/2026' }))}/>
+    <TokenCatalog id="color-token-catalog" title="Tra cứu Color Alias · Light" showSourceDetails={false} showColorSwatch tokens={catalog.aliases.map(token => ({ id: token.id, name: token.name, cssName: token.cssName, value: token.resolvedValues['Accessible (Light Mode)'], group: token.name.split('/')[0], note: 'Alias · Light · snapshot cập nhật 16/11/2026' }))}/>
     <div className="sa-prose" dangerouslySetInnerHTML={{ __html: parts[0] }} />
     <details className="sa-foundation-source"><summary>Chi tiết dữ liệu Alias & nguồn</summary><div className="sa-prose sa-color-alias-catalog" dangerouslySetInnerHTML={{ __html: parts[1] }} /></details>
   </DocsShell>;

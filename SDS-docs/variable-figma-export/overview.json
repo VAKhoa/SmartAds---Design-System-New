@@ -73,7 +73,8 @@
         "390-Mobile",
         "428-Mobile",
         "843-Tablet",
-        "1024-Tablet"
+        "1024-Tablet",
+        "375-Mobile"
       ],
       "count": 3,
       "byType": {
@@ -88,5 +89,5 @@
     "paint": 7,
     "grid": 5
   },
-  "patched": "Đồng bộ 16/11/2026: (1) gộp color/gray + color/secondary dark thành color/neutral; (2) người dùng xóa 30 primitive color/secondary light, color/red dark, color/orange trong Figma. Đã đọc lại Figma: số variable theo collection, 22 primitive xám, 140 tham chiếu xám và 3 alias treo. Phần còn lại giữ bản chụp 14/11/2026."
+  "patched": "Đồng bộ 16/11/2026: (1) gộp color/gray + color/secondary dark thành color/neutral; (2) người dùng xóa 30 primitive color/secondary light, color/red dark, color/orange trong Figma. Đã đọc lại Figma: số variable theo collection, 22 primitive xám, 140 tham chiếu xám và 3 alias treo. Phần còn lại giữ bản chụp 14/11/2026. Ngày 03/12/2026: đọc lại overview và hai collection Viewport (Viewport Mobile Tablet thêm mode 375-Mobile); số variable và style không đổi; các collection khác không đọc lại chi tiết."
 }

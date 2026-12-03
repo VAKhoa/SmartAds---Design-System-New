@@ -1,0 +1,14 @@
+{
+  "readDate": "2026-12-03",
+  "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+  "nodeId": "5322:160906",
+  "identity": "info@smartads.tech",
+  "sourceTask": "SDS-workspace/ui-builds/2026-12-date-picker-align/source/",
+  "overrides": [
+    { "id": "5325:161312", "state": "Hover", "evidence": "5325-161312-context.json", "order": ["label", "icon"] },
+    { "id": "5325:161311", "state": "Focus", "evidence": "5325-161311-context.json", "order": ["label", "icon"] },
+    { "id": "5325:161310", "state": "Press", "evidence": "5325-161310-context.json", "order": ["label", "icon"] }
+  ],
+  "supersedes": "Earlier leading-icon contexts remain historical; refreshed contexts govern Hover/Focus/Press icon order.",
+  "unchanged": { "trigger": [214, 40], "icon": [20, 20], "openPanelAlignment": "right", "fromConnector": "right-half", "toConnector": "left-half" }
+}

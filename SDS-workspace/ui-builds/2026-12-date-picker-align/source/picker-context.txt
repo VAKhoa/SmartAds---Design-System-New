@@ -1,0 +1,14 @@
+<frame id="5322:160906" name="_date-picker" x="97" y="152" width="2137" height="1360">
+  <symbol id="5322:160905" name="State=Default, Show Date Picker=true, Open=true, Devices=PC" x="799" y="549" width="214" height="40" />
+  <symbol id="5981:102432" name="State=Default, Show Date Picker=true, Open=true, Devices=Mobile" x="1899" y="549" width="214" height="40" />
+  <symbol id="5978:102245" name="State=Placeholder, Show Date Picker=true, Open=true, Devices=PC" x="899" y="29" width="143" height="40" />
+  <symbol id="5981:101110" name="State=Placeholder, Show Date Picker=true, Open=true, Devices=Mobile" x="1961" y="29" width="143" height="40" />
+  <symbol id="5325:161309" name="State=Placeholder, Show Date Picker=false, Open=false, Devices=PC" x="33" y="29" width="142" height="40" />
+  <symbol id="5981:101113" name="State=Placeholder, Show Date Picker=false, Open=false, Devices=Mobile" x="1651" y="29" width="142" height="40" />
+  <symbol id="5978:100852" name="State=Default, Show Date Picker=false, Open=false, Devices=PC" x="33" y="549" width="214" height="40" />
+  <symbol id="5981:102435" name="State=Default, Show Date Picker=false, Open=false, Devices=Mobile" x="1623" y="549" width="214" height="40" />
+  <symbol id="5325:161312" name="State=Hover, Show Date Picker=false, Open=false, Devices=PC" x="33" y="1007" width="214" height="40" />
+  <symbol id="5325:161311" name="State=Focus, Show Date Picker=false, Open=false, Devices=PC" x="33" y="1168" width="214" height="40" />
+  <symbol id="5325:161310" name="State=Press, Show Date Picker=false, Open=false, Devices=PC" x="33" y="1095" width="214" height="40" />
+</frame>
+IMPORTANT: The design was too large to fit into context with get_design_context. Instead you have received a sparse metadata response, you MUST call get_design_context on the IDs of the sublayers to get the full code. Split up the calls to ensure the sublayers do not also exceed the context limit.

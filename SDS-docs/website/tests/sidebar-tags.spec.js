@@ -3,7 +3,7 @@ import { readFileSync, readdirSync, mkdirSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 import { resolveSidebarTag, sidebarTagLabels, sidebarTagValues, defaultSidebarTag } from '../src/lib/sidebar-tags.js';
 
-// 20 tab đã có bài (Getting Started 7, Resource 1, Foundation 6, Components 6). Liệt kê độc lập với navigation.js.
+// 22 tab đã có bài (Getting Started 7, Resource 1, Foundation 6, Components 8). Liệt kê độc lập với navigation.js.
 const TAGGED = [
   ['Overview', '/'], ['Design System?', '/introduction/design-system/'], ['Principles', '/introduction/principles/'],
   ['Getting Started', '/introduction/getting-started/'], ['AI Agents', '/introduction/ai-agents/'], ['FAQ', '/introduction/faq/'],
@@ -11,7 +11,7 @@ const TAGGED = [
   ['Colors', '/foundation/colors/'], ['Typography', '/foundation/typography/'], ['Spacing', '/foundation/spacing/'],
   ['Layout', '/foundation/layout/'], ['Icons', '/foundation/icons/'], ['Logo', '/foundation/logo/'],
   ['Checkbox', '/components/checkbox/'], ['Radio Button', '/components/radio-button/'], ['Avatar', '/components/avatar/'],
-  ['Button', '/components/button/'], ['Button Group', '/components/button-group/'], ['Alert', '/components/alert/'],
+  ['Button', '/components/button/'], ['Button Group', '/components/button-group/'], ['Alert', '/components/alert/'], ['Date Picker', '/components/date-picker/'], ['Label', '/components/label/'],
 ];
 const UNTAGGED = ['Badge', 'Card', 'Input', 'Dialog', 'Select', 'Switch', 'Tooltips', 'Forms', 'Data Tables', 'Navigation'];
 
@@ -93,7 +93,7 @@ test.describe('dữ liệu tag', () => {
 });
 
 test.describe('sidebar desktop', () => {
-  test('20 tab đã có bài có tag In Review, tab chưa có bài không có tag, tên truy cập đúng', async ({ page }) => {
+  test('22 tab đã có bài có tag In Review, tab chưa có bài không có tag, tên truy cập đúng', async ({ page }) => {
     await page.goto('/components/avatar/');
     const sidebar = page.locator('.sa-sidebar');
     await expect(sidebar.locator('.sa-nav-tag')).toHaveCount(TAGGED.length);

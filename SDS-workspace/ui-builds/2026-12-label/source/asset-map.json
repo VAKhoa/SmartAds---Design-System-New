@@ -1,0 +1,18 @@
+{
+  "readDate": "2026-12-03",
+  "method": "URL asset tạm do get_design_context trả, tải bằng curl ngày 03/12/2026, không sửa byte. Bản gốc theo tên biến MCP ở source/asset-evidence/; out/assets/ là bản đặt tên lại, trùng byte được gộp (md5).",
+  "files": {
+    "info-16.svg": {"from": ["pl-info-shape-16.svg", "cl-info-shape-16.svg", "ht-info-shape-16.svg"], "use": "Shape 14×14.001 của icon-info 16 (instance _tooltips Only icon) trong primitive-label và _hint-text Default lg", "identical": true},
+    "info-14.svg": {"from": ["ht-info-shape-14.svg"], "use": "Shape 12×11.999 của icon-info 14, _hint-text Default md"},
+    "hint-{error,warning,brand,sucess,disable}-{16,14}.svg": {"from": "ht-<state>-lg/md.svg", "use": "icon_info / icon_alert của _hint-text Suggest=false"},
+    "hashtag-{default,error,warning,brand,disable}-{16,14}.svg": {"from": "ht-hash-<state>-lg/md.svg", "use": "hashtag của _hint-text Suggest=true"},
+    "dot-danger.svg": {"from": ["cl-dot.svg", "cl-dot1.svg"], "use": "Dot 6px (SVG 10×10 gồm viền mờ) của _content-label Dot=true", "identical": true},
+    "switch-account-default.svg": {"from": ["cl-union-default.svg"], "use": "Union 31.0009×31.0007 quanh avatar xs, Avatar Default · Switch Account=true"},
+    "switch-account-image.svg": {"from": ["cl-union-image.svg"], "use": "Union 31.0018×31.0008, Avatar image · Switch Account=true"},
+    "password-check-gray-20.svg": {"from": ["pw-alert-gray.svg", "pw-alert-green-confirm.svg"], "identical": true, "use": "icon_alert xám: mục chưa xét; LƯU Ý Figma dùng icon xám cho 3 mục chữ xanh của Moderate · Error=2 · Confirm=true"},
+    "password-check-green-20.svg": {"from": ["pw-alert-green.svg", "pw-alert-gray-moderate.svg"], "identical": true, "use": "icon_alert xanh: mục đạt; LƯU Ý Figma dùng icon xanh cho 2 mục chữ xám của Moderate · Error=0"},
+    "password-x-red-20.svg": {"from": ["pw-alert-red.svg"], "use": "icon_alert đỏ (nền tròn + dấu x trắng)"},
+    "password-x-red-group-20.svg": {"from": ["pw-group-red.svg"], "use": "lớp 'Group' đỏ (vòng tròn đặc khoét dấu x) ở 2 mục cuối của Weak · Error=5 và Moderate · Error=2 · Confirm=true; hình gần giống password-x-red-20 nhưng cấu trúc khác"},
+    "avatar.png": {"from": "SDS-docs/website/public/figma/avatar/avatar.png (chỉ đọc)", "use": "ảnh mẫu của primitive-avatar (imageHash 85d4b947…), xem avatar-slot.json"}
+  }
+}

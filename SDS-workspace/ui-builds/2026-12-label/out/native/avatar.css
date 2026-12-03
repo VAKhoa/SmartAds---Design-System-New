@@ -1,0 +1,246 @@
+/* avatar.css · component Avatar CÓ SẴN của SDS, nhúng lại cho Label (chỉ Light, D9).
+   Nguồn: khối CSS của bài Avatar (SDS-docs/content/pages/components/avatar.md), chép nguyên các quy tắc,
+   chỉ thay comment đầu này. Không sửa ở đây: sửa ở bài Avatar rồi chạy lại tools/build-avatar-slot.mjs.
+   Tên token theo scripts/css-name.mjs; giá trị sau dấu phẩy là bản chụp Figma dùng khi chưa nạp token SDS. */
+
+.sa-avatar,
+.sa-avatar-group,
+.sa-avatar-indicator {
+  --sa-avatar-border-contrast: var(--sa-component-avatar-border-contrast, #0000001a);
+  --sa-avatar-separator: var(--sa-color-base-white, #ffffff);
+  --sa-avatar-status-online: var(--sa-surface-success, #229a16);
+  --sa-avatar-status-offline: var(--sa-surface-primary-disable, #f7f7f8);
+  --sa-avatar-focus-ring: var(--sa-border-primary, #048845);
+  --sa-avatar-seal: var(--sa-component-icon-common-primary-green, #048845);
+  --sa-avatar-seal-contrast: var(--sa-component-icon-common-white, #ffffff);
+  --sa-avatar-font-family: var(--sa-typography-family-display, "Public Sans", system-ui, sans-serif);
+}
+
+/* ---- Khối chính ---- */
+.sa-avatar {
+  /* Chấm online: phần tô = 25% đường kính (xs..2xl), 30% ở 4xs..2xs; viền trắng nằm NGOÀI phần tô (1px đến sm, 2px từ md). */
+  --sa-avatar-status-size: calc(var(--sa-avatar-size, 40px) * 0.25);
+  --sa-avatar-status-border: 2px;
+  --sa-avatar-contrast-width: 1px; /* độ dày viền tương phản; xem các quy tắc theo variant bên dưới */
+  position: relative;
+  isolation: isolate; /* viền/lớp phủ của avatar này không đè lên avatar kề trong nhóm */
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: var(--sa-avatar-size, 40px);
+  height: var(--sa-avatar-size, 40px);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--sa-radius-full, 999px);
+  background: var(--sa-avatar-bg, transparent);
+  color: var(--sa-avatar-fg, inherit);
+  font: 700 var(--sa-avatar-font-size, 18px) / 1.2 var(--sa-avatar-font-family);
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.sa-avatar[hidden] { display: none; }
+
+/* Viền tương phản bên trong (component/avatar/border-contrast), mặc định 1px. Độ dày/ẩn hiện theo từng variant
+   được ghi ở các quy tắc "State" và "Màu" bên dưới, đúng như Figma. */
+.sa-avatar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 var(--sa-avatar-contrast-width) var(--sa-avatar-border-contrast);
+  pointer-events: none;
+}
+
+/* ---- Kích thước (property Avatar của primitive-avatar; xs..lg cũng là Size của _generic-avatar) ---- */
+.sa-avatar--4xs { --sa-avatar-photo-contrast: 0.5px; --sa-avatar-size: 14px; --sa-avatar-status-size: calc(var(--sa-avatar-size) * 0.3); --sa-avatar-status-border: 1px; }
+.sa-avatar--3xs { --sa-avatar-photo-contrast: 0.5px; --sa-avatar-size: 16px; --sa-avatar-status-size: calc(var(--sa-avatar-size) * 0.3); --sa-avatar-status-border: 1px; }
+.sa-avatar--2xs { --sa-avatar-photo-contrast: 0.5px; --sa-avatar-size: 20px; --sa-avatar-status-size: calc(var(--sa-avatar-size) * 0.3); --sa-avatar-status-border: 1px; }
+.sa-avatar--xs  { --sa-avatar-photo-contrast: 0.5px; --sa-avatar-size: 24px; --sa-avatar-font-size: 12px; --sa-avatar-status-border: 1px; --sa-avatar-seal-size: 10px; --sa-avatar-seal-offset: -3px; }
+.sa-avatar--sm  { --sa-avatar-photo-contrast: 0.5px; --sa-avatar-size: 32px; --sa-avatar-font-size: 16px; --sa-avatar-status-border: 1px; --sa-avatar-seal-size: 14px; --sa-avatar-seal-offset: -4px; }
+.sa-avatar--md  { --sa-avatar-size: 40px; --sa-avatar-font-size: 18px; --sa-avatar-seal-size: 18px; --sa-avatar-seal-offset: -6px; }
+.sa-avatar--lg  { --sa-avatar-size: 48px; --sa-avatar-font-size: 20px; --sa-avatar-seal-size: 20px; --sa-avatar-seal-offset: -6px; }
+.sa-avatar--xl  { --sa-avatar-size: 56px; }
+.sa-avatar--2xl { --sa-avatar-size: 64px; }
+
+/* ---- Màu (Color của _generic-avatar) ---- */
+.sa-avatar--green {
+  --sa-avatar-bg: var(--sa-surface-sidebar-press, #dffcdd);
+  --sa-avatar-fg: var(--sa-color-primary-500, #048845);
+  --sa-avatar-figure: var(--sa-color-primary-600, #047c3f);
+}
+.sa-avatar--gray {
+  --sa-avatar-bg: var(--sa-color-neutral-200, #f0f2f4);
+  --sa-avatar-fg: var(--sa-color-neutral-900, #3c3c3c);
+  --sa-avatar-figure: var(--sa-component-icon-common-primary, #9ea1a5);
+}
+.sa-avatar--gradient {
+  /* Paint style Gradient/gradient-linear-avatar: hai điểm dừng hex, chưa có token (needs-value). */
+  --sa-avatar-bg: linear-gradient(319deg, #19d676 6%, #6ebbff 100%);
+  --sa-avatar-fg: var(--sa-color-base-white, #ffffff);
+}
+.sa-avatar--gradient::before { content: none; } /* Figma: avatar Gradient không có viền tương phản */
+
+/* ---- Nội dung ---- */
+.sa-avatar__image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+.sa-avatar__initials {
+  position: relative;
+  display: block;
+  white-space: nowrap;
+}
+
+.sa-avatar__silhouette {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+}
+.sa-avatar__silhouette svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: var(--sa-avatar-figure);
+}
+
+/* Chấm trạng thái: Online=true của primitive-avatar và Type=Dot của _generic-avatar.
+   Phần tô nằm sát góc dưới phải avatar; viền trắng (stroke OUTSIDE) nhô ra ngoài avatar bằng bề dày viền. */
+.sa-avatar__status {
+  position: absolute;
+  right: calc(-1 * var(--sa-avatar-status-border));
+  bottom: calc(-1 * var(--sa-avatar-status-border));
+  z-index: 2;
+  box-sizing: content-box;
+  width: var(--sa-avatar-status-size);
+  height: var(--sa-avatar-status-size);
+  border: var(--sa-avatar-status-border) solid var(--sa-avatar-separator);
+  border-radius: var(--sa-radius-full, 999px);
+  background: var(--sa-avatar-status-online);
+}
+
+/* Dấu xác minh: Type=Verify của _generic-avatar */
+.sa-avatar__verified {
+  position: absolute;
+  right: var(--sa-avatar-seal-offset, -6px);
+  bottom: 0;
+  z-index: 2;
+  display: block;
+  width: var(--sa-avatar-seal-size, 18px);
+  height: var(--sa-avatar-seal-size, 18px);
+  overflow: visible;
+  color: var(--sa-avatar-seal);
+}
+/* Hai path trong <symbol>: viền trắng 1px không co giãn theo size, dấu tích trắng */
+.sa-avatar-seal__body {
+  fill: currentColor;
+  stroke: var(--sa-avatar-seal-contrast);
+  stroke-width: 1px;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+.sa-avatar-seal__check { fill: var(--sa-avatar-seal-contrast); }
+
+/* Văn bản dành cho trình đọc màn hình */
+.sa-avatar__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---- State ---- */
+a.sa-avatar[href],
+button.sa-avatar:not(:disabled) { cursor: pointer; }
+
+/* State=Focus (chỉ avatar ảnh có chấm online, đúng như Figma): vòng ngoài Focus/ring-primary-xs = drop shadow
+   0 0 0 1px #048845 và viền tương phản bị ẩn. Focus + Online=false KHÔNG có vòng và vẫn giữ viền tương phản 1px.
+   outline trong suốt chỉ để ẩn outline mặc định của trình duyệt (vẫn hiện trong forced-colors). */
+.sa-avatar:focus-visible { outline: 1px solid transparent; }
+.sa-avatar:focus-visible:has(> .sa-avatar__image):has(> .sa-avatar__status) {
+  box-shadow: 0 0 0 1px var(--sa-avatar-focus-ring);
+}
+.sa-avatar:focus-visible:has(> .sa-avatar__image):has(> .sa-avatar__status)::before { content: none; }
+
+/* State=Enable, Online=false (ảnh): viền tương phản 0.5px ở 4xs..sm, 1px ở md..2xl. Các variant còn lại giữ 1px. */
+.sa-avatar:has(> .sa-avatar__image):not(:has(> .sa-avatar__status)):not(:focus-visible):not([aria-disabled="true"]):not(:disabled) {
+  --sa-avatar-contrast-width: var(--sa-avatar-photo-contrast, 1px);
+}
+
+/* State=Disable: lớp phủ trắng 50% đặt trên ảnh (fill của ellipse); viền tương phản (nếu có) và chấm online không bị phủ.
+   Disable + Online=false KHÔNG có viền tương phản; Disable + Online=true có viền 1px. */
+.sa-avatar[aria-disabled="true"],
+.sa-avatar:disabled { cursor: not-allowed; }
+.sa-avatar[aria-disabled="true"]:has(> .sa-avatar__image)::after,
+.sa-avatar:disabled:has(> .sa-avatar__image)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  background: color-mix(in srgb, var(--sa-avatar-separator) 50%, transparent);
+  pointer-events: none;
+}
+.sa-avatar[aria-disabled="true"]:has(> .sa-avatar__image):not(:has(> .sa-avatar__status))::before,
+.sa-avatar:disabled:has(> .sa-avatar__image):not(:has(> .sa-avatar__status))::before { content: none; }
+
+/* ---- Chấm online dùng độc lập (primitive-avatar-online-indicator) ----
+   Kích thước node = phần tô (6 / 8 / 10 / 12 / 14 / 16px); viền trắng là stroke OUTSIDE nên vẽ bằng box-shadow
+   để kích thước bố cục giữ đúng số đo Figma (md: node 10px, xuất ảnh 14px). */
+.sa-avatar-indicator {
+  --sa-avatar-indicator-size: 10px;
+  --sa-avatar-indicator-ring: 2px;
+  position: relative;
+  display: inline-block;
+  flex: none;
+  box-sizing: border-box;
+  width: var(--sa-avatar-indicator-size);
+  height: var(--sa-avatar-indicator-size);
+  border-radius: var(--sa-radius-full, 999px);
+  background: var(--sa-avatar-status-online);
+  box-shadow: 0 0 0 var(--sa-avatar-indicator-ring) var(--sa-avatar-separator);
+  vertical-align: middle;
+}
+.sa-avatar-indicator--xs  { --sa-avatar-indicator-size: 6px;  --sa-avatar-indicator-ring: 1px; }
+.sa-avatar-indicator--sm  { --sa-avatar-indicator-size: 8px;  --sa-avatar-indicator-ring: 1px; }
+.sa-avatar-indicator--md  { --sa-avatar-indicator-size: 10px; --sa-avatar-indicator-ring: 2px; }
+.sa-avatar-indicator--lg  { --sa-avatar-indicator-size: 12px; --sa-avatar-indicator-ring: 2px; }
+.sa-avatar-indicator--xl  { --sa-avatar-indicator-size: 14px; --sa-avatar-indicator-ring: 2px; }
+.sa-avatar-indicator--2xl { --sa-avatar-indicator-size: 16px; --sa-avatar-indicator-ring: 2px; }
+.sa-avatar-indicator--offline { background: var(--sa-avatar-status-offline); }
+
+/* ---- Avatar group (_avatar-group) ---- */
+.sa-avatar-group {
+  --sa-avatar-group-overlap: 4px;
+  --sa-avatar-group-ring: 1px;
+  display: inline-flex;
+  align-items: center;
+}
+.sa-avatar-group--sm { --sa-avatar-size: 24px; --sa-avatar-font-size: 12px; --sa-avatar-photo-contrast: 0.5px; --sa-avatar-group-overlap: 4px;  --sa-avatar-group-ring: 1px; }
+.sa-avatar-group--md { --sa-avatar-size: 32px; --sa-avatar-font-size: 16px; --sa-avatar-photo-contrast: 0.5px; --sa-avatar-group-overlap: 6px;  --sa-avatar-group-ring: 1.5px; }
+.sa-avatar-group--lg { --sa-avatar-size: 40px; --sa-avatar-font-size: 18px; --sa-avatar-group-overlap: 12px; --sa-avatar-group-ring: 1.7px; }
+.sa-avatar-group--xl { --sa-avatar-size: 48px; --sa-avatar-font-size: 20px; --sa-avatar-group-overlap: 16px; --sa-avatar-group-ring: 2px; }
+
+.sa-avatar-group > .sa-avatar + .sa-avatar { margin-inline-start: calc(-1 * var(--sa-avatar-group-overlap)); }
+/* Viền trắng ngăn cách nằm NGOÀI avatar (1 / 1.5 / 1.7 / 2px): ảnh giữ nguyên 24 / 32 / 40 / 48px */
+.sa-avatar--bordered { box-shadow: 0 0 0 var(--sa-avatar-group-ring, 1px) var(--sa-avatar-separator); }

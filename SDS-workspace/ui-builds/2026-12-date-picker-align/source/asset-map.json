@@ -1,0 +1,50 @@
+[
+  {
+    "id": "5325-161312",
+    "file": "assets/5325-161312.svg",
+    "sha256": "d15bd8d9e083954a16a97b57df3eea4d19e890f11070678c6a68de56993ef739",
+    "bytes": 3555,
+    "root": "<svg preserveAspectRatio=\"none\" overflow=\"visible\" style=\"display: block;\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">",
+    "matchesPreviousAssets": [
+      "assets/a2d98ced-c291-40c9-81c5-20f4ab865bca.svg",
+      "assets/d6a5ba7b-ce4d-4248-9752-d5ba9045edd0.svg",
+      "assets/b8678f4a-fec3-49a9-b0db-eb8d054c9d4a.svg",
+      "assets/4518fdef-25b6-40ef-afd9-63a3aec6368e.svg",
+      "assets/026c8f42-7960-43e9-aa3b-66115d36956d.svg",
+      "assets/af422c5c-f5d0-4ca7-8114-349cd8ea70b8.svg",
+      "assets/79c78c1c-cf0b-43c3-adb3-2cb1cd90d3c1.svg",
+      "assets/1f4ecfc7-126e-497a-b7bd-bf0f24f43c26.svg",
+      "assets/0538d859-8ca3-46be-9f0a-74b305ed9964.svg",
+      "assets/5fa26ec3-80f9-4227-bbc7-bf61ec6c9cde.svg"
+    ]
+  },
+  {
+    "id": "5325-161311",
+    "file": "assets/5325-161311.svg",
+    "sha256": "d15bd8d9e083954a16a97b57df3eea4d19e890f11070678c6a68de56993ef739",
+    "bytes": 3555,
+    "root": "<svg preserveAspectRatio=\"none\" overflow=\"visible\" style=\"display: block;\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">",
+    "matchesPreviousAssets": [
+      "assets/a2d98ced-c291-40c9-81c5-20f4ab865bca.svg",
+      "assets/d6a5ba7b-ce4d-4248-9752-d5ba9045edd0.svg",
+      "assets/b8678f4a-fec3-49a9-b0db-eb8d054c9d4a.svg",
+      "assets/4518fdef-25b6-40ef-afd9-63a3aec6368e.svg",
+      "assets/026c8f42-7960-43e9-aa3b-66115d36956d.svg",
+      "assets/af422c5c-f5d0-4ca7-8114-349cd8ea70b8.svg",
+      "assets/79c78c1c-cf0b-43c3-adb3-2cb1cd90d3c1.svg",
+      "assets/1f4ecfc7-126e-497a-b7bd-bf0f24f43c26.svg",
+      "assets/0538d859-8ca3-46be-9f0a-74b305ed9964.svg",
+      "assets/5fa26ec3-80f9-4227-bbc7-bf61ec6c9cde.svg"
+    ]
+  },
+  {
+    "id": "5325-161310",
+    "file": "assets/5325-161310.svg",
+    "sha256": "dea627aae3b72cb23d164d0894428b3c3faadda66299fe4cc6da5cd9a2188e1f",
+    "bytes": 3555,
+    "root": "<svg preserveAspectRatio=\"none\" overflow=\"visible\" style=\"display: block;\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">",
+    "matchesPreviousAssets": [
+      "assets/cbd31ac5-1977-464d-89af-e69b94ec2bb1.svg"
+    ]
+  }
+]

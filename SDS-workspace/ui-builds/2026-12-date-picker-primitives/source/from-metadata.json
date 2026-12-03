@@ -1,0 +1,15 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "<symbol id=\"1537:6859\" name=\"Type=From date, Months=false, Select=true\" x=\"20\" y=\"64\" width=\"40\" height=\"40\">\n  <rounded-rectangle id=\"1537:6847\" name=\"bg\" x=\"20\" y=\"0\" width=\"20\" height=\"40\" />\n  <frame id=\"1537:6848\" name=\"Date\" x=\"0\" y=\"0\" width=\"40\" height=\"40\">\n    <text id=\"1537:6849\" name=\"date\" x=\"11\" y=\"11.5\" width=\"18\" height=\"17\" />\n  </frame>\n</symbol>"
+    },
+    {
+      "type": "text",
+      "text": "IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design."
+    }
+  ],
+  "_meta": {
+    "mcpRequestId": "86f8e5ed-a243-48ef-86d7-024ee9db49a9"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "kind": "variables",
   "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
-  "readDate": "2026-11-02",
+  "readDate": "2026-12-03",
   "collection": "Viewport Mobile Tablet",
   "collectionId": "VariableCollectionId:2446:193",
   "modes": [
@@ -20,6 +20,10 @@
     {
       "id": "2446:2",
       "name": "1024-Tablet"
+    },
+    {
+      "id": "16438:0",
+      "name": "375-Mobile"
     }
   ],
   "count": 3,
@@ -37,13 +41,15 @@
         "390-Mobile": 390,
         "428-Mobile": 428,
         "843-Tablet": 843,
-        "1024-Tablet": 1024
+        "1024-Tablet": 1024,
+        "375-Mobile": 375
       },
       "resolvedValues": {
         "390-Mobile": 390,
         "428-Mobile": 428,
         "843-Tablet": 843,
-        "1024-Tablet": 1024
+        "1024-Tablet": 1024,
+        "375-Mobile": 375
       }
     },
     {
@@ -59,13 +65,15 @@
         "390-Mobile": false,
         "428-Mobile": false,
         "843-Tablet": false,
-        "1024-Tablet": true
+        "1024-Tablet": true,
+        "375-Mobile": false
       },
       "resolvedValues": {
         "390-Mobile": false,
         "428-Mobile": false,
         "843-Tablet": false,
-        "1024-Tablet": true
+        "1024-Tablet": true,
+        "375-Mobile": false
       }
     },
     {
@@ -81,15 +89,17 @@
         "390-Mobile": false,
         "428-Mobile": false,
         "843-Tablet": false,
-        "1024-Tablet": false
+        "1024-Tablet": false,
+        "375-Mobile": false
       },
       "resolvedValues": {
         "390-Mobile": false,
         "428-Mobile": false,
         "843-Tablet": false,
-        "1024-Tablet": false
+        "1024-Tablet": false,
+        "375-Mobile": false
       }
     }
   ],
-  "patched": "Đồng bộ 16/11/2026: (1) gộp color/gray + color/secondary dark thành color/neutral; (2) người dùng xóa 30 primitive color/secondary light, color/red dark, color/orange trong Figma. Đã đọc lại Figma: số variable theo collection, 22 primitive xám, 140 tham chiếu xám và 3 alias treo. Phần còn lại giữ bản chụp 14/11/2026."
+  "patched": "Đọc lại toàn bộ collection từ Figma ngày 03/12/2026 (thêm mode 375-Mobile)."
 }

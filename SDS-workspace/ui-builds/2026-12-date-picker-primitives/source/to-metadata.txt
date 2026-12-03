@@ -1,0 +1,11 @@
+Currently selected nodes:
+- 1537:6857: Type=To date, Months=false, Select=true
+
+
+<symbol id="1537:6857" name="Type=To date, Months=false, Select=true" x="208" y="64" width="40" height="40">
+  <rounded-rectangle id="1537:6853" name="bg" x="0" y="0" width="20" height="40" />
+  <frame id="1537:6854" name="Date" x="0" y="0" width="40" height="40">
+    <text id="1537:6855" name="date" x="11" y="11.5" width="18" height="17" />
+  </frame>
+</symbol>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.

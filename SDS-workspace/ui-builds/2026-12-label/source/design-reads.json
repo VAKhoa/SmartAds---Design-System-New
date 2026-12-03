@@ -1,0 +1,77 @@
+{
+  "readDate": "2026-12-03",
+  "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+  "root": "5991:56758",
+  "account": "info@smartads.tech (whoami 03/12/2026)",
+  "tool": "Figma MCP connector, chỉ đọc: whoami, get_metadata, get_design_context, get_screenshot. Không gọi use_figma, không ghi Figma.",
+  "callCount": { "whoami": 1, "get_metadata": 3, "get_design_context": 10, "get_screenshot": 3, "total": 17 },
+  "note": "get_design_context trên node của từng bộ trả mã React điều kiện cho TẤT CẢ variant (giống alert-plain-inline của Alert) + ảnh bộ (source/screenshots/). Giá trị dưới đây đã chuyển từ mã đó thành số đo. Tên variable giữ như Figma; MCP viết 'fs-base-1' và 'secondary-black-(main)'. 'literal' = không bind variable. Tên boolean là tên camelCase do MCP sinh; tên gốc trong Figma [UNVERIFIED].",
+  "notes": {
+    "5996:100414": { "set": "primitive-label", "supportingText": "Một phương pháp đơn giản để hiển thị văn bản quan trọng, được bổ sung thêm nhiều yếu tố đi kèm khác nhau." },
+    "5996:100415": { "set": "_content-label", "supportingText": "Một cách hiệu quả để hiển thị văn bản và mô tả, kèm theo tùy chọn thêm biểu tượng, ảnh đại diện và nhiều hơn nữa." },
+    "6011:112743": { "set": "_count-character", "supportingText": "Hiển thị số lượng kí tự được điền vào ô nhập liệu" },
+    "5999:136496": { "set": "_hint-text", "supportingText": "Văn bản hỗ trợ và được định vị bên dưới các thành phần khác nhau, chẳng hạn như ô nhập văn bản và menu thả xuống." },
+    "5999:137807": { "set": "_password-strength", "supportingText": "Thành phần hiển thị mức độ bảo mật của mật khẩu, nằm bên dưới ô nhập mật khẩu." },
+    "frameName": "Khung tiêu đề của mỗi Note tên 'icon/componet' (sai chính tả, xem designer-feedback)."
+  },
+  "componentDescriptions": {
+    "Badge": "hiển thị nhãn tĩnh → không (hoặc rất hạn chế) tương tác.",
+    "_tooltips": "Tooltip: chỉ văn bản thuần, vi bản rất ngắn, hiện khi hover hoặc focus. Popover: nội dung phong phú, hiện khi click.",
+    "_generic-avatar Text Green lg/sm/xs": "Profile avatar"
+  },
+  "reads": {
+    "5990:62069": {
+      "set": "primitive-label",
+      "layout": "root flex gap spacing/sm 8, items-center; Container flex gap spacing/xs 4 (Content + Badge); Content flex gap 1px literal, line-height 1.2, nowrap",
+      "text": "'Label' text/secondary-black (main) #1f1f1f; weight theo Weigh (700/600/500/400)",
+      "fontSize": "xl: chữ 20 (fs-base 1), '*' và '(Option)' 18 (fs-xxl) · lg 18 (fs-xxl) · md 16 (fs-xs) · sm 14 (fs-2xl) · xs: chữ và '(Option)' 13 (fs-xl), '*' 14 (fs-2xl)",
+      "required": "'*' text/danger #e33e32; Bold ở xl, lg (mọi Weigh) và md/sm/xs khi Bold/Semi; Regular ở md/sm/xs khi Medium/Regular",
+      "sublabel": "'(Option)' Regular text/gray-on-surface #7b7d80",
+      "badge": "instance Badge 'Beta': md/sm/xs px spacing/xs-plus 6, py spacing/xxs 2, chữ 10 (fs-sm, style Brand/Tini/Regular); lg/xl px spacing/sm 8, py spacing/xs 4, chữ 12 (fs-lg); bg surface/success-muted #ecffea, chữ text/success #229a16, radius/full",
+      "info": "instance _tooltips (Type Only icon) → icon-info 16, hình 14 × 14.001 #9ea1a5",
+      "boolean": "information, required, sublabel, tag (mặc định true)"
+    },
+    "5991:56782": {
+      "set": "_content-label",
+      "rootColumn": "label Default/Title & Badge/Sub & Badge: cột gap spacing/xxs 2, w300, justify-center",
+      "rootRow": "label Avatar Default/Avatar image: hàng gap spacing/sm 8, items-center, py spacing/none 0, w276",
+      "title": "instance primitive-label md Bold: 'Title here' 16 Bold + '*' + '(Option)' + Badge 'Beta' (pill nhỏ) + icon thông tin",
+      "description": "'Insert description right here.' 14 Regular text/gray-on-surface",
+      "dot": "Dot=true: subtitle hàng gap 6 literal; Dot 6×6, ảnh SVG 10×10 (chấm #E33E32 r3 + viền mờ 10%) tràn inset -33.33%",
+      "titleBadge": "Title & Badge: hàng tiêu đề gap 8 literal: primitive-label + Badge 'Campaign' (px 8, py 4, radius/sm-plus 6, chữ 12, bg surface/warning-muted #fff7e8, chữ text/warning #faad14); boolean badge",
+      "subBadge": "Sub & Badge: subtitle min-h 22 literal; container-badge gap spacing/xs 4: 'Transaction' (surface/success-muted + text/success, mặc định bật), 'System' (surface/danger-muted + text/danger), 'Campaign', 'Creative' (warning) — boolean badgeTransaction/badgeSystem/badgeCampaign/badgeCreative",
+      "avatarLg": "Avatar Default: _generic-avatar Text Green lg 48 (chữ 'AJ' 20 Bold text/primary-green); Avatar image: primitive-avatar lg Enable Online=false 48; tên 'Alice Johnson' Medium 16 + Badge 'Beta' (pill nhỏ); email 14 Regular gray",
+      "avatarMd": "avatar sm 32 (Generic chữ 16); tên SemiBold 14; email 12 (fs-lg)",
+      "switchAccount": "Size md: khung 32, avatar xs 24 ở giữa + 'Union' 31×31 (vòng hai mũi tên #9EA1A5) ở giữa",
+      "boolean": "title, subtitle, badge, badgeTransaction, badgeSystem, badgeCampaign, badgeCreative, dot"
+    },
+    "6011:112726": {
+      "set": "_count-character",
+      "layout": "hàng gap spacing/hairline 1, items-center; cỡ chữ lg 14 (fs-2xl) · md 13 (fs-xl) · sm 12 (fs-lg); line-height 1.2 (style)",
+      "text": "'0' SemiBold màu theo Color: Green text/success #229a16 · Yellow text/warning #faad14 · Red text/danger #e33e32 · Black text/secondary-black (main) #1f1f1f; '/' và '65' SemiBold text/gray #9ea1a5; 'Characters' Regular text/gray",
+      "textNodes": "get_metadata variant lg (6011:112725): '0' w9 · '/' w6 (x10) · '65' w19 (x17) · 'Characters' w72 (x37) — không có khoảng trắng đầu 'Characters'",
+      "boolean": "helpText (mặc định true)"
+    },
+    "5999:137736": {
+      "set": "_hint-text",
+      "layout": "hàng gap spacing/xs 4, items-start; Suggest=true items-center; w323 (Brand/Sucess không Suggest: lg 320, md 318)",
+      "lg": "chữ 14 (fs-2xl) Regular; icon 16 trong container-icon pt spacing/hairline 1",
+      "md": "chữ 12 (fs-lg) Regular; icon 14 đặt thẳng",
+      "color": "Default text/gray-on-surface #7b7d80 · Error text/danger · Warning text/warning · Brand text/primary-green #048845 · Sucess text/success · Disable text/disable #cbcfd3",
+      "icons": "Default: icon-info (khung 16/14, hình 14/12 #9ea1a5); Error/Brand/Sucess/Disable: icon_info màu; Warning: icon_alert (lg) / icon_info (md); Suggest: hashtag 16/14 màu theo state",
+      "suggest": "'Suggest:' Regular gray (Disable: text/disable); giá trị 'Native Ads, Display Ads, Brand Video' lg Medium / md Regular, màu: Default text/success, Error danger, Warning warning, Brand primary-green, Disable disable. Không có Suggest=true cho Sucess.",
+      "boolean": "iconLeading (mặc định true)"
+    },
+    "6002:108383": {
+      "set": "_password-strength",
+      "layout": "cột gap spacing/md 12, pt spacing/xs-plus 6, w480; _level-content cột gap 8 literal; Level hàng gap 8 literal: 3 vạch h4 radius 1.2 literal",
+      "bars": "mặc định component/icon/common/primary-disable #cbcfd3; Weak + Error>0: vạch 1 component/icon/common/danger; Moderate: vạch 1-2 component/icon/common/warning; Strong: 3 vạch component/icon/common/success",
+      "title": "14 literal (font Public Sans Regular, không bind variable) text/gray-on-surface: Weak E0 'Must contain at least' · Weak E>0 'Weak password. Must contain at least' · Moderate E0 'Moderate password. Must contain at least' · Strong 'Strong password. Your password is secure.' · Moderate E2 Confirm 'Weak password. Must contain at least'",
+      "list": "cột gap spacing/sm 8; mục hàng gap spacing/sm 8: icon 20 + chữ 14 literal",
+      "items": "Password can't be blank · Minimum 12 characters · At least one number & special character (nowrap) · At least one lowercase & uppercase letter · Password must match",
+      "itemColors": "chưa xét text/gray #9ea1a5 · đạt text/success · lỗi text/danger",
+      "perVariant": "Weak E0: 5 xám/icon xám · E1: 1 đỏ + 4 xám · E2: 2 đỏ + 3 xám · E3: 3 đỏ + 2 xám · E5: 5 đỏ (2 cuối icon 'Group') · Moderate E0: 3 xanh + 2 chữ xám ICON XANH · Strong E0 Confirm: 5 xanh · Moderate E2 Confirm: 3 chữ xanh ICON XÁM + 2 đỏ (icon 'Group')",
+      "rules": "Figma không có quy tắc tính level/Error/Confirm ngoài 5 dòng chữ trên"
+    }
+  }
+}

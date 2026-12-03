@@ -197,7 +197,7 @@ export function createAlertModel(source, inventory, verification, slot) {
     guidelineCaptions: { do: 'Ví dụ minh họa · một thông báo cho một sự kiện, tiêu đề nói rõ', dont: 'Ví dụ minh họa · xếp ba mức độ khác nhau cho cùng một vấn đề' },
     previewHeight: 240,
     exampleCopies: ['css', 'js'],
-    playgroundStatus: 'Preview và mã dùng chung markup; toast chạy thật (tự đóng, tạm dừng khi rê chuột hoặc focus, Esc để đóng) và nút đóng ẩn khối; bấm biểu tượng làm mới cạnh nút Sao chép để phát lại. State tĩnh xem ở Biến thể. Mã nạp asset từ /alert/assets/ và font từ /fonts/public-sans/; đổi đường dẫn theo nơi đặt file. Nút hành động là component Button nên mã CSS kèm CSS Button.',
+    playgroundStatus: 'Preview và mã dùng chung markup; toast chạy thật (tự đóng, tạm dừng khi rê chuột hoặc focus, Esc để đóng) và nút đóng ẩn khối; bấm biểu tượng làm mới ở đầu box để phát lại. State tĩnh xem ở Biến thể. Mã nạp asset từ /alert/assets/ và font từ /fonts/public-sans/; đổi đường dẫn theo nơi đặt file. Nút hành động là component Button nên mã CSS kèm CSS Button.',
     exampleStatus: 'Sao chép đủ HTML, CSS và JavaScript. Asset ở /alert/assets/, font ở /fonts/public-sans/. JavaScript cần cho toast và nút đóng: gọi initAlerts(document).',
     controlsCaption: 'Chỉ có tổ hợp nguồn. Biến thể thiếu nguồn style hiện ghi chú [UNVERIFIED]. Mẫu đang xem không xác lập default sản phẩm.',
   };

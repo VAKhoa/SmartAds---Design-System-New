@@ -1,0 +1,22 @@
+[
+  {
+    "name": "HTML primitivecopy",
+    "ok": true
+  },
+  {
+    "name": "CSS primitivecopy",
+    "ok": true
+  },
+  {
+    "name": "JavaScript primitivecopy",
+    "ok": true
+  },
+  {
+    "name": "standalone40circle",
+    "ok": true,
+    "data": {
+      "w": "40px",
+      "h": "40px"
+    }
+  }
+]

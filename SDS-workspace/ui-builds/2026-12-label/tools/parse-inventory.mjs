@@ -1,0 +1,26 @@
+// Đọc metadata XML (nguyên văn từ Figma MCP get_metadata, 03/12/2026) → source/inventory.json. Chỉ đọc file cục bộ.
+import fs from 'node:fs'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
+const here=path.dirname(fileURLToPath(import.meta.url)); const src=path.join(here,'../source');
+const dec=s=>s.replace(/&amp;/g,'&').replace(/&quot;/g,'"');
+const xml=fs.readFileSync(path.join(src,'figma/metadata-5991-56758.xml'),'utf8');
+const sets=[]; let cur=null;
+for(const line of xml.split('\n')){
+  const f=line.match(/^\s{2}<frame id="([^"]+)" name="([^"]+)"/);
+  if(f){cur={setId:f[1],setName:dec(f[2]),variants:[]};sets.push(cur);continue;}
+  const s=line.match(/<symbol id="([^"]+)" name="([^"]+)" x="[^"]+" y="[^"]+" width="([^"]+)" height="([^"]+)"/);
+  if(s&&cur){const props=Object.fromEntries(dec(s[2]).split(', ').map(kv=>kv.split('=')));cur.variants.push({id:s[1],name:dec(s[2]),props,w:+s[3],h:+s[4]});}
+}
+const out={readDate:'2026-12-03',fileKey:'cRZ5kIi4kD6j9lh1dbh5mh',root:'5991:56758',account:'info@smartads.tech',method:'get_metadata (MCP Figma, chỉ đọc) trên frame Body; set = frame cấp 1 có symbol (frame "Note" không có symbol được bỏ qua)',note:'Loại node COMPONENT_SET suy từ tên property=value của symbol con [UNVERIFIED loại node]. Boolean property (information, required, sublabel, tag, title, subtitle, badge…, helpText, iconLeading) đọc từ props React do get_design_context sinh (tên camelCase của MCP, tên Figma gốc [UNVERIFIED]); không có trong metadata.',sets:[]};
+let total=0;
+for(const s of sets.filter(s=>s.variants.length)){
+  const keys=[...new Set(s.variants.flatMap(v=>Object.keys(v.props)))];
+  const values=Object.fromEntries(keys.map(k=>[k,[...new Set(s.variants.map(v=>v.props[k]))]]));
+  const cartesian=keys.reduce((a,k)=>a*values[k].length,1);
+  const sizes=[...new Set(s.variants.map(v=>v.w+'x'+v.h))];
+  total+=s.variants.length;
+  out.sets.push({setId:s.setId,setName:s.setName,internal:s.setName.startsWith('_'),count:s.variants.length,properties:values,cartesianIfFull:cartesian,actualCombos:s.variants.length,sizes,variants:s.variants});
+}
+out.totalVariants=total; out.setCount=out.sets.length;
+fs.writeFileSync(path.join(src,'inventory.json'),JSON.stringify(out,null,1)+'\n');
+for(const s of out.sets)console.log(`${s.setName} | n=${s.count} (cartesian ${s.cartesianIfFull}) | ${Object.entries(s.properties).map(([k,v])=>k+':'+v.join('/')).join(' ; ')}`);
+console.log('TOTAL sets',out.setCount,'variants',total);

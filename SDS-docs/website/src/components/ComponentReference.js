@@ -46,12 +46,13 @@ export default function ComponentReference({ kind, id, suppliedSource }) {
   // prepare.mjs appends an accessible anchor inside each heading. Preserve it
   // when recognizing the authored Do / Don't blocks.
   html = html.replace(/(<h3[^>]*>Do(?:<a\b[^>]*>[\s\S]*?<\/a>)?<\/h3>)([\s\S]*?)(<h3[^>]*>Don(?:&#39;|’|')t(?:<a\b[^>]*>[\s\S]*?<\/a>)?<\/h3>)([\s\S]*?)(?=<h[23]|$)/g, (_, doHeading, doBody, dontHeading, dontBody) => `<div class="sa-guideline-grid"><div class="sa-guideline sa-guideline-do">${doHeading}${guidelineSpecimen(model, true)}${doBody}</div><div class="sa-guideline sa-guideline-dont">${dontHeading}${guidelineSpecimen(model, false)}${dontBody}</div></div>`);
-  const parts = html.split(/<!-- (sds-playground|sds-variants|sds-examples) -->/);
+  const parts = html.split(kind === 'date-picker' ? /<!-- (sds-playground|sds-variants|sds-examples|sds-date-picker-panels|sds-date-picker-cells) -->/ : /<!-- (sds-playground|sds-variants|sds-examples) -->/);
   for (const marker of ['sds-playground', 'sds-variants', 'sds-examples']) if (!parts.includes(marker)) throw new Error(`Missing ${marker}: ${id}`);
+  if (kind === 'date-picker') for (const marker of ['sds-date-picker-panels', 'sds-date-picker-cells']) if (!parts.includes(marker)) throw new Error(`Missing ${marker}: ${id}`);
   const searchIndex = documents.map(({ id, title, href, description, searchText, icon }) => ({ id, title, href, description, searchText, icon }));
   return <DocsShell document={document} searchIndex={searchIndex}>
     <div className={`sa-component-page sa-component-${kind}`}>
-      {parts.map((part, index) => part === 'sds-playground' ? <ComponentPlayground key={part} kind={kind} source={source} title={document.title}/> : part === 'sds-variants' ? <ComponentMatrix key={part} kind={kind} source={source} title={document.title}/> : part === 'sds-examples' ? <ComponentExamples key={part} kind={kind} source={source} title={document.title}/> : prose(part, index))}
+      {parts.map((part, index) => part === 'sds-playground' ? <ComponentPlayground key={part} kind={kind} source={source} title={document.title}/> : part === 'sds-variants' ? <ComponentMatrix key={part} kind={kind} source={source} title={document.title} scopeSet={kind === 'date-picker' ? '_date-picker' : undefined}/> : part === 'sds-date-picker-panels' ? <ComponentMatrix key={part} kind={kind} source={source} title="Primitive — panel lịch" scopeSet="primitive-data-picker" regionId="date-picker-panels-matrix"/> : part === 'sds-date-picker-cells' ? <ComponentMatrix key={part} kind={kind} source={source} title="Primitive — calendar cell" scopeSet="primitive-calendar-cell" regionId="date-picker-cells-matrix"/> : part === 'sds-examples' ? <ComponentExamples key={part} kind={kind} source={source} title={document.title}/> : prose(part, index))}
       {sourceEvidence.trim() && <details className="sa-component-provenance"><summary>Chi tiết nguồn & triển khai</summary>{prose(sourceEvidence, 'source')}</details>}
     </div>
   </DocsShell>;

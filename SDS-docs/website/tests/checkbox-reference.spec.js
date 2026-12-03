@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { createHash } from 'node:crypto';
-import { component, copied, fenced } from './component-test-utils.js';
+import { component, copied, fenced, shown } from './component-test-utils.js';
 const md5 = text => createHash('md5').update(`${text}\n`, 'utf8').digest('hex');
 const MD5 = { html: 'ed86ccac80690c3ff75e768e43d55b1c', css: '4ebfc830de8ec217b29340d40dd321e7', js: 'f4c273d78e22868e42cad920f7353612' };
 test('Checkbox matrix preserves all 160 variants, label geometry and source states', async ({ page }) => {
@@ -23,10 +23,12 @@ test('Checkbox fenced source stays bytewise and copy retains CSS/JS/SVG with blo
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
   for (const lang of ['html', 'css', 'js']) expect(md5(await fenced('checkbox', lang)), lang).toBe(MD5[lang]);
   const { viewer } = await component(page, 'checkbox');
-  expect(md5(await copied(page, viewer, 'CSS'))).toBe(MD5.css);
-  expect(md5(await copied(page, viewer, 'JavaScript'))).toBe(MD5.js);
+  // "Copy code" gives the formatted code the tab shows; the fenced source above stays bytewise.
+  expect(await copied(page, viewer, 'CSS')).toBe(shown(await fenced('checkbox', 'css'), 'css', 'checkbox'));
+  expect(await copied(page, viewer, 'JavaScript')).toBe(shown(await fenced('checkbox', 'js'), 'js', 'checkbox'));
   const html = await copied(page, viewer, 'HTML');
-  expect(html).toContain((await fenced('checkbox', 'html')).match(/<svg class="sa-checkbox__check"[^>]*>[\s\S]*?<\/svg>/)[0]);
+  const flat = text => text.replace(/\s+/g, '');
+  expect(flat(html)).toContain(flat((await fenced('checkbox', 'html')).match(/<svg class="sa-checkbox__check"[^>]*>[\s\S]*?<\/svg>/)[0]));
   expect(html).not.toContain('data-sa-preview');
   const doc = await viewer.locator('iframe').getAttribute('srcdoc');
   expect(doc).toContain("script-src 'none'");
@@ -44,7 +46,7 @@ test('Checkbox example toggles natively and shared tabs/controls remain keyboard
   await expect(boxes.first()).toBeChecked();
   await page.keyboard.press('Space');
   await expect(boxes.first()).not.toBeChecked();
-  await viewer.getByRole('tab', { name: 'Preview', exact: true }).focus();
+  await viewer.getByRole('tab', { name: 'HTML', exact: true }).focus();
   await page.keyboard.press('End');
   await expect(viewer.getByRole('tab', { name: 'JavaScript', exact: true })).toBeFocused();
   await viewer.getByRole('combobox', { name: 'Bộ component', exact: true }).selectOption('primitive-checkbox');

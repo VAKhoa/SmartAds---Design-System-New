@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { component, copied, fenced } from './component-test-utils.js';
+import { component, copied, fenced, shown } from './component-test-utils.js';
 
 const sizes = [14, 16, 20, 24, 32, 40, 48, 56, 64];
 test('Avatar matrix preserves 130 source combinations, photos, sizes, rings and groups', async ({ page }) => {
@@ -29,12 +29,12 @@ test('Avatar controls and keyboard tabs copy original vanilla CSS/JS and verifie
   const html = await copied(page, viewer, 'HTML');
   expect(html).toContain('<symbol id="sa-avatar-verified"');
   expect(html).toContain('<use href="#sa-avatar-verified"/>');
-  expect(await copied(page, viewer, 'CSS')).toBe(await fenced('avatar', 'css'));
-  expect(await copied(page, viewer, 'JavaScript')).toBe(await fenced('avatar', 'js'));
-  await viewer.getByRole('tab', { name: 'Preview', exact: true }).focus();
+  expect(await copied(page, viewer, 'CSS')).toBe(shown(await fenced('avatar', 'css'), 'css', 'avatar'));
+  expect(await copied(page, viewer, 'JavaScript')).toBe(shown(await fenced('avatar', 'js'), 'js', 'avatar'));
+  await viewer.getByRole('tab', { name: 'HTML', exact: true }).focus();
   await page.keyboard.press('ArrowRight');
-  await expect(viewer.getByRole('tab', { name: 'HTML', exact: true })).toBeFocused();
-  await expect(viewer.getByRole('tab', { name: 'HTML', exact: true })).toHaveAttribute('aria-selected', 'true');
+  await expect(viewer.getByRole('tab', { name: 'CSS', exact: true })).toBeFocused();
+  await expect(viewer.getByRole('tab', { name: 'CSS', exact: true })).toHaveAttribute('aria-selected', 'true');
   await set.focus();
   expect(await set.evaluate(node => getComputedStyle(node).outlineStyle)).not.toBe('none');
 });

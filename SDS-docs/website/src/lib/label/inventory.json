@@ -1,0 +1,952 @@
+{
+ "readDate": "2026-12-03",
+ "fileKey": "cRZ5kIi4kD6j9lh1dbh5mh",
+ "root": "5991:56758",
+ "account": "info@smartads.tech",
+ "method": "get_metadata (MCP Figma, chỉ đọc) trên frame Body; set = frame cấp 1 có symbol (frame \"Note\" không có symbol được bỏ qua)",
+ "note": "Loại node COMPONENT_SET suy từ tên property=value của symbol con [UNVERIFIED loại node]. Boolean property (information, required, sublabel, tag, title, subtitle, badge…, helpText, iconLeading) đọc từ props React do get_design_context sinh (tên camelCase của MCP, tên Figma gốc [UNVERIFIED]); không có trong metadata.",
+ "sets": [
+  {
+   "setId": "5990:62069",
+   "setName": "primitive-label",
+   "internal": false,
+   "count": 20,
+   "properties": {
+    "Size": [
+     "lg",
+     "xl",
+     "md",
+     "sm",
+     "xs"
+    ],
+    "Weigh": [
+     "Bold 700",
+     "Semi 600",
+     "Medium 500",
+     "Regular 400"
+    ]
+   },
+   "cartesianIfFull": 20,
+   "actualCombos": 20,
+   "sizes": [
+    "196x22",
+    "201x24",
+    "195x22",
+    "200x24",
+    "175x19",
+    "174x19",
+    "173x19",
+    "161x17",
+    "154x17",
+    "160x17",
+    "159x17",
+    "152x17"
+   ],
+   "variants": [
+    {
+     "id": "5990:62068",
+     "name": "Size=lg, Weigh=Bold 700",
+     "props": {
+      "Size": "lg",
+      "Weigh": "Bold 700"
+     },
+     "w": 196,
+     "h": 22
+    },
+    {
+     "id": "8455:42468",
+     "name": "Size=xl, Weigh=Bold 700",
+     "props": {
+      "Size": "xl",
+      "Weigh": "Bold 700"
+     },
+     "w": 201,
+     "h": 24
+    },
+    {
+     "id": "7385:200568",
+     "name": "Size=lg, Weigh=Semi 600",
+     "props": {
+      "Size": "lg",
+      "Weigh": "Semi 600"
+     },
+     "w": 196,
+     "h": 22
+    },
+    {
+     "id": "8455:42476",
+     "name": "Size=xl, Weigh=Semi 600",
+     "props": {
+      "Size": "xl",
+      "Weigh": "Semi 600"
+     },
+     "w": 201,
+     "h": 24
+    },
+    {
+     "id": "5992:123718",
+     "name": "Size=lg, Weigh=Medium 500",
+     "props": {
+      "Size": "lg",
+      "Weigh": "Medium 500"
+     },
+     "w": 195,
+     "h": 22
+    },
+    {
+     "id": "8455:42484",
+     "name": "Size=xl, Weigh=Medium 500",
+     "props": {
+      "Size": "xl",
+      "Weigh": "Medium 500"
+     },
+     "w": 200,
+     "h": 24
+    },
+    {
+     "id": "6183:94592",
+     "name": "Size=lg, Weigh=Regular 400",
+     "props": {
+      "Size": "lg",
+      "Weigh": "Regular 400"
+     },
+     "w": 195,
+     "h": 22
+    },
+    {
+     "id": "8455:42492",
+     "name": "Size=xl, Weigh=Regular 400",
+     "props": {
+      "Size": "xl",
+      "Weigh": "Regular 400"
+     },
+     "w": 200,
+     "h": 24
+    },
+    {
+     "id": "5990:62067",
+     "name": "Size=md, Weigh=Bold 700",
+     "props": {
+      "Size": "md",
+      "Weigh": "Bold 700"
+     },
+     "w": 175,
+     "h": 19
+    },
+    {
+     "id": "7385:200575",
+     "name": "Size=md, Weigh=Semi 600",
+     "props": {
+      "Size": "md",
+      "Weigh": "Semi 600"
+     },
+     "w": 174,
+     "h": 19
+    },
+    {
+     "id": "5992:123724",
+     "name": "Size=md, Weigh=Medium 500",
+     "props": {
+      "Size": "md",
+      "Weigh": "Medium 500"
+     },
+     "w": 173,
+     "h": 19
+    },
+    {
+     "id": "6183:94598",
+     "name": "Size=md, Weigh=Regular 400",
+     "props": {
+      "Size": "md",
+      "Weigh": "Regular 400"
+     },
+     "w": 173,
+     "h": 19
+    },
+    {
+     "id": "5990:62066",
+     "name": "Size=sm, Weigh=Bold 700",
+     "props": {
+      "Size": "sm",
+      "Weigh": "Bold 700"
+     },
+     "w": 161,
+     "h": 17
+    },
+    {
+     "id": "15723:261421",
+     "name": "Size=xs, Weigh=Bold 700",
+     "props": {
+      "Size": "xs",
+      "Weigh": "Bold 700"
+     },
+     "w": 154,
+     "h": 17
+    },
+    {
+     "id": "7385:200582",
+     "name": "Size=sm, Weigh=Semi 600",
+     "props": {
+      "Size": "sm",
+      "Weigh": "Semi 600"
+     },
+     "w": 160,
+     "h": 17
+    },
+    {
+     "id": "15723:261429",
+     "name": "Size=xs, Weigh=Semi 600",
+     "props": {
+      "Size": "xs",
+      "Weigh": "Semi 600"
+     },
+     "w": 154,
+     "h": 17
+    },
+    {
+     "id": "5992:123730",
+     "name": "Size=sm, Weigh=Medium 500",
+     "props": {
+      "Size": "sm",
+      "Weigh": "Medium 500"
+     },
+     "w": 159,
+     "h": 17
+    },
+    {
+     "id": "15723:261437",
+     "name": "Size=xs, Weigh=Medium 500",
+     "props": {
+      "Size": "xs",
+      "Weigh": "Medium 500"
+     },
+     "w": 152,
+     "h": 17
+    },
+    {
+     "id": "6183:94604",
+     "name": "Size=sm, Weigh=Regular 400",
+     "props": {
+      "Size": "sm",
+      "Weigh": "Regular 400"
+     },
+     "w": 159,
+     "h": 17
+    },
+    {
+     "id": "15723:261445",
+     "name": "Size=xs, Weigh=Regular 400",
+     "props": {
+      "Size": "xs",
+      "Weigh": "Regular 400"
+     },
+     "w": 152,
+     "h": 17
+    }
+   ]
+  },
+  {
+   "setId": "5991:56782",
+   "setName": "_content-label",
+   "internal": true,
+   "count": 10,
+   "properties": {
+    "Dot": [
+     "false",
+     "true"
+    ],
+    "label": [
+     "Default",
+     "Sub & Badge",
+     "Title & Badge",
+     "Avatar Default",
+     "Avatar image"
+    ],
+    "Size": [
+     "lg",
+     "md"
+    ],
+    "Switch Account": [
+     "false",
+     "true"
+    ]
+   },
+   "cartesianIfFull": 40,
+   "actualCombos": 10,
+   "sizes": [
+    "300x38",
+    "300x43",
+    "300x41",
+    "276x48",
+    "276x33"
+   ],
+   "variants": [
+    {
+     "id": "5991:56781",
+     "name": "Dot=false, label=Default, Size=lg, Switch Account=false",
+     "props": {
+      "Dot": "false",
+      "label": "Default",
+      "Size": "lg",
+      "Switch Account": "false"
+     },
+     "w": 300,
+     "h": 38
+    },
+    {
+     "id": "5998:120143",
+     "name": "Dot=true, label=Default, Size=lg, Switch Account=false",
+     "props": {
+      "Dot": "true",
+      "label": "Default",
+      "Size": "lg",
+      "Switch Account": "false"
+     },
+     "w": 300,
+     "h": 38
+    },
+    {
+     "id": "5999:133486",
+     "name": "Dot=true, label=Sub & Badge, Size=lg, Switch Account=false",
+     "props": {
+      "Dot": "true",
+      "label": "Sub & Badge",
+      "Size": "lg",
+      "Switch Account": "false"
+     },
+     "w": 300,
+     "h": 43
+    },
+    {
+     "id": "5999:133361",
+     "name": "Dot=true, label=Title & Badge, Size=lg, Switch Account=false",
+     "props": {
+      "Dot": "true",
+      "label": "Title & Badge",
+      "Size": "lg",
+      "Switch Account": "false"
+     },
+     "w": 300,
+     "h": 41
+    },
+    {
+     "id": "5993:125705",
+     "name": "Dot=false, label=Avatar Default, Size=lg, Switch Account=false",
+     "props": {
+      "Dot": "false",
+      "label": "Avatar Default",
+      "Size": "lg",
+      "Switch Account": "false"
+     },
+     "w": 276,
+     "h": 48
+    },
+    {
+     "id": "5994:90135",
+     "name": "Dot=false, label=Avatar Default, Size=md, Switch Account=false",
+     "props": {
+      "Dot": "false",
+      "label": "Avatar Default",
+      "Size": "md",
+      "Switch Account": "false"
+     },
+     "w": 276,
+     "h": 33
+    },
+    {
+     "id": "15263:198116",
+     "name": "Dot=false, label=Avatar Default, Size=md, Switch Account=true",
+     "props": {
+      "Dot": "false",
+      "label": "Avatar Default",
+      "Size": "md",
+      "Switch Account": "true"
+     },
+     "w": 276,
+     "h": 33
+    },
+    {
+     "id": "5994:8365",
+     "name": "Dot=false, label=Avatar image, Size=lg, Switch Account=false",
+     "props": {
+      "Dot": "false",
+      "label": "Avatar image",
+      "Size": "lg",
+      "Switch Account": "false"
+     },
+     "w": 276,
+     "h": 48
+    },
+    {
+     "id": "5994:90138",
+     "name": "Dot=false, label=Avatar image, Size=md, Switch Account=false",
+     "props": {
+      "Dot": "false",
+      "label": "Avatar image",
+      "Size": "md",
+      "Switch Account": "false"
+     },
+     "w": 276,
+     "h": 33
+    },
+    {
+     "id": "15263:198119",
+     "name": "Dot=false, label=Avatar image, Size=md, Switch Account=true",
+     "props": {
+      "Dot": "false",
+      "label": "Avatar image",
+      "Size": "md",
+      "Switch Account": "true"
+     },
+     "w": 276,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "setId": "6011:112726",
+   "setName": "_count-character",
+   "internal": true,
+   "count": 12,
+   "properties": {
+    "Color": [
+     "Green",
+     "Yellow",
+     "Red",
+     "Black"
+    ],
+    "Size": [
+     "lg",
+     "md",
+     "sm"
+    ]
+   },
+   "cartesianIfFull": 12,
+   "actualCombos": 12,
+   "sizes": [
+    "109x17",
+    "101x16",
+    "94x14"
+   ],
+   "variants": [
+    {
+     "id": "6011:112725",
+     "name": "Color=Green, Size=lg",
+     "props": {
+      "Color": "Green",
+      "Size": "lg"
+     },
+     "w": 109,
+     "h": 17
+    },
+    {
+     "id": "6011:112771",
+     "name": "Color=Green, Size=md",
+     "props": {
+      "Color": "Green",
+      "Size": "md"
+     },
+     "w": 101,
+     "h": 16
+    },
+    {
+     "id": "6011:112811",
+     "name": "Color=Green, Size=sm",
+     "props": {
+      "Color": "Green",
+      "Size": "sm"
+     },
+     "w": 94,
+     "h": 14
+    },
+    {
+     "id": "6011:112727",
+     "name": "Color=Yellow, Size=lg",
+     "props": {
+      "Color": "Yellow",
+      "Size": "lg"
+     },
+     "w": 109,
+     "h": 17
+    },
+    {
+     "id": "6011:112776",
+     "name": "Color=Yellow, Size=md",
+     "props": {
+      "Color": "Yellow",
+      "Size": "md"
+     },
+     "w": 101,
+     "h": 16
+    },
+    {
+     "id": "6011:112816",
+     "name": "Color=Yellow, Size=sm",
+     "props": {
+      "Color": "Yellow",
+      "Size": "sm"
+     },
+     "w": 94,
+     "h": 14
+    },
+    {
+     "id": "6011:112732",
+     "name": "Color=Red, Size=lg",
+     "props": {
+      "Color": "Red",
+      "Size": "lg"
+     },
+     "w": 109,
+     "h": 17
+    },
+    {
+     "id": "6011:112781",
+     "name": "Color=Red, Size=md",
+     "props": {
+      "Color": "Red",
+      "Size": "md"
+     },
+     "w": 101,
+     "h": 16
+    },
+    {
+     "id": "6011:112821",
+     "name": "Color=Red, Size=sm",
+     "props": {
+      "Color": "Red",
+      "Size": "sm"
+     },
+     "w": 94,
+     "h": 14
+    },
+    {
+     "id": "6011:112737",
+     "name": "Color=Black, Size=lg",
+     "props": {
+      "Color": "Black",
+      "Size": "lg"
+     },
+     "w": 109,
+     "h": 17
+    },
+    {
+     "id": "6011:112786",
+     "name": "Color=Black, Size=md",
+     "props": {
+      "Color": "Black",
+      "Size": "md"
+     },
+     "w": 101,
+     "h": 16
+    },
+    {
+     "id": "6011:112826",
+     "name": "Color=Black, Size=sm",
+     "props": {
+      "Color": "Black",
+      "Size": "sm"
+     },
+     "w": 94,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "setId": "5999:137736",
+   "setName": "_hint-text",
+   "internal": true,
+   "count": 22,
+   "properties": {
+    "State": [
+     "Default",
+     "Error",
+     "Warning",
+     "Brand",
+     "Sucess",
+     "Disable"
+    ],
+    "Suggest": [
+     "false",
+     "true"
+    ],
+    "Size": [
+     "lg",
+     "md"
+    ]
+   },
+   "cartesianIfFull": 24,
+   "actualCombos": 22,
+   "sizes": [
+    "323x17",
+    "323x14",
+    "320x17",
+    "318x14"
+   ],
+   "variants": [
+    {
+     "id": "5999:137735",
+     "name": "State=Default, Suggest=false, Size=lg",
+     "props": {
+      "State": "Default",
+      "Suggest": "false",
+      "Size": "lg"
+     },
+     "w": 323,
+     "h": 17
+    },
+    {
+     "id": "6287:113597",
+     "name": "State=Default, Suggest=false, Size=md",
+     "props": {
+      "State": "Default",
+      "Suggest": "false",
+      "Size": "md"
+     },
+     "w": 323,
+     "h": 14
+    },
+    {
+     "id": "5999:137737",
+     "name": "State=Error, Suggest=false, Size=lg",
+     "props": {
+      "State": "Error",
+      "Suggest": "false",
+      "Size": "lg"
+     },
+     "w": 323,
+     "h": 17
+    },
+    {
+     "id": "6287:113600",
+     "name": "State=Error, Suggest=false, Size=md",
+     "props": {
+      "State": "Error",
+      "Suggest": "false",
+      "Size": "md"
+     },
+     "w": 323,
+     "h": 14
+    },
+    {
+     "id": "5999:137783",
+     "name": "State=Warning, Suggest=false, Size=lg",
+     "props": {
+      "State": "Warning",
+      "Suggest": "false",
+      "Size": "lg"
+     },
+     "w": 323,
+     "h": 17
+    },
+    {
+     "id": "6287:113603",
+     "name": "State=Warning, Suggest=false, Size=md",
+     "props": {
+      "State": "Warning",
+      "Suggest": "false",
+      "Size": "md"
+     },
+     "w": 323,
+     "h": 14
+    },
+    {
+     "id": "5999:137795",
+     "name": "State=Brand, Suggest=false, Size=lg",
+     "props": {
+      "State": "Brand",
+      "Suggest": "false",
+      "Size": "lg"
+     },
+     "w": 320,
+     "h": 17
+    },
+    {
+     "id": "6287:113606",
+     "name": "State=Brand, Suggest=false, Size=md",
+     "props": {
+      "State": "Brand",
+      "Suggest": "false",
+      "Size": "md"
+     },
+     "w": 318,
+     "h": 14
+    },
+    {
+     "id": "6009:106321",
+     "name": "State=Sucess, Suggest=false, Size=lg",
+     "props": {
+      "State": "Sucess",
+      "Suggest": "false",
+      "Size": "lg"
+     },
+     "w": 320,
+     "h": 17
+    },
+    {
+     "id": "6287:113609",
+     "name": "State=Sucess, Suggest=false, Size=md",
+     "props": {
+      "State": "Sucess",
+      "Suggest": "false",
+      "Size": "md"
+     },
+     "w": 318,
+     "h": 14
+    },
+    {
+     "id": "5999:137744",
+     "name": "State=Disable, Suggest=false, Size=lg",
+     "props": {
+      "State": "Disable",
+      "Suggest": "false",
+      "Size": "lg"
+     },
+     "w": 323,
+     "h": 17
+    },
+    {
+     "id": "6287:113612",
+     "name": "State=Disable, Suggest=false, Size=md",
+     "props": {
+      "State": "Disable",
+      "Suggest": "false",
+      "Size": "md"
+     },
+     "w": 323,
+     "h": 14
+    },
+    {
+     "id": "5999:137752",
+     "name": "State=Default, Suggest=true, Size=lg",
+     "props": {
+      "State": "Default",
+      "Suggest": "true",
+      "Size": "lg"
+     },
+     "w": 323,
+     "h": 17
+    },
+    {
+     "id": "6287:113615",
+     "name": "State=Default, Suggest=true, Size=md",
+     "props": {
+      "State": "Default",
+      "Suggest": "true",
+      "Size": "md"
+     },
+     "w": 323,
+     "h": 14
+    },
+    {
+     "id": "5999:137773",
+     "name": "State=Error, Suggest=true, Size=lg",
+     "props": {
+      "State": "Error",
+      "Suggest": "true",
+      "Size": "lg"
+     },
+     "w": 323,
+     "h": 17
+    },
+    {
+     "id": "6287:113620",
+     "name": "State=Error, Suggest=true, Size=md",
+     "props": {
+      "State": "Error",
+      "Suggest": "true",
+      "Size": "md"
+     },
+     "w": 323,
+     "h": 14
+    },
+    {
+     "id": "5999:137790",
+     "name": "State=Warning, Suggest=true, Size=lg",
+     "props": {
+      "State": "Warning",
+      "Suggest": "true",
+      "Size": "lg"
+     },
+     "w": 323,
+     "h": 17
+    },
+    {
+     "id": "6287:113625",
+     "name": "State=Warning, Suggest=true, Size=md",
+     "props": {
+      "State": "Warning",
+      "Suggest": "true",
+      "Size": "md"
+     },
+     "w": 323,
+     "h": 14
+    },
+    {
+     "id": "5999:137802",
+     "name": "State=Brand, Suggest=true, Size=lg",
+     "props": {
+      "State": "Brand",
+      "Suggest": "true",
+      "Size": "lg"
+     },
+     "w": 323,
+     "h": 17
+    },
+    {
+     "id": "6287:113630",
+     "name": "State=Brand, Suggest=true, Size=md",
+     "props": {
+      "State": "Brand",
+      "Suggest": "true",
+      "Size": "md"
+     },
+     "w": 323,
+     "h": 14
+    },
+    {
+     "id": "5999:137778",
+     "name": "State=Disable, Suggest=true, Size=lg",
+     "props": {
+      "State": "Disable",
+      "Suggest": "true",
+      "Size": "lg"
+     },
+     "w": 323,
+     "h": 17
+    },
+    {
+     "id": "6287:113635",
+     "name": "State=Disable, Suggest=true, Size=md",
+     "props": {
+      "State": "Disable",
+      "Suggest": "true",
+      "Size": "md"
+     },
+     "w": 323,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "setId": "6002:108383",
+   "setName": "_password-strength",
+   "internal": true,
+   "count": 8,
+   "properties": {
+    "level": [
+     "Weak",
+     "Moderate",
+     "Strong"
+    ],
+    "Error": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "5"
+    ],
+    "Confirm": [
+     "false",
+     "true"
+    ]
+   },
+   "cartesianIfFull": 30,
+   "actualCombos": 8,
+   "sizes": [
+    "480x179"
+   ],
+   "variants": [
+    {
+     "id": "6002:108382",
+     "name": "level=Weak, Error=0, Confirm=false",
+     "props": {
+      "level": "Weak",
+      "Error": "0",
+      "Confirm": "false"
+     },
+     "w": 480,
+     "h": 179
+    },
+    {
+     "id": "6002:108384",
+     "name": "level=Weak, Error=1, Confirm=false",
+     "props": {
+      "level": "Weak",
+      "Error": "1",
+      "Confirm": "false"
+     },
+     "w": 480,
+     "h": 179
+    },
+    {
+     "id": "6004:7545",
+     "name": "level=Moderate, Error=0, Confirm=false",
+     "props": {
+      "level": "Moderate",
+      "Error": "0",
+      "Confirm": "false"
+     },
+     "w": 480,
+     "h": 179
+    },
+    {
+     "id": "6004:7746",
+     "name": "level=Strong, Error=0, Confirm=true",
+     "props": {
+      "level": "Strong",
+      "Error": "0",
+      "Confirm": "true"
+     },
+     "w": 480,
+     "h": 179
+    },
+    {
+     "id": "6003:7390",
+     "name": "level=Weak, Error=2, Confirm=false",
+     "props": {
+      "level": "Weak",
+      "Error": "2",
+      "Confirm": "false"
+     },
+     "w": 480,
+     "h": 179
+    },
+    {
+     "id": "6003:7429",
+     "name": "level=Weak, Error=3, Confirm=false",
+     "props": {
+      "level": "Weak",
+      "Error": "3",
+      "Confirm": "false"
+     },
+     "w": 480,
+     "h": 179
+    },
+    {
+     "id": "6003:7468",
+     "name": "level=Weak, Error=5, Confirm=false",
+     "props": {
+      "level": "Weak",
+      "Error": "5",
+      "Confirm": "false"
+     },
+     "w": 480,
+     "h": 179
+    },
+    {
+     "id": "6004:7916",
+     "name": "level=Moderate, Error=2, Confirm=true",
+     "props": {
+      "level": "Moderate",
+      "Error": "2",
+      "Confirm": "true"
+     },
+     "w": 480,
+     "h": 179
+    }
+   ]
+  }
+ ],
+ "totalVariants": 72,
+ "setCount": 5
+}

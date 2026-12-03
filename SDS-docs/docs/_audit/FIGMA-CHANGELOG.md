@@ -17,6 +17,8 @@ Họ màu gốc còn lại: `base` 3 · `primary` 10 · `neutral` 13 · `seconda
 
 Gate (tính lại bằng `node scripts/build-tokens.mjs`): **A 17 · B 219 · E 424**. Token không dùng: 309 (`UNUSED-TOKENS.md`).
 
+Cập nhật 03/12/2026 (quét lại usage cả file, `build-tokens.mjs`): **A 36 · B 225 · E 399**. Token không dùng: **274**; style không dùng: 60/132.
+
 ## Việc còn treo trong Figma
 | Việc | Chi tiết | Cần ai |
 |---|---|---|
@@ -24,6 +26,14 @@ Gate (tính lại bằng `node scripts/build-tokens.mjs`): **A 17 · B 219 · E 
 | 9 token `color/secondary dark/*` DEPRECATED | 10, 30, 50, 100, 200, 300, 400, 600, 700; 0 tham chiếu, 0 chỗ bind | Người dùng cho phép xóa |
 | Màu hard-code | Khoảng 1.080 fill/stroke dùng hex xám không gắn variable (`#e8e8e8` 688) | Nhiệm vụ CP-07 |
 | D4, D12 | Thang cỡ chữ số px; ẩn mode Dark — đã chốt, chưa làm | Người dùng cho phép từng hành động |
+
+## 03/12/2026 — Người dùng thêm mode `375-Mobile` vào `Viewport Mobile Tablet`
+- **Ai làm:** người dùng, trực tiếp trong Figma. AI chỉ đọc (`whoami` = `info@smartads.tech`; 1 lượt `use_figma` chạy mã chỉ đọc dựa trên `dump-variables.figma.js`, bổ sung ID và giá trị giải alias; người dùng cho phép trong chat tokens-handler).
+- **Thay đổi:** mode mới `375-Mobile` (`16438:0`), đứng cuối, sau `1024-Tablet`. Giá trị: `Screen/Container/size-screen-width` = 375 · `Screen/Navigation/btn-create-campagin` = false · `Screen/Navigation/btn-export-report` = false. Mode mặc định vẫn là `390-Mobile`.
+- **Không đổi:** giá trị 4 mode cũ; 19 variable × 5 mode của `Viewport Desktop`; số variable (660) và số style (text 77 · effect 43 · paint 7 · grid 5).
+- **Ghi nhận (chưa sửa):** thứ tự mode không tăng dần theo bề rộng; `space/1536` = 1563 vẫn còn (TK-13).
+- **Repo đã cập nhật:** `variables.viewport-mobile-tablet.json`, `variables.viewport-desktop.json` (ngày đọc), `overview.json`, `tokens/generated/tokens.json` (sinh lại), `SDS-CONTEXT.md`, `SDS-RECONCILIATION.md`, `SDS-AUDIT.md`.
+- **Bổ sung cùng ngày (quét usage, chỉ đọc, người dùng cho phép trong chat tokens-handler):** quét đủ 130 trang theo lô (2 lô bị lỗi do công cụ không trả thông điệp, đã quét lại đủ các trang đó; ở các trang ví dụ/màn hình, phần kiểm mode không đi vào lớp con của instance nằm ngoài component). `usage.json`: token không dùng 309 → 274 (35 thành được dùng, 0 thành không dùng), style không dùng 70 → 60; gate A 36 · B 200 · E 424 → A 36 · B 225 · E 399. Mode `375-Mobile`: không component nào chọn; 1 frame `Create campaign - Mobile 375` (`16438:93870`, trang Create Campaign) đang chọn. `UNUSED-TOKENS.md` đã cập nhật.
 
 ## 25/11/2026 — Người dùng đổi tên `text/secondary-black (700)`
 - **Ai làm:** người dùng, trực tiếp trong Figma (báo qua Agent Core).

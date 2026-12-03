@@ -1,0 +1,126 @@
+const imgComponent1 = "https://www.figma.com/api/mcp/asset/cf2ba69e-837a-4c86-9a9b-b0dac36123ff.svg";
+
+type PrimitiveDataPickerProps = {
+  className?: string;
+  styleTitle?: "Style 1";
+  type?: "Year";
+};
+
+function PrimitiveDataPicker({ className, styleTitle = "Style 1", type = "Year" }: PrimitiveDataPickerProps) {
+  return (
+    <div className={className || "bg-[var(--background\\/neutral,white)] content-stretch flex flex-col gap-[var(--spacing\\/sm,8px)] items-center overflow-clip p-[var(--spacing\\/lg-\\(base\\),16px)] relative rounded-[var(--radius\\/md,8px)] shadow-[0px_4px_20px_0px_rgba(144,144,144,0.15)] w-[312px]"} data-node-id="1537:10971">
+      <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="1537:11009" data-name="Month">
+        <div className="content-stretch flex isolate items-center justify-center overflow-clip p-[var(--spacing\/sm,8px)] relative rounded-[var(--radius\/md,8px)] shrink-0 w-[32px]" data-node-id="5971:119227" data-name="button-main-system">
+          <div className="relative shrink-0 size-[16px] z-[2]" data-node-id="I5971:119227;5130:16139" data-name="Component 1">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgComponent1} />
+          </div>
+          <div className="absolute bg-[rgba(255,255,255,0)] inset-0 z-[1]" data-node-id="I5971:119227;5130:16140" data-name="state-layer" />
+        </div>
+        <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Medium')] font-medium leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="1537:11011">
+          2024
+        </p>
+        <div className="flex items-center justify-center relative shrink-0" data-node-id="5971:119255">
+          <div className="-scale-y-100 flex-none rotate-180">
+            <div className="content-stretch flex isolate items-center justify-center overflow-clip p-[var(--spacing\/sm,8px)] relative rounded-[var(--radius\/md,8px)] w-[32px]" data-name="button-main-system">
+              <div className="relative shrink-0 size-[16px] z-[2]" data-node-id="I5971:119255;5130:16139" data-name="Component 1">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgComponent1} />
+              </div>
+              <div className="absolute bg-[rgba(255,255,255,0)] inset-0 z-[1]" data-node-id="I5971:119255;5130:16140" data-name="state-layer" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="content-stretch flex flex-col gap-[var(--spacing\/md,12px)] items-start relative shrink-0 w-full" data-node-id="5984:105134" data-name="Month">
+        <div className="content-stretch flex gap-[var(--spacing\/md,12px)] items-start justify-center relative shrink-0 w-full" data-node-id="5984:105135" data-name="Week">
+          <div className="content-stretch flex flex-[1_0_0] gap-[var(--space\/0,0px)] items-center justify-center min-h-[40px] min-w-px px-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative" data-node-id="5984:105136" data-name="primitive-calendar-cell">
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:105136;1537:7985">
+              Jan
+            </p>
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] gap-[var(--space\/0,0px)] items-center justify-center min-h-[40px] min-w-px px-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative" data-node-id="5984:105137" data-name="primitive-calendar-cell">
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:105137;1537:7985">
+              Feb
+            </p>
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] gap-[var(--space\/0,0px)] items-center justify-center min-h-[40px] min-w-px px-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative" data-node-id="5984:105138" data-name="primitive-calendar-cell">
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:105138;1537:7985">
+              Mar
+            </p>
+          </div>
+        </div>
+        <div className="content-stretch flex gap-[var(--spacing\/md,12px)] items-start justify-center relative shrink-0 w-full" data-node-id="5984:105139" data-name="Week">
+          <div className="content-stretch flex flex-[1_0_0] gap-[var(--space\/0,0px)] items-center justify-center min-h-[40px] min-w-px px-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative" data-node-id="5984:105140" data-name="primitive-calendar-cell">
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:105140;1537:7985">
+              Apr
+            </p>
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] gap-[var(--space\/0,0px)] items-center justify-center min-h-[40px] min-w-px px-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative" data-node-id="5984:105141" data-name="primitive-calendar-cell">
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:105141;1537:7985">
+              May
+            </p>
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] gap-[var(--space\/0,0px)] items-center justify-center min-h-[40px] min-w-px px-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative" data-node-id="5984:105142" data-name="primitive-calendar-cell">
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:105142;1537:7985">
+              Jun
+            </p>
+          </div>
+        </div>
+        <div className="content-stretch flex gap-[var(--spacing\/md,12px)] items-start justify-center relative shrink-0 w-full" data-node-id="5984:105143" data-name="Week">
+          <div className="content-stretch flex flex-[1_0_0] gap-[var(--space\/0,0px)] items-center justify-center min-h-[40px] min-w-px px-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative" data-node-id="5984:105144" data-name="primitive-calendar-cell">
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:105144;1537:7985">
+              July
+            </p>
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] gap-[var(--space\/0,0px)] items-center justify-center min-h-[40px] min-w-px px-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative" data-node-id="5984:105145" data-name="primitive-calendar-cell">
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:105145;1537:7985">
+              Aug
+            </p>
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] gap-[var(--space\/0,0px)] items-center justify-center min-h-[40px] min-w-px px-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative" data-node-id="5984:105146" data-name="primitive-calendar-cell">
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:105146;1537:7985">
+              Sep
+            </p>
+          </div>
+        </div>
+        <div className="content-stretch flex gap-[var(--spacing\/md,12px)] items-start justify-center relative shrink-0 w-full" data-node-id="5984:105147" data-name="Week">
+          <div className="content-stretch flex flex-[1_0_0] gap-[var(--space\/0,0px)] items-center justify-center min-h-[40px] min-w-px px-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative" data-node-id="5984:105148" data-name="primitive-calendar-cell">
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:105148;1537:7985">
+              Oct
+            </p>
+          </div>
+          <div className="bg-[var(--surface\/primary,#048845)] content-stretch flex flex-[1_0_0] gap-[var(--space\/0,0px)] items-center justify-center min-h-[40px] min-w-px px-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative rounded-[var(--radius\/sm-plus,6px)]" data-node-id="5984:105149" data-name="primitive-calendar-cell">
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/primary-white,white)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:105149;1537:7983">
+              Nov
+            </p>
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] gap-[var(--space\/0,0px)] items-center justify-center min-h-[40px] min-w-px px-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative" data-node-id="5984:105150" data-name="primitive-calendar-cell">
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:105150;1537:7985">
+              Dec
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Brand/Body-xs/Medium: Font(family: "typography/family/display", style: typography/weight/Medium, size: typography/size/fs-2xl, weight: 500, lineHeight: 1.2000000476837158, letterSpacing: 0), Brand/Body-xs/Regular: Font(family: "typography/family/display", style: typography/weight/Regular, size: typography/size/fs-2xl, weight: 400, lineHeight: 1.2000000476837158, letterSpacing: 0).
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## State=Default, Size=xs, Icon Position=only (rounded), Type=Tertiary
+**Node ID:** 5130:16138
+
+Dùng cho các hành động ít quan trọng, không ảnh hưởng đến luồng chính, hoặc dùng để giảm bớt sự lộn xộn (de-clutter) khi có quá nhiều nút.
+
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

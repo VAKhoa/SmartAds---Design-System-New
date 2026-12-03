@@ -2,6 +2,7 @@
 
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import CodeSnippetTabs from './CodeSnippetTabs';
+import PlaygroundBox from './PlaygroundBox';
 import ComponentCatalogMatrix from './ComponentCatalogMatrix';
 import { componentModel, componentPreview, escapeHtml, matrixBody, property } from '../lib/component-docs';
 import { propertyLabel } from '../lib/figma-display';
@@ -43,14 +44,9 @@ export function ComponentPlayground({ kind, source, title }) {
   }
   const native = model.native ? model.render([selected], { instanceValues }) : null;
   const html = native ? native.html : (selected.html.includes('#sa-avatar-verified') ? `${model.sprite}\n` : '') + selected.html;
-  const preview = componentPreview(model, `<div class="demo-stage" tabindex="0" role="region" aria-label="Mẫu component, cuộn ngang khi cần">${native ? native.html : selected.preview}</div>`, { interactive: Boolean(native), css: native ? native.css + (model.viewerCss || '') : undefined });
-  const instanceProperties = kind === 'button' ? model.instanceProperties(selected) : [];
-  return <div ref={behavior} className="sa-component-playground" data-component="ComponentPlayground">
-    <div className="sa-component-stage">
-      <CodeSnippetTabs sourceScope={kind} title={`${title} · Mẫu đang xem`} html={html} css={native ? native.css : model.css} js={model.js} previewDoc={preview} previewHeight={model.previewHeight || 190} replay={Boolean(model.replay)} statusText={model.native ? model.playgroundStatus : 'Preview và mã dùng chung source vanilla. State Hover / Focus hiển thị tĩnh để đối chiếu; HTML copy dùng tương tác native.'}/>
-      <p className="sa-component-theme-note"><strong>{model.native ? 'Product Light theo D9.' : 'Dark chưa có nguồn.'}</strong> Theme tài liệu không đổi theme sản phẩm.</p>
-    </div>
-    <aside className="sa-component-controls" aria-label={`Thuộc tính ${title}`}>
+  const preview = componentPreview(model, native ? native.previewHtml || native.html : selected.preview, { interactive: Boolean(native), css: native ? native.css + (model.viewerCss || '') : undefined });
+  const instanceProperties = model.instanceProperties?.(selected) || [];
+  const controls = <aside className="sa-component-controls" aria-label={`Thuộc tính ${title}`} tabIndex={0}>
       <h3>Thuộc tính</h3>
       {model.fields.map((field, index) => {
         const available = options(field, index);
@@ -61,14 +57,17 @@ export function ComponentPlayground({ kind, source, title }) {
       {model.note?.(selected) && <p className="sa-component-caption sa-component-source-note" role="status"><strong>{model.note(selected)}</strong></p>}
       <p className="sa-component-caption">{model.native ? model.controlsCaption : 'Chỉ có tổ hợp trong nguồn. Mẫu đang xem không xác lập default sản phẩm.'}</p>
       {selected.id && <a className="sa-component-caption" href={`https://www.figma.com/design/cRZ5kIi4kD6j9lh1dbh5mh/SmartAds---Design-System?node-id=${selected.id.replace(':', '-')}&m=dev`} target="_blank" rel="noreferrer">Mở thiết kế trong Figma<span className="sr-only"> (tab mới)</span></a>}
-    </aside>
+    </aside>;
+  return <div ref={behavior} className="sa-component-playground" data-component="ComponentPlayground">
+    <PlaygroundBox sourceScope={kind} title={`${title} · Mẫu đang xem`} html={html} css={native ? native.css : model.css} js={model.js} previewDoc={preview} previewHeight={model.previewHeight || 190} replay={Boolean(model.replay)} controls={controls} statusText={model.native ? model.playgroundStatus : 'Preview và mã dùng chung source vanilla. State Hover / Focus hiển thị tĩnh để đối chiếu; HTML copy dùng tương tác native.'}/>
+    <p className="sa-component-theme-note"><strong>{model.native ? 'Product Light theo D9.' : 'Dark chưa có nguồn.'}</strong> Theme tài liệu không đổi theme sản phẩm.</p>
   </div>;
 }
 
-export function ComponentMatrix({ kind, source, title }) {
+export function ComponentMatrix({ kind, source, title, scopeSet, regionId }) {
   const model = useMemo(() => componentModel(kind, source), [kind, source]);
   const previewDoc = useMemo(() => model.catalog ? '' : componentPreview(model, matrixBody(model), { matrix: true }), [model]);
-  if (model.catalog) return <ComponentCatalogMatrix model={model} title={title}/>;
+  if (model.catalog) return <ComponentCatalogMatrix model={model} title={title} scopeSet={scopeSet} regionId={regionId}/>;
   return <div id={`${kind}-matrix`} className="sa-component-matrix">
     <h3>Ma trận biến thể</h3>
     <p className="sa-component-caption">{model.rows.length} mẫu nguồn hiển thị cùng lúc, nhóm theo bộ component và kích cỡ. Cuộn trong ma trận để đối chiếu State và các thuộc tính.</p>
@@ -104,6 +103,6 @@ export function ComponentExamples({ kind, source, title }) {
   return <div ref={behavior} className="sa-component-examples" data-component="ComponentExamples">{examples.map((example, index) => {
     const rendered = model.native ? model.recipe(example.items) : example;
     const previewBody = rendered.html.replaceAll('src="avatar.png"', 'src="/figma/avatar/avatar.png"');
-    return <section key={index} aria-label={example.title}><h4>{example.title}</h4><p className="sa-component-caption">{example.caption || `Ví dụ minh họa bằng source ${title}; text slots được thay cho dễ thử, không mô tả workflow SmartAds đã xác minh.`}</p><CodeSnippetTabs sourceScope={kind} title={example.title} html={rendered.html} css={model.native ? rendered.css : model.css} js={model.js} tabs={['preview', 'html']} additionalCopies={model.native ? model.exampleCopies : []} replay={Boolean(model.replay)} previewDoc={componentPreview(model, previewBody, { interactive: true, css: model.native ? rendered.css + (model.viewerCss || '') : undefined })} previewHeight={kind === 'radio' ? 290 : 240} statusText={model.native ? model.exampleStatus : 'HTML copy và Preview cùng markup. Dùng CSS của component và Public Sans; tương tác native trong khung, script tùy chọn không chạy.'}/></section>;
+    return <section key={index} aria-label={example.title}><h4>{example.title}</h4><p className="sa-component-caption">{example.caption || `Ví dụ minh họa bằng source ${title}; text slots được thay cho dễ thử, không mô tả workflow SmartAds đã xác minh.`}</p><CodeSnippetTabs sourceScope={kind} title={example.title} html={rendered.html} css={model.native ? rendered.css : model.css} js={model.js} tabs={['preview', 'html']} additionalCopies={model.native ? model.exampleCopies : []} replay={Boolean(model.replay)} previewDoc={componentPreview(model, previewBody, { interactive: true, css: model.native ? rendered.css + (model.viewerCss || '') : undefined })} previewHeight={model.examplePreviewHeight || (kind === 'radio' ? 290 : 240)} statusText={model.native ? model.exampleStatus : 'HTML copy và Preview cùng markup. Dùng CSS của component và Public Sans; tương tác native trong khung, script tùy chọn không chạy.'}/></section>;
   })}</div>;
 }

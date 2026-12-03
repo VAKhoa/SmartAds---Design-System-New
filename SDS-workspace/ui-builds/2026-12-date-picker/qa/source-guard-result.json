@@ -1,0 +1,268 @@
+{
+  "at": "2026-12-03T03:23:41.830Z",
+  "checks": [
+    {
+      "name": "identity/file/node",
+      "ok": true
+    },
+    {
+      "name": "all 35 authority records durable",
+      "ok": true
+    },
+    {
+      "name": "all35 evidence exists",
+      "ok": true
+    },
+    {
+      "name": "token references resolve to verified live/source values",
+      "ok": true,
+      "data": [
+        {
+          "css": "--sa-spacing-sm",
+          "fallback": "8px",
+          "snapshot": 8,
+          "live": "8",
+          "ok": true
+        },
+        {
+          "css": "--sa-radius-md",
+          "fallback": "8px",
+          "snapshot": 8,
+          "live": "8",
+          "ok": true
+        },
+        {
+          "css": "--sa-color-opacity-black-2",
+          "fallback": "rgba(0,0,0,.02",
+          "snapshot": "#00000005",
+          "live": "#00000005",
+          "ok": true
+        },
+        {
+          "css": "--sa-component-button-border-focus-focus",
+          "fallback": "#8cc8a9",
+          "snapshot": "#8cc8a9",
+          "live": "#8cc8a9",
+          "ok": true
+        },
+        {
+          "css": "--sa-component-button-surface-primary-subdued-select",
+          "fallback": "#f4fff4",
+          "snapshot": "#f4fff4",
+          "live": "#f4fff4",
+          "ok": true
+        },
+        {
+          "css": "--sa-border-primary",
+          "fallback": "#048845",
+          "snapshot": "#048845",
+          "live": "#048845",
+          "ok": true
+        },
+        {
+          "css": "--sa-radius-md",
+          "fallback": "8px",
+          "snapshot": 8,
+          "live": "8",
+          "ok": true
+        },
+        {
+          "css": "--sa-spacing-sm",
+          "fallback": "8px",
+          "snapshot": 8,
+          "live": "8",
+          "ok": true
+        },
+        {
+          "css": "--sa-spacing-sm",
+          "fallback": "8px",
+          "snapshot": 8,
+          "live": "8",
+          "ok": true
+        },
+        {
+          "css": "--sa-spacing-sm",
+          "fallback": "8px",
+          "snapshot": 8,
+          "live": "8",
+          "ok": true
+        },
+        {
+          "css": "--sa-radius-md",
+          "fallback": "8px",
+          "snapshot": 8,
+          "live": "8",
+          "ok": true
+        },
+        {
+          "css": "--sa-spacing-xs",
+          "fallback": "4px",
+          "snapshot": 4,
+          "live": "4",
+          "ok": true
+        },
+        {
+          "css": "--sa-component-button-surface-primary-subdued-default",
+          "fallback": "#dffcdd",
+          "snapshot": "#dffcdd",
+          "live": "#dffcdd",
+          "ok": true
+        },
+        {
+          "css": "--sa-component-button-surface-primary-subdued-default",
+          "fallback": "#dffcdd",
+          "snapshot": "#dffcdd",
+          "live": "#dffcdd",
+          "ok": true
+        },
+        {
+          "css": "--sa-radius-md",
+          "fallback": "8px",
+          "snapshot": 8,
+          "live": "8",
+          "ok": true
+        },
+        {
+          "css": "--sa-component-button-surface-primary-subdued-default",
+          "fallback": "#dffcdd",
+          "snapshot": "#dffcdd",
+          "live": "#dffcdd",
+          "ok": true
+        },
+        {
+          "css": "--sa-radius-full",
+          "fallback": "999px",
+          "snapshot": 999,
+          "live": "999",
+          "ok": true
+        },
+        {
+          "css": "--sa-surface-primary",
+          "fallback": "#048845",
+          "snapshot": "#048845",
+          "live": "#048845",
+          "ok": true
+        },
+        {
+          "css": "--sa-surface-primary",
+          "fallback": "#048845",
+          "snapshot": "#048845",
+          "live": "#048845",
+          "ok": true
+        },
+        {
+          "css": "--sa-radius-sm-plus",
+          "fallback": "6px",
+          "snapshot": 6,
+          "live": "6",
+          "ok": true
+        },
+        {
+          "css": "--sa-component-button-surface-primary-subdued-select",
+          "fallback": "#f4fff4",
+          "snapshot": "#f4fff4",
+          "live": "#f4fff4",
+          "ok": true
+        },
+        {
+          "css": "--sa-radius-sm-plus",
+          "fallback": "6px",
+          "snapshot": 6,
+          "live": "6",
+          "ok": true
+        },
+        {
+          "css": "--sa-spacing-md",
+          "fallback": "12px",
+          "snapshot": 12,
+          "live": "12",
+          "ok": true
+        },
+        {
+          "css": "--sa-spacing-sm",
+          "fallback": "8px",
+          "snapshot": 8,
+          "live": "8",
+          "ok": true
+        },
+        {
+          "css": "--sa-spacing-xs",
+          "fallback": "4px",
+          "snapshot": 4,
+          "live": "4",
+          "ok": true
+        },
+        {
+          "css": "--sa-radius-sm-plus",
+          "fallback": "6px",
+          "snapshot": 6,
+          "live": "6",
+          "ok": true
+        },
+        {
+          "css": "--sa-component-button-surface-primary-subdued-select",
+          "fallback": "#f4fff4",
+          "snapshot": "#f4fff4",
+          "live": "#f4fff4",
+          "ok": true
+        },
+        {
+          "css": "--sa-spacing-sm",
+          "fallback": "8px",
+          "snapshot": 8,
+          "live": "8",
+          "ok": true
+        },
+        {
+          "css": "--sa-spacing-sm",
+          "fallback": "8px",
+          "snapshot": 8,
+          "live": "8",
+          "ok": true
+        },
+        {
+          "css": "--sa-radius-md",
+          "fallback": "8px",
+          "snapshot": 8,
+          "live": "8",
+          "ok": true
+        },
+        {
+          "css": "--sa-surface-primary",
+          "fallback": "#048845",
+          "snapshot": "#048845",
+          "live": "#048845",
+          "ok": true
+        },
+        {
+          "css": "--sa-radius-md",
+          "fallback": "8px",
+          "snapshot": 8,
+          "live": "8",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "native code no Figma ID display",
+      "ok": true
+    },
+    {
+      "name": "native/build parity css",
+      "ok": true
+    },
+    {
+      "name": "native/build parity js",
+      "ok": true
+    },
+    {
+      "name": "static source mixed heading preserved",
+      "ok": true
+    }
+  ],
+  "failed": 0,
+  "limits": [
+    "Names/gates are checked against cached token contract; source literal values remain observed, not newly approved bindings.",
+    "Opacity 0.02 is source decimal equivalent rounded in variable export to #00000005."
+  ]
+}

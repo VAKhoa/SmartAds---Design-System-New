@@ -1,0 +1,14 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"sessionId\":\"1d0cb592-1502-4655-b15f-990312ec327f\"}"
+    }
+  ],
+  "structuredContent": {
+    "sessionId": "1d0cb592-1502-4655-b15f-990312ec327f"
+  },
+  "_meta": {
+    "mcpRequestId": "5c2ccc69-56dd-48b9-9ead-fc834689ae72"
+  }
+}

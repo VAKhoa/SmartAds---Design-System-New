@@ -14,12 +14,19 @@ import { createAlertModel, enhanceAlerts } from './alert/model';
 import alertInventory from './alert/inventory.json';
 import alertStatus from './alert/verification-status.json';
 import alertSlot from './alert/button-slot.json';
+import { createDatePickerModel } from './date-picker/model';
+import datePickerInventory from './date-picker/inventory.json';
+import { createLabelModel, enhanceLabels } from './label/model';
+import labelInventory from './label/inventory.json';
+import labelStatus from './label/verification-status.json';
 
 export const escapeHtml = text => String(text).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const values = items => [...new Set(items)];
 const buttonRenderers = new WeakMap();
 
 export function componentModel(kind, source) {
+  if (kind === 'label') return { ...createLabelModel(source, labelInventory, labelStatus), enhance: enhanceLabels };
+  if (kind === 'date-picker') return createDatePickerModel(source, datePickerInventory);
   if (kind === 'alert') return { ...createAlertModel(source, alertInventory, alertStatus, alertSlot), enhance: enhanceAlerts };
   if (kind === 'button-group') return { ...createButtonGroupModel(source, buttonGroupInventory, buttonGroupStatus), enhance: initButtonGroups };
   if (kind === 'button') {
@@ -61,6 +68,12 @@ export function componentModel(kind, source) {
 
 export const property = (row, key) => key === 'set' ? row.set : row.props[key] ?? '—';
 
+// Docs-only outer canvas. Auto margins center a fitting specimen; when either
+// dimension overflows, that axis starts at zero and remains fully scrollable.
+export function specimenStage(body, attributes = '', inert = false) {
+  return `<div class="demo-stage" tabindex="0" role="region" aria-label="Mẫu component, cuộn khi cần"${attributes ? ` ${attributes}` : ''}><div class="demo-specimen"${inert ? ' inert' : ''}>${body}</div></div>`;
+}
+
 // The entire preview is isolated from docs styles. Static states use the same
 // documented viewer-only selector rewrites as the original source viewers.
 export function componentPreview(model, body, { matrix = false, interactive = false, css: suppliedCss } = {}) {
@@ -68,8 +81,24 @@ export function componentPreview(model, body, { matrix = false, interactive = fa
   const sprite = body.includes('#sa-avatar-verified') ? model.sprite : '';
   return `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'unsafe-inline'; script-src 'none'"><style>
   ${[400, 500, 600, 700].map(weight => `@font-face{font-family:"Public Sans";font-weight:${weight};src:url(/fonts/public-sans/public-sans-${weight}-normal.ttf) format("truetype")}`).join('\n')}
-  :root{color-scheme:light}*{box-sizing:border-box}body{margin:0;padding:24px;background:#fff;color:#1f1f1f;font:400 12px/1.5 "Public Sans",sans-serif} .demo-stage{display:flex;min-height:120px;align-items:center;justify-content:safe center;overflow-x:auto;padding:8px}.demo-light{color:#64666a;font-size:11px;margin:0 0 12px}.demo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px}.demo-cell{min-width:0;border:1px solid #eaecf0;border-radius:6px;padding:12px}.demo-cell>p{margin:8px 0 0;overflow-wrap:anywhere;font-size:11px;color:#64666a}.demo-cell .demo-stage{justify-content:flex-start;min-height:72px}.demo-example{display:grid;gap:20px;min-width:0;overflow-x:auto}.demo-example>div{padding:4px;min-width:max-content}fieldset{border:0;padding:0;margin:0;min-width:0}legend{font-weight:600;margin-bottom:16px} .demo-table-wrap{overflow-x:auto;margin:16px 0 28px}.demo-table{border-collapse:collapse;width:100%;text-align:left}.demo-table :is(th,td){padding:12px;border:1px solid #eaecf0;vertical-align:top}.demo-table th{font-size:11px;background:#fafafa;font-weight:500}.demo-table .demo-stage{justify-content:flex-start;min-height:64px}.demo-table td>small{display:block;max-width:328px;font-size:11px;color:#64666a}h3{font-size:13px;margin:24px 0 8px}
-  </style><style>${css}</style></head><body>${sprite}${matrix ? '' : '<p class="demo-light">Light · source component</p>'}${body}</body></html>`;
+  :root{color-scheme:light}*{box-sizing:border-box}
+  body{margin:0;padding:24px;background:#fff;color:#1f1f1f;font:400 12px/1.5 "Public Sans",sans-serif}
+  .demo-document--single{height:100vh;display:flex;flex-direction:column;overflow:hidden}
+  .demo-preview-viewport{display:flex;flex:1;min-width:0;min-height:0}
+  .demo-stage{display:flex;min-width:0;min-height:120px;align-items:flex-start;justify-content:flex-start;overflow:auto;padding:8px}
+  .demo-preview-viewport>.demo-stage{width:100%;height:100%;min-height:0}
+  .demo-specimen{display:flow-root;flex:none;width:fit-content;max-width:none;margin:auto}
+  .demo-light{flex:none;color:#64666a;font-size:11px;margin:0 0 12px}
+  .demo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px}
+  .demo-cell{display:flex;flex-direction:column;min-width:0;border:1px solid #eaecf0;border-radius:6px;padding:12px}
+  .demo-cell>p{margin:8px 0 0;overflow-wrap:anywhere;font-size:11px;color:#64666a}
+  .demo-cell .demo-stage{flex:1;min-height:72px}
+  .demo-example{display:grid;gap:20px;min-width:0;overflow-x:auto}.demo-example>div{padding:4px;min-width:max-content}
+  fieldset{border:0;padding:0;margin:0;min-width:0}legend{font-weight:600;margin-bottom:16px}
+  .demo-table-wrap{overflow-x:auto;margin:16px 0 28px}.demo-table{border-collapse:collapse;width:100%;text-align:left}
+  .demo-table :is(th,td){padding:12px;border:1px solid #eaecf0;vertical-align:middle}.demo-table th{font-size:11px;background:#fafafa;font-weight:500}
+  .demo-table .demo-stage{min-height:64px}.demo-table td>small{display:block;max-width:328px;font-size:11px;color:#64666a}h3{font-size:13px;margin:24px 0 8px}
+  </style><style>${css}</style></head><body class="demo-document demo-document--${matrix ? 'matrix' : 'single'}">${sprite}${matrix ? body : `<p class="demo-light">Light · source component</p><main class="demo-preview-viewport">${specimenStage(body)}</main>`}</body></html>`;
 }
 
 export function matrixBody(model) {
@@ -87,7 +116,7 @@ export function matrixBody(model) {
     const columns = values(rows.map(columnKey));
     return `<h3>${escapeHtml(title)} · ${rows.length} mẫu</h3><div class="demo-table-wrap" tabindex="0" role="region" aria-label="${escapeHtml(title)}"><table class="demo-table"><thead><tr><th>State</th>${columns.map(column => `<th>${escapeHtml(column)}</th>`).join('')}</tr></thead><tbody>${states.map(state => `<tr><th>${escapeHtml(state)}</th>${columns.map(column => {
       const row = rows.find(item => (item.props.State || 'Mẫu nguồn') === state && columnKey(item) === column);
-      return `<td>${row ? `<div class="demo-stage" inert data-variant-id="${escapeHtml(row.key)}" data-set="${escapeHtml(row.set)}">${row.preview}</div><small>${row.width ? `${row.width} × ${row.height}px · ` : ''}${escapeHtml(row.label)}</small>` : '—'}</td>`;
+      return `<td>${row ? `${specimenStage(row.preview, `data-variant-id="${escapeHtml(row.key)}" data-set="${escapeHtml(row.set)}"`, true)}<small>${row.width ? `${row.width} × ${row.height}px · ` : ''}${escapeHtml(row.label)}</small>` : '—'}</td>`;
     }).join('')}</tr>`).join('')}</tbody></table></div>`;
   }).join('');
 }

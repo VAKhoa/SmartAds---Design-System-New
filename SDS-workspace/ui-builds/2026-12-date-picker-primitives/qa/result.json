@@ -1,0 +1,1396 @@
+[
+  {
+    "name": "date-picker-matrix explicitcoverage",
+    "ok": true,
+    "data": [
+      "5322:160905",
+      "5981:102432",
+      "5978:102245",
+      "5981:101110",
+      "5325:161309",
+      "5981:101113",
+      "5978:100852",
+      "5981:102435",
+      "5325:161312",
+      "5325:161311",
+      "5325:161310"
+    ]
+  },
+  {
+    "name": "date-picker-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 20
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from"
+    }
+  },
+  {
+    "name": "date-picker-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 20
+    }
+  },
+  {
+    "name": "date-picker-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 18.3906,
+      "cellW": 40,
+      "cellH": 36.796875,
+      "textDX": 0,
+      "textDY": 0.007837499999993724,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "date-picker-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "date-picker-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 20
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from"
+    }
+  },
+  {
+    "name": "date-picker-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 20
+    }
+  },
+  {
+    "name": "date-picker-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 18.3906,
+      "cellW": 40,
+      "cellH": 36.796875,
+      "textDX": 0,
+      "textDY": 0.007837499999993724,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "date-picker-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "date-picker-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 20
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from"
+    }
+  },
+  {
+    "name": "date-picker-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 20
+    }
+  },
+  {
+    "name": "date-picker-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 18.3906,
+      "cellW": 40,
+      "cellH": 36.796875,
+      "textDX": 0,
+      "textDY": 0.007837500000050568,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "date-picker-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "date-picker-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 20
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from"
+    }
+  },
+  {
+    "name": "date-picker-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 20
+    }
+  },
+  {
+    "name": "date-picker-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 18.3906,
+      "cellW": 40,
+      "cellH": 36.796875,
+      "textDX": 0,
+      "textDY": 0.007837500000050568,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "date-picker-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix explicitcoverage",
+    "ok": true,
+    "data": [
+      "5977:100423",
+      "5981:83464",
+      "1537:10459",
+      "1537:10462",
+      "1537:10461",
+      "1537:10458",
+      "1537:10456",
+      "1537:10971",
+      "1537:10455",
+      "1537:10457"
+    ]
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 20
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 20
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 18.3906,
+      "cellW": 40,
+      "cellH": 36.796875,
+      "textDX": 0,
+      "textDY": 0.007837499999993724,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 20
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 20
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 18.3906,
+      "cellW": 40,
+      "cellH": 36.796875,
+      "textDX": 0,
+      "textDY": 0.007837499999993724,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 20
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 20
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 18.3906,
+      "cellW": 40,
+      "cellH": 36.796875,
+      "textDX": 0,
+      "textDY": 0.007837500000050568,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 20
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 20
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 18.3906,
+      "cellW": 40,
+      "cellH": 36.796875,
+      "textDX": 0,
+      "textDY": 0.007837500000050568,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 20
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 20
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 18.3906,
+      "cellW": 40,
+      "cellH": 36.796875,
+      "textDX": 0,
+      "textDY": 0.007837500000050568,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 20
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 20
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 18.3906,
+      "cellW": 40,
+      "cellH": 36.796875,
+      "textDX": 0,
+      "textDY": 0.007837500000050568,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 20
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 20
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 18.3906,
+      "cellW": 40,
+      "cellH": 36.796875,
+      "textDX": 0,
+      "textDY": 0.007837500000050568,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 20
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 20
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 18.3906,
+      "cellW": 40,
+      "cellH": 36.796875,
+      "textDX": 0,
+      "textDY": 0.007837500000050568,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "date-picker-panels-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "date-picker-cells-matrix explicitcoverage",
+    "ok": true,
+    "data": [
+      "1537:6860",
+      "1537:6977",
+      "1537:6979",
+      "1537:6859",
+      "1537:6858",
+      "1537:6955",
+      "1537:6857",
+      "1538:2256",
+      "1537:7999",
+      "1537:8670",
+      "1537:8673",
+      "1537:8675",
+      "5976:100409",
+      "5976:100408"
+    ]
+  },
+  {
+    "name": "date-picker-cells-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 20
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from"
+    }
+  },
+  {
+    "name": "date-picker-cells-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 20
+    }
+  },
+  {
+    "name": "date-picker-cells-matrix circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "date-picker-cells-matrix connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "unique35 and actualcompact",
+    "ok": true,
+    "data": {
+      "unique": 35,
+      "compact": 12
+    }
+  },
+  {
+    "name": "primitiveheadings",
+    "ok": true
+  },
+  {
+    "name": "PC pending circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0.0078125,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "none",
+        "w": 20,
+        "h": 40,
+        "left": 50
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from sa-calendar-cell--single"
+    }
+  },
+  {
+    "name": "PC pending connector",
+    "ok": true,
+    "data": {
+      "display": "none",
+      "w": 20,
+      "h": 40,
+      "left": 50
+    }
+  },
+  {
+    "name": "PC sameDay circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0.0078125,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "none",
+        "w": 20,
+        "h": 40,
+        "left": 50
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from sa-calendar-cell--single"
+    }
+  },
+  {
+    "name": "PC sameDay connector",
+    "ok": true,
+    "data": {
+      "display": "none",
+      "w": 20,
+      "h": 40,
+      "left": 50
+    }
+  },
+  {
+    "name": "PC sameDay readout",
+    "ok": true
+  },
+  {
+    "name": "PC SaturdayFrom circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "none",
+        "w": 20,
+        "h": 40,
+        "left": 50
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from sa-calendar-cell--single"
+    }
+  },
+  {
+    "name": "PC SaturdayFrom connector",
+    "ok": true,
+    "data": {
+      "display": "none",
+      "w": 20,
+      "h": 40,
+      "left": 50
+    }
+  },
+  {
+    "name": "PC MondayTo circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "PC MondayTo connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "PC Sundayrounded",
+    "ok": true
+  },
+  {
+    "name": "PC offMonthFrom circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 20
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--outside sa-calendar-cell--from"
+    }
+  },
+  {
+    "name": "PC offMonthFrom connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 20
+    }
+  },
+  {
+    "name": "PC compactTo circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "PC compactTo connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "PC committedoffmonth",
+    "ok": true
+  },
+  {
+    "name": "PC noouteroverflow",
+    "ok": true
+  },
+  {
+    "name": "Mobile pending circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0.0078125,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "none",
+        "w": 20,
+        "h": 40,
+        "left": 50
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from sa-calendar-cell--single"
+    }
+  },
+  {
+    "name": "Mobile pending connector",
+    "ok": true,
+    "data": {
+      "display": "none",
+      "w": 20,
+      "h": 40,
+      "left": 50
+    }
+  },
+  {
+    "name": "Mobile sameDay circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0.0078125,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "none",
+        "w": 20,
+        "h": 40,
+        "left": 50
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from sa-calendar-cell--single"
+    }
+  },
+  {
+    "name": "Mobile sameDay connector",
+    "ok": true,
+    "data": {
+      "display": "none",
+      "w": 20,
+      "h": 40,
+      "left": 50
+    }
+  },
+  {
+    "name": "Mobile sameDay readout",
+    "ok": true
+  },
+  {
+    "name": "Mobile SaturdayFrom circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "none",
+        "w": 20,
+        "h": 40,
+        "left": 50
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--from sa-calendar-cell--single"
+    }
+  },
+  {
+    "name": "Mobile SaturdayFrom connector",
+    "ok": true,
+    "data": {
+      "display": "none",
+      "w": 20,
+      "h": 40,
+      "left": 50
+    }
+  },
+  {
+    "name": "Mobile MondayTo circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "Mobile MondayTo connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "Mobile Sundayrounded",
+    "ok": true
+  },
+  {
+    "name": "Mobile offMonthFrom circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 20
+      },
+      "from": true,
+      "classes": "sa-calendar-cell sa-calendar-cell--outside sa-calendar-cell--from"
+    }
+  },
+  {
+    "name": "Mobile offMonthFrom connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 20
+    }
+  },
+  {
+    "name": "Mobile compactTo circle",
+    "ok": true,
+    "data": {
+      "w": 40,
+      "h": 40,
+      "radius": 999,
+      "cx": 20,
+      "cy": 20,
+      "cellW": 40,
+      "cellH": 40,
+      "textDX": 0,
+      "textDY": 0.0078125,
+      "sourcePanelContained": true,
+      "tail": {
+        "display": "block",
+        "w": 20,
+        "h": 40,
+        "left": 0
+      },
+      "from": false,
+      "classes": "sa-calendar-cell sa-calendar-cell--to"
+    }
+  },
+  {
+    "name": "Mobile compactTo connector",
+    "ok": true,
+    "data": {
+      "display": "block",
+      "w": 20,
+      "h": 40,
+      "left": 0
+    }
+  },
+  {
+    "name": "Mobile committedoffmonth",
+    "ok": true
+  },
+  {
+    "name": "Mobile noouteroverflow",
+    "ok": true
+  },
+  {
+    "name": "no pageerrors",
+    "ok": true,
+    "data": []
+  }
+]

@@ -324,11 +324,11 @@ test('Foundation articles have their own sources and remaining planned destinati
       const source = await request.get('/source/docs/foundation/spacing.md');
       expect(source.ok()).toBeTruthy();
       expect(await source.text()).toContain('## Spacing scale và bảng token');
-    } else if (group.slug === 'foundation' || ['components/avatar', 'components/checkbox', 'components/radio-button', 'components/button', 'components/button-group', 'components/alert'].includes(item.id)) await expect(page.locator('#main-content h1')).toHaveText(item.title);
+    } else if (group.slug === 'foundation' || ['components/avatar', 'components/checkbox', 'components/radio-button', 'components/button', 'components/button-group', 'components/alert', 'components/date-picker', 'components/label'].includes(item.id)) await expect(page.locator('#main-content h1')).toHaveText(item.title);
     else await expect(page.locator('#main-content')).toBeEmpty();
     await expect(page.locator('.sa-sidebar [aria-current="page"]')).toHaveText(item.title);
     await page.reload();
-    if (group.slug === 'foundation' || ['components/avatar', 'components/checkbox', 'components/radio-button', 'components/button', 'components/button-group', 'components/alert'].includes(item.id)) await expect(page.locator('#main-content h1')).toHaveText(item.title);
+    if (group.slug === 'foundation' || ['components/avatar', 'components/checkbox', 'components/radio-button', 'components/button', 'components/button-group', 'components/alert', 'components/date-picker', 'components/label'].includes(item.id)) await expect(page.locator('#main-content h1')).toHaveText(item.title);
     else {
       await expect(page.locator('#main-content')).toBeEmpty();
       await expect(page.locator('.sa-toc, .sa-page-toc')).toHaveCount(0);

@@ -1,0 +1,78 @@
+type PrimitiveCalendarCellProps = {
+  className?: string;
+  date?: string;
+  month?: string;
+  months?: boolean;
+  select?: boolean;
+  type?: "Active date" | "Active Last month" | "From date" | "Start date" | "Selected date" | "End date" | "To date" | "Start week of last moth" | "Slected date of last month" | "End week of last month" | "Active year" | "Slected year" | "List Items";
+};
+
+export default function PrimitiveCalendarCell({ className, date = "30", month = "Nov", months = false, select = false, type = "Active date" }: PrimitiveCalendarCellProps) {
+  const isActiveDateAndNotMonthsAndNotSelect = type === "Active date" && !months && !select;
+  const isActiveLastMonthAndNotMonthsAndNotSelect = type === "Active Last month" && !months && !select;
+  const isActiveYearAndMonthsAndNotSelect = type === "Active year" && months && !select;
+  const isListItemsAndNotMonthsAndNotSelect = type === "List Items" && !months && !select;
+  const isListItemsAndNotMonthsAndSelect = type === "List Items" && !months && select;
+  const isNotMonthsAndSelectAndIsFromDateOrToDate = !months && select && ["From date", "To date"].includes(type);
+  const isSlectedYearAndMonthsAndSelect = type === "Slected year" && months && select;
+  const isToDateAndNotMonthsAndSelect = type === "To date" && !months && select;
+  return (
+    <div className={className || `relative ${isListItemsAndNotMonthsAndSelect ? String.raw`bg-[var(--component\/button\/surface\/primary-subdued\/select,#f4fff4)] content-stretch flex items-center pl-[var(--spacing\/sm-plus,10px)] pr-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] rounded-[var(--radius\/sm-plus,6px)] w-[92px]` : isListItemsAndNotMonthsAndNotSelect ? String.raw`content-stretch flex items-center pl-[var(--spacing\/sm-plus,10px)] pr-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] w-[111px]` : isActiveYearAndMonthsAndNotSelect ? String.raw`content-stretch flex gap-[var(--space\/0,0px)] h-[40px] items-center justify-center min-h-[40px] px-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] w-[58px]` : isSlectedYearAndMonthsAndSelect ? String.raw`bg-[var(--surface\/primary,#048845)] content-stretch flex gap-[var(--space\/0,0px)] h-[40px] items-center justify-center min-h-[40px] px-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] rounded-[var(--radius\/sm-plus,6px)] w-[58px]` : !months && !select && ["Active date", "Active Last month"].includes(type) ? String.raw`content-stretch flex gap-[var(--spacing\/none,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] size-[40px]` : isNotMonthsAndSelectAndIsFromDateOrToDate ? "size-[40px]" : !months && !select && ["End date", "End week of last month"].includes(type) ? String.raw`bg-[var(--component\/button\/surface\/primary-subdued\/default,#dffcdd)] content-stretch flex gap-[var(--space\/0,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] rounded-br-[var(--radius\/md,8px)] rounded-tr-[var(--radius\/md,8px)] size-[40px]` : !months && !select && ["Start date", "Start week of last moth"].includes(type) ? String.raw`bg-[var(--component\/button\/surface\/primary-subdued\/default,#dffcdd)] content-stretch flex gap-[var(--space\/0,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] rounded-bl-[var(--radius\/md,8px)] rounded-tl-[var(--radius\/md,8px)] size-[40px]` : String.raw`bg-[var(--component\/button\/surface\/primary-subdued\/default,#dffcdd)] content-stretch flex gap-[var(--space\/0,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] size-[40px]`}`} id={isListItemsAndNotMonthsAndSelect ? "node-5976_100408" : isListItemsAndNotMonthsAndNotSelect ? "node-5976_100409" : type === "Start week of last moth" && !months && !select ? "node-1537_8675" : type === "Slected date of last month" && !months && !select ? "node-1537_8673" : type === "End week of last month" && !months && !select ? "node-1537_8670" : isActiveYearAndMonthsAndNotSelect ? "node-1537_7999" : isSlectedYearAndMonthsAndSelect ? "node-1538_2256" : isToDateAndNotMonthsAndSelect ? "node-1537_6857" : isActiveLastMonthAndNotMonthsAndNotSelect ? "node-1537_6955" : isActiveDateAndNotMonthsAndNotSelect ? "node-1537_6858" : type === "From date" && !months && select ? "node-1537_6859" : type === "End date" && !months && !select ? "node-1537_6979" : type === "Start date" && !months && !select ? "node-1537_6977" : "node-1537_6860"}>
+      {!months && !select && ["Selected date", "Start date", "End date"].includes(type) && (
+        <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/primary-green,#048845)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="1537:6851">
+          {date}
+        </p>
+      )}
+      {!months && !select && ["End week of last month", "Slected date of last month", "Start week of last moth"].includes(type) && (
+        <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/gray-on-surface,#7b7d80)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="1537:8668">
+          {date}
+        </p>
+      )}
+      {isNotMonthsAndSelectAndIsFromDateOrToDate && (
+        <>
+          <div className={`${String.raw`absolute bg-[var(--component\/button\/surface\/primary-subdued\/default,#dffcdd)] h-[40px] top-0 w-[20px] `}${isToDateAndNotMonthsAndSelect ? "left-0" : "right-0"}`} id={isToDateAndNotMonthsAndSelect ? "node-1537_6853" : "node-1537_6847"} data-name="bg" />
+          <div className={`${String.raw`absolute bg-[var(--surface\/primary,#048845)] content-stretch flex items-center justify-center left-0 rounded-[var(--radius\/full,999px)] size-[40px] top-0 `}${isToDateAndNotMonthsAndSelect ? String.raw`gap-[var(--space\/0,0px)] px-[var(--spacing\/sm-plus,10px)] py-[var(--space\/10,10px)]` : String.raw`gap-[var(--spacing\/none,0px)] p-[var(--spacing\/sm-plus,10px)]`}`} id={isToDateAndNotMonthsAndSelect ? "node-1537_6854" : "node-1537_6848"} data-name="Date">
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/primary-white,white)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="1537:6849">
+              {date}
+            </p>
+          </div>
+        </>
+      )}
+      {type === "List Items" && !months && (
+        <p className={`${String.raw`[word-break:break-word] font-[family-name:var(--typography\/family\/display,"Public_Sans:Medium")] font-medium leading-[1.2] relative shrink-0 text-[length:var(--typography\/size\/fs-2xl,14px)] whitespace-nowrap `}${isListItemsAndNotMonthsAndSelect ? String.raw`text-[color:var(--text\/primary-green,#048845)]` : String.raw`text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)]`}`} id={isListItemsAndNotMonthsAndSelect ? "node-5976_100407" : "node-5976_100405"}>
+          {isListItemsAndNotMonthsAndSelect ? "This week" : isListItemsAndNotMonthsAndNotSelect ? "Last 30 Days" : ""}
+        </p>
+      )}
+      {isActiveDateAndNotMonthsAndNotSelect && (
+        <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="1537:6843">
+          {date}
+        </p>
+      )}
+      {isActiveLastMonthAndNotMonthsAndNotSelect && (
+        <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/gray,#9ea1a5)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="1537:6956">
+          {date}
+        </p>
+      )}
+      {isSlectedYearAndMonthsAndSelect && (
+        <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/primary-white,white)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="1537:7983">
+          {month}
+        </p>
+      )}
+      {isActiveYearAndMonthsAndNotSelect && (
+        <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="1537:7985">
+          {month}
+        </p>
+      )}
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: Brand/Body-xs/Regular: Font(family: "typography/family/display", style: typography/weight/Regular, size: typography/size/fs-2xl, weight: 400, lineHeight: 1.2000000476837158, letterSpacing: 0), Brand/Body-xs/Medium: Font(family: "typography/family/display", style: typography/weight/Medium, size: typography/size/fs-2xl, weight: 500, lineHeight: 1.2000000476837158, letterSpacing: 0).
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { readFile } from 'node:fs/promises';
 import { createButtonRenderer, renderButtonRecipe } from '../src/lib/button-component.js';
-import { copied } from './component-test-utils.js';
+import { copied, shown } from './component-test-utils.js';
 import { propertyLabel } from '../src/lib/figma-presentation.js';
 
 const source = JSON.parse(await readFile(new URL('../src/data/button-source.json', import.meta.url), 'utf8'));
@@ -56,13 +56,12 @@ test('Button controls select only real combinations, preserve Figma names and co
   const viewer = page.locator('.sa-component-playground');
   const initial = source.variants.find(row => row.id === source.initialId);
   const expected = native.render(initial.id);
-  expect(cssWithoutDoubleNoise(await copied(page, viewer, 'CSS'))).toBe(cssWithoutDoubleNoise(expected.css));
-  expect(await copied(page, viewer, 'HTML')).toBe(expected.html);
+  expect(cssWithoutDoubleNoise(await copied(page, viewer, 'CSS'))).toBe(cssWithoutDoubleNoise(shown(expected.css, 'css', 'button')));
+  expect(await copied(page, viewer, 'HTML')).toBe(shown(expected.html, 'html', 'button'));
   expect(expected.css).toContain('var(--sa-typography-family-display');
   expect(expected.css).toContain('@font-face');
   expect(expected.html).not.toContain('data-sa-preview-state');
   expect(expected.html).not.toContain('<svg');
-  await viewer.getByRole('tab', { name: 'Preview', exact: true }).click();
   const frame = viewer.frameLocator('iframe');
   await expect(frame.locator('.sa-button')).not.toHaveAttribute('data-sa-preview-state');
   await expect(frame.locator('.sa-button > .sa-button-content')).toHaveCount(1);
@@ -78,7 +77,7 @@ test('Button controls select only real combinations, preserve Figma names and co
   const property = properties.find(item => item.supported && item.value);
   await viewer.getByRole('combobox', { name: propertyLabel(property.name), exact: true }).selectOption('false');
   for (const id of property.nodeIds) await expect(frame.locator(`[data-sa-node="${id}"]`)).toHaveCount(0);
-  expect(await copied(page, viewer, 'HTML')).toBe(native.render(initial.id, { instanceValues: { [property.name]: false } }).html);
+  expect(await copied(page, viewer, 'HTML')).toBe(shown(native.render(initial.id, { instanceValues: { [property.name]: false } }).html, 'html', 'button'));
 
   // Errror has lg/md source rows; a set-level xs option does not imply every
   // Type × Size combination exists. Pick an actual tuple from the inventory.
@@ -87,8 +86,8 @@ test('Button controls select only real combinations, preserve Figma names and co
   await viewer.getByRole('combobox', { name: 'Bộ component', exact: true }).selectOption('button-state');
   for (const field of ['State', 'Size', 'Icon Position', 'Type']) await viewer.getByRole('combobox', { name: field, exact: true }).selectOption(target.props[field]);
   await expect(viewer.getByRole('combobox', { name: 'Size', exact: true })).not.toContainText('sm');
-  expect(await copied(page, viewer, 'HTML')).toBe(native.render(target.id).html);
-  expect(cssWithoutDoubleNoise(await copied(page, viewer, 'CSS'))).toBe(cssWithoutDoubleNoise(native.render(target.id).css));
+  expect(await copied(page, viewer, 'HTML')).toBe(shown(native.render(target.id).html, 'html', 'button'));
+  expect(cssWithoutDoubleNoise(await copied(page, viewer, 'CSS'))).toBe(cssWithoutDoubleNoise(shown(native.render(target.id).css, 'css', 'button')));
 });
 
 test('Button examples use the same native markup and keep descriptive accessible names', async ({ page, context }) => {

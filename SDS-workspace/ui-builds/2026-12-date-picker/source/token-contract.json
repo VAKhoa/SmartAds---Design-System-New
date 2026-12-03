@@ -1,0 +1,1164 @@
+{
+  "liveEvidence": "design/*.json and used-variable-definitions.json",
+  "snapshotDate": "2026-11-16; gate generated2026-11-25",
+  "tokens": [
+    {
+      "contextName": "spacing/none",
+      "examples": [
+        "1537-10455.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5325-161309.json",
+        "5325-161310.json",
+        "5325-161311.json",
+        "5325-161312.json",
+        "5977-100423.json",
+        "5978-100852.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-101113.json",
+        "5981-102432.json",
+        "5981-102435.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "spacing/none",
+        "collection": "Spacing",
+        "id": "VariableID:4754:32681",
+        "type": "FLOAT",
+        "values": {
+          "sm": {
+            "alias": "space/0",
+            "resolved": 0
+          }
+        },
+        "gate": "B",
+        "css": "--sa-spacing-none"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "spacing/sm-plus",
+      "examples": [
+        "1537-10455.json",
+        "1537-10456.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-10971.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5325-161309.json",
+        "5325-161310.json",
+        "5325-161311.json",
+        "5325-161312.json",
+        "5977-100423.json",
+        "5978-100852.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-101113.json",
+        "5981-102432.json",
+        "5981-102435.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "spacing/sm-plus",
+        "collection": "Spacing",
+        "id": "VariableID:4754:32688",
+        "type": "FLOAT",
+        "values": {
+          "sm": {
+            "alias": "space/10",
+            "resolved": 10
+          }
+        },
+        "gate": "B",
+        "css": "--sa-spacing-sm-plus"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "component/button/surface/primary-subdued/default",
+      "examples": [
+        "1537-10455.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-102432.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "component/button/surface/primary-subdued/default",
+        "collection": "Alias",
+        "id": "VariableID:4900:55141",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/green light/200",
+            "resolved": "#dffcdd"
+          }
+        },
+        "gate": "B",
+        "css": "--sa-component-button-surface-primary-subdued-default"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "space/0",
+      "examples": [
+        "1537-10455.json",
+        "1537-10456.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-10971.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-102432.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "space/0",
+        "collection": "Primitives",
+        "id": "VariableID:12:162",
+        "type": "FLOAT",
+        "values": {
+          "Value": 0
+        },
+        "gate": "B",
+        "css": "--sa-space-0"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "typography/family/display",
+      "examples": [
+        "1537-10455.json",
+        "1537-10456.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-10971.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5325-161309.json",
+        "5325-161310.json",
+        "5325-161311.json",
+        "5325-161312.json",
+        "5977-100423.json",
+        "5978-100852.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-101113.json",
+        "5981-102432.json",
+        "5981-102435.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "typography/family/display",
+        "collection": "Text",
+        "id": "VariableID:939:385",
+        "type": "STRING",
+        "values": {
+          "Mode 1": "Public Sans"
+        },
+        "gate": "A",
+        "css": "--sa-typography-family-display"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "text/primary-green",
+      "examples": [
+        "1537-10455.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5325-161310.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-102432.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "text/primary-green",
+        "collection": "Alias",
+        "id": "VariableID:150:706",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/primary/500",
+            "resolved": "#048845"
+          }
+        },
+        "gate": "E",
+        "gateReasons": [
+          "value-named"
+        ],
+        "css": "--sa-text-primary-green"
+      },
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "typography/size/fs-2xl",
+      "examples": [
+        "1537-10455.json",
+        "1537-10456.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-10971.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5325-161309.json",
+        "5325-161310.json",
+        "5325-161311.json",
+        "5325-161312.json",
+        "5977-100423.json",
+        "5978-100852.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-101113.json",
+        "5981-102432.json",
+        "5981-102435.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "typography/size/fs-2xl",
+        "collection": "Text",
+        "id": "VariableID:939:396",
+        "type": "FLOAT",
+        "values": {
+          "Mode 1": {
+            "alias": "typography/text/14 (size 14)",
+            "resolved": 14
+          }
+        },
+        "gate": "E",
+        "gateReasons": [
+          "scale-order"
+        ],
+        "css": "--sa-typography-size-fs-2xl"
+      },
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "surface/primary",
+      "examples": [
+        "1537-10455.json",
+        "1537-10456.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-10971.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-102432.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "surface/primary",
+        "collection": "Alias",
+        "id": "VariableID:50:113",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/primary/500",
+            "resolved": "#048845"
+          }
+        },
+        "gate": "B",
+        "css": "--sa-surface-primary"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "radius/full",
+      "examples": [
+        "1537-10455.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-102432.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "radius/full",
+        "collection": "Spacing",
+        "id": "VariableID:4765:36697",
+        "type": "FLOAT",
+        "values": {
+          "sm": {
+            "alias": "space/full",
+            "resolved": 999
+          }
+        },
+        "gate": "B",
+        "css": "--sa-radius-full"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "text/primary-white",
+      "examples": [
+        "1537-10455.json",
+        "1537-10456.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-10971.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-102432.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "text/primary-white",
+        "collection": "Alias",
+        "id": "VariableID:12:853",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/base/white",
+            "resolved": "#ffffff"
+          }
+        },
+        "gate": "E",
+        "gateReasons": [
+          "value-named"
+        ],
+        "css": "--sa-text-primary-white"
+      },
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "text/secondary-black-(main)",
+      "examples": [
+        "1537-10455.json",
+        "1537-10456.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-10971.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-102432.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "text/secondary-black (main)",
+        "collection": "Alias",
+        "id": "VariableID:6036:129441",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/neutral/950",
+            "resolved": "#1f1f1f"
+          }
+        },
+        "gate": "E",
+        "gateReasons": [
+          "naming"
+        ],
+        "css": "--sa-text-secondary-black"
+      },
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "text/gray",
+      "examples": [
+        "1537-10455.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-102432.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "text/gray",
+        "collection": "Alias",
+        "id": "VariableID:1047:451",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/neutral/600",
+            "resolved": "#9ea1a5"
+          }
+        },
+        "gate": "E",
+        "gateReasons": [
+          "value-named",
+          "a11y:2.59"
+        ],
+        "css": "--sa-text-gray"
+      },
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "background/neutral",
+      "examples": [
+        "1537-10455.json",
+        "1537-10456.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-10971.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-102432.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "background/neutral",
+        "collection": "Alias",
+        "id": "VariableID:12:849",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/base/white",
+            "resolved": "#ffffff"
+          }
+        },
+        "gate": "A",
+        "css": "--sa-background-neutral"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "radius/md",
+      "examples": [
+        "1537-10455.json",
+        "1537-10456.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-10971.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5325-161309.json",
+        "5325-161310.json",
+        "5325-161311.json",
+        "5325-161312.json",
+        "5977-100423.json",
+        "5978-100852.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-101113.json",
+        "5981-102432.json",
+        "5981-102435.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "radius/md",
+        "collection": "Spacing",
+        "id": "VariableID:3826:23390",
+        "type": "FLOAT",
+        "values": {
+          "sm": {
+            "alias": "space/8",
+            "resolved": 8
+          }
+        },
+        "gate": "A",
+        "css": "--sa-radius-md"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "spacing/sm",
+      "examples": [
+        "1537-10455.json",
+        "1537-10456.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-10971.json",
+        "5322-160905.json",
+        "5325-161309.json",
+        "5325-161310.json",
+        "5325-161311.json",
+        "5325-161312.json",
+        "5977-100423.json",
+        "5978-100852.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-101113.json",
+        "5981-102432.json",
+        "5981-102435.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "spacing/sm",
+        "collection": "Spacing",
+        "id": "VariableID:4754:32687",
+        "type": "FLOAT",
+        "values": {
+          "sm": {
+            "alias": "space/8",
+            "resolved": 8
+          }
+        },
+        "gate": "A",
+        "css": "--sa-spacing-sm"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "spacing/xl",
+      "examples": [
+        "1537-10455.json",
+        "1537-10457.json",
+        "1537-10459.json",
+        "1537-10462.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "spacing/xl",
+        "collection": "Spacing",
+        "id": "VariableID:4754:32692",
+        "type": "FLOAT",
+        "values": {
+          "sm": {
+            "alias": "space/20",
+            "resolved": 20
+          }
+        },
+        "gate": "A",
+        "css": "--sa-spacing-xl"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "spacing/xs",
+      "examples": [
+        "1537-10455.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-102432.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "spacing/xs",
+        "collection": "Spacing",
+        "id": "VariableID:4754:32684",
+        "type": "FLOAT",
+        "values": {
+          "sm": {
+            "alias": "space/4",
+            "resolved": 4
+          }
+        },
+        "gate": "A",
+        "css": "--sa-spacing-xs"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "space/10",
+      "examples": [
+        "1537-10455.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-102432.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "space/10",
+        "collection": "Primitives",
+        "id": "VariableID:126:2428",
+        "type": "FLOAT",
+        "values": {
+          "Value": 10
+        },
+        "gate": "B",
+        "css": "--sa-space-10"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "border/gray-muted",
+      "examples": [
+        "1537-10455.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-102432.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "border/gray-muted",
+        "collection": "Alias",
+        "id": "VariableID:197:894",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/neutral/300",
+            "resolved": "#eaecf0"
+          }
+        },
+        "gate": "E",
+        "gateReasons": [
+          "value-named",
+          "duplicate:border/secondary-muted"
+        ],
+        "css": "--sa-border-gray-muted"
+      },
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "spacing/lg-(base)",
+      "examples": [
+        "1537-10456.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-10971.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-102432.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "spacing/lg (Base)",
+        "collection": "Spacing",
+        "id": "VariableID:4754:32691",
+        "type": "FLOAT",
+        "values": {
+          "sm": {
+            "alias": "space/16",
+            "resolved": 16
+          }
+        },
+        "gate": "E",
+        "gateReasons": [
+          "naming"
+        ],
+        "css": "--sa-spacing-lg"
+      },
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "surface/neutral-white",
+      "examples": [
+        "1537-10456.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "5322-160905.json",
+        "5325-161309.json",
+        "5325-161311.json",
+        "5325-161312.json",
+        "5977-100423.json",
+        "5978-100852.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-101113.json",
+        "5981-102432.json",
+        "5981-102435.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "surface/neutral-white",
+        "collection": "Alias",
+        "id": "VariableID:160:444",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/base/white",
+            "resolved": "#ffffff"
+          }
+        },
+        "gate": "E",
+        "gateReasons": [
+          "value-named"
+        ],
+        "css": "--sa-surface-neutral-white"
+      },
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "border/gray-stronger",
+      "examples": [
+        "1537-10456.json",
+        "1537-10457.json",
+        "1537-10458.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "5322-160905.json",
+        "5325-161309.json",
+        "5325-161311.json",
+        "5325-161312.json",
+        "5977-100423.json",
+        "5978-100852.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-101113.json",
+        "5981-102432.json",
+        "5981-102435.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "border/gray-stronger",
+        "collection": "Alias",
+        "id": "VariableID:2176:2111",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/neutral/400",
+            "resolved": "#dfe3e8"
+          }
+        },
+        "gate": "E",
+        "gateReasons": [
+          "value-named",
+          "duplicate:border/secondary-disable"
+        ],
+        "css": "--sa-border-gray-stronger"
+      },
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "spacing/md",
+      "examples": [
+        "1537-10456.json",
+        "1537-10458.json",
+        "1537-10459.json",
+        "1537-10461.json",
+        "1537-10462.json",
+        "1537-10971.json",
+        "5322-160905.json",
+        "5325-161309.json",
+        "5325-161310.json",
+        "5325-161311.json",
+        "5325-161312.json",
+        "5977-100423.json",
+        "5978-100852.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-101113.json",
+        "5981-102432.json",
+        "5981-102435.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "spacing/md",
+        "collection": "Spacing",
+        "id": "VariableID:4754:32689",
+        "type": "FLOAT",
+        "values": {
+          "sm": {
+            "alias": "space/12",
+            "resolved": 12
+          }
+        },
+        "gate": "A",
+        "css": "--sa-spacing-md"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "radius/sm-plus",
+      "examples": [
+        "1537-10456.json",
+        "1537-10459.json",
+        "1537-10462.json",
+        "1537-10971.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "radius/sm-plus",
+        "collection": "Spacing",
+        "id": "VariableID:3826:23484",
+        "type": "FLOAT",
+        "values": {
+          "sm": {
+            "alias": "space/6",
+            "resolved": 6
+          }
+        },
+        "gate": "B",
+        "css": "--sa-radius-sm-plus"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "text/on-primary-black-inverse",
+      "examples": [
+        "1537-10458.json",
+        "1537-10461.json",
+        "5981-101110.json",
+        "5981-102432.json"
+      ],
+      "snapshot": {
+        "name": "text/on-primary-black-inverse",
+        "collection": "Alias",
+        "id": "VariableID:44:47",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/base/black",
+            "resolved": "#000000"
+          }
+        },
+        "gate": "E",
+        "gateReasons": [
+          "value-named"
+        ],
+        "css": "--sa-text-on-primary-black-inverse"
+      },
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "text/on-primary-black-weak",
+      "examples": [
+        "1537-10458.json",
+        "1537-10461.json",
+        "5322-160905.json",
+        "5325-161309.json",
+        "5325-161311.json",
+        "5325-161312.json",
+        "5977-100423.json",
+        "5978-100852.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-101113.json",
+        "5981-102432.json",
+        "5981-102435.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "text/on-primary-black-weak",
+        "collection": "Alias",
+        "id": "VariableID:3611:38412",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/base/black-weak",
+            "resolved": "#3c4043"
+          }
+        },
+        "gate": "E",
+        "gateReasons": [
+          "value-named"
+        ],
+        "css": "--sa-text-on-primary-black-weak"
+      },
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "component/button/surface/primary-accent/default",
+      "examples": [
+        "1537-10458.json",
+        "1537-10461.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-102432.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "component/button/surface/primary-accent/default",
+        "collection": "Alias",
+        "id": "VariableID:4865:59700",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/primary/500",
+            "resolved": "#048845"
+          }
+        },
+        "gate": "B",
+        "css": "--sa-component-button-surface-primary-accent-default"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "text/text-white-on-color",
+      "examples": [
+        "1537-10458.json",
+        "1537-10461.json",
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-101110.json",
+        "5981-102432.json",
+        "5981-83464.json"
+      ],
+      "snapshot": null,
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "component/button/surface/primary-subdued/select",
+      "examples": [
+        "1537-10459.json",
+        "1537-10462.json",
+        "1537-6861.json",
+        "5322-160905.json",
+        "5325-161310.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-83464.json"
+      ],
+      "snapshot": {
+        "name": "component/button/surface/primary-subdued/select",
+        "collection": "Alias",
+        "id": "VariableID:4865:59707",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/green light/50",
+            "resolved": "#f4fff4"
+          }
+        },
+        "gate": "B",
+        "css": "--sa-component-button-surface-primary-subdued-select"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "text/black-inverse",
+      "examples": [
+        "1537-10459.json",
+        "5977-100423.json"
+      ],
+      "snapshot": null,
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "text/gray-on-surface",
+      "examples": [
+        "1537-6861.json"
+      ],
+      "snapshot": {
+        "name": "text/gray-on-surface",
+        "collection": "Alias",
+        "id": "VariableID:15:24",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/neutral/700",
+            "resolved": "#7b7d80"
+          }
+        },
+        "gate": "E",
+        "gateReasons": [
+          "value-named",
+          "a11y:4.13"
+        ],
+        "css": "--sa-text-gray-on-surface"
+      },
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "padding/6",
+      "examples": [
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-83464.json"
+      ],
+      "snapshot": null,
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "padding/none",
+      "examples": [
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-83464.json"
+      ],
+      "snapshot": null,
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "margin/4",
+      "examples": [
+        "5322-160905.json",
+        "5977-100423.json",
+        "5978-102245.json",
+        "5981-83464.json"
+      ],
+      "snapshot": null,
+      "use": "literal-source-value"
+    },
+    {
+      "contextName": "border/primary",
+      "examples": [
+        "5325-161310.json"
+      ],
+      "snapshot": {
+        "name": "border/primary",
+        "collection": "Alias",
+        "id": "VariableID:150:705",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/primary/500",
+            "resolved": "#048845"
+          }
+        },
+        "gate": "A",
+        "css": "--sa-border-primary"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "color/opacity/black/0",
+      "examples": [
+        "5325-161310.json",
+        "5325-161311.json"
+      ],
+      "snapshot": {
+        "name": "color/opacity/black/0",
+        "collection": "Primitives",
+        "id": "VariableID:11865:499",
+        "type": "COLOR",
+        "values": {
+          "Value": "#00000000"
+        },
+        "gate": "B",
+        "css": "--sa-color-opacity-black-0"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "component/button/border/focus/focus",
+      "examples": [
+        "5325-161311.json"
+      ],
+      "snapshot": {
+        "name": "component/button/border/focus/focus",
+        "collection": "Alias",
+        "id": "VariableID:11074:26278",
+        "type": "COLOR",
+        "values": {
+          "Accessible (Light Mode)": {
+            "alias": "color/primary/200",
+            "resolved": "#8cc8a9"
+          }
+        },
+        "gate": "B",
+        "css": "--sa-component-button-border-focus-focus"
+      },
+      "use": "approved-token"
+    },
+    {
+      "contextName": "color/opacity/black/2",
+      "examples": [
+        "5325-161312.json"
+      ],
+      "snapshot": {
+        "name": "color/opacity/black/2",
+        "collection": "Primitives",
+        "id": "VariableID:11865:500",
+        "type": "COLOR",
+        "values": {
+          "Value": "#00000005"
+        },
+        "gate": "B",
+        "css": "--sa-color-opacity-black-2"
+      },
+      "use": "approved-token"
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+{
+ "generated": "2026-12-03",
+ "figmaReadDate": "2026-12-03",
+ "legend": {
+  "read": "có get_design_context Figma (mã điều kiện cho từng variant của bộ, đọc 03/12/2026)",
+  "inferred": "Suy từ biến thể cùng bộ, chưa đối chiếu Figma",
+  "unverified": "[UNVERIFIED] chưa có nguồn style"
+ },
+ "note": "Cả 5 bộ trả mã đầy đủ khi gọi get_design_context trên node bộ (giống alert-plain-inline của Alert), nên mọi variant tính là read. Chi tiết chưa xác minh trong từng variant (khoảng trắng trước \"Characters\", tên boolean gốc, hành vi) ghi ở spec §8, không làm đổi trạng thái variant.",
+ "counts": {
+  "read": 72,
+  "inferred": 0,
+  "unverified": 0
+ },
+ "bySet": {
+  "primitive-label": {
+   "read": 20,
+   "inferred": 0,
+   "unverified": 0
+  },
+  "_content-label": {
+   "read": 10,
+   "inferred": 0,
+   "unverified": 0
+  },
+  "_count-character": {
+   "read": 12,
+   "inferred": 0,
+   "unverified": 0
+  },
+  "_hint-text": {
+   "read": 22,
+   "inferred": 0,
+   "unverified": 0
+  },
+  "_password-strength": {
+   "read": 8,
+   "inferred": 0,
+   "unverified": 0
+  }
+ },
+ "variants": {
+  "5990:62068": {
+   "set": "primitive-label",
+   "name": "Size=lg, Weigh=Bold 700",
+   "status": "read"
+  },
+  "8455:42468": {
+   "set": "primitive-label",
+   "name": "Size=xl, Weigh=Bold 700",
+   "status": "read"
+  },
+  "7385:200568": {
+   "set": "primitive-label",
+   "name": "Size=lg, Weigh=Semi 600",
+   "status": "read"
+  },
+  "8455:42476": {
+   "set": "primitive-label",
+   "name": "Size=xl, Weigh=Semi 600",
+   "status": "read"
+  },
+  "5992:123718": {
+   "set": "primitive-label",
+   "name": "Size=lg, Weigh=Medium 500",
+   "status": "read"
+  },
+  "8455:42484": {
+   "set": "primitive-label",
+   "name": "Size=xl, Weigh=Medium 500",
+   "status": "read"
+  },
+  "6183:94592": {
+   "set": "primitive-label",
+   "name": "Size=lg, Weigh=Regular 400",
+   "status": "read"
+  },
+  "8455:42492": {
+   "set": "primitive-label",
+   "name": "Size=xl, Weigh=Regular 400",
+   "status": "read"
+  },
+  "5990:62067": {
+   "set": "primitive-label",
+   "name": "Size=md, Weigh=Bold 700",
+   "status": "read"
+  },
+  "7385:200575": {
+   "set": "primitive-label",
+   "name": "Size=md, Weigh=Semi 600",
+   "status": "read"
+  },
+  "5992:123724": {
+   "set": "primitive-label",
+   "name": "Size=md, Weigh=Medium 500",
+   "status": "read"
+  },
+  "6183:94598": {
+   "set": "primitive-label",
+   "name": "Size=md, Weigh=Regular 400",
+   "status": "read"
+  },
+  "5990:62066": {
+   "set": "primitive-label",
+   "name": "Size=sm, Weigh=Bold 700",
+   "status": "read"
+  },
+  "15723:261421": {
+   "set": "primitive-label",
+   "name": "Size=xs, Weigh=Bold 700",
+   "status": "read"
+  },
+  "7385:200582": {
+   "set": "primitive-label",
+   "name": "Size=sm, Weigh=Semi 600",
+   "status": "read"
+  },
+  "15723:261429": {
+   "set": "primitive-label",
+   "name": "Size=xs, Weigh=Semi 600",
+   "status": "read"
+  },
+  "5992:123730": {
+   "set": "primitive-label",
+   "name": "Size=sm, Weigh=Medium 500",
+   "status": "read"
+  },
+  "15723:261437": {
+   "set": "primitive-label",
+   "name": "Size=xs, Weigh=Medium 500",
+   "status": "read"
+  },
+  "6183:94604": {
+   "set": "primitive-label",
+   "name": "Size=sm, Weigh=Regular 400",
+   "status": "read"
+  },
+  "15723:261445": {
+   "set": "primitive-label",
+   "name": "Size=xs, Weigh=Regular 400",
+   "status": "read"
+  },
+  "5991:56781": {
+   "set": "_content-label",
+   "name": "Dot=false, label=Default, Size=lg, Switch Account=false",
+   "status": "read"
+  },
+  "5998:120143": {
+   "set": "_content-label",
+   "name": "Dot=true, label=Default, Size=lg, Switch Account=false",
+   "status": "read"
+  },
+  "5999:133486": {
+   "set": "_content-label",
+   "name": "Dot=true, label=Sub & Badge, Size=lg, Switch Account=false",
+   "status": "read"
+  },
+  "5999:133361": {
+   "set": "_content-label",
+   "name": "Dot=true, label=Title & Badge, Size=lg, Switch Account=false",
+   "status": "read"
+  },
+  "5993:125705": {
+   "set": "_content-label",
+   "name": "Dot=false, label=Avatar Default, Size=lg, Switch Account=false",
+   "status": "read"
+  },
+  "5994:90135": {
+   "set": "_content-label",
+   "name": "Dot=false, label=Avatar Default, Size=md, Switch Account=false",
+   "status": "read"
+  },
+  "15263:198116": {
+   "set": "_content-label",
+   "name": "Dot=false, label=Avatar Default, Size=md, Switch Account=true",
+   "status": "read"
+  },
+  "5994:8365": {
+   "set": "_content-label",
+   "name": "Dot=false, label=Avatar image, Size=lg, Switch Account=false",
+   "status": "read"
+  },
+  "5994:90138": {
+   "set": "_content-label",
+   "name": "Dot=false, label=Avatar image, Size=md, Switch Account=false",
+   "status": "read"
+  },
+  "15263:198119": {
+   "set": "_content-label",
+   "name": "Dot=false, label=Avatar image, Size=md, Switch Account=true",
+   "status": "read"
+  },
+  "6011:112725": {
+   "set": "_count-character",
+   "name": "Color=Green, Size=lg",
+   "status": "read"
+  },
+  "6011:112771": {
+   "set": "_count-character",
+   "name": "Color=Green, Size=md",
+   "status": "read"
+  },
+  "6011:112811": {
+   "set": "_count-character",
+   "name": "Color=Green, Size=sm",
+   "status": "read"
+  },
+  "6011:112727": {
+   "set": "_count-character",
+   "name": "Color=Yellow, Size=lg",
+   "status": "read"
+  },
+  "6011:112776": {
+   "set": "_count-character",
+   "name": "Color=Yellow, Size=md",
+   "status": "read"
+  },
+  "6011:112816": {
+   "set": "_count-character",
+   "name": "Color=Yellow, Size=sm",
+   "status": "read"
+  },
+  "6011:112732": {
+   "set": "_count-character",
+   "name": "Color=Red, Size=lg",
+   "status": "read"
+  },
+  "6011:112781": {
+   "set": "_count-character",
+   "name": "Color=Red, Size=md",
+   "status": "read"
+  },
+  "6011:112821": {
+   "set": "_count-character",
+   "name": "Color=Red, Size=sm",
+   "status": "read"
+  },
+  "6011:112737": {
+   "set": "_count-character",
+   "name": "Color=Black, Size=lg",
+   "status": "read"
+  },
+  "6011:112786": {
+   "set": "_count-character",
+   "name": "Color=Black, Size=md",
+   "status": "read"
+  },
+  "6011:112826": {
+   "set": "_count-character",
+   "name": "Color=Black, Size=sm",
+   "status": "read"
+  },
+  "5999:137735": {
+   "set": "_hint-text",
+   "name": "State=Default, Suggest=false, Size=lg",
+   "status": "read"
+  },
+  "6287:113597": {
+   "set": "_hint-text",
+   "name": "State=Default, Suggest=false, Size=md",
+   "status": "read"
+  },
+  "5999:137737": {
+   "set": "_hint-text",
+   "name": "State=Error, Suggest=false, Size=lg",
+   "status": "read"
+  },
+  "6287:113600": {
+   "set": "_hint-text",
+   "name": "State=Error, Suggest=false, Size=md",
+   "status": "read"
+  },
+  "5999:137783": {
+   "set": "_hint-text",
+   "name": "State=Warning, Suggest=false, Size=lg",
+   "status": "read"
+  },
+  "6287:113603": {
+   "set": "_hint-text",
+   "name": "State=Warning, Suggest=false, Size=md",
+   "status": "read"
+  },
+  "5999:137795": {
+   "set": "_hint-text",
+   "name": "State=Brand, Suggest=false, Size=lg",
+   "status": "read"
+  },
+  "6287:113606": {
+   "set": "_hint-text",
+   "name": "State=Brand, Suggest=false, Size=md",
+   "status": "read"
+  },
+  "6009:106321": {
+   "set": "_hint-text",
+   "name": "State=Sucess, Suggest=false, Size=lg",
+   "status": "read"
+  },
+  "6287:113609": {
+   "set": "_hint-text",
+   "name": "State=Sucess, Suggest=false, Size=md",
+   "status": "read"
+  },
+  "5999:137744": {
+   "set": "_hint-text",
+   "name": "State=Disable, Suggest=false, Size=lg",
+   "status": "read"
+  },
+  "6287:113612": {
+   "set": "_hint-text",
+   "name": "State=Disable, Suggest=false, Size=md",
+   "status": "read"
+  },
+  "5999:137752": {
+   "set": "_hint-text",
+   "name": "State=Default, Suggest=true, Size=lg",
+   "status": "read"
+  },
+  "6287:113615": {
+   "set": "_hint-text",
+   "name": "State=Default, Suggest=true, Size=md",
+   "status": "read"
+  },
+  "5999:137773": {
+   "set": "_hint-text",
+   "name": "State=Error, Suggest=true, Size=lg",
+   "status": "read"
+  },
+  "6287:113620": {
+   "set": "_hint-text",
+   "name": "State=Error, Suggest=true, Size=md",
+   "status": "read"
+  },
+  "5999:137790": {
+   "set": "_hint-text",
+   "name": "State=Warning, Suggest=true, Size=lg",
+   "status": "read"
+  },
+  "6287:113625": {
+   "set": "_hint-text",
+   "name": "State=Warning, Suggest=true, Size=md",
+   "status": "read"
+  },
+  "5999:137802": {
+   "set": "_hint-text",
+   "name": "State=Brand, Suggest=true, Size=lg",
+   "status": "read"
+  },
+  "6287:113630": {
+   "set": "_hint-text",
+   "name": "State=Brand, Suggest=true, Size=md",
+   "status": "read"
+  },
+  "5999:137778": {
+   "set": "_hint-text",
+   "name": "State=Disable, Suggest=true, Size=lg",
+   "status": "read"
+  },
+  "6287:113635": {
+   "set": "_hint-text",
+   "name": "State=Disable, Suggest=true, Size=md",
+   "status": "read"
+  },
+  "6002:108382": {
+   "set": "_password-strength",
+   "name": "level=Weak, Error=0, Confirm=false",
+   "status": "read"
+  },
+  "6002:108384": {
+   "set": "_password-strength",
+   "name": "level=Weak, Error=1, Confirm=false",
+   "status": "read"
+  },
+  "6004:7545": {
+   "set": "_password-strength",
+   "name": "level=Moderate, Error=0, Confirm=false",
+   "status": "read"
+  },
+  "6004:7746": {
+   "set": "_password-strength",
+   "name": "level=Strong, Error=0, Confirm=true",
+   "status": "read"
+  },
+  "6003:7390": {
+   "set": "_password-strength",
+   "name": "level=Weak, Error=2, Confirm=false",
+   "status": "read"
+  },
+  "6003:7429": {
+   "set": "_password-strength",
+   "name": "level=Weak, Error=3, Confirm=false",
+   "status": "read"
+  },
+  "6003:7468": {
+   "set": "_password-strength",
+   "name": "level=Weak, Error=5, Confirm=false",
+   "status": "read"
+  },
+  "6004:7916": {
+   "set": "_password-strength",
+   "name": "level=Moderate, Error=2, Confirm=true",
+   "status": "read"
+  }
+ }
+}

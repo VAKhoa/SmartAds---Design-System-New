@@ -1,0 +1,15 @@
+/* Chỉ dùng cho trang minh họa index.html — KHÔNG phải CSS component, không copy vào sản phẩm. */
+body { margin: 0; padding: 24px; background: #ffffff; color: #1f1f1f; font: 14px/1.4 system-ui, sans-serif; }
+h1 { font-size: 20px; margin: 0 0 16px; }
+h2 { font-size: 15px; margin: 32px 0 12px; }
+h2 small { color: #5f6368; font-weight: 400; }
+.demo-note { color: #5f6368; font-size: 12px; margin: 4px 0 12px; }
+.demo-grid { display: flex; flex-wrap: wrap; gap: 20px 32px; align-items: flex-start; }
+.demo-card { margin: 0; }
+.demo-card figcaption { margin: 0 0 6px; color: #5f6368; font-size: 11px; }
+.demo-frame { max-width: 100%; }
+.demo-live { display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; }
+.demo-field { display: flex; flex-direction: column; gap: 6px; width: 480px; max-width: 100%; }
+.demo-field-foot { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; }
+.demo-select-label { font-size: 12px; color: #5f6368; }
+.demo-input { box-sizing: border-box; width: 100%; padding: 8px 10px; border: 1px solid #cbcfd3; border-radius: 6px; font: inherit; }

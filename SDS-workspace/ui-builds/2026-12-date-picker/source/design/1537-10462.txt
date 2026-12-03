@@ -1,0 +1,388 @@
+const imgComponent1 = "https://www.figma.com/api/mcp/asset/ac88df6a-aa84-47b0-af0e-a63ab7942c36.svg";
+
+type PrimitiveCalendarCellProps = {
+  className?: string;
+  date?: string;
+  months?: "false";
+  select?: boolean;
+  type?: "Active date" | "Active Last month" | "From date" | "Selected date";
+};
+
+function PrimitiveCalendarCell({ className, date = "30", months = "false", select = false, type = "Active date" }: PrimitiveCalendarCellProps) {
+  const isActiveDateAndFalseAndNotSelect = type === "Active date" && months === "false" && !select;
+  const isActiveLastMonthAndFalseAndNotSelect = type === "Active Last month" && months === "false" && !select;
+  const isFromDateAndFalseAndSelect = type === "From date" && months === "false" && select;
+  return (
+    <div className={className || `relative size-[40px] ${months === "false" && !select && ["Active date", "Active Last month"].includes(type) ? String.raw`content-stretch flex gap-[var(--spacing\/none,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)]` : isFromDateAndFalseAndSelect ? "" : String.raw`bg-[var(--component\/button\/surface\/primary-subdued\/default,#dffcdd)] content-stretch flex gap-[var(--space\/0,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)]`}`} id={isActiveLastMonthAndFalseAndNotSelect ? "node-1537_6955" : isActiveDateAndFalseAndNotSelect ? "node-1537_6858" : isFromDateAndFalseAndSelect ? "node-1537_6859" : "node-1537_6860"}>
+      {type === "Selected date" && months === "false" && !select && (
+        <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/primary-green,#048845)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="1537:6851">
+          {date}
+        </p>
+      )}
+      {isFromDateAndFalseAndSelect && (
+        <>
+          <div className="absolute bg-[var(--component\/button\/surface\/primary-subdued\/default,#dffcdd)] h-[40px] right-0 top-0 w-[20px]" data-node-id="1537:6847" data-name="bg" />
+          <div className="absolute bg-[var(--surface\/primary,#048845)] content-stretch flex gap-[var(--spacing\/none,0px)] items-center justify-center left-0 p-[var(--spacing\/sm-plus,10px)] rounded-[var(--radius\/full,999px)] top-0 w-[40px]" data-node-id="1537:6848" data-name="Date">
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/primary-white,white)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="1537:6849">
+              {date}
+            </p>
+          </div>
+        </>
+      )}
+      {isActiveDateAndFalseAndNotSelect && (
+        <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="1537:6843">
+          {date}
+        </p>
+      )}
+      {isActiveLastMonthAndFalseAndNotSelect && (
+        <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/gray,#9ea1a5)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="1537:6956">
+          {date}
+        </p>
+      )}
+    </div>
+  );
+}
+
+type PrimitiveDataPickerProps = {
+  className?: string;
+  styleTitle?: "Style 2";
+  type?: "Period months";
+};
+
+function PrimitiveDataPicker({ className, styleTitle = "Style 2", type = "Period months" }: PrimitiveDataPickerProps) {
+  return (
+    <div className={className || "bg-[var(--background\\/neutral,white)] content-stretch drop-shadow-[0px_4px_10px_rgba(144,144,144,0.15)] flex items-start justify-center relative rounded-[var(--radius\\/md,8px)]"} data-node-id="1537:10462">
+      <div className="content-stretch flex flex-col gap-[var(--spacing\/xs,4px)] items-start overflow-x-clip overflow-y-auto px-[var(--spacing\/md,12px)] py-[var(--spacing\/xl,20px)] relative self-stretch shrink-0" data-node-id="5984:106269" data-name="Period time">
+        <div className="content-stretch flex items-center pl-[var(--spacing\/sm-plus,10px)] pr-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative shrink-0 w-full" data-node-id="5984:106270" data-name="primitive-calendar-cell">
+          <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Medium')] font-medium leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] whitespace-nowrap" data-node-id="I5984:106270;5976:100405">
+            Today
+          </p>
+        </div>
+        <div className="content-stretch flex items-center pl-[var(--spacing\/sm-plus,10px)] pr-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative shrink-0 w-full" data-node-id="5984:106271" data-name="primitive-calendar-cell">
+          <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Medium')] font-medium leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] whitespace-nowrap" data-node-id="I5984:106271;5976:100405">
+            Yesterday
+          </p>
+        </div>
+        <div className="content-stretch flex items-center pl-[var(--spacing\/sm-plus,10px)] pr-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative shrink-0 w-full" data-node-id="5984:106272" data-name="primitive-calendar-cell">
+          <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Medium')] font-medium leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] whitespace-nowrap" data-node-id="I5984:106272;5976:100405">{` Last 7 Days `}</p>
+        </div>
+        <div className="content-stretch flex items-center pl-[var(--spacing\/sm-plus,10px)] pr-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative shrink-0 w-full" data-node-id="5984:106273" data-name="primitive-calendar-cell">
+          <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Medium')] font-medium leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] whitespace-nowrap" data-node-id="I5984:106273;5976:100405">{` Last 14 Days `}</p>
+        </div>
+        <div className="content-stretch flex items-center pl-[var(--spacing\/sm-plus,10px)] pr-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative shrink-0 w-full" data-node-id="5984:106274" data-name="primitive-calendar-cell">
+          <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Medium')] font-medium leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] whitespace-nowrap" data-node-id="I5984:106274;5976:100405">
+            Last 30 Days
+          </p>
+        </div>
+        <div className="bg-[var(--component\/button\/surface\/primary-subdued\/select,#f4fff4)] content-stretch flex items-center pl-[var(--spacing\/sm-plus,10px)] pr-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative rounded-[var(--radius\/sm-plus,6px)] shrink-0 w-full" data-node-id="5984:106275" data-name="primitive-calendar-cell">
+          <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Medium')] font-medium leading-[1.2] relative shrink-0 text-[color:var(--text\/primary-green,#048845)] text-[length:var(--typography\/size\/fs-2xl,14px)] whitespace-nowrap" data-node-id="I5984:106275;5976:100407">
+            Last 60 Days
+          </p>
+        </div>
+        <div className="content-stretch flex items-center pl-[var(--spacing\/sm-plus,10px)] pr-[var(--spacing\/lg-\(base\),16px)] py-[var(--spacing\/sm-plus,10px)] relative shrink-0 w-full" data-node-id="5984:106276" data-name="primitive-calendar-cell">
+          <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Medium')] font-medium leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] whitespace-nowrap" data-node-id="I5984:106276;5976:100405">
+            Custom Range
+          </p>
+        </div>
+      </div>
+      <div className="content-stretch flex items-center relative self-stretch shrink-0" data-node-id="1537:8350" data-name="Months">
+        <div className="bg-[var(--border\/gray-muted,#eaecf0)] h-full relative shrink-0 w-px" data-node-id="1537:8351" />
+        <div className="content-stretch flex flex-col gap-[var(--spacing\/sm,8px)] items-start p-[var(--spacing\/xl,20px)] relative shrink-0" data-node-id="1537:8352" data-name="Previous month">
+          <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="5972:98425" data-name="Month">
+            <div className="bg-[var(--surface\/neutral-white,white)] border border-[var(--border\/gray-stronger,#dfe3e8)] border-solid content-stretch flex isolate items-center justify-center overflow-clip p-[var(--spacing\/sm,8px)] relative rounded-[var(--radius\/md,8px)] shrink-0 size-[32px]" data-node-id="5972:98426" data-name="button-main-system">
+              <div className="relative shrink-0 size-[16px] z-[2]" data-node-id="I5972:98426;5475:79632" data-name="Component 1">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgComponent1} />
+              </div>
+              <div className="absolute bg-[rgba(255,255,255,0)] inset-[-1px] z-[1]" data-node-id="I5972:98426;5475:79633" data-name="state-layer" />
+            </div>
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Medium')] font-medium leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="5972:98427">
+              October 2024
+            </p>
+            <div className="flex items-center justify-center relative shrink-0" data-node-id="5972:98428">
+              <div className="-scale-y-100 flex-none rotate-180">
+                <div className="bg-[var(--surface\/neutral-white,white)] border border-[var(--border\/gray-stronger,#dfe3e8)] border-solid content-stretch flex isolate items-center justify-center overflow-clip p-[var(--spacing\/sm,8px)] relative rounded-[var(--radius\/md,8px)] size-[32px]" data-name="button-main-system">
+                  <div className="relative shrink-0 size-[16px] z-[2]" data-node-id="I5972:98428;5475:79632" data-name="Component 1">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgComponent1} />
+                  </div>
+                  <div className="absolute bg-[rgba(255,255,255,0)] inset-[-1px] z-[1]" data-node-id="I5972:98428;5475:79633" data-name="state-layer" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col gap-[var(--spacing\/xs,4px)] items-start py-[var(--spacing\/none,0px)] relative shrink-0" data-node-id="5984:106285" data-name="Calendar">
+            <div className="content-stretch flex items-start relative shrink-0 w-full" data-node-id="5984:106286" data-name="_calendar">
+              <div className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px px-[var(--spacing\/sm-plus,10px)] py-[var(--spacing\/sm,8px)] relative" data-node-id="5984:106287" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:SemiBold')] font-semibold leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106287;1537:6956">
+                  Su
+                </p>
+              </div>
+              <div className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px px-[var(--spacing\/sm-plus,10px)] py-[var(--spacing\/sm,8px)] relative" data-node-id="5984:106288" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:SemiBold')] font-semibold leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106288;1537:6956">
+                  Mo
+                </p>
+              </div>
+              <div className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px px-[var(--spacing\/sm-plus,10px)] py-[var(--spacing\/sm,8px)] relative" data-node-id="5984:106289" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:SemiBold')] font-semibold leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106289;1537:6956">
+                  Tu
+                </p>
+              </div>
+              <div className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px px-[var(--spacing\/sm-plus,10px)] py-[var(--spacing\/sm,8px)] relative" data-node-id="5984:106290" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:SemiBold')] font-semibold leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106290;1537:6956">
+                  We
+                </p>
+              </div>
+              <div className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px px-[var(--spacing\/sm-plus,10px)] py-[var(--spacing\/sm,8px)] relative" data-node-id="5984:106291" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:SemiBold')] font-semibold leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106291;1537:6956">
+                  Th
+                </p>
+              </div>
+              <div className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px px-[var(--spacing\/sm-plus,10px)] py-[var(--spacing\/sm,8px)] relative" data-node-id="5984:106292" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:SemiBold')] font-semibold leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106292;1537:6956">
+                  Fr
+                </p>
+              </div>
+              <div className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px px-[var(--spacing\/sm-plus,10px)] py-[var(--spacing\/sm,8px)] relative" data-node-id="5984:106293" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:SemiBold')] font-semibold leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106293;1537:6956">
+                  Sa
+                </p>
+              </div>
+            </div>
+            <div className="content-stretch flex items-start relative shrink-0 w-full" data-node-id="5984:106294" data-name="Week">
+              <PrimitiveCalendarCell className="content-stretch flex gap-[var(--spacing\/none,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] relative shrink-0 size-[40px]" date="27" type="Active Last month" />
+              <PrimitiveCalendarCell className="content-stretch flex gap-[var(--spacing\/none,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] relative shrink-0 size-[40px]" date="28" type="Active Last month" />
+              <PrimitiveCalendarCell className="content-stretch flex gap-[var(--spacing\/none,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] relative shrink-0 size-[40px]" date="29" type="Active Last month" />
+              <PrimitiveCalendarCell className="relative shrink-0 size-[40px]" select type="From date" />
+              <PrimitiveCalendarCell className="bg-[var(--component\/button\/surface\/primary-subdued\/default,#dffcdd)] content-stretch flex gap-[var(--space\/0,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] relative shrink-0 size-[40px]" date="31" type="Selected date" />
+              <PrimitiveCalendarCell className="bg-[var(--component\/button\/surface\/primary-subdued\/default,#dffcdd)] content-stretch flex gap-[var(--space\/0,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] relative shrink-0 size-[40px]" date="1" type="Selected date" />
+              <PrimitiveCalendarCell className="bg-[var(--component\/button\/surface\/primary-subdued\/default,#dffcdd)] content-stretch flex gap-[var(--space\/0,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] relative shrink-0 size-[40px]" date="2" type="Selected date" />
+            </div>
+            <div className="content-stretch flex items-start relative shrink-0 w-full" data-node-id="5984:106302" data-name="Week">
+              <div className="bg-[var(--component\/button\/surface\/primary-subdued\/default,#dffcdd)] content-stretch flex flex-[1_0_0] gap-[var(--space\/0,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative self-stretch" data-node-id="5984:106303" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/primary-green,#048845)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106303;1537:6851">
+                  3
+                </p>
+              </div>
+              <div className="bg-[var(--component\/button\/surface\/primary-subdued\/default,#dffcdd)] content-stretch flex flex-[1_0_0] gap-[var(--space\/0,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative self-stretch" data-node-id="5984:106304" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/primary-green,#048845)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106304;1537:6851">
+                  4
+                </p>
+              </div>
+              <div className="flex-[1_0_0] min-w-px relative self-stretch" data-node-id="5984:106305" data-name="primitive-calendar-cell">
+                <div className="absolute bg-[var(--component\/button\/surface\/primary-subdued\/default,#dffcdd)] h-[40px] left-0 top-0 w-[20px]" data-node-id="I5984:106305;1537:6853" data-name="bg" />
+                <div className="absolute bg-[var(--surface\/primary,#048845)] content-stretch flex gap-[var(--space\/0,0px)] items-center justify-center left-0 px-[var(--spacing\/sm-plus,10px)] py-[var(--space\/10,10px)] rounded-[var(--radius\/full,999px)] top-0 w-[40px]" data-node-id="I5984:106305;1537:6854" data-name="Date">
+                  <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/primary-white,white)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106305;1537:6855">
+                    5
+                  </p>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative self-stretch" data-node-id="5984:106306" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106306;1537:6843">
+                  6
+                </p>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative self-stretch" data-node-id="5984:106307" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106307;1537:6843">
+                  7
+                </p>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative self-stretch" data-node-id="5984:106308" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106308;1537:6843">
+                  8
+                </p>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative self-stretch" data-node-id="5984:106309" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106309;1537:6843">
+                  9
+                </p>
+              </div>
+            </div>
+            <div className="content-stretch flex items-start relative shrink-0 w-full" data-node-id="5984:106310" data-name="Week">
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="10" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="11" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="12" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="13" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="14" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="15" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="16" />
+            </div>
+            <div className="content-stretch flex items-start relative shrink-0 w-full" data-node-id="5984:106318" data-name="Week">
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="17" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="18" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="19" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="20" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="21" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="22" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="23" />
+            </div>
+            <div className="content-stretch flex items-start relative shrink-0 w-full" data-node-id="5984:106326" data-name="Week">
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="24" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="25" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="26" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="27" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="28" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="29" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" />
+            </div>
+          </div>
+        </div>
+        <div className="bg-[var(--border\/gray-muted,#eaecf0)] h-full relative shrink-0 w-px" data-node-id="1537:8413" />
+        <div className="content-stretch flex flex-col gap-[var(--spacing\/sm,8px)] items-start p-[var(--spacing\/xl,20px)] relative shrink-0" data-node-id="1537:8414" data-name="Previous month">
+          <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="5972:98435" data-name="Year">
+            <div className="bg-[var(--surface\/neutral-white,white)] border border-[var(--border\/gray-stronger,#dfe3e8)] border-solid content-stretch flex isolate items-center justify-center overflow-clip p-[var(--spacing\/sm,8px)] relative rounded-[var(--radius\/md,8px)] shrink-0 size-[32px]" data-node-id="5972:98436" data-name="button-main-system">
+              <div className="relative shrink-0 size-[16px] z-[2]" data-node-id="I5972:98436;5475:79632" data-name="Component 1">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgComponent1} />
+              </div>
+              <div className="absolute bg-[rgba(255,255,255,0)] inset-[-1px] z-[1]" data-node-id="I5972:98436;5475:79633" data-name="state-layer" />
+            </div>
+            <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Medium')] font-medium leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="5972:98437">
+              November 2024
+            </p>
+            <div className="flex items-center justify-center relative shrink-0" data-node-id="5972:98438">
+              <div className="-scale-y-100 flex-none rotate-180">
+                <div className="bg-[var(--surface\/neutral-white,white)] border border-[var(--border\/gray-stronger,#dfe3e8)] border-solid content-stretch flex isolate items-center justify-center overflow-clip p-[var(--spacing\/sm,8px)] relative rounded-[var(--radius\/md,8px)] size-[32px]" data-name="button-main-system">
+                  <div className="relative shrink-0 size-[16px] z-[2]" data-node-id="I5972:98438;5475:79632" data-name="Component 1">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgComponent1} />
+                  </div>
+                  <div className="absolute bg-[rgba(255,255,255,0)] inset-[-1px] z-[1]" data-node-id="I5972:98438;5475:79633" data-name="state-layer" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col gap-[var(--spacing\/xs,4px)] items-start py-[var(--spacing\/none,0px)] relative shrink-0" data-node-id="5984:106381" data-name="Calendar">
+            <div className="content-stretch flex items-start relative shrink-0 w-full" data-node-id="5984:106382" data-name="_calendar">
+              <div className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px px-[var(--spacing\/sm-plus,10px)] py-[var(--spacing\/sm,8px)] relative" data-node-id="5984:106383" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:SemiBold')] font-semibold leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106383;1537:6956">
+                  Su
+                </p>
+              </div>
+              <div className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px px-[var(--spacing\/sm-plus,10px)] py-[var(--spacing\/sm,8px)] relative" data-node-id="5984:106384" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:SemiBold')] font-semibold leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106384;1537:6956">
+                  Mo
+                </p>
+              </div>
+              <div className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px px-[var(--spacing\/sm-plus,10px)] py-[var(--spacing\/sm,8px)] relative" data-node-id="5984:106385" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:SemiBold')] font-semibold leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106385;1537:6956">
+                  Tu
+                </p>
+              </div>
+              <div className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px px-[var(--spacing\/sm-plus,10px)] py-[var(--spacing\/sm,8px)] relative" data-node-id="5984:106386" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:SemiBold')] font-semibold leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106386;1537:6956">
+                  We
+                </p>
+              </div>
+              <div className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px px-[var(--spacing\/sm-plus,10px)] py-[var(--spacing\/sm,8px)] relative" data-node-id="5984:106387" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:SemiBold')] font-semibold leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106387;1537:6956">
+                  Th
+                </p>
+              </div>
+              <div className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px px-[var(--spacing\/sm-plus,10px)] py-[var(--spacing\/sm,8px)] relative" data-node-id="5984:106388" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:SemiBold')] font-semibold leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106388;1537:6956">
+                  Fr
+                </p>
+              </div>
+              <div className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px px-[var(--spacing\/sm-plus,10px)] py-[var(--spacing\/sm,8px)] relative" data-node-id="5984:106389" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:SemiBold')] font-semibold leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106389;1537:6956">
+                  Sa
+                </p>
+              </div>
+            </div>
+            <div className="content-stretch flex items-start relative shrink-0 w-full" data-node-id="5984:106390" data-name="Week">
+              <PrimitiveCalendarCell className="content-stretch flex gap-[var(--spacing\/none,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] relative shrink-0 size-[40px]" date="27" type="Active Last month" />
+              <PrimitiveCalendarCell className="content-stretch flex gap-[var(--spacing\/none,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] relative shrink-0 size-[40px]" date="28" type="Active Last month" />
+              <PrimitiveCalendarCell className="content-stretch flex gap-[var(--spacing\/none,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] relative shrink-0 size-[40px]" date="29" type="Active Last month" />
+              <PrimitiveCalendarCell className="content-stretch flex gap-[var(--spacing\/none,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] relative shrink-0 size-[40px]" type="Active Last month" />
+              <PrimitiveCalendarCell className="content-stretch flex gap-[var(--spacing\/none,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] relative shrink-0 size-[40px]" date="31" type="Active Last month" />
+              <PrimitiveCalendarCell className="content-stretch flex gap-[var(--spacing\/none,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] relative shrink-0 size-[40px]" date="1" />
+              <PrimitiveCalendarCell className="content-stretch flex gap-[var(--spacing\/none,0px)] items-center justify-center p-[var(--spacing\/sm-plus,10px)] relative shrink-0 size-[40px]" date="2" />
+            </div>
+            <div className="content-stretch flex items-start relative shrink-0 w-full" data-node-id="5984:106398" data-name="Week">
+              <div className="content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative self-stretch" data-node-id="5984:106399" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106399;1537:6843">
+                  3
+                </p>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative self-stretch" data-node-id="5984:106400" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106400;1537:6843">
+                  4
+                </p>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative self-stretch" data-node-id="5984:106401" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106401;1537:6843">
+                  5
+                </p>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative self-stretch" data-node-id="5984:106402" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106402;1537:6843">
+                  6
+                </p>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative self-stretch" data-node-id="5984:106403" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106403;1537:6843">
+                  7
+                </p>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative self-stretch" data-node-id="5984:106404" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106404;1537:6843">
+                  8
+                </p>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative self-stretch" data-node-id="5984:106405" data-name="primitive-calendar-cell">
+                <p className="[word-break:break-word] font-[family-name:var(--typography\/family\/display,'Public_Sans:Regular')] font-normal leading-[1.2] relative shrink-0 text-[color:var(--text\/secondary-black-\(main\),#1f1f1f)] text-[length:var(--typography\/size\/fs-2xl,14px)] text-center whitespace-nowrap" data-node-id="I5984:106405;1537:6843">
+                  9
+                </p>
+              </div>
+            </div>
+            <div className="content-stretch flex items-start relative shrink-0 w-full" data-node-id="5984:106406" data-name="Week">
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="10" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="11" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="12" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="13" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="14" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="15" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="16" />
+            </div>
+            <div className="content-stretch flex items-start relative shrink-0 w-full" data-node-id="5984:106414" data-name="Week">
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="17" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="18" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="19" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="20" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="21" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="22" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="23" />
+            </div>
+            <div className="content-stretch flex items-start relative shrink-0 w-full" data-node-id="5984:106422" data-name="Week">
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="24" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="25" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="26" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="27" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="28" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" date="29" />
+              <PrimitiveCalendarCell className="aspect-[40/40] content-stretch flex flex-[1_0_0] gap-[var(--spacing\/none,0px)] items-center justify-center min-w-px p-[var(--spacing\/sm-plus,10px)] relative" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Brand/Body-xs/Medium: Font(family: "typography/family/display", style: typography/weight/Medium, size: typography/size/fs-2xl, weight: 500, lineHeight: 1.2000000476837158, letterSpacing: 0), Brand/Body-xs/Semi: Font(family: "typography/family/display", style: typography/weight/Semi, size: typography/size/fs-2xl, weight: 600, lineHeight: 1.2000000476837158, letterSpacing: 0), Brand/Body-xs/Regular: Font(family: "typography/family/display", style: typography/weight/Regular, size: typography/size/fs-2xl, weight: 400, lineHeight: 1.2000000476837158, letterSpacing: 0).
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## State=Default, Size=xs, Icon Position=only (rounded), Type=Secondary Gray
+**Node ID:** 5475:79631
+
+Dùng cho các hành động ít quan trọng, không ảnh hưởng đến luồng chính, hoặc dùng để giảm bớt sự lộn xộn (de-clutter) khi có quá nhiều nút.
+
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

@@ -4,7 +4,7 @@ import { mkdirSync, readFileSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 import { createAlertModel, rebase, ASSET_BASE, INFERRED_NOTE, INTERNAL_NOTE } from '../src/lib/alert/model.js';
 import { expectNestedButton, oldButtonMarkup } from './button-nesting-utils.js';
-import { copied } from './component-test-utils.js';
+import { copied, shown } from './component-test-utils.js';
 
 const file = path => readFileSync(new URL(`../src/lib/alert/${path}`, import.meta.url), 'utf8');
 const inventory = JSON.parse(file('inventory.json'));
@@ -117,30 +117,27 @@ test('Playground switches between the four sets and copies the same standalone s
   const sets = await viewer.getByRole('combobox', { name: 'Bộ component', exact: true }).locator('option').allInnerTexts();
   expect(sets).toEqual(['alert-plain-inline', 'toast-alert', 'inline-alert', '_notification-alert']);
   const expected = model.render([model.initial]);
-  expect(await copied(page, viewer, 'HTML')).toBe(expected.html);
-  expect(await copied(page, viewer, 'CSS')).toBe(expected.css);
-  expect(await copied(page, viewer, 'JavaScript')).toBe(source.js);
+  expect(await copied(page, viewer, 'HTML')).toBe(shown(expected.html, 'html', 'alert'));
+  expect(await copied(page, viewer, 'CSS')).toBe(shown(expected.css, 'css', 'alert'));
+  expect(await copied(page, viewer, 'JavaScript')).toBe(shown(source.js, 'js', 'alert'));
   const delivered = expected.css + expected.html;
   expect(/url\("\.\.\/|src="\.\.\/|data-preview|data-figma-node|data-demo-anim/.test(delivered)).toBe(false);
   // Plain inline: no JS, no Button CSS.
   await choose(viewer, { 'Bộ component': 'alert-plain-inline', Alignment: 'Center', State: 'alt_error' });
-  await viewer.getByRole('tab', { name: 'Preview', exact: true }).click();
   const frame = viewer.frameLocator('iframe');
   await expect(frame.locator('.sa-alert-plain--error.sa-alert-plain--center')).toBeVisible();
   expect((await copied(page, viewer, 'CSS'))).not.toContain('.sa-button--');
   // Notification is labelled as internal.
   await choose(viewer, { 'Bộ component': '_notification-alert' });
   await expect(viewer.locator('.sa-component-source-note')).toHaveText(INTERNAL_NOTE);
-  await viewer.getByRole('tab', { name: 'Preview', exact: true }).click();
   await expect(frame.locator('.sa-notification-alert')).toBeVisible();
   // Inline with Button Action carries the Button CSS and the delivered buttons.
   await choose(viewer, { 'Bộ component': 'inline-alert', Style: 'Filled Subtle (Main)', 'Has Description': 'false', 'Button Action': 'true' });
   const html = await copied(page, viewer, 'HTML');
   expect(html).toContain('sa-inline-alert--actions');
-  expect(await copied(page, viewer, 'CSS')).toContain(rebase(source.slotCss));
+  expect(await copied(page, viewer, 'CSS')).toContain(shown(rebase(source.slotCss), 'css', 'alert'));
   // Inferred and unverified cells are labelled, never silently drawn.
   await choose(viewer, { 'Bộ component': 'inline-alert', Style: 'Filled Neutral', 'Requirement Info': 'true' });
-  await viewer.getByRole('tab', { name: 'Preview', exact: true }).click();
   await expect(frame.locator('.demo-note')).toContainText('[UNVERIFIED]');
 });
 
@@ -149,7 +146,6 @@ test('Toast runs for real: auto-closes after 5s, pauses on hover, Interactive st
   await open(page);
   const viewer = page.locator('.sa-component-playground');
   await choose(viewer, { 'Bộ component': 'toast-alert', Type: 'Single line', State: 'Sucess' });
-  await viewer.getByRole('tab', { name: 'Preview', exact: true }).click();
   const frame = viewer.frameLocator('iframe');
   const toast = frame.locator('[data-sa-toast]');
   await expect(toast).toBeVisible();
@@ -188,7 +184,6 @@ test('Hovering in and out many times keeps one solid progress bar that pauses in
   await open(page);
   const viewer = page.locator('.sa-component-playground');
   await choose(viewer, { 'Bộ component': 'toast-alert', Type: 'Multi line', State: 'Info' });
-  await viewer.getByRole('tab', { name: 'Preview', exact: true }).click();
   const frame = viewer.frameLocator('iframe');
   const toast = frame.locator('[data-sa-toast]');
   await expect(toast).toBeVisible();
@@ -219,20 +214,19 @@ test('Hovering in and out many times keeps one solid progress bar that pauses in
   expect(bar.transform).toMatch(/^matrix\(/);
 });
 
-test('Replay is a refresh icon button beside Copy HTML: same size, name, tooltip, focus and reloads the preview', async ({ page }) => {
+test('Replay is a refresh icon button at the top of the Playground box: same size, name, tooltip, focus and reloads the preview', async ({ page }) => {
   test.setTimeout(60000);
   await open(page);
   const viewer = page.locator('.sa-component-playground');
   await choose(viewer, { 'Bộ component': 'toast-alert', Type: 'Single line', State: 'Sucess' });
   const replay = viewer.getByRole('button', { name: 'Phát lại', exact: true });
-  const copy = viewer.getByRole('button', { name: 'Sao chép HTML', exact: true });
+  const copy = viewer.getByRole('button', { name: 'Copy code', exact: true });
   await expect(replay).toHaveAttribute('title', 'Phát lại');
   await expect(replay.locator('svg.tabler-icon-refresh')).toHaveCount(1);
   await expect(replay).toHaveText('');
+  // Playground: the icon sits at the top of the box, above the preview; "Copy code" belongs to the code area.
   const [a, b] = [await replay.boundingBox(), await copy.boundingBox()];
-  expect(a.height).toBe(b.height);
-  expect(Math.abs((a.y + a.height / 2) - (b.y + b.height / 2))).toBeLessThanOrEqual(1);
-  expect(b.x - (a.x + a.width)).toBeLessThanOrEqual(12);
+  expect(a.y).toBeLessThan(b.y);
   await expect(page.getByRole('button', { name: "Phát lại", exact: true })).toHaveCount(5);
   await replay.focus();
   expect(await replay.evaluate(element => getComputedStyle(element).outlineStyle)).toBe('solid');
@@ -255,8 +249,9 @@ test('Embedded buttons are single native buttons with their states on the button
   const viewer = page.locator('.sa-component-playground');
   const frame = viewer.frameLocator('iframe');
   for (const values of [{ 'Bộ component': 'toast-alert', Type: 'Interactive', State: 'Error' }, { 'Bộ component': 'toast-alert', State: 'Sucess' }, { 'Bộ component': 'inline-alert', Style: 'Filled Subtle (Main)', 'Has Description': 'false', 'Button Action': 'true' }]) {
-    await viewer.getByRole('tab', { name: 'Preview', exact: true }).click();
     await choose(viewer, values);
+    // Wait for the preview of this selection: the previous one also has two buttons.
+    await expect(frame.locator(values.State === 'Error' ? '.sa-toast--error' : values.State === 'Sucess' ? '.sa-toast--success' : '.sa-inline-alert--actions')).toBeVisible();
     const buttons = frame.locator('.sa-button');
     await expect(buttons).toHaveCount(2);
     for (let index = 0; index < 2; index++) await expectNestedButton(page, buttons.nth(index));
@@ -276,7 +271,6 @@ test('Reduced motion keeps the toast static and inline close hides the block', a
   await open(page);
   const viewer = page.locator('.sa-component-playground');
   await choose(viewer, { 'Bộ component': 'toast-alert', Type: 'Multi line', State: 'Info' });
-  await viewer.getByRole('tab', { name: 'Preview', exact: true }).click();
   const frame = viewer.frameLocator('iframe');
   await expect(frame.locator('.sa-toast__progress')).toHaveCSS('animation-name', 'none');
   await choose(viewer, { 'Bộ component': 'inline-alert', State: 'Info', Style: 'Filled Subtle (Main)', 'Has Description': 'true' });

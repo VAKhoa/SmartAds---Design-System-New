@@ -16,6 +16,10 @@ function HighlightLine({ text }) {
   parts.push(text.slice(last)); return parts;
 }
 
+export function CodeLines({ code, label }) {
+  return <pre tabIndex="0" aria-label={label}><code>{code.split('\n').map((line, index) => <span className="sa-code-line" key={index}><span className="sa-code-line-number" aria-hidden="true">{index + 1}</span><span><HighlightLine text={line}/>{!line && ' '}</span></span>)}</code></pre>;
+}
+
 // previewDoc / previewHeight / statusText are optional: a page that needs a larger or
 // composed preview (e.g. the Avatar matrix) passes its own full srcDoc (it must keep the
 // scripts-blocked CSP). The panes have readable diagnostics; copying retains
@@ -52,7 +56,7 @@ export default function CodeSnippetTabs({ title, html, css, js, previewBackgroun
     }}>{labels[name]}</button>)}</div>{replay ? <span className="sa-code-viewer-actions"><button type="button" className="sa-code-viewer-replay" aria-label="Phát lại" title="Phát lại" onClick={replayPreview}><Icon name="refresh" size={16}/></button><button type="button" onClick={() => copy(source)}>Sao chép {labels[source]}</button></span> : <button type="button" onClick={() => copy(source)}>Sao chép {labels[source]}</button>}{additionalCopies.filter(name => name !== source).map(name => <button key={name} type="button" onClick={() => copy(name)}>Sao chép {labels[name]}</button>)}</div>
     <div className={`sa-code-viewer-body${split ? ' is-split' : ''}`}>
       <div id={`${id}-preview-panel`} role="tabpanel" aria-labelledby={`${id}-preview`} hidden={!split && tab !== 'preview'} className="sa-code-preview"><iframe ref={frame} title={`Preview ${title}`} sandbox="allow-same-origin" srcDoc={srcDoc} style={previewHeight ? { height: previewHeight } : undefined}/></div>
-      {['html', 'css', 'js'].map(name => <div id={`${id}-${name}-panel`} key={name} role="tabpanel" aria-labelledby={`${id}-${name}`} hidden={split ? name !== source : tab !== name} className="sa-code-source"><div className="sa-code-filename">{`example.${name}`}</div><pre tabIndex="0"><code>{displaySnippets[name].split('\n').map((line, index) => <span className="sa-code-line" key={index}><span className="sa-code-line-number" aria-hidden="true">{index + 1}</span><span><HighlightLine text={line}/>{!line && ' '}</span></span>)}</code></pre></div>)}
+      {['html', 'css', 'js'].map(name => <div id={`${id}-${name}-panel`} key={name} role="tabpanel" aria-labelledby={`${id}-${name}`} hidden={split ? name !== source : tab !== name} className="sa-code-source"><div className="sa-code-filename">{`example.${name}`}</div><CodeLines code={displaySnippets[name]}/></div>)}
     </div><p className="sa-code-viewer-notice" role="status" aria-live="polite">{notice || statusText || 'HTML / CSS / JavaScript thuần · Preview dùng cùng source đang hiển thị.'}</p>
   </div>;
 }

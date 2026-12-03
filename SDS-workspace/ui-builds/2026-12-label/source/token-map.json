@@ -1,0 +1,364 @@
+{
+  "generatedFrom": "SDS-docs/tokens/generated/tokens.json (meta.readDate 2026-12-03)",
+  "at": "2026-12-03",
+  "count": {
+    "A": 5,
+    "E": 15,
+    "B": 12
+  },
+  "tokens": [
+    {
+      "figma": "typography/family/display",
+      "css": "--sa-typography-family-display",
+      "cssRule": "--sa-typography-family-display",
+      "collection": "Text",
+      "gate": "A",
+      "gateReasons": [],
+      "light": "Public Sans",
+      "inCode": "var()"
+    },
+    {
+      "figma": "typography/size/fs-base 1",
+      "css": "--sa-typography-size-fs-base-1",
+      "cssRule": "--sa-typography-size-fs-base-1",
+      "collection": "Text",
+      "gate": "E",
+      "gateReasons": [
+        "naming",
+        "scale-order"
+      ],
+      "light": 20,
+      "inCode": "literal + comment"
+    },
+    {
+      "figma": "typography/size/fs-xxl",
+      "css": "--sa-typography-size-fs-xxl",
+      "cssRule": "--sa-typography-size-fs-xxl",
+      "collection": "Text",
+      "gate": "E",
+      "gateReasons": [
+        "scale-order"
+      ],
+      "light": 18,
+      "inCode": "literal + comment"
+    },
+    {
+      "figma": "typography/size/fs-xs",
+      "css": "--sa-typography-size-fs-xs",
+      "cssRule": "--sa-typography-size-fs-xs",
+      "collection": "Text",
+      "gate": "E",
+      "gateReasons": [
+        "scale-order"
+      ],
+      "light": 16,
+      "inCode": "literal + comment"
+    },
+    {
+      "figma": "typography/size/fs-2xl",
+      "css": "--sa-typography-size-fs-2xl",
+      "cssRule": "--sa-typography-size-fs-2xl",
+      "collection": "Text",
+      "gate": "E",
+      "gateReasons": [
+        "scale-order"
+      ],
+      "light": 14,
+      "inCode": "literal + comment"
+    },
+    {
+      "figma": "typography/size/fs-xl",
+      "css": "--sa-typography-size-fs-xl",
+      "cssRule": "--sa-typography-size-fs-xl",
+      "collection": "Text",
+      "gate": "E",
+      "gateReasons": [
+        "scale-order"
+      ],
+      "light": 13,
+      "inCode": "literal + comment"
+    },
+    {
+      "figma": "typography/size/fs-lg",
+      "css": "--sa-typography-size-fs-lg",
+      "cssRule": "--sa-typography-size-fs-lg",
+      "collection": "Text",
+      "gate": "E",
+      "gateReasons": [
+        "scale-order"
+      ],
+      "light": 12,
+      "inCode": "literal + comment"
+    },
+    {
+      "figma": "typography/size/fs-sm",
+      "css": "--sa-typography-size-fs-sm",
+      "cssRule": "--sa-typography-size-fs-sm",
+      "collection": "Text",
+      "gate": "E",
+      "gateReasons": [
+        "scale-order"
+      ],
+      "light": 10,
+      "inCode": "literal + comment"
+    },
+    {
+      "figma": "text/secondary-black (main)",
+      "css": "--sa-text-secondary-black",
+      "cssRule": "--sa-text-secondary-black",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "naming"
+      ],
+      "light": "#1f1f1f",
+      "inCode": "literal + comment"
+    },
+    {
+      "figma": "text/danger",
+      "css": "--sa-text-danger",
+      "cssRule": "--sa-text-danger",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "a11y:4.20"
+      ],
+      "light": "#e33e32",
+      "inCode": "literal + comment"
+    },
+    {
+      "figma": "text/gray-on-surface",
+      "css": "--sa-text-gray-on-surface",
+      "cssRule": "--sa-text-gray-on-surface",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "value-named",
+        "a11y:4.13"
+      ],
+      "light": "#7b7d80",
+      "inCode": "literal + comment"
+    },
+    {
+      "figma": "text/gray",
+      "css": "--sa-text-gray",
+      "cssRule": "--sa-text-gray",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "value-named",
+        "a11y:2.59"
+      ],
+      "light": "#9ea1a5",
+      "inCode": "literal + comment"
+    },
+    {
+      "figma": "text/success",
+      "css": "--sa-text-success",
+      "cssRule": "--sa-text-success",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "a11y:3.68"
+      ],
+      "light": "#229a16",
+      "inCode": "literal + comment"
+    },
+    {
+      "figma": "text/warning",
+      "css": "--sa-text-warning",
+      "cssRule": "--sa-text-warning",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "a11y:1.90"
+      ],
+      "light": "#faad14",
+      "inCode": "literal + comment"
+    },
+    {
+      "figma": "text/primary-green",
+      "css": "--sa-text-primary-green",
+      "cssRule": "--sa-text-primary-green",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "value-named"
+      ],
+      "light": "#048845",
+      "inCode": "literal + comment"
+    },
+    {
+      "figma": "text/disable",
+      "css": "--sa-text-disable",
+      "cssRule": "--sa-text-disable",
+      "collection": "Alias",
+      "gate": "E",
+      "gateReasons": [
+        "duplicate:text/secondary-muted"
+      ],
+      "light": "#cbcfd3",
+      "inCode": "literal + comment"
+    },
+    {
+      "figma": "surface/success-muted",
+      "css": "--sa-surface-success-muted",
+      "cssRule": "--sa-surface-success-muted",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#ecffea",
+      "inCode": "var()"
+    },
+    {
+      "figma": "surface/danger-muted",
+      "css": "--sa-surface-danger-muted",
+      "cssRule": "--sa-surface-danger-muted",
+      "collection": "Alias",
+      "gate": "A",
+      "gateReasons": [],
+      "light": "#fceceb",
+      "inCode": "var()"
+    },
+    {
+      "figma": "surface/warning-muted",
+      "css": "--sa-surface-warning-muted",
+      "cssRule": "--sa-surface-warning-muted",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#fff7e8",
+      "inCode": "var()"
+    },
+    {
+      "figma": "component/icon/common/success",
+      "css": "--sa-component-icon-common-success",
+      "cssRule": "--sa-component-icon-common-success",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#229a16",
+      "inCode": "var()"
+    },
+    {
+      "figma": "component/icon/common/warning",
+      "css": "--sa-component-icon-common-warning",
+      "cssRule": "--sa-component-icon-common-warning",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#faad14",
+      "inCode": "var()"
+    },
+    {
+      "figma": "component/icon/common/danger",
+      "css": "--sa-component-icon-common-danger",
+      "cssRule": "--sa-component-icon-common-danger",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#e33e32",
+      "inCode": "var()"
+    },
+    {
+      "figma": "component/icon/common/primary-disable",
+      "css": "--sa-component-icon-common-primary-disable",
+      "cssRule": "--sa-component-icon-common-primary-disable",
+      "collection": "Alias",
+      "gate": "B",
+      "gateReasons": [],
+      "light": "#cbcfd3",
+      "inCode": "var()"
+    },
+    {
+      "figma": "spacing/hairline",
+      "css": "--sa-spacing-hairline",
+      "cssRule": "--sa-spacing-hairline",
+      "collection": "Spacing",
+      "gate": "B",
+      "gateReasons": [],
+      "light": 1,
+      "inCode": "var()"
+    },
+    {
+      "figma": "spacing/xxs",
+      "css": "--sa-spacing-xxs",
+      "cssRule": "--sa-spacing-xxs",
+      "collection": "Spacing",
+      "gate": "B",
+      "gateReasons": [],
+      "light": 2,
+      "inCode": "var()"
+    },
+    {
+      "figma": "spacing/xs",
+      "css": "--sa-spacing-xs",
+      "cssRule": "--sa-spacing-xs",
+      "collection": "Spacing",
+      "gate": "A",
+      "gateReasons": [],
+      "light": 4,
+      "inCode": "var()"
+    },
+    {
+      "figma": "spacing/xs-plus",
+      "css": "--sa-spacing-xs-plus",
+      "cssRule": "--sa-spacing-xs-plus",
+      "collection": "Spacing",
+      "gate": "B",
+      "gateReasons": [],
+      "light": 6,
+      "inCode": "var()"
+    },
+    {
+      "figma": "spacing/sm",
+      "css": "--sa-spacing-sm",
+      "cssRule": "--sa-spacing-sm",
+      "collection": "Spacing",
+      "gate": "A",
+      "gateReasons": [],
+      "light": 8,
+      "inCode": "var()"
+    },
+    {
+      "figma": "spacing/md",
+      "css": "--sa-spacing-md",
+      "cssRule": "--sa-spacing-md",
+      "collection": "Spacing",
+      "gate": "A",
+      "gateReasons": [],
+      "light": 12,
+      "inCode": "var()"
+    },
+    {
+      "figma": "spacing/none",
+      "css": "--sa-spacing-none",
+      "cssRule": "--sa-spacing-none",
+      "collection": "Spacing",
+      "gate": "B",
+      "gateReasons": [],
+      "light": 0,
+      "inCode": "var()"
+    },
+    {
+      "figma": "radius/full",
+      "css": "--sa-radius-full",
+      "cssRule": "--sa-radius-full",
+      "collection": "Spacing",
+      "gate": "B",
+      "gateReasons": [],
+      "light": 999,
+      "inCode": "var()"
+    },
+    {
+      "figma": "radius/sm-plus",
+      "css": "--sa-radius-sm-plus",
+      "cssRule": "--sa-radius-sm-plus",
+      "collection": "Spacing",
+      "gate": "B",
+      "gateReasons": [],
+      "light": 6,
+      "inCode": "var()"
+    }
+  ]
+}

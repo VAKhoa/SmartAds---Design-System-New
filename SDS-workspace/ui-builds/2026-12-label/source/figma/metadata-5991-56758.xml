@@ -1,0 +1,119 @@
+<frame id="5991:56758" name="Body" x="0" y="406" width="3581" height="3884">
+  <frame id="5996:100414" name="Note" x="40" y="40" width="3501" height="58">
+    <frame id="11656:8152" name="icon/componet" x="0" y="0" width="229" height="33">
+      <frame id="11656:8153" name="Component" x="0" y="4.5" width="24" height="24" />
+      <text id="11656:8155" name="primitive-label" x="32" y="0" width="197" height="33" />
+    </frame>
+    <text id="5996:100413" name="Supporting text" x="0" y="41" width="3501" height="17" />
+  </frame>
+  <frame id="5990:62069" name="primitive-label" x="40" y="122" width="1134" height="300">
+    <symbol id="5990:62068" name="Size=lg, Weigh=Bold 700" x="20" y="82" width="196" height="22" />
+    <symbol id="8455:42468" name="Size=xl, Weigh=Bold 700" x="20" y="43" width="201" height="24" />
+    <symbol id="7385:200568" name="Size=lg, Weigh=Semi 600" x="269" y="82" width="196" height="22" />
+    <symbol id="8455:42476" name="Size=xl, Weigh=Semi 600" x="269" y="43" width="201" height="24" />
+    <symbol id="5992:123718" name="Size=lg, Weigh=Medium 500" x="518" y="82" width="195" height="22" />
+    <symbol id="8455:42484" name="Size=xl, Weigh=Medium 500" x="518" y="43" width="200" height="24" />
+    <symbol id="6183:94592" name="Size=lg, Weigh=Regular 400" x="764" y="82" width="195" height="22" />
+    <symbol id="8455:42492" name="Size=xl, Weigh=Regular 400" x="764" y="43" width="200" height="24" />
+    <symbol id="5990:62067" name="Size=md, Weigh=Bold 700" x="20" y="124" width="175" height="19" />
+    <symbol id="7385:200575" name="Size=md, Weigh=Semi 600" x="269" y="124" width="174" height="19" />
+    <symbol id="5992:123724" name="Size=md, Weigh=Medium 500" x="518" y="124" width="173" height="19" />
+    <symbol id="6183:94598" name="Size=md, Weigh=Regular 400" x="764" y="124" width="173" height="19" />
+    <symbol id="5990:62066" name="Size=sm, Weigh=Bold 700" x="20" y="165" width="161" height="17" />
+    <symbol id="15723:261421" name="Size=xs, Weigh=Bold 700" x="20" y="202" width="154" height="17" />
+    <symbol id="7385:200582" name="Size=sm, Weigh=Semi 600" x="269" y="165" width="160" height="17" />
+    <symbol id="15723:261429" name="Size=xs, Weigh=Semi 600" x="269" y="202" width="154" height="17" />
+    <symbol id="5992:123730" name="Size=sm, Weigh=Medium 500" x="518" y="165" width="159" height="17" />
+    <symbol id="15723:261437" name="Size=xs, Weigh=Medium 500" x="518" y="202" width="152" height="17" />
+    <symbol id="6183:94604" name="Size=sm, Weigh=Regular 400" x="764" y="165" width="159" height="17" />
+    <symbol id="15723:261445" name="Size=xs, Weigh=Regular 400" x="764" y="202" width="152" height="17" />
+  </frame>
+  <frame id="5996:100415" name="Note" x="40" y="446" width="3501" height="58">
+    <frame id="11656:8157" name="icon/componet" x="0" y="0" width="228" height="33">
+      <frame id="11656:8158" name="Component" x="0" y="4.5" width="24" height="24" />
+      <text id="11656:8160" name="_content-label" x="32" y="0" width="196" height="33" />
+    </frame>
+    <text id="5996:100417" name="Supporting text" x="0" y="41" width="3501" height="17" />
+  </frame>
+  <frame id="5991:56782" name="_content-label" x="40" y="528" width="3501" height="357">
+    <symbol id="5991:56781" name="Dot=false, label=Default, Size=lg, Switch Account=false" x="20" y="20" width="300" height="38" />
+    <symbol id="5998:120143" name="Dot=true, label=Default, Size=lg, Switch Account=false" x="20" y="86" width="300" height="38" />
+    <symbol id="5999:133486" name="Dot=true, label=Sub &amp; Badge, Size=lg, Switch Account=false" x="705" y="80" width="300" height="43" />
+    <symbol id="5999:133361" name="Dot=true, label=Title &amp; Badge, Size=lg, Switch Account=false" x="386" y="86" width="300" height="41" />
+    <symbol id="5993:125705" name="Dot=false, label=Avatar Default, Size=lg, Switch Account=false" x="429" y="179" width="276" height="48" />
+    <symbol id="5994:90135" name="Dot=false, label=Avatar Default, Size=md, Switch Account=false" x="20" y="179" width="276" height="33" />
+    <symbol id="15263:198116" name="Dot=false, label=Avatar Default, Size=md, Switch Account=true" x="1111" y="186" width="276" height="33" />
+    <symbol id="5994:8365" name="Dot=false, label=Avatar image, Size=lg, Switch Account=false" x="429" y="254" width="276" height="48" />
+    <symbol id="5994:90138" name="Dot=false, label=Avatar image, Size=md, Switch Account=false" x="20" y="254" width="276" height="33" />
+    <symbol id="15263:198119" name="Dot=false, label=Avatar image, Size=md, Switch Account=true" x="1111" y="261" width="276" height="33" />
+  </frame>
+  <frame id="6011:112743" name="Note" x="40" y="909" width="3501" height="58">
+    <frame id="11656:9129" name="icon/componet" x="0" y="0" width="263" height="33">
+      <frame id="11656:9130" name="Component" x="0" y="4.5" width="24" height="24" />
+      <text id="11656:9132" name="_count-character" x="32" y="0" width="231" height="33" />
+    </frame>
+    <text id="6011:112745" name="Supporting text" x="0" y="41" width="3501" height="17" />
+  </frame>
+  <frame id="6011:112726" name="_count-character" x="40" y="991" width="454" height="180">
+    <symbol id="6011:112725" name="Color=Green, Size=lg" x="20" y="20" width="109" height="17" />
+    <symbol id="6011:112771" name="Color=Green, Size=md" x="153" y="20" width="101" height="16" />
+    <symbol id="6011:112811" name="Color=Green, Size=sm" x="278" y="26" width="94" height="14" />
+    <symbol id="6011:112727" name="Color=Yellow, Size=lg" x="20" y="60" width="109" height="17" />
+    <symbol id="6011:112776" name="Color=Yellow, Size=md" x="153" y="60" width="101" height="16" />
+    <symbol id="6011:112816" name="Color=Yellow, Size=sm" x="278" y="60" width="94" height="14" />
+    <symbol id="6011:112732" name="Color=Red, Size=lg" x="20" y="100" width="109" height="17" />
+    <symbol id="6011:112781" name="Color=Red, Size=md" x="153" y="100" width="101" height="16" />
+    <symbol id="6011:112821" name="Color=Red, Size=sm" x="278" y="100" width="94" height="14" />
+    <symbol id="6011:112737" name="Color=Black, Size=lg" x="20" y="140" width="109" height="17" />
+    <symbol id="6011:112786" name="Color=Black, Size=md" x="153" y="140" width="101" height="16" />
+    <symbol id="6011:112826" name="Color=Black, Size=sm" x="278" y="140" width="94" height="14" />
+  </frame>
+  <frame id="5999:136496" name="Note" x="40" y="1195" width="3501" height="58">
+    <frame id="11656:9133" name="icon/componet" x="0" y="0" width="164" height="33">
+      <frame id="11656:9134" name="Component" x="0" y="4.5" width="24" height="24" />
+      <text id="11656:9136" name="_hint-text" x="32" y="0" width="132" height="33" />
+    </frame>
+    <text id="5999:136498" name="Supporting text" x="0" y="41" width="3501" height="17" />
+  </frame>
+  <frame id="5999:137736" name="_hint-text" x="40" y="1277" width="1040" height="460">
+    <symbol id="5999:137735" name="State=Default, Suggest=false, Size=lg" x="20" y="20" width="323" height="17" />
+    <symbol id="6287:113597" name="State=Default, Suggest=false, Size=md" x="431" y="20" width="323" height="14" />
+    <symbol id="5999:137737" name="State=Error, Suggest=false, Size=lg" x="20" y="60" width="323" height="17" />
+    <symbol id="6287:113600" name="State=Error, Suggest=false, Size=md" x="431" y="60" width="323" height="14" />
+    <symbol id="5999:137783" name="State=Warning, Suggest=false, Size=lg" x="20" y="100" width="323" height="17" />
+    <symbol id="6287:113603" name="State=Warning, Suggest=false, Size=md" x="431" y="100" width="323" height="14" />
+    <symbol id="5999:137795" name="State=Brand, Suggest=false, Size=lg" x="20" y="140" width="320" height="17" />
+    <symbol id="6287:113606" name="State=Brand, Suggest=false, Size=md" x="431" y="140" width="318" height="14" />
+    <symbol id="6009:106321" name="State=Sucess, Suggest=false, Size=lg" x="20" y="180" width="320" height="17" />
+    <symbol id="6287:113609" name="State=Sucess, Suggest=false, Size=md" x="431" y="180" width="318" height="14" />
+    <symbol id="5999:137744" name="State=Disable, Suggest=false, Size=lg" x="20" y="220" width="323" height="17" />
+    <symbol id="6287:113612" name="State=Disable, Suggest=false, Size=md" x="431" y="220" width="323" height="14" />
+    <symbol id="5999:137752" name="State=Default, Suggest=true, Size=lg" x="20" y="260" width="323" height="17" />
+    <symbol id="6287:113615" name="State=Default, Suggest=true, Size=md" x="431" y="260" width="323" height="14" />
+    <symbol id="5999:137773" name="State=Error, Suggest=true, Size=lg" x="20" y="300" width="323" height="17" />
+    <symbol id="6287:113620" name="State=Error, Suggest=true, Size=md" x="431" y="300" width="323" height="14" />
+    <symbol id="5999:137790" name="State=Warning, Suggest=true, Size=lg" x="20" y="340" width="323" height="17" />
+    <symbol id="6287:113625" name="State=Warning, Suggest=true, Size=md" x="431" y="340" width="323" height="14" />
+    <symbol id="5999:137802" name="State=Brand, Suggest=true, Size=lg" x="20" y="380" width="323" height="17" />
+    <symbol id="6287:113630" name="State=Brand, Suggest=true, Size=md" x="431" y="380" width="323" height="14" />
+    <symbol id="5999:137778" name="State=Disable, Suggest=true, Size=lg" x="20" y="420" width="323" height="17" />
+    <symbol id="6287:113635" name="State=Disable, Suggest=true, Size=md" x="431" y="420" width="323" height="14" />
+  </frame>
+  <frame id="5999:137807" name="Note" x="40" y="1761" width="3501" height="58">
+    <frame id="11656:9137" name="icon/componet" x="0" y="0" width="304" height="33">
+      <frame id="11656:9138" name="Component" x="0" y="4.5" width="24" height="24" />
+      <text id="11656:9140" name="_password-strength" x="32" y="0" width="272" height="33" />
+    </frame>
+    <text id="5999:137809" name="Supporting text" x="0" y="41" width="3501" height="17" />
+  </frame>
+  <frame id="6002:108383" name="_password-strength" x="40" y="1843" width="3501" height="1478">
+    <symbol id="6002:108382" name="level=Weak, Error=0, Confirm=false" x="20" y="20" width="480" height="179" />
+    <symbol id="6002:108384" name="level=Weak, Error=1, Confirm=false" x="20" y="249" width="480" height="179" />
+    <symbol id="6004:7545" name="level=Moderate, Error=0, Confirm=false" x="539" y="20" width="480" height="179" />
+    <symbol id="6004:7746" name="level=Strong, Error=0, Confirm=true" x="539" y="249" width="480" height="179" />
+    <symbol id="6003:7390" name="level=Weak, Error=2, Confirm=false" x="20" y="487" width="480" height="179" />
+    <symbol id="6003:7429" name="level=Weak, Error=3, Confirm=false" x="20" y="734" width="480" height="179" />
+    <symbol id="6003:7468" name="level=Weak, Error=5, Confirm=false" x="20" y="993" width="480" height="179" />
+    <symbol id="6004:7916" name="level=Moderate, Error=2, Confirm=true" x="20" y="1252" width="480" height="179" />
+  </frame>
+</frame>

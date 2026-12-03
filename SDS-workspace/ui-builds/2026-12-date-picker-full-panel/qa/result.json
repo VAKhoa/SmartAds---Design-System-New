@@ -1,0 +1,8676 @@
+[
+  {
+    "name": "Playground/1440/Style 1/Months columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 125.34375,
+        "right": 673,
+        "bottom": 462.140625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 32,
+        "y": 125.34375,
+        "right": 673,
+        "bottom": 462.140625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": null,
+      "input": false,
+      "period": false,
+      "style2": false,
+      "cals": [
+        {
+          "box": {
+            "x": 32,
+            "y": 125.34375,
+            "right": 352,
+            "bottom": 462.140625,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 52,
+            "y": 185.34375,
+            "right": 332,
+            "bottom": 442.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 352,
+            "y": 125.34375,
+            "right": 673,
+            "bottom": 462.140625,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 373,
+            "y": 185.34375,
+            "right": 653,
+            "bottom": 442.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Playground/1440/Style 1/Months complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 32,
+          "y": 125.34375,
+          "right": 352,
+          "bottom": 462.140625,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 52,
+          "y": 185.34375,
+          "right": 332,
+          "bottom": 442.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 352,
+          "y": 125.34375,
+          "right": 673,
+          "bottom": 462.140625,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 373,
+          "y": 185.34375,
+          "right": 653,
+          "bottom": 442.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Playground/1440/Style 1/Period months columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 125.34375,
+        "right": 820,
+        "bottom": 462.140625,
+        "w": 788,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 179,
+        "y": 125.34375,
+        "right": 820,
+        "bottom": 462.140625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 32,
+        "y": 125.34375,
+        "right": 178,
+        "bottom": 462.140625,
+        "w": 146,
+        "h": 336.796875
+      },
+      "input": false,
+      "period": true,
+      "style2": false,
+      "cals": [
+        {
+          "box": {
+            "x": 179,
+            "y": 125.34375,
+            "right": 499,
+            "bottom": 462.140625,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 199,
+            "y": 185.34375,
+            "right": 479,
+            "bottom": 442.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 499,
+            "y": 125.34375,
+            "right": 820,
+            "bottom": 462.140625,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 520,
+            "y": 185.34375,
+            "right": 800,
+            "bottom": 442.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Playground/1440/Style 1/Period months complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 179,
+          "y": 125.34375,
+          "right": 499,
+          "bottom": 462.140625,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 199,
+          "y": 185.34375,
+          "right": 479,
+          "bottom": 442.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 499,
+          "y": 125.34375,
+          "right": 820,
+          "bottom": 462.140625,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 520,
+          "y": 185.34375,
+          "right": 800,
+          "bottom": 442.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Playground/1440/Style 1/Input Months columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 92.84375,
+        "right": 803,
+        "bottom": 494.640625,
+        "w": 771,
+        "h": 401.796875
+      },
+      "pair": {
+        "x": 178,
+        "y": 92.84375,
+        "right": 803,
+        "bottom": 421.640625,
+        "w": 625,
+        "h": 328.796875
+      },
+      "preset": {
+        "x": 32,
+        "y": 92.84375,
+        "right": 178,
+        "bottom": 494.640625,
+        "w": 146,
+        "h": 401.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": false,
+      "cals": [
+        {
+          "box": {
+            "x": 178,
+            "y": 92.84375,
+            "right": 490,
+            "bottom": 421.640625,
+            "w": 312,
+            "h": 328.796875
+          },
+          "grid": {
+            "x": 194,
+            "y": 148.84375,
+            "right": 474,
+            "bottom": 405.640625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 490,
+            "y": 92.84375,
+            "right": 803,
+            "bottom": 421.640625,
+            "w": 313,
+            "h": 328.796875
+          },
+          "grid": {
+            "x": 507,
+            "y": 148.84375,
+            "right": 787,
+            "bottom": 405.640625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 178,
+          "y": 421.640625,
+          "right": 803,
+          "bottom": 494.640625,
+          "w": 625,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 194,
+            "y": 439.140625,
+            "right": 320.5,
+            "bottom": 478.140625,
+            "w": 126.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 348.5,
+            "y": 439.140625,
+            "right": 475,
+            "bottom": 478.140625,
+            "w": 126.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 507,
+            "y": 438.640625,
+            "right": 643,
+            "bottom": 478.640625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 651,
+            "y": 438.640625,
+            "right": 787,
+            "bottom": 478.640625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Playground/1440/Style 1/Input Months complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 178,
+          "y": 92.84375,
+          "right": 490,
+          "bottom": 421.640625,
+          "w": 312,
+          "h": 328.796875
+        },
+        "grid": {
+          "x": 194,
+          "y": 148.84375,
+          "right": 474,
+          "bottom": 405.640625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 490,
+          "y": 92.84375,
+          "right": 803,
+          "bottom": 421.640625,
+          "w": 313,
+          "h": 328.796875
+        },
+        "grid": {
+          "x": 507,
+          "y": 148.84375,
+          "right": 787,
+          "bottom": 405.640625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Playground/1440/Style 1/Input Months footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 178,
+        "y": 421.640625,
+        "right": 803,
+        "bottom": 494.640625,
+        "w": 625,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 194,
+          "y": 439.140625,
+          "right": 320.5,
+          "bottom": 478.140625,
+          "w": 126.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 348.5,
+          "y": 439.140625,
+          "right": 475,
+          "bottom": 478.140625,
+          "w": 126.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 507,
+          "y": 438.640625,
+          "right": 643,
+          "bottom": 478.640625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 651,
+          "y": 438.640625,
+          "right": 787,
+          "bottom": 478.640625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Playground/1440/Style 1/Input Months inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 77
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 77
+      }
+    ]
+  },
+  {
+    "name": "Playground/1440/Style 1/Input Months hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "Playground/1440/Style 1/Input Months hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "Playground/1440/Style 1/Input Months hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "Playground/1440/Style 1/Input Months hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "Playground/1440/Style 2/Months columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 125.34375,
+        "right": 673,
+        "bottom": 462.140625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 32,
+        "y": 125.34375,
+        "right": 673,
+        "bottom": 462.140625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": null,
+      "input": false,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 32,
+            "y": 125.34375,
+            "right": 352,
+            "bottom": 462.140625,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 52,
+            "y": 185.34375,
+            "right": 332,
+            "bottom": 442.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 352,
+            "y": 125.34375,
+            "right": 673,
+            "bottom": 462.140625,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 373,
+            "y": 185.34375,
+            "right": 653,
+            "bottom": 442.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Playground/1440/Style 2/Months complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 32,
+          "y": 125.34375,
+          "right": 352,
+          "bottom": 462.140625,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 52,
+          "y": 185.34375,
+          "right": 332,
+          "bottom": 442.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 352,
+          "y": 125.34375,
+          "right": 673,
+          "bottom": 462.140625,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 373,
+          "y": 185.34375,
+          "right": 653,
+          "bottom": 442.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Playground/1440/Style 2/Period months columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 125.34375,
+        "right": 820,
+        "bottom": 462.140625,
+        "w": 788,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 179,
+        "y": 125.34375,
+        "right": 820,
+        "bottom": 462.140625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 32,
+        "y": 125.34375,
+        "right": 178,
+        "bottom": 462.140625,
+        "w": 146,
+        "h": 336.796875
+      },
+      "input": false,
+      "period": true,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 179,
+            "y": 125.34375,
+            "right": 499,
+            "bottom": 462.140625,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 199,
+            "y": 185.34375,
+            "right": 479,
+            "bottom": 442.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 499,
+            "y": 125.34375,
+            "right": 820,
+            "bottom": 462.140625,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 520,
+            "y": 185.34375,
+            "right": 800,
+            "bottom": 442.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Playground/1440/Style 2/Period months complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 179,
+          "y": 125.34375,
+          "right": 499,
+          "bottom": 462.140625,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 199,
+          "y": 185.34375,
+          "right": 479,
+          "bottom": 442.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 499,
+          "y": 125.34375,
+          "right": 820,
+          "bottom": 462.140625,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 520,
+          "y": 185.34375,
+          "right": 800,
+          "bottom": 442.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Playground/1440/Style 2/Input months columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 88.84375,
+        "right": 819,
+        "bottom": 498.640625,
+        "w": 787,
+        "h": 409.796875
+      },
+      "pair": {
+        "x": 178,
+        "y": 88.84375,
+        "right": 819,
+        "bottom": 425.640625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 32,
+        "y": 88.84375,
+        "right": 178,
+        "bottom": 498.640625,
+        "w": 146,
+        "h": 409.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 178,
+            "y": 88.84375,
+            "right": 498,
+            "bottom": 425.640625,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 198,
+            "y": 148.84375,
+            "right": 478,
+            "bottom": 405.640625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 498,
+            "y": 88.84375,
+            "right": 819,
+            "bottom": 425.640625,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 519,
+            "y": 148.84375,
+            "right": 799,
+            "bottom": 405.640625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 178,
+          "y": 425.640625,
+          "right": 819,
+          "bottom": 498.640625,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 194,
+            "y": 443.140625,
+            "right": 328.5,
+            "bottom": 482.140625,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 356.5,
+            "y": 443.140625,
+            "right": 491,
+            "bottom": 482.140625,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 523,
+            "y": 442.640625,
+            "right": 659,
+            "bottom": 482.640625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 667,
+            "y": 442.640625,
+            "right": 803,
+            "bottom": 482.640625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Playground/1440/Style 2/Input months complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 178,
+          "y": 88.84375,
+          "right": 498,
+          "bottom": 425.640625,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 198,
+          "y": 148.84375,
+          "right": 478,
+          "bottom": 405.640625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 498,
+          "y": 88.84375,
+          "right": 819,
+          "bottom": 425.640625,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 519,
+          "y": 148.84375,
+          "right": 799,
+          "bottom": 405.640625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Playground/1440/Style 2/Input months footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 178,
+        "y": 425.640625,
+        "right": 819,
+        "bottom": 498.640625,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 194,
+          "y": 443.140625,
+          "right": 328.5,
+          "bottom": 482.140625,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 356.5,
+          "y": 443.140625,
+          "right": 491,
+          "bottom": 482.140625,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 523,
+          "y": 442.640625,
+          "right": 659,
+          "bottom": 482.640625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 667,
+          "y": 442.640625,
+          "right": 803,
+          "bottom": 482.640625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Playground/1440/Style 2/Input months inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "Playground/1440/Style 2/Input months hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "Playground/1440/Style 2/Input months hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "Playground/1440/Style 2/Input months hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "Playground/1440/Style 2/Input months hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "catalog sixfull/1440",
+    "ok": true
+  },
+  {
+    "name": "Biến thể/1440/0 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 45,
+        "y": 49,
+        "right": 816,
+        "bottom": 450.796875,
+        "w": 771,
+        "h": 401.796875
+      },
+      "pair": {
+        "x": 191,
+        "y": 49,
+        "right": 816,
+        "bottom": 377.796875,
+        "w": 625,
+        "h": 328.796875
+      },
+      "preset": {
+        "x": 45,
+        "y": 49,
+        "right": 191,
+        "bottom": 450.796875,
+        "w": 146,
+        "h": 401.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": false,
+      "cals": [
+        {
+          "box": {
+            "x": 191,
+            "y": 49,
+            "right": 503,
+            "bottom": 377.796875,
+            "w": 312,
+            "h": 328.796875
+          },
+          "grid": {
+            "x": 207,
+            "y": 105,
+            "right": 487,
+            "bottom": 361.796875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 503,
+            "y": 49,
+            "right": 816,
+            "bottom": 377.796875,
+            "w": 313,
+            "h": 328.796875
+          },
+          "grid": {
+            "x": 520,
+            "y": 105,
+            "right": 800,
+            "bottom": 361.796875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 191,
+          "y": 377.796875,
+          "right": 816,
+          "bottom": 450.796875,
+          "w": 625,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 207,
+            "y": 395.296875,
+            "right": 333.5,
+            "bottom": 434.296875,
+            "w": 126.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 361.5,
+            "y": 395.296875,
+            "right": 488,
+            "bottom": 434.296875,
+            "w": 126.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 520,
+            "y": 394.796875,
+            "right": 656,
+            "bottom": 434.796875,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 664,
+            "y": 394.796875,
+            "right": 800,
+            "bottom": 434.796875,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Biến thể/1440/0 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 191,
+          "y": 49,
+          "right": 503,
+          "bottom": 377.796875,
+          "w": 312,
+          "h": 328.796875
+        },
+        "grid": {
+          "x": 207,
+          "y": 105,
+          "right": 487,
+          "bottom": 361.796875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 503,
+          "y": 49,
+          "right": 816,
+          "bottom": 377.796875,
+          "w": 313,
+          "h": 328.796875
+        },
+        "grid": {
+          "x": 520,
+          "y": 105,
+          "right": 800,
+          "bottom": 361.796875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Biến thể/1440/0 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 191,
+        "y": 377.796875,
+        "right": 816,
+        "bottom": 450.796875,
+        "w": 625,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 207,
+          "y": 395.296875,
+          "right": 333.5,
+          "bottom": 434.296875,
+          "w": 126.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 361.5,
+          "y": 395.296875,
+          "right": 488,
+          "bottom": 434.296875,
+          "w": 126.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 520,
+          "y": 394.796875,
+          "right": 656,
+          "bottom": 434.796875,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 664,
+          "y": 394.796875,
+          "right": 800,
+          "bottom": 434.796875,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Biến thể/1440/0 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 77
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 77
+      }
+    ]
+  },
+  {
+    "name": "Biến thể/1440/1 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 458,
+        "y": 45,
+        "right": 1245,
+        "bottom": 454.796875,
+        "w": 787,
+        "h": 409.796875
+      },
+      "pair": {
+        "x": 604,
+        "y": 45,
+        "right": 1245,
+        "bottom": 381.796875,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 458,
+        "y": 45,
+        "right": 604,
+        "bottom": 454.796875,
+        "w": 146,
+        "h": 409.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 604,
+            "y": 45,
+            "right": 924,
+            "bottom": 381.796875,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 624,
+            "y": 105,
+            "right": 904,
+            "bottom": 361.796875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 924,
+            "y": 45,
+            "right": 1245,
+            "bottom": 381.796875,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 945,
+            "y": 105,
+            "right": 1225,
+            "bottom": 361.796875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 604,
+          "y": 381.796875,
+          "right": 1245,
+          "bottom": 454.796875,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 620,
+            "y": 399.296875,
+            "right": 754.5,
+            "bottom": 438.296875,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 782.5,
+            "y": 399.296875,
+            "right": 917,
+            "bottom": 438.296875,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 949,
+            "y": 398.796875,
+            "right": 1085,
+            "bottom": 438.796875,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 1093,
+            "y": 398.796875,
+            "right": 1229,
+            "bottom": 438.796875,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Biến thể/1440/1 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 604,
+          "y": 45,
+          "right": 924,
+          "bottom": 381.796875,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 624,
+          "y": 105,
+          "right": 904,
+          "bottom": 361.796875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 924,
+          "y": 45,
+          "right": 1245,
+          "bottom": 381.796875,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 945,
+          "y": 105,
+          "right": 1225,
+          "bottom": 361.796875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Biến thể/1440/1 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 604,
+        "y": 381.796875,
+        "right": 1245,
+        "bottom": 454.796875,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 620,
+          "y": 399.296875,
+          "right": 754.5,
+          "bottom": 438.296875,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 782.5,
+          "y": 399.296875,
+          "right": 917,
+          "bottom": 438.296875,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 949,
+          "y": 398.796875,
+          "right": 1085,
+          "bottom": 438.796875,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 1093,
+          "y": 398.796875,
+          "right": 1229,
+          "bottom": 438.796875,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Biến thể/1440/1 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "Biến thể/1440/2 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 45,
+        "y": 549.796875,
+        "right": 833,
+        "bottom": 886.59375,
+        "w": 788,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 192,
+        "y": 549.796875,
+        "right": 833,
+        "bottom": 886.59375,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 45,
+        "y": 549.796875,
+        "right": 191,
+        "bottom": 886.59375,
+        "w": 146,
+        "h": 336.796875
+      },
+      "input": false,
+      "period": true,
+      "style2": false,
+      "cals": [
+        {
+          "box": {
+            "x": 192,
+            "y": 549.796875,
+            "right": 512,
+            "bottom": 886.59375,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 212,
+            "y": 609.796875,
+            "right": 492,
+            "bottom": 866.59375,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 512,
+            "y": 549.796875,
+            "right": 833,
+            "bottom": 886.59375,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 533,
+            "y": 609.796875,
+            "right": 813,
+            "bottom": 866.59375,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Biến thể/1440/2 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 192,
+          "y": 549.796875,
+          "right": 512,
+          "bottom": 886.59375,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 212,
+          "y": 609.796875,
+          "right": 492,
+          "bottom": 866.59375,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 512,
+          "y": 549.796875,
+          "right": 833,
+          "bottom": 886.59375,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 533,
+          "y": 609.796875,
+          "right": 813,
+          "bottom": 866.59375,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Biến thể/1440/3 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 458,
+        "y": 549.796875,
+        "right": 1246,
+        "bottom": 886.59375,
+        "w": 788,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 605,
+        "y": 549.796875,
+        "right": 1246,
+        "bottom": 886.59375,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 458,
+        "y": 549.796875,
+        "right": 604,
+        "bottom": 886.59375,
+        "w": 146,
+        "h": 336.796875
+      },
+      "input": false,
+      "period": true,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 605,
+            "y": 549.796875,
+            "right": 925,
+            "bottom": 886.59375,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 625,
+            "y": 609.796875,
+            "right": 905,
+            "bottom": 866.59375,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 925,
+            "y": 549.796875,
+            "right": 1246,
+            "bottom": 886.59375,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 946,
+            "y": 609.796875,
+            "right": 1226,
+            "bottom": 866.59375,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Biến thể/1440/3 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 605,
+          "y": 549.796875,
+          "right": 925,
+          "bottom": 886.59375,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 625,
+          "y": 609.796875,
+          "right": 905,
+          "bottom": 866.59375,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 925,
+          "y": 549.796875,
+          "right": 1246,
+          "bottom": 886.59375,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 946,
+          "y": 609.796875,
+          "right": 1226,
+          "bottom": 866.59375,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Biến thể/1440/4 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 45,
+        "y": 1837.390625,
+        "right": 686,
+        "bottom": 2174.1875,
+        "w": 641,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 45,
+        "y": 1837.390625,
+        "right": 686,
+        "bottom": 2174.1875,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": null,
+      "input": false,
+      "period": false,
+      "style2": false,
+      "cals": [
+        {
+          "box": {
+            "x": 45,
+            "y": 1837.390625,
+            "right": 365,
+            "bottom": 2174.1875,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 65,
+            "y": 1897.390625,
+            "right": 345,
+            "bottom": 2154.1875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 365,
+            "y": 1837.390625,
+            "right": 686,
+            "bottom": 2174.1875,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 386,
+            "y": 1897.390625,
+            "right": 666,
+            "bottom": 2154.1875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Biến thể/1440/4 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 45,
+          "y": 1837.390625,
+          "right": 365,
+          "bottom": 2174.1875,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 65,
+          "y": 1897.390625,
+          "right": 345,
+          "bottom": 2154.1875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 365,
+          "y": 1837.390625,
+          "right": 686,
+          "bottom": 2174.1875,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 386,
+          "y": 1897.390625,
+          "right": 666,
+          "bottom": 2154.1875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Biến thể/1440/5 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 458,
+        "y": 1837.390625,
+        "right": 1099,
+        "bottom": 2174.1875,
+        "w": 641,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 458,
+        "y": 1837.390625,
+        "right": 1099,
+        "bottom": 2174.1875,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": null,
+      "input": false,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 458,
+            "y": 1837.390625,
+            "right": 778,
+            "bottom": 2174.1875,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 478,
+            "y": 1897.390625,
+            "right": 758,
+            "bottom": 2154.1875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 778,
+            "y": 1837.390625,
+            "right": 1099,
+            "bottom": 2174.1875,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 799,
+            "y": 1897.390625,
+            "right": 1079,
+            "bottom": 2154.1875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Biến thể/1440/5 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 458,
+          "y": 1837.390625,
+          "right": 778,
+          "bottom": 2174.1875,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 478,
+          "y": 1897.390625,
+          "right": 758,
+          "bottom": 2154.1875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 778,
+          "y": 1837.390625,
+          "right": 1099,
+          "bottom": 2174.1875,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 799,
+          "y": 1897.390625,
+          "right": 1079,
+          "bottom": 2154.1875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "PC open source2/1440",
+    "ok": true
+  },
+  {
+    "name": "PC static Default/Placeholder/1440/0 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 45,
+        "y": 93,
+        "right": 832,
+        "bottom": 502.796875,
+        "w": 787,
+        "h": 409.796875
+      },
+      "pair": {
+        "x": 191,
+        "y": 93,
+        "right": 832,
+        "bottom": 429.796875,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 45,
+        "y": 93,
+        "right": 191,
+        "bottom": 502.796875,
+        "w": 146,
+        "h": 409.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 191,
+            "y": 93,
+            "right": 511,
+            "bottom": 429.796875,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 211,
+            "y": 153,
+            "right": 491,
+            "bottom": 409.796875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 511,
+            "y": 93,
+            "right": 832,
+            "bottom": 429.796875,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 532,
+            "y": 153,
+            "right": 812,
+            "bottom": 409.796875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 191,
+          "y": 429.796875,
+          "right": 832,
+          "bottom": 502.796875,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 207,
+            "y": 447.296875,
+            "right": 341.5,
+            "bottom": 486.296875,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 369.5,
+            "y": 447.296875,
+            "right": 504,
+            "bottom": 486.296875,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 536,
+            "y": 446.796875,
+            "right": 672,
+            "bottom": 486.796875,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 680,
+            "y": 446.796875,
+            "right": 816,
+            "bottom": 486.796875,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "PC static Default/Placeholder/1440/0 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 191,
+          "y": 93,
+          "right": 511,
+          "bottom": 429.796875,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 211,
+          "y": 153,
+          "right": 491,
+          "bottom": 409.796875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 511,
+          "y": 93,
+          "right": 832,
+          "bottom": 429.796875,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 532,
+          "y": 153,
+          "right": 812,
+          "bottom": 409.796875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "PC static Default/Placeholder/1440/0 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 191,
+        "y": 429.796875,
+        "right": 832,
+        "bottom": 502.796875,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 207,
+          "y": 447.296875,
+          "right": 341.5,
+          "bottom": 486.296875,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 369.5,
+          "y": 447.296875,
+          "right": 504,
+          "bottom": 486.296875,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 536,
+          "y": 446.796875,
+          "right": 672,
+          "bottom": 486.796875,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 680,
+          "y": 446.796875,
+          "right": 816,
+          "bottom": 486.796875,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "PC static Default/Placeholder/1440/0 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "PC static Default/Placeholder/1440/1 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 45,
+        "y": 645.796875,
+        "right": 832,
+        "bottom": 1055.59375,
+        "w": 787,
+        "h": 409.796875
+      },
+      "pair": {
+        "x": 191,
+        "y": 645.796875,
+        "right": 832,
+        "bottom": 982.59375,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 45,
+        "y": 645.796875,
+        "right": 191,
+        "bottom": 1055.59375,
+        "w": 146,
+        "h": 409.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 191,
+            "y": 645.796875,
+            "right": 511,
+            "bottom": 982.59375,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 211,
+            "y": 705.796875,
+            "right": 491,
+            "bottom": 962.59375,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 511,
+            "y": 645.796875,
+            "right": 832,
+            "bottom": 982.59375,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 532,
+            "y": 705.796875,
+            "right": 812,
+            "bottom": 962.59375,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 191,
+          "y": 982.59375,
+          "right": 832,
+          "bottom": 1055.59375,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 207,
+            "y": 1000.09375,
+            "right": 341.5,
+            "bottom": 1039.09375,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 369.5,
+            "y": 1000.09375,
+            "right": 504,
+            "bottom": 1039.09375,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 536,
+            "y": 999.59375,
+            "right": 672,
+            "bottom": 1039.59375,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 680,
+            "y": 999.59375,
+            "right": 816,
+            "bottom": 1039.59375,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "PC static Default/Placeholder/1440/1 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 191,
+          "y": 645.796875,
+          "right": 511,
+          "bottom": 982.59375,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 211,
+          "y": 705.796875,
+          "right": 491,
+          "bottom": 962.59375,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 511,
+          "y": 645.796875,
+          "right": 832,
+          "bottom": 982.59375,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 532,
+          "y": 705.796875,
+          "right": 812,
+          "bottom": 962.59375,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "PC static Default/Placeholder/1440/1 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 191,
+        "y": 982.59375,
+        "right": 832,
+        "bottom": 1055.59375,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 207,
+          "y": 1000.09375,
+          "right": 341.5,
+          "bottom": 1039.09375,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 369.5,
+          "y": 1000.09375,
+          "right": 504,
+          "bottom": 1039.09375,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 536,
+          "y": 999.59375,
+          "right": 672,
+          "bottom": 1039.59375,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 680,
+          "y": 999.59375,
+          "right": 816,
+          "bottom": 1039.59375,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "PC static Default/Placeholder/1440/1 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "outer nooverflow/1440",
+    "ok": true
+  },
+  {
+    "name": "Playground/390/Style 1/Months columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 125.84375,
+        "right": 673,
+        "bottom": 462.640625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 32,
+        "y": 125.84375,
+        "right": 673,
+        "bottom": 462.640625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": null,
+      "input": false,
+      "period": false,
+      "style2": false,
+      "cals": [
+        {
+          "box": {
+            "x": 32,
+            "y": 125.84375,
+            "right": 352,
+            "bottom": 462.640625,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 52,
+            "y": 185.84375,
+            "right": 332,
+            "bottom": 442.640625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 352,
+            "y": 125.84375,
+            "right": 673,
+            "bottom": 462.640625,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 373,
+            "y": 185.84375,
+            "right": 653,
+            "bottom": 442.640625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Playground/390/Style 1/Months complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 32,
+          "y": 125.84375,
+          "right": 352,
+          "bottom": 462.640625,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 52,
+          "y": 185.84375,
+          "right": 332,
+          "bottom": 442.640625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 352,
+          "y": 125.84375,
+          "right": 673,
+          "bottom": 462.640625,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 373,
+          "y": 185.84375,
+          "right": 653,
+          "bottom": 442.640625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Playground/390/Style 1/Period months columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 125.84375,
+        "right": 820,
+        "bottom": 462.640625,
+        "w": 788,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 179,
+        "y": 125.84375,
+        "right": 820,
+        "bottom": 462.640625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 32,
+        "y": 125.84375,
+        "right": 178,
+        "bottom": 462.640625,
+        "w": 146,
+        "h": 336.796875
+      },
+      "input": false,
+      "period": true,
+      "style2": false,
+      "cals": [
+        {
+          "box": {
+            "x": 179,
+            "y": 125.84375,
+            "right": 499,
+            "bottom": 462.640625,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 199,
+            "y": 185.84375,
+            "right": 479,
+            "bottom": 442.640625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 499,
+            "y": 125.84375,
+            "right": 820,
+            "bottom": 462.640625,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 520,
+            "y": 185.84375,
+            "right": 800,
+            "bottom": 442.640625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Playground/390/Style 1/Period months complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 179,
+          "y": 125.84375,
+          "right": 499,
+          "bottom": 462.640625,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 199,
+          "y": 185.84375,
+          "right": 479,
+          "bottom": 442.640625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 499,
+          "y": 125.84375,
+          "right": 820,
+          "bottom": 462.640625,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 520,
+          "y": 185.84375,
+          "right": 800,
+          "bottom": 442.640625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Playground/390/Style 1/Input Months columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 93.34375,
+        "right": 803,
+        "bottom": 495.140625,
+        "w": 771,
+        "h": 401.796875
+      },
+      "pair": {
+        "x": 178,
+        "y": 93.34375,
+        "right": 803,
+        "bottom": 422.140625,
+        "w": 625,
+        "h": 328.796875
+      },
+      "preset": {
+        "x": 32,
+        "y": 93.34375,
+        "right": 178,
+        "bottom": 495.140625,
+        "w": 146,
+        "h": 401.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": false,
+      "cals": [
+        {
+          "box": {
+            "x": 178,
+            "y": 93.34375,
+            "right": 490,
+            "bottom": 422.140625,
+            "w": 312,
+            "h": 328.796875
+          },
+          "grid": {
+            "x": 194,
+            "y": 149.34375,
+            "right": 474,
+            "bottom": 406.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 490,
+            "y": 93.34375,
+            "right": 803,
+            "bottom": 422.140625,
+            "w": 313,
+            "h": 328.796875
+          },
+          "grid": {
+            "x": 507,
+            "y": 149.34375,
+            "right": 787,
+            "bottom": 406.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 178,
+          "y": 422.140625,
+          "right": 803,
+          "bottom": 495.140625,
+          "w": 625,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 194,
+            "y": 439.640625,
+            "right": 320.5,
+            "bottom": 478.640625,
+            "w": 126.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 348.5,
+            "y": 439.640625,
+            "right": 475,
+            "bottom": 478.640625,
+            "w": 126.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 507,
+            "y": 439.140625,
+            "right": 643,
+            "bottom": 479.140625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 651,
+            "y": 439.140625,
+            "right": 787,
+            "bottom": 479.140625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Playground/390/Style 1/Input Months complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 178,
+          "y": 93.34375,
+          "right": 490,
+          "bottom": 422.140625,
+          "w": 312,
+          "h": 328.796875
+        },
+        "grid": {
+          "x": 194,
+          "y": 149.34375,
+          "right": 474,
+          "bottom": 406.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 490,
+          "y": 93.34375,
+          "right": 803,
+          "bottom": 422.140625,
+          "w": 313,
+          "h": 328.796875
+        },
+        "grid": {
+          "x": 507,
+          "y": 149.34375,
+          "right": 787,
+          "bottom": 406.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Playground/390/Style 1/Input Months footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 178,
+        "y": 422.140625,
+        "right": 803,
+        "bottom": 495.140625,
+        "w": 625,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 194,
+          "y": 439.640625,
+          "right": 320.5,
+          "bottom": 478.640625,
+          "w": 126.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 348.5,
+          "y": 439.640625,
+          "right": 475,
+          "bottom": 478.640625,
+          "w": 126.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 507,
+          "y": 439.140625,
+          "right": 643,
+          "bottom": 479.140625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 651,
+          "y": 439.140625,
+          "right": 787,
+          "bottom": 479.140625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Playground/390/Style 1/Input Months inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 77
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 77
+      }
+    ]
+  },
+  {
+    "name": "Playground/390/Style 1/Input Months hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "Playground/390/Style 1/Input Months hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "Playground/390/Style 1/Input Months hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "Playground/390/Style 1/Input Months hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "Playground/390/Style 2/Months columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 125.84375,
+        "right": 673,
+        "bottom": 462.640625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 32,
+        "y": 125.84375,
+        "right": 673,
+        "bottom": 462.640625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": null,
+      "input": false,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 32,
+            "y": 125.84375,
+            "right": 352,
+            "bottom": 462.640625,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 52,
+            "y": 185.84375,
+            "right": 332,
+            "bottom": 442.640625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 352,
+            "y": 125.84375,
+            "right": 673,
+            "bottom": 462.640625,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 373,
+            "y": 185.84375,
+            "right": 653,
+            "bottom": 442.640625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Playground/390/Style 2/Months complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 32,
+          "y": 125.84375,
+          "right": 352,
+          "bottom": 462.640625,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 52,
+          "y": 185.84375,
+          "right": 332,
+          "bottom": 442.640625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 352,
+          "y": 125.84375,
+          "right": 673,
+          "bottom": 462.640625,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 373,
+          "y": 185.84375,
+          "right": 653,
+          "bottom": 442.640625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Playground/390/Style 2/Period months columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 125.84375,
+        "right": 820,
+        "bottom": 462.640625,
+        "w": 788,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 179,
+        "y": 125.84375,
+        "right": 820,
+        "bottom": 462.640625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 32,
+        "y": 125.84375,
+        "right": 178,
+        "bottom": 462.640625,
+        "w": 146,
+        "h": 336.796875
+      },
+      "input": false,
+      "period": true,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 179,
+            "y": 125.84375,
+            "right": 499,
+            "bottom": 462.640625,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 199,
+            "y": 185.84375,
+            "right": 479,
+            "bottom": 442.640625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 499,
+            "y": 125.84375,
+            "right": 820,
+            "bottom": 462.640625,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 520,
+            "y": 185.84375,
+            "right": 800,
+            "bottom": 442.640625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Playground/390/Style 2/Period months complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 179,
+          "y": 125.84375,
+          "right": 499,
+          "bottom": 462.640625,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 199,
+          "y": 185.84375,
+          "right": 479,
+          "bottom": 442.640625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 499,
+          "y": 125.84375,
+          "right": 820,
+          "bottom": 462.640625,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 520,
+          "y": 185.84375,
+          "right": 800,
+          "bottom": 442.640625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Playground/390/Style 2/Input months columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 89.34375,
+        "right": 819,
+        "bottom": 499.140625,
+        "w": 787,
+        "h": 409.796875
+      },
+      "pair": {
+        "x": 178,
+        "y": 89.34375,
+        "right": 819,
+        "bottom": 426.140625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 32,
+        "y": 89.34375,
+        "right": 178,
+        "bottom": 499.140625,
+        "w": 146,
+        "h": 409.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 178,
+            "y": 89.34375,
+            "right": 498,
+            "bottom": 426.140625,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 198,
+            "y": 149.34375,
+            "right": 478,
+            "bottom": 406.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 498,
+            "y": 89.34375,
+            "right": 819,
+            "bottom": 426.140625,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 519,
+            "y": 149.34375,
+            "right": 799,
+            "bottom": 406.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 178,
+          "y": 426.140625,
+          "right": 819,
+          "bottom": 499.140625,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 194,
+            "y": 443.640625,
+            "right": 328.5,
+            "bottom": 482.640625,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 356.5,
+            "y": 443.640625,
+            "right": 491,
+            "bottom": 482.640625,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 523,
+            "y": 443.140625,
+            "right": 659,
+            "bottom": 483.140625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 667,
+            "y": 443.140625,
+            "right": 803,
+            "bottom": 483.140625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Playground/390/Style 2/Input months complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 178,
+          "y": 89.34375,
+          "right": 498,
+          "bottom": 426.140625,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 198,
+          "y": 149.34375,
+          "right": 478,
+          "bottom": 406.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 498,
+          "y": 89.34375,
+          "right": 819,
+          "bottom": 426.140625,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 519,
+          "y": 149.34375,
+          "right": 799,
+          "bottom": 406.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Playground/390/Style 2/Input months footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 178,
+        "y": 426.140625,
+        "right": 819,
+        "bottom": 499.140625,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 194,
+          "y": 443.640625,
+          "right": 328.5,
+          "bottom": 482.640625,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 356.5,
+          "y": 443.640625,
+          "right": 491,
+          "bottom": 482.640625,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 523,
+          "y": 443.140625,
+          "right": 659,
+          "bottom": 483.140625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 667,
+          "y": 443.140625,
+          "right": 803,
+          "bottom": 483.140625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Playground/390/Style 2/Input months inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "Playground/390/Style 2/Input months hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "Playground/390/Style 2/Input months hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "Playground/390/Style 2/Input months hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "Playground/390/Style 2/Input months hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "catalog sixfull/390",
+    "ok": true
+  },
+  {
+    "name": "Biến thể/390/0 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 45,
+        "y": 45,
+        "right": 816,
+        "bottom": 446.796875,
+        "w": 771,
+        "h": 401.796875
+      },
+      "pair": {
+        "x": 191,
+        "y": 45,
+        "right": 816,
+        "bottom": 373.796875,
+        "w": 625,
+        "h": 328.796875
+      },
+      "preset": {
+        "x": 45,
+        "y": 45,
+        "right": 191,
+        "bottom": 446.796875,
+        "w": 146,
+        "h": 401.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": false,
+      "cals": [
+        {
+          "box": {
+            "x": 191,
+            "y": 45,
+            "right": 503,
+            "bottom": 373.796875,
+            "w": 312,
+            "h": 328.796875
+          },
+          "grid": {
+            "x": 207,
+            "y": 101,
+            "right": 487,
+            "bottom": 357.796875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 503,
+            "y": 45,
+            "right": 816,
+            "bottom": 373.796875,
+            "w": 313,
+            "h": 328.796875
+          },
+          "grid": {
+            "x": 520,
+            "y": 101,
+            "right": 800,
+            "bottom": 357.796875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 191,
+          "y": 373.796875,
+          "right": 816,
+          "bottom": 446.796875,
+          "w": 625,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 207,
+            "y": 391.296875,
+            "right": 333.5,
+            "bottom": 430.296875,
+            "w": 126.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 361.5,
+            "y": 391.296875,
+            "right": 488,
+            "bottom": 430.296875,
+            "w": 126.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 520,
+            "y": 390.796875,
+            "right": 656,
+            "bottom": 430.796875,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 664,
+            "y": 390.796875,
+            "right": 800,
+            "bottom": 430.796875,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Biến thể/390/0 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 191,
+          "y": 45,
+          "right": 503,
+          "bottom": 373.796875,
+          "w": 312,
+          "h": 328.796875
+        },
+        "grid": {
+          "x": 207,
+          "y": 101,
+          "right": 487,
+          "bottom": 357.796875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 503,
+          "y": 45,
+          "right": 816,
+          "bottom": 373.796875,
+          "w": 313,
+          "h": 328.796875
+        },
+        "grid": {
+          "x": 520,
+          "y": 101,
+          "right": 800,
+          "bottom": 357.796875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Biến thể/390/0 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 191,
+        "y": 373.796875,
+        "right": 816,
+        "bottom": 446.796875,
+        "w": 625,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 207,
+          "y": 391.296875,
+          "right": 333.5,
+          "bottom": 430.296875,
+          "w": 126.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 361.5,
+          "y": 391.296875,
+          "right": 488,
+          "bottom": 430.296875,
+          "w": 126.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 520,
+          "y": 390.796875,
+          "right": 656,
+          "bottom": 430.796875,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 664,
+          "y": 390.796875,
+          "right": 800,
+          "bottom": 430.796875,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Biến thể/390/0 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 77
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 77
+      }
+    ]
+  },
+  {
+    "name": "Biến thể/390/1 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 45,
+        "y": 541.796875,
+        "right": 832,
+        "bottom": 951.59375,
+        "w": 787,
+        "h": 409.796875
+      },
+      "pair": {
+        "x": 191,
+        "y": 541.796875,
+        "right": 832,
+        "bottom": 878.59375,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 45,
+        "y": 541.796875,
+        "right": 191,
+        "bottom": 951.59375,
+        "w": 146,
+        "h": 409.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 191,
+            "y": 541.796875,
+            "right": 511,
+            "bottom": 878.59375,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 211,
+            "y": 601.796875,
+            "right": 491,
+            "bottom": 858.59375,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 511,
+            "y": 541.796875,
+            "right": 832,
+            "bottom": 878.59375,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 532,
+            "y": 601.796875,
+            "right": 812,
+            "bottom": 858.59375,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 191,
+          "y": 878.59375,
+          "right": 832,
+          "bottom": 951.59375,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 207,
+            "y": 896.09375,
+            "right": 341.5,
+            "bottom": 935.09375,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 369.5,
+            "y": 896.09375,
+            "right": 504,
+            "bottom": 935.09375,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 536,
+            "y": 895.59375,
+            "right": 672,
+            "bottom": 935.59375,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 680,
+            "y": 895.59375,
+            "right": 816,
+            "bottom": 935.59375,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Biến thể/390/1 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 191,
+          "y": 541.796875,
+          "right": 511,
+          "bottom": 878.59375,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 211,
+          "y": 601.796875,
+          "right": 491,
+          "bottom": 858.59375,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 511,
+          "y": 541.796875,
+          "right": 832,
+          "bottom": 878.59375,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 532,
+          "y": 601.796875,
+          "right": 812,
+          "bottom": 858.59375,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Biến thể/390/1 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 191,
+        "y": 878.59375,
+        "right": 832,
+        "bottom": 951.59375,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 207,
+          "y": 896.09375,
+          "right": 341.5,
+          "bottom": 935.09375,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 369.5,
+          "y": 896.09375,
+          "right": 504,
+          "bottom": 935.09375,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 536,
+          "y": 895.59375,
+          "right": 672,
+          "bottom": 935.59375,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 680,
+          "y": 895.59375,
+          "right": 816,
+          "bottom": 935.59375,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Biến thể/390/1 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "Biến thể/390/2 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 45,
+        "y": 1046.59375,
+        "right": 833,
+        "bottom": 1383.390625,
+        "w": 788,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 192,
+        "y": 1046.59375,
+        "right": 833,
+        "bottom": 1383.390625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 45,
+        "y": 1046.59375,
+        "right": 191,
+        "bottom": 1383.390625,
+        "w": 146,
+        "h": 336.796875
+      },
+      "input": false,
+      "period": true,
+      "style2": false,
+      "cals": [
+        {
+          "box": {
+            "x": 192,
+            "y": 1046.59375,
+            "right": 512,
+            "bottom": 1383.390625,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 212,
+            "y": 1106.59375,
+            "right": 492,
+            "bottom": 1363.390625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 512,
+            "y": 1046.59375,
+            "right": 833,
+            "bottom": 1383.390625,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 533,
+            "y": 1106.59375,
+            "right": 813,
+            "bottom": 1363.390625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Biến thể/390/2 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 192,
+          "y": 1046.59375,
+          "right": 512,
+          "bottom": 1383.390625,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 212,
+          "y": 1106.59375,
+          "right": 492,
+          "bottom": 1363.390625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 512,
+          "y": 1046.59375,
+          "right": 833,
+          "bottom": 1383.390625,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 533,
+          "y": 1106.59375,
+          "right": 813,
+          "bottom": 1363.390625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Biến thể/390/3 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 45,
+        "y": 1478.390625,
+        "right": 833,
+        "bottom": 1815.1875,
+        "w": 788,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 192,
+        "y": 1478.390625,
+        "right": 833,
+        "bottom": 1815.1875,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 45,
+        "y": 1478.390625,
+        "right": 191,
+        "bottom": 1815.1875,
+        "w": 146,
+        "h": 336.796875
+      },
+      "input": false,
+      "period": true,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 192,
+            "y": 1478.390625,
+            "right": 512,
+            "bottom": 1815.1875,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 212,
+            "y": 1538.390625,
+            "right": 492,
+            "bottom": 1795.1875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 512,
+            "y": 1478.390625,
+            "right": 833,
+            "bottom": 1815.1875,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 533,
+            "y": 1538.390625,
+            "right": 813,
+            "bottom": 1795.1875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Biến thể/390/3 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 192,
+          "y": 1478.390625,
+          "right": 512,
+          "bottom": 1815.1875,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 212,
+          "y": 1538.390625,
+          "right": 492,
+          "bottom": 1795.1875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 512,
+          "y": 1478.390625,
+          "right": 833,
+          "bottom": 1815.1875,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 533,
+          "y": 1538.390625,
+          "right": 813,
+          "bottom": 1795.1875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Biến thể/390/4 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 45,
+        "y": 3621.78125,
+        "right": 686,
+        "bottom": 3958.578125,
+        "w": 641,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 45,
+        "y": 3621.78125,
+        "right": 686,
+        "bottom": 3958.578125,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": null,
+      "input": false,
+      "period": false,
+      "style2": false,
+      "cals": [
+        {
+          "box": {
+            "x": 45,
+            "y": 3621.78125,
+            "right": 365,
+            "bottom": 3958.578125,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 65,
+            "y": 3681.78125,
+            "right": 345,
+            "bottom": 3938.578125,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 365,
+            "y": 3621.78125,
+            "right": 686,
+            "bottom": 3958.578125,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 386,
+            "y": 3681.78125,
+            "right": 666,
+            "bottom": 3938.578125,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Biến thể/390/4 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 45,
+          "y": 3621.78125,
+          "right": 365,
+          "bottom": 3958.578125,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 65,
+          "y": 3681.78125,
+          "right": 345,
+          "bottom": 3938.578125,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 365,
+          "y": 3621.78125,
+          "right": 686,
+          "bottom": 3958.578125,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 386,
+          "y": 3681.78125,
+          "right": 666,
+          "bottom": 3938.578125,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Biến thể/390/5 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 45,
+        "y": 4053.578125,
+        "right": 686,
+        "bottom": 4390.375,
+        "w": 641,
+        "h": 336.796875
+      },
+      "pair": {
+        "x": 45,
+        "y": 4053.578125,
+        "right": 686,
+        "bottom": 4390.375,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": null,
+      "input": false,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 45,
+            "y": 4053.578125,
+            "right": 365,
+            "bottom": 4390.375,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 65,
+            "y": 4113.578125,
+            "right": 345,
+            "bottom": 4370.375,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 365,
+            "y": 4053.578125,
+            "right": 686,
+            "bottom": 4390.375,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 386,
+            "y": 4113.578125,
+            "right": 666,
+            "bottom": 4370.375,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": null
+    }
+  },
+  {
+    "name": "Biến thể/390/5 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 45,
+          "y": 4053.578125,
+          "right": 365,
+          "bottom": 4390.375,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 65,
+          "y": 4113.578125,
+          "right": 345,
+          "bottom": 4370.375,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 365,
+          "y": 4053.578125,
+          "right": 686,
+          "bottom": 4390.375,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 386,
+          "y": 4113.578125,
+          "right": 666,
+          "bottom": 4370.375,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "PC open source2/390",
+    "ok": true
+  },
+  {
+    "name": "PC static Default/Placeholder/390/0 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 45,
+        "y": 93,
+        "right": 832,
+        "bottom": 502.796875,
+        "w": 787,
+        "h": 409.796875
+      },
+      "pair": {
+        "x": 191,
+        "y": 93,
+        "right": 832,
+        "bottom": 429.796875,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 45,
+        "y": 93,
+        "right": 191,
+        "bottom": 502.796875,
+        "w": 146,
+        "h": 409.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 191,
+            "y": 93,
+            "right": 511,
+            "bottom": 429.796875,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 211,
+            "y": 153,
+            "right": 491,
+            "bottom": 409.796875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 511,
+            "y": 93,
+            "right": 832,
+            "bottom": 429.796875,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 532,
+            "y": 153,
+            "right": 812,
+            "bottom": 409.796875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 191,
+          "y": 429.796875,
+          "right": 832,
+          "bottom": 502.796875,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 207,
+            "y": 447.296875,
+            "right": 341.5,
+            "bottom": 486.296875,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 369.5,
+            "y": 447.296875,
+            "right": 504,
+            "bottom": 486.296875,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 536,
+            "y": 446.796875,
+            "right": 672,
+            "bottom": 486.796875,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 680,
+            "y": 446.796875,
+            "right": 816,
+            "bottom": 486.796875,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "PC static Default/Placeholder/390/0 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 191,
+          "y": 93,
+          "right": 511,
+          "bottom": 429.796875,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 211,
+          "y": 153,
+          "right": 491,
+          "bottom": 409.796875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 511,
+          "y": 93,
+          "right": 832,
+          "bottom": 429.796875,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 532,
+          "y": 153,
+          "right": 812,
+          "bottom": 409.796875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "PC static Default/Placeholder/390/0 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 191,
+        "y": 429.796875,
+        "right": 832,
+        "bottom": 502.796875,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 207,
+          "y": 447.296875,
+          "right": 341.5,
+          "bottom": 486.296875,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 369.5,
+          "y": 447.296875,
+          "right": 504,
+          "bottom": 486.296875,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 536,
+          "y": 446.796875,
+          "right": 672,
+          "bottom": 486.796875,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 680,
+          "y": 446.796875,
+          "right": 816,
+          "bottom": 486.796875,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "PC static Default/Placeholder/390/0 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "PC static Default/Placeholder/390/1 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 45,
+        "y": 1219.59375,
+        "right": 832,
+        "bottom": 1629.390625,
+        "w": 787,
+        "h": 409.796875
+      },
+      "pair": {
+        "x": 191,
+        "y": 1219.59375,
+        "right": 832,
+        "bottom": 1556.390625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 45,
+        "y": 1219.59375,
+        "right": 191,
+        "bottom": 1629.390625,
+        "w": 146,
+        "h": 409.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 191,
+            "y": 1219.59375,
+            "right": 511,
+            "bottom": 1556.390625,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 211,
+            "y": 1279.59375,
+            "right": 491,
+            "bottom": 1536.390625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 511,
+            "y": 1219.59375,
+            "right": 832,
+            "bottom": 1556.390625,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 532,
+            "y": 1279.59375,
+            "right": 812,
+            "bottom": 1536.390625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 191,
+          "y": 1556.390625,
+          "right": 832,
+          "bottom": 1629.390625,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 207,
+            "y": 1573.890625,
+            "right": 341.5,
+            "bottom": 1612.890625,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 369.5,
+            "y": 1573.890625,
+            "right": 504,
+            "bottom": 1612.890625,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 536,
+            "y": 1573.390625,
+            "right": 672,
+            "bottom": 1613.390625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 680,
+            "y": 1573.390625,
+            "right": 816,
+            "bottom": 1613.390625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "PC static Default/Placeholder/390/1 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 191,
+          "y": 1219.59375,
+          "right": 511,
+          "bottom": 1556.390625,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 211,
+          "y": 1279.59375,
+          "right": 491,
+          "bottom": 1536.390625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 511,
+          "y": 1219.59375,
+          "right": 832,
+          "bottom": 1556.390625,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 532,
+          "y": 1279.59375,
+          "right": 812,
+          "bottom": 1536.390625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "PC static Default/Placeholder/390/1 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 191,
+        "y": 1556.390625,
+        "right": 832,
+        "bottom": 1629.390625,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 207,
+          "y": 1573.890625,
+          "right": 341.5,
+          "bottom": 1612.890625,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 369.5,
+          "y": 1573.890625,
+          "right": 504,
+          "bottom": 1612.890625,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 536,
+          "y": 1573.390625,
+          "right": 672,
+          "bottom": 1613.390625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 680,
+          "y": 1573.390625,
+          "right": 816,
+          "bottom": 1613.390625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "PC static Default/Placeholder/390/1 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "outer nooverflow/390",
+    "ok": true
+  },
+  {
+    "name": "Ví dụ PC/1440 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 37.5,
+        "y": 108.5,
+        "right": 824.5,
+        "bottom": 521.5,
+        "w": 787,
+        "h": 413
+      },
+      "pair": {
+        "x": 183.5,
+        "y": 108.5,
+        "right": 824.5,
+        "bottom": 448.5,
+        "w": 641,
+        "h": 340
+      },
+      "preset": {
+        "x": 37.5,
+        "y": 108.5,
+        "right": 183.5,
+        "bottom": 521.5,
+        "w": 146,
+        "h": 413
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 183.5,
+            "y": 108.5,
+            "right": 503.5,
+            "bottom": 448.5,
+            "w": 320,
+            "h": 340
+          },
+          "grid": {
+            "x": 203.5,
+            "y": 168.5,
+            "right": 483.5,
+            "bottom": 428.5,
+            "w": 280,
+            "h": 260
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 503.5,
+            "y": 108.5,
+            "right": 824.5,
+            "bottom": 448.5,
+            "w": 321,
+            "h": 340
+          },
+          "grid": {
+            "x": 524.5,
+            "y": 168.5,
+            "right": 804.5,
+            "bottom": 428.5,
+            "w": 280,
+            "h": 260
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 183.5,
+          "y": 448.5,
+          "right": 824.5,
+          "bottom": 521.5,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 199.5,
+            "y": 466,
+            "right": 334,
+            "bottom": 505,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 362,
+            "y": 466,
+            "right": 496.5,
+            "bottom": 505,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 528.5,
+            "y": 465.5,
+            "right": 664.5,
+            "bottom": 505.5,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 672.5,
+            "y": 465.5,
+            "right": 808.5,
+            "bottom": 505.5,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Ví dụ PC/1440 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 183.5,
+          "y": 108.5,
+          "right": 503.5,
+          "bottom": 448.5,
+          "w": 320,
+          "h": 340
+        },
+        "grid": {
+          "x": 203.5,
+          "y": 168.5,
+          "right": 483.5,
+          "bottom": 428.5,
+          "w": 280,
+          "h": 260
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 503.5,
+          "y": 108.5,
+          "right": 824.5,
+          "bottom": 448.5,
+          "w": 321,
+          "h": 340
+        },
+        "grid": {
+          "x": 524.5,
+          "y": 168.5,
+          "right": 804.5,
+          "bottom": 428.5,
+          "w": 280,
+          "h": 260
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Ví dụ PC/1440 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 183.5,
+        "y": 448.5,
+        "right": 824.5,
+        "bottom": 521.5,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 199.5,
+          "y": 466,
+          "right": 334,
+          "bottom": 505,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 362,
+          "y": 466,
+          "right": 496.5,
+          "bottom": 505,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 528.5,
+          "y": 465.5,
+          "right": 664.5,
+          "bottom": 505.5,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 672.5,
+          "y": 465.5,
+          "right": 808.5,
+          "bottom": 505.5,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Ví dụ PC/1440 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "Ví dụ PC/1440 hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "Ví dụ PC/1440 hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "Ví dụ PC/1440 hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "Ví dụ PC/1440 hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/1440 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 37.5,
+        "y": 69.34375,
+        "right": 824.5,
+        "bottom": 479.140625,
+        "w": 787,
+        "h": 409.796875
+      },
+      "pair": {
+        "x": 183.5,
+        "y": 69.34375,
+        "right": 824.5,
+        "bottom": 406.140625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 37.5,
+        "y": 69.34375,
+        "right": 183.5,
+        "bottom": 479.140625,
+        "w": 146,
+        "h": 409.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 183.5,
+            "y": 69.34375,
+            "right": 503.5,
+            "bottom": 406.140625,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 203.5,
+            "y": 129.34375,
+            "right": 483.5,
+            "bottom": 386.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 503.5,
+            "y": 69.34375,
+            "right": 824.5,
+            "bottom": 406.140625,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 524.5,
+            "y": 129.34375,
+            "right": 804.5,
+            "bottom": 386.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 183.5,
+          "y": 406.140625,
+          "right": 824.5,
+          "bottom": 479.140625,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 199.5,
+            "y": 423.640625,
+            "right": 334,
+            "bottom": 462.640625,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 362,
+            "y": 423.640625,
+            "right": 496.5,
+            "bottom": 462.640625,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 528.5,
+            "y": 423.140625,
+            "right": 664.5,
+            "bottom": 463.140625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 672.5,
+            "y": 423.140625,
+            "right": 808.5,
+            "bottom": 463.140625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/1440 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 183.5,
+          "y": 69.34375,
+          "right": 503.5,
+          "bottom": 406.140625,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 203.5,
+          "y": 129.34375,
+          "right": 483.5,
+          "bottom": 386.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 503.5,
+          "y": 69.34375,
+          "right": 824.5,
+          "bottom": 406.140625,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 524.5,
+          "y": 129.34375,
+          "right": 804.5,
+          "bottom": 386.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/1440 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 183.5,
+        "y": 406.140625,
+        "right": 824.5,
+        "bottom": 479.140625,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 199.5,
+          "y": 423.640625,
+          "right": 334,
+          "bottom": 462.640625,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 362,
+          "y": 423.640625,
+          "right": 496.5,
+          "bottom": 462.640625,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 528.5,
+          "y": 423.140625,
+          "right": 664.5,
+          "bottom": 463.140625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 672.5,
+          "y": 423.140625,
+          "right": 808.5,
+          "bottom": 463.140625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/1440 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/1440 hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/1440 hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/1440 hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/1440 hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "PC Placeholder open/1440 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 111.25,
+        "right": 819,
+        "bottom": 524.25,
+        "w": 787,
+        "h": 413
+      },
+      "pair": {
+        "x": 178,
+        "y": 111.25,
+        "right": 819,
+        "bottom": 451.25,
+        "w": 641,
+        "h": 340
+      },
+      "preset": {
+        "x": 32,
+        "y": 111.25,
+        "right": 178,
+        "bottom": 524.25,
+        "w": 146,
+        "h": 413
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 178,
+            "y": 111.25,
+            "right": 498,
+            "bottom": 451.25,
+            "w": 320,
+            "h": 340
+          },
+          "grid": {
+            "x": 198,
+            "y": 171.25,
+            "right": 478,
+            "bottom": 431.25,
+            "w": 280,
+            "h": 260
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 498,
+            "y": 111.25,
+            "right": 819,
+            "bottom": 451.25,
+            "w": 321,
+            "h": 340
+          },
+          "grid": {
+            "x": 519,
+            "y": 171.25,
+            "right": 799,
+            "bottom": 431.25,
+            "w": 280,
+            "h": 260
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 178,
+          "y": 451.25,
+          "right": 819,
+          "bottom": 524.25,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 194,
+            "y": 468.75,
+            "right": 328.5,
+            "bottom": 507.75,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 356.5,
+            "y": 468.75,
+            "right": 491,
+            "bottom": 507.75,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 523,
+            "y": 468.25,
+            "right": 659,
+            "bottom": 508.25,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 667,
+            "y": 468.25,
+            "right": 803,
+            "bottom": 508.25,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "PC Placeholder open/1440 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 178,
+          "y": 111.25,
+          "right": 498,
+          "bottom": 451.25,
+          "w": 320,
+          "h": 340
+        },
+        "grid": {
+          "x": 198,
+          "y": 171.25,
+          "right": 478,
+          "bottom": 431.25,
+          "w": 280,
+          "h": 260
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 498,
+          "y": 111.25,
+          "right": 819,
+          "bottom": 451.25,
+          "w": 321,
+          "h": 340
+        },
+        "grid": {
+          "x": 519,
+          "y": 171.25,
+          "right": 799,
+          "bottom": 431.25,
+          "w": 280,
+          "h": 260
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "PC Placeholder open/1440 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 178,
+        "y": 451.25,
+        "right": 819,
+        "bottom": 524.25,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 194,
+          "y": 468.75,
+          "right": 328.5,
+          "bottom": 507.75,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 356.5,
+          "y": 468.75,
+          "right": 491,
+          "bottom": 507.75,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 523,
+          "y": 468.25,
+          "right": 659,
+          "bottom": 508.25,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 667,
+          "y": 468.25,
+          "right": 803,
+          "bottom": 508.25,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "PC Placeholder open/1440 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "PC Placeholder open/1440 hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "PC Placeholder open/1440 hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "PC Placeholder open/1440 hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "PC Placeholder open/1440 hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "preset runtime/1440 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 111.25,
+        "right": 819,
+        "bottom": 524.25,
+        "w": 787,
+        "h": 413
+      },
+      "pair": {
+        "x": 178,
+        "y": 111.25,
+        "right": 819,
+        "bottom": 451.25,
+        "w": 641,
+        "h": 340
+      },
+      "preset": {
+        "x": 32,
+        "y": 111.25,
+        "right": 178,
+        "bottom": 524.25,
+        "w": 146,
+        "h": 413
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 178,
+            "y": 111.25,
+            "right": 498,
+            "bottom": 451.25,
+            "w": 320,
+            "h": 340
+          },
+          "grid": {
+            "x": 198,
+            "y": 171.25,
+            "right": 478,
+            "bottom": 431.25,
+            "w": 280,
+            "h": 260
+          },
+          "header": "November 2026",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 498,
+            "y": 111.25,
+            "right": 819,
+            "bottom": 451.25,
+            "w": 321,
+            "h": 340
+          },
+          "grid": {
+            "x": 519,
+            "y": 171.25,
+            "right": 799,
+            "bottom": 431.25,
+            "w": 280,
+            "h": 260
+          },
+          "header": "December 2026",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 178,
+          "y": 451.25,
+          "right": 819,
+          "bottom": 524.25,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 194,
+            "y": 468.75,
+            "right": 328.5,
+            "bottom": 507.75,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "27/11/2026"
+          },
+          {
+            "x": 356.5,
+            "y": 468.75,
+            "right": 491,
+            "bottom": 507.75,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "03/12/2026"
+          },
+          {
+            "x": 523,
+            "y": 468.25,
+            "right": 659,
+            "bottom": 508.25,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 667,
+            "y": 468.25,
+            "right": 803,
+            "bottom": 508.25,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "preset runtime/1440 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 178,
+          "y": 111.25,
+          "right": 498,
+          "bottom": 451.25,
+          "w": 320,
+          "h": 340
+        },
+        "grid": {
+          "x": 198,
+          "y": 171.25,
+          "right": 478,
+          "bottom": 431.25,
+          "w": 280,
+          "h": 260
+        },
+        "header": "November 2026",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 498,
+          "y": 111.25,
+          "right": 819,
+          "bottom": 451.25,
+          "w": 321,
+          "h": 340
+        },
+        "grid": {
+          "x": 519,
+          "y": 171.25,
+          "right": 799,
+          "bottom": 431.25,
+          "w": 280,
+          "h": 260
+        },
+        "header": "December 2026",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "preset runtime/1440 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 178,
+        "y": 451.25,
+        "right": 819,
+        "bottom": 524.25,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 194,
+          "y": 468.75,
+          "right": 328.5,
+          "bottom": 507.75,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "27/11/2026"
+        },
+        {
+          "x": 356.5,
+          "y": 468.75,
+          "right": 491,
+          "bottom": 507.75,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "03/12/2026"
+        },
+        {
+          "x": 523,
+          "y": 468.25,
+          "right": 659,
+          "bottom": 508.25,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 667,
+          "y": 468.25,
+          "right": 803,
+          "bottom": 508.25,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "preset runtime/1440 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "27/11/2026",
+        "textWidth": 73.13594055175781,
+        "space": 85
+      },
+      {
+        "value": "03/12/2026",
+        "textWidth": 76.42594909667969,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "preset runtime/1440 hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "preset runtime/1440 hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "preset runtime/1440 hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "preset runtime/1440 hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "apply closes/1440",
+    "ok": true
+  },
+  {
+    "name": "keyboard datefocused/1440",
+    "ok": true
+  },
+  {
+    "name": "Ví dụ PC/390 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 108.5,
+        "right": 819,
+        "bottom": 521.5,
+        "w": 787,
+        "h": 413
+      },
+      "pair": {
+        "x": 178,
+        "y": 108.5,
+        "right": 819,
+        "bottom": 448.5,
+        "w": 641,
+        "h": 340
+      },
+      "preset": {
+        "x": 32,
+        "y": 108.5,
+        "right": 178,
+        "bottom": 521.5,
+        "w": 146,
+        "h": 413
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 178,
+            "y": 108.5,
+            "right": 498,
+            "bottom": 448.5,
+            "w": 320,
+            "h": 340
+          },
+          "grid": {
+            "x": 198,
+            "y": 168.5,
+            "right": 478,
+            "bottom": 428.5,
+            "w": 280,
+            "h": 260
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 498,
+            "y": 108.5,
+            "right": 819,
+            "bottom": 448.5,
+            "w": 321,
+            "h": 340
+          },
+          "grid": {
+            "x": 519,
+            "y": 168.5,
+            "right": 799,
+            "bottom": 428.5,
+            "w": 280,
+            "h": 260
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 178,
+          "y": 448.5,
+          "right": 819,
+          "bottom": 521.5,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 194,
+            "y": 466,
+            "right": 328.5,
+            "bottom": 505,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 356.5,
+            "y": 466,
+            "right": 491,
+            "bottom": 505,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 523,
+            "y": 465.5,
+            "right": 659,
+            "bottom": 505.5,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 667,
+            "y": 465.5,
+            "right": 803,
+            "bottom": 505.5,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Ví dụ PC/390 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 178,
+          "y": 108.5,
+          "right": 498,
+          "bottom": 448.5,
+          "w": 320,
+          "h": 340
+        },
+        "grid": {
+          "x": 198,
+          "y": 168.5,
+          "right": 478,
+          "bottom": 428.5,
+          "w": 280,
+          "h": 260
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 498,
+          "y": 108.5,
+          "right": 819,
+          "bottom": 448.5,
+          "w": 321,
+          "h": 340
+        },
+        "grid": {
+          "x": 519,
+          "y": 168.5,
+          "right": 799,
+          "bottom": 428.5,
+          "w": 280,
+          "h": 260
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Ví dụ PC/390 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 178,
+        "y": 448.5,
+        "right": 819,
+        "bottom": 521.5,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 194,
+          "y": 466,
+          "right": 328.5,
+          "bottom": 505,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 356.5,
+          "y": 466,
+          "right": 491,
+          "bottom": 505,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 523,
+          "y": 465.5,
+          "right": 659,
+          "bottom": 505.5,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 667,
+          "y": 465.5,
+          "right": 803,
+          "bottom": 505.5,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Ví dụ PC/390 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "Ví dụ PC/390 hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "Ví dụ PC/390 hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "Ví dụ PC/390 hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "Ví dụ PC/390 hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/390 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 69.34375,
+        "right": 819,
+        "bottom": 479.140625,
+        "w": 787,
+        "h": 409.796875
+      },
+      "pair": {
+        "x": 178,
+        "y": 69.34375,
+        "right": 819,
+        "bottom": 406.140625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 32,
+        "y": 69.34375,
+        "right": 178,
+        "bottom": 479.140625,
+        "w": 146,
+        "h": 409.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 178,
+            "y": 69.34375,
+            "right": 498,
+            "bottom": 406.140625,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 198,
+            "y": 129.34375,
+            "right": 478,
+            "bottom": 386.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 498,
+            "y": 69.34375,
+            "right": 819,
+            "bottom": 406.140625,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 519,
+            "y": 129.34375,
+            "right": 799,
+            "bottom": 386.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 178,
+          "y": 406.140625,
+          "right": 819,
+          "bottom": 479.140625,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 194,
+            "y": 423.640625,
+            "right": 328.5,
+            "bottom": 462.640625,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 356.5,
+            "y": 423.640625,
+            "right": 491,
+            "bottom": 462.640625,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 523,
+            "y": 423.140625,
+            "right": 659,
+            "bottom": 463.140625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 667,
+            "y": 423.140625,
+            "right": 803,
+            "bottom": 463.140625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/390 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 178,
+          "y": 69.34375,
+          "right": 498,
+          "bottom": 406.140625,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 198,
+          "y": 129.34375,
+          "right": 478,
+          "bottom": 386.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 498,
+          "y": 69.34375,
+          "right": 819,
+          "bottom": 406.140625,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 519,
+          "y": 129.34375,
+          "right": 799,
+          "bottom": 386.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/390 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 178,
+        "y": 406.140625,
+        "right": 819,
+        "bottom": 479.140625,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 194,
+          "y": 423.640625,
+          "right": 328.5,
+          "bottom": 462.640625,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 356.5,
+          "y": 423.640625,
+          "right": 491,
+          "bottom": 462.640625,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 523,
+          "y": 423.140625,
+          "right": 659,
+          "bottom": 463.140625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 667,
+          "y": 423.140625,
+          "right": 803,
+          "bottom": 463.140625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/390 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/390 hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/390 hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/390 hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/390 hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "PC Placeholder open/390 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 111.75,
+        "right": 819,
+        "bottom": 524.75,
+        "w": 787,
+        "h": 413
+      },
+      "pair": {
+        "x": 178,
+        "y": 111.75,
+        "right": 819,
+        "bottom": 451.75,
+        "w": 641,
+        "h": 340
+      },
+      "preset": {
+        "x": 32,
+        "y": 111.75,
+        "right": 178,
+        "bottom": 524.75,
+        "w": 146,
+        "h": 413
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 178,
+            "y": 111.75,
+            "right": 498,
+            "bottom": 451.75,
+            "w": 320,
+            "h": 340
+          },
+          "grid": {
+            "x": 198,
+            "y": 171.75,
+            "right": 478,
+            "bottom": 431.75,
+            "w": 280,
+            "h": 260
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 498,
+            "y": 111.75,
+            "right": 819,
+            "bottom": 451.75,
+            "w": 321,
+            "h": 340
+          },
+          "grid": {
+            "x": 519,
+            "y": 171.75,
+            "right": 799,
+            "bottom": 431.75,
+            "w": 280,
+            "h": 260
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 178,
+          "y": 451.75,
+          "right": 819,
+          "bottom": 524.75,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 194,
+            "y": 469.25,
+            "right": 328.5,
+            "bottom": 508.25,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 356.5,
+            "y": 469.25,
+            "right": 491,
+            "bottom": 508.25,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 523,
+            "y": 468.75,
+            "right": 659,
+            "bottom": 508.75,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 667,
+            "y": 468.75,
+            "right": 803,
+            "bottom": 508.75,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "PC Placeholder open/390 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 178,
+          "y": 111.75,
+          "right": 498,
+          "bottom": 451.75,
+          "w": 320,
+          "h": 340
+        },
+        "grid": {
+          "x": 198,
+          "y": 171.75,
+          "right": 478,
+          "bottom": 431.75,
+          "w": 280,
+          "h": 260
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 498,
+          "y": 111.75,
+          "right": 819,
+          "bottom": 451.75,
+          "w": 321,
+          "h": 340
+        },
+        "grid": {
+          "x": 519,
+          "y": 171.75,
+          "right": 799,
+          "bottom": 431.75,
+          "w": 280,
+          "h": 260
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "PC Placeholder open/390 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 178,
+        "y": 451.75,
+        "right": 819,
+        "bottom": 524.75,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 194,
+          "y": 469.25,
+          "right": 328.5,
+          "bottom": 508.25,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 356.5,
+          "y": 469.25,
+          "right": 491,
+          "bottom": 508.25,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 523,
+          "y": 468.75,
+          "right": 659,
+          "bottom": 508.75,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 667,
+          "y": 468.75,
+          "right": 803,
+          "bottom": 508.75,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "PC Placeholder open/390 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "PC Placeholder open/390 hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "PC Placeholder open/390 hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "PC Placeholder open/390 hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "PC Placeholder open/390 hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "preset runtime/390 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 111.75,
+        "right": 819,
+        "bottom": 524.75,
+        "w": 787,
+        "h": 413
+      },
+      "pair": {
+        "x": 178,
+        "y": 111.75,
+        "right": 819,
+        "bottom": 451.75,
+        "w": 641,
+        "h": 340
+      },
+      "preset": {
+        "x": 32,
+        "y": 111.75,
+        "right": 178,
+        "bottom": 524.75,
+        "w": 146,
+        "h": 413
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 178,
+            "y": 111.75,
+            "right": 498,
+            "bottom": 451.75,
+            "w": 320,
+            "h": 340
+          },
+          "grid": {
+            "x": 198,
+            "y": 171.75,
+            "right": 478,
+            "bottom": 431.75,
+            "w": 280,
+            "h": 260
+          },
+          "header": "November 2026",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 498,
+            "y": 111.75,
+            "right": 819,
+            "bottom": 451.75,
+            "w": 321,
+            "h": 340
+          },
+          "grid": {
+            "x": 519,
+            "y": 171.75,
+            "right": 799,
+            "bottom": 431.75,
+            "w": 280,
+            "h": 260
+          },
+          "header": "December 2026",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 178,
+          "y": 451.75,
+          "right": 819,
+          "bottom": 524.75,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 194,
+            "y": 469.25,
+            "right": 328.5,
+            "bottom": 508.25,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "27/11/2026"
+          },
+          {
+            "x": 356.5,
+            "y": 469.25,
+            "right": 491,
+            "bottom": 508.25,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "03/12/2026"
+          },
+          {
+            "x": 523,
+            "y": 468.75,
+            "right": 659,
+            "bottom": 508.75,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 667,
+            "y": 468.75,
+            "right": 803,
+            "bottom": 508.75,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "preset runtime/390 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 178,
+          "y": 111.75,
+          "right": 498,
+          "bottom": 451.75,
+          "w": 320,
+          "h": 340
+        },
+        "grid": {
+          "x": 198,
+          "y": 171.75,
+          "right": 478,
+          "bottom": 431.75,
+          "w": 280,
+          "h": 260
+        },
+        "header": "November 2026",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 498,
+          "y": 111.75,
+          "right": 819,
+          "bottom": 451.75,
+          "w": 321,
+          "h": 340
+        },
+        "grid": {
+          "x": 519,
+          "y": 171.75,
+          "right": 799,
+          "bottom": 431.75,
+          "w": 280,
+          "h": 260
+        },
+        "header": "December 2026",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "preset runtime/390 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 178,
+        "y": 451.75,
+        "right": 819,
+        "bottom": 524.75,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 194,
+          "y": 469.25,
+          "right": 328.5,
+          "bottom": 508.25,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "27/11/2026"
+        },
+        {
+          "x": 356.5,
+          "y": 469.25,
+          "right": 491,
+          "bottom": 508.25,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "03/12/2026"
+        },
+        {
+          "x": 523,
+          "y": 468.75,
+          "right": 659,
+          "bottom": 508.75,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 667,
+          "y": 468.75,
+          "right": 803,
+          "bottom": 508.75,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "preset runtime/390 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "27/11/2026",
+        "textWidth": 73.13594055175781,
+        "space": 85
+      },
+      {
+        "value": "03/12/2026",
+        "textWidth": 76.42594909667969,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "preset runtime/390 hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "preset runtime/390 hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "preset runtime/390 hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "preset runtime/390 hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "apply closes/390",
+    "ok": true
+  },
+  {
+    "name": "keyboard datefocused/390",
+    "ok": true
+  },
+  {
+    "name": "Ví dụ PC/320 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 108.5,
+        "right": 819,
+        "bottom": 521.5,
+        "w": 787,
+        "h": 413
+      },
+      "pair": {
+        "x": 178,
+        "y": 108.5,
+        "right": 819,
+        "bottom": 448.5,
+        "w": 641,
+        "h": 340
+      },
+      "preset": {
+        "x": 32,
+        "y": 108.5,
+        "right": 178,
+        "bottom": 521.5,
+        "w": 146,
+        "h": 413
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 178,
+            "y": 108.5,
+            "right": 498,
+            "bottom": 448.5,
+            "w": 320,
+            "h": 340
+          },
+          "grid": {
+            "x": 198,
+            "y": 168.5,
+            "right": 478,
+            "bottom": 428.5,
+            "w": 280,
+            "h": 260
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 498,
+            "y": 108.5,
+            "right": 819,
+            "bottom": 448.5,
+            "w": 321,
+            "h": 340
+          },
+          "grid": {
+            "x": 519,
+            "y": 168.5,
+            "right": 799,
+            "bottom": 428.5,
+            "w": 280,
+            "h": 260
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 178,
+          "y": 448.5,
+          "right": 819,
+          "bottom": 521.5,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 194,
+            "y": 466,
+            "right": 328.5,
+            "bottom": 505,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 356.5,
+            "y": 466,
+            "right": 491,
+            "bottom": 505,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 523,
+            "y": 465.5,
+            "right": 659,
+            "bottom": 505.5,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 667,
+            "y": 465.5,
+            "right": 803,
+            "bottom": 505.5,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Ví dụ PC/320 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 178,
+          "y": 108.5,
+          "right": 498,
+          "bottom": 448.5,
+          "w": 320,
+          "h": 340
+        },
+        "grid": {
+          "x": 198,
+          "y": 168.5,
+          "right": 478,
+          "bottom": 428.5,
+          "w": 280,
+          "h": 260
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 498,
+          "y": 108.5,
+          "right": 819,
+          "bottom": 448.5,
+          "w": 321,
+          "h": 340
+        },
+        "grid": {
+          "x": 519,
+          "y": 168.5,
+          "right": 799,
+          "bottom": 428.5,
+          "w": 280,
+          "h": 260
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Ví dụ PC/320 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 178,
+        "y": 448.5,
+        "right": 819,
+        "bottom": 521.5,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 194,
+          "y": 466,
+          "right": 328.5,
+          "bottom": 505,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 356.5,
+          "y": 466,
+          "right": 491,
+          "bottom": 505,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 523,
+          "y": 465.5,
+          "right": 659,
+          "bottom": 505.5,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 667,
+          "y": 465.5,
+          "right": 803,
+          "bottom": 505.5,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Ví dụ PC/320 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "Ví dụ PC/320 hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "Ví dụ PC/320 hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "Ví dụ PC/320 hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "Ví dụ PC/320 hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/320 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 69.34375,
+        "right": 819,
+        "bottom": 479.140625,
+        "w": 787,
+        "h": 409.796875
+      },
+      "pair": {
+        "x": 178,
+        "y": 69.34375,
+        "right": 819,
+        "bottom": 406.140625,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 32,
+        "y": 69.34375,
+        "right": 178,
+        "bottom": 479.140625,
+        "w": 146,
+        "h": 409.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 178,
+            "y": 69.34375,
+            "right": 498,
+            "bottom": 406.140625,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 198,
+            "y": 129.34375,
+            "right": 478,
+            "bottom": 386.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 498,
+            "y": 69.34375,
+            "right": 819,
+            "bottom": 406.140625,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 519,
+            "y": 129.34375,
+            "right": 799,
+            "bottom": 386.140625,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 178,
+          "y": 406.140625,
+          "right": 819,
+          "bottom": 479.140625,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 194,
+            "y": 423.640625,
+            "right": 328.5,
+            "bottom": 462.640625,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 356.5,
+            "y": 423.640625,
+            "right": 491,
+            "bottom": 462.640625,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 523,
+            "y": 423.140625,
+            "right": 659,
+            "bottom": 463.140625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 667,
+            "y": 423.140625,
+            "right": 803,
+            "bottom": 463.140625,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/320 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 178,
+          "y": 69.34375,
+          "right": 498,
+          "bottom": 406.140625,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 198,
+          "y": 129.34375,
+          "right": 478,
+          "bottom": 386.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 498,
+          "y": 69.34375,
+          "right": 819,
+          "bottom": 406.140625,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 519,
+          "y": 129.34375,
+          "right": 799,
+          "bottom": 386.140625,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/320 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 178,
+        "y": 406.140625,
+        "right": 819,
+        "bottom": 479.140625,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 194,
+          "y": 423.640625,
+          "right": 328.5,
+          "bottom": 462.640625,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 356.5,
+          "y": 423.640625,
+          "right": 491,
+          "bottom": 462.640625,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 523,
+          "y": 423.140625,
+          "right": 659,
+          "bottom": 463.140625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 667,
+          "y": 423.140625,
+          "right": 803,
+          "bottom": 463.140625,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/320 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/320 hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/320 hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/320 hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "Nhập ngày bắt đầu và kết thúc/320 hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "PC Placeholder open/320 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 111.75,
+        "right": 819,
+        "bottom": 524.75,
+        "w": 787,
+        "h": 413
+      },
+      "pair": {
+        "x": 178,
+        "y": 111.75,
+        "right": 819,
+        "bottom": 451.75,
+        "w": 641,
+        "h": 340
+      },
+      "preset": {
+        "x": 32,
+        "y": 111.75,
+        "right": 178,
+        "bottom": 524.75,
+        "w": 146,
+        "h": 413
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 178,
+            "y": 111.75,
+            "right": 498,
+            "bottom": 451.75,
+            "w": 320,
+            "h": 340
+          },
+          "grid": {
+            "x": 198,
+            "y": 171.75,
+            "right": 478,
+            "bottom": 431.75,
+            "w": 280,
+            "h": 260
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 498,
+            "y": 111.75,
+            "right": 819,
+            "bottom": 451.75,
+            "w": 321,
+            "h": 340
+          },
+          "grid": {
+            "x": 519,
+            "y": 171.75,
+            "right": 799,
+            "bottom": 431.75,
+            "w": 280,
+            "h": 260
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 178,
+          "y": 451.75,
+          "right": 819,
+          "bottom": 524.75,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 194,
+            "y": 469.25,
+            "right": 328.5,
+            "bottom": 508.25,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 356.5,
+            "y": 469.25,
+            "right": 491,
+            "bottom": 508.25,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 523,
+            "y": 468.75,
+            "right": 659,
+            "bottom": 508.75,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 667,
+            "y": 468.75,
+            "right": 803,
+            "bottom": 508.75,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "PC Placeholder open/320 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 178,
+          "y": 111.75,
+          "right": 498,
+          "bottom": 451.75,
+          "w": 320,
+          "h": 340
+        },
+        "grid": {
+          "x": 198,
+          "y": 171.75,
+          "right": 478,
+          "bottom": 431.75,
+          "w": 280,
+          "h": 260
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 498,
+          "y": 111.75,
+          "right": 819,
+          "bottom": 451.75,
+          "w": 321,
+          "h": 340
+        },
+        "grid": {
+          "x": 519,
+          "y": 171.75,
+          "right": 799,
+          "bottom": 431.75,
+          "w": 280,
+          "h": 260
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "PC Placeholder open/320 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 178,
+        "y": 451.75,
+        "right": 819,
+        "bottom": 524.75,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 194,
+          "y": 469.25,
+          "right": 328.5,
+          "bottom": 508.25,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 356.5,
+          "y": 469.25,
+          "right": 491,
+          "bottom": 508.25,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 523,
+          "y": 468.75,
+          "right": 659,
+          "bottom": 508.75,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 667,
+          "y": 468.75,
+          "right": 803,
+          "bottom": 508.75,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "PC Placeholder open/320 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "PC Placeholder open/320 hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "PC Placeholder open/320 hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "PC Placeholder open/320 hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "PC Placeholder open/320 hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "preset runtime/320 columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 32,
+        "y": 111.75,
+        "right": 819,
+        "bottom": 524.75,
+        "w": 787,
+        "h": 413
+      },
+      "pair": {
+        "x": 178,
+        "y": 111.75,
+        "right": 819,
+        "bottom": 451.75,
+        "w": 641,
+        "h": 340
+      },
+      "preset": {
+        "x": 32,
+        "y": 111.75,
+        "right": 178,
+        "bottom": 524.75,
+        "w": 146,
+        "h": 413
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 178,
+            "y": 111.75,
+            "right": 498,
+            "bottom": 451.75,
+            "w": 320,
+            "h": 340
+          },
+          "grid": {
+            "x": 198,
+            "y": 171.75,
+            "right": 478,
+            "bottom": 431.75,
+            "w": 280,
+            "h": 260
+          },
+          "header": "November 2026",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 498,
+            "y": 111.75,
+            "right": 819,
+            "bottom": 451.75,
+            "w": 321,
+            "h": 340
+          },
+          "grid": {
+            "x": 519,
+            "y": 171.75,
+            "right": 799,
+            "bottom": 431.75,
+            "w": 280,
+            "h": 260
+          },
+          "header": "December 2026",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 178,
+          "y": 451.75,
+          "right": 819,
+          "bottom": 524.75,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 194,
+            "y": 469.25,
+            "right": 328.5,
+            "bottom": 508.25,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "27/11/2026"
+          },
+          {
+            "x": 356.5,
+            "y": 469.25,
+            "right": 491,
+            "bottom": 508.25,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "03/12/2026"
+          },
+          {
+            "x": 523,
+            "y": 468.75,
+            "right": 659,
+            "bottom": 508.75,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 667,
+            "y": 468.75,
+            "right": 803,
+            "bottom": 508.75,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "preset runtime/320 complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 178,
+          "y": 111.75,
+          "right": 498,
+          "bottom": 451.75,
+          "w": 320,
+          "h": 340
+        },
+        "grid": {
+          "x": 198,
+          "y": 171.75,
+          "right": 478,
+          "bottom": 431.75,
+          "w": 280,
+          "h": 260
+        },
+        "header": "November 2026",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 498,
+          "y": 111.75,
+          "right": 819,
+          "bottom": 451.75,
+          "w": 321,
+          "h": 340
+        },
+        "grid": {
+          "x": 519,
+          "y": 171.75,
+          "right": 799,
+          "bottom": 431.75,
+          "w": 280,
+          "h": 260
+        },
+        "header": "December 2026",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "preset runtime/320 footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 178,
+        "y": 451.75,
+        "right": 819,
+        "bottom": 524.75,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 194,
+          "y": 469.25,
+          "right": 328.5,
+          "bottom": 508.25,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "27/11/2026"
+        },
+        {
+          "x": 356.5,
+          "y": 469.25,
+          "right": 491,
+          "bottom": 508.25,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "03/12/2026"
+        },
+        {
+          "x": 523,
+          "y": 468.75,
+          "right": 659,
+          "bottom": 508.75,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 667,
+          "y": 468.75,
+          "right": 803,
+          "bottom": 508.75,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "preset runtime/320 inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "27/11/2026",
+        "textWidth": 73.13594055175781,
+        "space": 85
+      },
+      {
+        "value": "03/12/2026",
+        "textWidth": 76.42594909667969,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "preset runtime/320 hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "preset runtime/320 hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "preset runtime/320 hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "preset runtime/320 hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "apply closes/320",
+    "ok": true
+  },
+  {
+    "name": "keyboard datefocused/320",
+    "ok": true
+  },
+  {
+    "name": "Native adequate900px canvas columns",
+    "ok": true,
+    "data": {
+      "root": {
+        "x": 30,
+        "y": 30,
+        "right": 817,
+        "bottom": 439.796875,
+        "w": 787,
+        "h": 409.796875
+      },
+      "pair": {
+        "x": 176,
+        "y": 30,
+        "right": 817,
+        "bottom": 366.796875,
+        "w": 641,
+        "h": 336.796875
+      },
+      "preset": {
+        "x": 30,
+        "y": 30,
+        "right": 176,
+        "bottom": 439.796875,
+        "w": 146,
+        "h": 409.796875
+      },
+      "input": true,
+      "period": false,
+      "style2": true,
+      "cals": [
+        {
+          "box": {
+            "x": 176,
+            "y": 30,
+            "right": 496,
+            "bottom": 366.796875,
+            "w": 320,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 196,
+            "y": 90,
+            "right": 476,
+            "bottom": 346.796875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "October 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        },
+        {
+          "box": {
+            "x": 496,
+            "y": 30,
+            "right": 817,
+            "bottom": 366.796875,
+            "w": 321,
+            "h": 336.796875
+          },
+          "grid": {
+            "x": 517,
+            "y": 90,
+            "right": 797,
+            "bottom": 346.796875,
+            "w": 280,
+            "h": 256.796875
+          },
+          "header": "November 2024",
+          "weekdays": 7,
+          "cells": 35,
+          "spill": 0
+        }
+      ],
+      "footer": {
+        "box": {
+          "x": 176,
+          "y": 366.796875,
+          "right": 817,
+          "bottom": 439.796875,
+          "w": 641,
+          "h": 73
+        },
+        "items": [
+          {
+            "x": 192,
+            "y": 384.296875,
+            "right": 326.5,
+            "bottom": 423.296875,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "26/10/2024"
+          },
+          {
+            "x": 354.5,
+            "y": 384.296875,
+            "right": 489,
+            "bottom": 423.296875,
+            "w": 134.5,
+            "h": 39,
+            "tag": "INPUT",
+            "value": "04/11/2024"
+          },
+          {
+            "x": 521,
+            "y": 383.796875,
+            "right": 657,
+            "bottom": 423.796875,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Cancel"
+          },
+          {
+            "x": 665,
+            "y": 383.796875,
+            "right": 801,
+            "bottom": 423.796875,
+            "w": 136,
+            "h": 40,
+            "tag": "BUTTON",
+            "value": "Apply"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Native adequate900px canvas complete calendars",
+    "ok": true,
+    "data": [
+      {
+        "box": {
+          "x": 176,
+          "y": 30,
+          "right": 496,
+          "bottom": 366.796875,
+          "w": 320,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 196,
+          "y": 90,
+          "right": 476,
+          "bottom": 346.796875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "October 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      },
+      {
+        "box": {
+          "x": 496,
+          "y": 30,
+          "right": 817,
+          "bottom": 366.796875,
+          "w": 321,
+          "h": 336.796875
+        },
+        "grid": {
+          "x": 517,
+          "y": 90,
+          "right": 797,
+          "bottom": 346.796875,
+          "w": 280,
+          "h": 256.796875
+        },
+        "header": "November 2024",
+        "weekdays": 7,
+        "cells": 35,
+        "spill": 0
+      }
+    ]
+  },
+  {
+    "name": "Native adequate900px canvas footer4 usable",
+    "ok": true,
+    "data": {
+      "box": {
+        "x": 176,
+        "y": 366.796875,
+        "right": 817,
+        "bottom": 439.796875,
+        "w": 641,
+        "h": 73
+      },
+      "items": [
+        {
+          "x": 192,
+          "y": 384.296875,
+          "right": 326.5,
+          "bottom": 423.296875,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "26/10/2024"
+        },
+        {
+          "x": 354.5,
+          "y": 384.296875,
+          "right": 489,
+          "bottom": 423.296875,
+          "w": 134.5,
+          "h": 39,
+          "tag": "INPUT",
+          "value": "04/11/2024"
+        },
+        {
+          "x": 521,
+          "y": 383.796875,
+          "right": 657,
+          "bottom": 423.796875,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Cancel"
+        },
+        {
+          "x": 665,
+          "y": 383.796875,
+          "right": 801,
+          "bottom": 423.796875,
+          "w": 136,
+          "h": 40,
+          "tag": "BUTTON",
+          "value": "Apply"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Native adequate900px canvas inputvalues readable",
+    "ok": true,
+    "data": [
+      {
+        "value": "26/10/2024",
+        "textWidth": 76.45394897460938,
+        "space": 85
+      },
+      {
+        "value": "04/11/2024",
+        "textWidth": 73.75193786621094,
+        "space": 85
+      }
+    ]
+  },
+  {
+    "name": "Native adequate900px canvas hittarget [data-sa-range-start]",
+    "ok": true
+  },
+  {
+    "name": "Native adequate900px canvas hittarget [data-sa-range-end]",
+    "ok": true
+  },
+  {
+    "name": "Native adequate900px canvas hittarget [data-sa-cancel]",
+    "ok": true
+  },
+  {
+    "name": "Native adequate900px canvas hittarget [data-sa-apply]",
+    "ok": true
+  },
+  {
+    "name": "no pageerrors",
+    "ok": true,
+    "data": []
+  }
+]

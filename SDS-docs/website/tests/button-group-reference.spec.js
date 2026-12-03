@@ -4,7 +4,7 @@ import { mkdirSync, readFileSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 import { createButtonGroupModel, rebase, ASSET_BASE, INFERRED_NOTE } from '../src/lib/button-group/model.js';
 import { expectNestedButton, oldButtonMarkup } from './button-nesting-utils.js';
-import { copied } from './component-test-utils.js';
+import { copied, shown } from './component-test-utils.js';
 
 const file = path => readFileSync(new URL(`../src/lib/button-group/${path}`, import.meta.url), 'utf8');
 const inventory = JSON.parse(file('inventory.json'));
@@ -118,16 +118,15 @@ test('Playground selects real combinations and copies the same standalone source
   await open(page);
   const viewer = page.locator('.sa-component-playground');
   const expected = model.render([model.initial]);
-  expect(await copied(page, viewer, 'HTML')).toBe(expected.html);
-  expect(await copied(page, viewer, 'CSS')).toBe(expected.css);
-  expect(await copied(page, viewer, 'JavaScript')).toBe(source.js);
+  expect(await copied(page, viewer, 'HTML')).toBe(shown(expected.html, 'html', 'button-group'));
+  expect(await copied(page, viewer, 'CSS')).toBe(shown(expected.css, 'css', 'button-group'));
+  expect(await copied(page, viewer, 'JavaScript')).toBe(shown(source.js, 'js', 'button-group'));
   expect(expected.css).toContain(`url("${ASSET_BASE}grid-20.svg")`);
   const delivered = expected.css + expected.html;
   expect(/url\("\.\.\/|src="\.\.\/|data-preview|data-figma-node/.test(delivered)).toBe(false);
   // No Button component selectors or markup: Button Group is standalone.
   expect(/\.sa-button(?![\w-])|\.sa-button-content|class="sa-button[ "]/.test(delivered)).toBe(false);
   await choose(viewer, { 'Bộ component': '_actions Button Group', State: 'Disable', Size: 'sm' });
-  await viewer.getByRole('tab', { name: 'Preview', exact: true }).click();
   const frame = viewer.frameLocator('iframe');
   await expect(frame.locator('.sa-button-group__item')).toBeDisabled();
   await expect(frame.locator('.sa-button-group__item')).toHaveCSS('height', '32px');
@@ -264,7 +263,6 @@ test('Split Type=Group inserts the delivered Button, stays about 286px wide and 
   const viewer = page.locator('.sa-component-playground');
   await choose(viewer, { 'Bộ component': '_split-button-group', Size: 'sm', Type: 'Group' });
   await expect(viewer.locator('.sa-component-source-note')).toHaveCount(0);
-  await viewer.getByRole('tab', { name: 'Preview', exact: true }).click();
   const frame = viewer.frameLocator('iframe');
   await expect(frame.locator('.sa-button')).toBeVisible();
   await expectNestedButton(page, frame.locator('.sa-button'));
@@ -275,10 +273,10 @@ test('Split Type=Group inserts the delivered Button, stays about 286px wide and 
   const html = await copied(page, viewer, 'HTML');
   const css = await copied(page, viewer, 'CSS');
   expect(html + css).not.toMatch(oldButtonMarkup);
-  // The toolbar indents the inserted markup, so indentation is ignored.
-  const flat = text => text.replace(/^ +/gm, '');
-  expect(flat(html)).toContain(flat(source.slotHtml.trim()));
-  expect(css).toContain(rebase(source.slotCss));
+  // The toolbar indents and formats the inserted markup, so whitespace is ignored.
+  const flat = text => text.replace(/\s+/g, '');
+  expect(flat(html)).toContain(flat(shown(source.slotHtml.trim(), 'html', 'button-group')));
+  expect(css.replace(/\s+/g, '')).toContain(shown(rebase(source.slotCss), 'css', 'button-group').replace(/\s+/g, ''));
   const failed = [];
   page.on('response', response => { if (response.status() >= 400 && !response.url().includes('_rsc=')) failed.push(response.url()); });
   await blank(page);

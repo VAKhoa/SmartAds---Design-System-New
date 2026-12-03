@@ -1,0 +1,406 @@
+/* label.css · SmartAds Design System · Label · chỉ Light mode (D9)
+   Năm bộ trong frame "Body" của Figma Label (đọc 03/12/2026):
+     primitive-label   → .sa-label
+     _content-label    → .sa-content-label     (bộ nội bộ, tên Figma bắt đầu bằng "_")
+     _count-character  → .sa-count-character   (bộ nội bộ)
+     _hint-text        → .sa-hint-text         (bộ nội bộ)
+     _password-strength→ .sa-password-strength (bộ nội bộ)
+   Token qua gate A/B: var(--sa-…, giá trị Light). Token gate E: giữ giá trị Figma, tên gốc trong comment
+   (bảng đầy đủ: source/token-map.json). Không phụ thuộc CSS của docs shell.
+   Phụ thuộc: font Public Sans 400/500/600/700; avatar.css (component Avatar có sẵn) khi dùng _content-label có avatar.
+   Badge: CHƯA có component Badge trong SDS → vẽ tối thiểu ở khối "Badge TẠM" cuối file.
+   TẠM – thay bằng component Badge khi có. */
+
+/* Font Public Sans (OFL) đi kèm ở ../fonts/public-sans/; bỏ 4 dòng này nếu dự án đã nạp font. */
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/public-sans/public-sans-400-normal.ttf") format("truetype"); }
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/public-sans/public-sans-500-normal.ttf") format("truetype"); }
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/public-sans/public-sans-600-normal.ttf") format("truetype"); }
+@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/public-sans/public-sans-700-normal.ttf") format("truetype"); }
+
+.sa-label,
+.sa-content-label,
+.sa-count-character,
+.sa-hint-text,
+.sa-password-strength {
+  box-sizing: border-box;
+  font-family: var(--sa-typography-family-display, "Public Sans"), system-ui, sans-serif;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+/* ======================================================================
+   1. primitive-label — Size xs | sm | md | lg | xl × Weigh Bold 700 | Semi 600 | Medium 500 | Regular 400
+   Cấu trúc Figma: Container (gap 4: Content + Badge) và icon thông tin (gap 8).
+   Content (gap 1): chữ nhãn, dấu "*" (required), "(Option)" (sublabel).
+   ====================================================================== */
+.sa-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sa-spacing-sm, 8px);
+}
+.sa-label__main {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: var(--sa-spacing-xs, 4px);
+}
+.sa-label__content {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 1px; /* literal Figma (gap-px), không bind variable */
+  margin: 0;
+  white-space: nowrap;
+  line-height: 1.2;
+}
+.sa-label__text {
+  color: #1f1f1f; /* text/secondary-black (main) — gate E (naming) */
+  font-weight: 700;
+}
+.sa-label__required {
+  color: #e33e32; /* text/danger — gate E (a11y 4.20) */
+  font-weight: 700;
+}
+.sa-label__sublabel {
+  color: #7b7d80; /* text/gray-on-surface — gate E (value-named, a11y 4.13) */
+  font-weight: 400;
+}
+
+/* Weigh: chỉ đổi độ đậm của chữ nhãn */
+.sa-label--semi .sa-label__text { font-weight: 600; }
+.sa-label--medium .sa-label__text { font-weight: 500; }
+.sa-label--regular .sa-label__text { font-weight: 400; }
+/* Dấu "*": Bold ở xl, lg và ở md/sm/xs khi Weigh Bold/Semi; Regular ở md/sm/xs khi Weigh Medium/Regular (đúng Figma) */
+:is(.sa-label--md, .sa-label--sm, .sa-label--xs):is(.sa-label--medium, .sa-label--regular) .sa-label__required { font-weight: 400; }
+
+/* Size: cỡ chữ của chữ nhãn / dấu "*" / "(Option)" */
+.sa-label--xl .sa-label__text { font-size: 20px; } /* typography/size/fs-base 1 — gate E */
+.sa-label--xl .sa-label__required,
+.sa-label--xl .sa-label__sublabel { font-size: 18px; } /* typography/size/fs-xxl — gate E */
+.sa-label--lg .sa-label__content { font-size: 18px; } /* typography/size/fs-xxl — gate E */
+.sa-label--md .sa-label__content { font-size: 16px; } /* typography/size/fs-xs — gate E */
+.sa-label--sm .sa-label__content { font-size: 14px; } /* typography/size/fs-2xl — gate E */
+.sa-label--xs .sa-label__text,
+.sa-label--xs .sa-label__sublabel { font-size: 13px; } /* typography/size/fs-xl — gate E */
+.sa-label--xs .sa-label__required { font-size: 14px; } /* typography/size/fs-2xl — gate E */
+
+/* Icon thông tin: instance _tooltips (Only icon) → icon-info 16, hình 14 × 14 ở giữa.
+   Hành vi tooltip thuộc component Tooltip riêng (chưa có trong SDS docs) — xem spec. */
+.sa-label__info {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+}
+.sa-label__info > img { display: block; }
+
+/* ======================================================================
+   2. _content-label (bộ nội bộ) — Dot × label (Default, Title & Badge, Sub & Badge, Avatar Default, Avatar image)
+      × Size lg | md × Switch Account
+   ====================================================================== */
+.sa-content-label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: var(--sa-spacing-xxs, 2px);
+  width: 100%;
+}
+.sa-content-label__title {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* literal Figma (hàng tiêu đề Title & Badge) */
+}
+.sa-content-label__description {
+  margin: 0;
+  min-width: 100%;
+  color: #7b7d80; /* text/gray-on-surface — gate E */
+  font-size: 14px; /* typography/size/fs-2xl — gate E */
+  font-weight: 400;
+  line-height: 1.2;
+}
+.sa-content-label__subtitle {
+  display: flex;
+  align-items: center;
+  gap: 6px; /* literal Figma */
+  width: 100%;
+  margin: 0;
+  color: #7b7d80; /* text/gray-on-surface — gate E */
+  font-size: 14px; /* typography/size/fs-2xl — gate E */
+  font-weight: 400;
+  line-height: 1.2;
+}
+.sa-content-label__subtitle > .sa-content-label__subtitle-text { flex: none; white-space: nowrap; }
+.sa-content-label--sub-badge .sa-content-label__subtitle { min-height: 22px; } /* literal Figma */
+/* Dot 6px: SVG Figma 10 × 10 (chấm + viền mờ) tràn 2px mỗi phía như Figma (inset -33.33%) */
+.sa-content-label__dot {
+  position: relative;
+  flex: none;
+  width: 6px;
+  height: 6px;
+}
+.sa-content-label__dot > img {
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  display: block;
+  width: 10px;
+  height: 10px;
+}
+.sa-content-label__badges {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--sa-spacing-xs, 4px);
+}
+
+/* label = Avatar Default | Avatar image: avatar (component Avatar có sẵn, MỘT phần tử .sa-avatar) + khối chữ */
+.sa-content-label--avatar {
+  flex-direction: row;
+  align-items: center;
+  gap: var(--sa-spacing-sm, 8px);
+  padding-block: var(--sa-spacing-none, 0px);
+}
+.sa-content-label--avatar > .sa-avatar { flex: none; }
+.sa-content-label__body {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: var(--sa-spacing-xxs, 2px);
+  min-width: 1px;
+}
+.sa-content-label__email {
+  margin: 0;
+  min-width: 100%;
+  color: #7b7d80; /* text/gray-on-surface — gate E */
+  font-size: 14px; /* typography/size/fs-2xl — gate E */
+  font-weight: 400;
+  line-height: 1.2;
+}
+.sa-content-label--md .sa-content-label__email { font-size: 12px; } /* typography/size/fs-lg — gate E */
+
+/* Switch Account=true (chỉ Size md): khung 32px, avatar xs 24px ở giữa, vòng mũi tên Union 31px (SVG Figma) phủ ngoài */
+.sa-content-label__switch {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+}
+.sa-content-label__switch-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: block;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+/* ======================================================================
+   3. _count-character (bộ nội bộ) — Color Green | Yellow | Red | Black × Size lg | md | sm
+   "0 / 65 Characters": số hiện tại đổi màu theo Color; "/", số tối đa và "Characters" xám.
+   ====================================================================== */
+.sa-count-character {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sa-spacing-hairline, 1px);
+  margin: 0;
+  white-space: nowrap;
+  font-size: 14px; /* lg: typography/size/fs-2xl — gate E */
+  line-height: 1.2;
+}
+.sa-count-character--md { font-size: 13px; } /* typography/size/fs-xl — gate E */
+.sa-count-character--sm { font-size: 12px; } /* typography/size/fs-lg — gate E */
+.sa-count-character__current,
+.sa-count-character__divider,
+.sa-count-character__max { font-weight: 600; }
+.sa-count-character__divider,
+.sa-count-character__max,
+.sa-count-character__help { color: #9ea1a5; } /* text/gray — gate E (value-named, a11y 2.59) */
+.sa-count-character__help { font-weight: 400; }
+.sa-count-character--green .sa-count-character__current { color: #229a16; } /* text/success — gate E */
+.sa-count-character--yellow .sa-count-character__current { color: #faad14; } /* text/warning — gate E */
+.sa-count-character--red .sa-count-character__current { color: #e33e32; } /* text/danger — gate E */
+.sa-count-character--black .sa-count-character__current { color: #1f1f1f; } /* text/secondary-black (main) — gate E */
+
+/* ======================================================================
+   4. _hint-text (bộ nội bộ) — State Default | Error | Warning | Brand | Sucess | Disable × Suggest × Size lg | md
+   ====================================================================== */
+.sa-hint-text {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sa-spacing-xs, 4px);
+  width: 100%;
+  margin: 0;
+  color: #7b7d80; /* Default: text/gray-on-surface — gate E */
+  font-size: 14px; /* lg: typography/size/fs-2xl — gate E */
+  line-height: 1.2;
+}
+.sa-hint-text--md { font-size: 12px; } /* typography/size/fs-lg — gate E */
+.sa-hint-text--error { color: #e33e32; } /* text/danger — gate E */
+.sa-hint-text--warning { color: #faad14; } /* text/warning — gate E */
+.sa-hint-text--brand { color: #048845; } /* text/primary-green — gate E */
+.sa-hint-text--sucess { color: #229a16; } /* text/success — gate E (giá trị Figma "Sucess") */
+.sa-hint-text--disable { color: #cbcfd3; } /* text/disable — gate E (duplicate) */
+
+/* Icon dẫn đầu (boolean Icon leading): lg đặt trong khung có padding-top 1px; md đặt thẳng */
+.sa-hint-text__icon {
+  display: flex;
+  flex: none;
+  align-items: center;
+}
+.sa-hint-text--lg .sa-hint-text__icon { padding-top: var(--sa-spacing-hairline, 1px); }
+.sa-hint-text__icon img { display: block; }
+/* State Default: icon-info (khung 16 hoặc 14, hình 14 hoặc 12 ở giữa) */
+.sa-hint-text__info {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+}
+.sa-hint-text--md .sa-hint-text__info { width: 14px; height: 14px; }
+.sa-hint-text__text {
+  flex: 1 0 0;
+  min-width: 1px;
+}
+
+/* Suggest=true: icon hashtag + "Suggest:" xám + giá trị theo màu State (Default dùng màu xanh thành công) */
+.sa-hint-text--suggest {
+  align-items: center;
+  color: #7b7d80; /* "Suggest:" — text/gray-on-surface — gate E */
+  white-space: nowrap;
+}
+.sa-hint-text--suggest .sa-hint-text__icon { padding-top: 0; }
+.sa-hint-text__prefix,
+.sa-hint-text__value { flex: none; }
+.sa-hint-text__value { color: #229a16; } /* Default: text/success — gate E */
+.sa-hint-text--lg .sa-hint-text__value { font-weight: 500; }
+.sa-hint-text--suggest.sa-hint-text--error .sa-hint-text__value { color: #e33e32; } /* text/danger — gate E */
+.sa-hint-text--suggest.sa-hint-text--warning .sa-hint-text__value { color: #faad14; } /* text/warning — gate E */
+.sa-hint-text--suggest.sa-hint-text--brand .sa-hint-text__value { color: #048845; } /* text/primary-green — gate E */
+.sa-hint-text--suggest.sa-hint-text--disable,
+.sa-hint-text--suggest.sa-hint-text--disable .sa-hint-text__value { color: #cbcfd3; } /* text/disable — gate E */
+
+/* ======================================================================
+   5. _password-strength (bộ nội bộ) — level Weak | Moderate | Strong × Error 0 | 1 | 2 | 3 | 5 × Confirm
+   Thanh mức (3 vạch) + tiêu đề + danh sách 5 yêu cầu. Màu từng vạch, màu chữ và icon từng mục ghi trong HTML
+   đúng từng variant Figma (Figma có mục chữ xám đi với icon xanh và ngược lại — xem designer-feedback).
+   ====================================================================== */
+.sa-password-strength {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sa-spacing-md, 12px);
+  width: 100%;
+  padding-top: var(--sa-spacing-xs-plus, 6px);
+}
+.sa-password-strength__level {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px; /* literal Figma */
+  width: 100%;
+}
+.sa-password-strength__bars {
+  display: flex;
+  gap: 8px; /* literal Figma */
+  width: 100%;
+}
+.sa-password-strength__bar {
+  flex: 1 0 0;
+  min-width: 1px;
+  height: 4px; /* literal Figma */
+  border-radius: 1.2px; /* literal Figma */
+  background: var(--sa-component-icon-common-primary-disable, #cbcfd3);
+}
+.sa-password-strength__bar--danger { background: var(--sa-component-icon-common-danger, #e33e32); }
+.sa-password-strength__bar--warning { background: var(--sa-component-icon-common-warning, #faad14); }
+.sa-password-strength__bar--success { background: var(--sa-component-icon-common-success, #229a16); }
+.sa-password-strength__title {
+  width: 100%;
+  margin: 0;
+  color: #7b7d80; /* text/gray-on-surface — gate E */
+  font-size: 14px; /* literal Figma (không bind variable; style Brand/Body-xs/Regular) */
+  line-height: 1.2;
+}
+.sa-password-strength__list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sa-spacing-sm, 8px);
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sa-password-strength__item {
+  display: flex;
+  align-items: center;
+  gap: var(--sa-spacing-sm, 8px);
+  width: 100%;
+  color: #9ea1a5; /* mục chưa xét: text/gray — gate E */
+  font-size: 14px; /* literal Figma */
+  line-height: 1.2;
+}
+.sa-password-strength__item--met { color: #229a16; } /* text/success — gate E */
+.sa-password-strength__item--unmet { color: #e33e32; } /* text/danger — gate E */
+.sa-password-strength__icon {
+  display: block;
+  flex: none;
+}
+.sa-password-strength__text {
+  flex: 1 0 0;
+  min-width: 1px;
+}
+
+/* ======================================================================
+   Badge TẠM — TẠM – thay bằng component Badge khi có.
+   Figma dùng instance component Badge; SDS chưa có trang/code Badge nên Label vẽ tối thiểu ở đây.
+   Mỗi badge là MỘT phần tử: <span class="sa-label__badge sa-label__badge--draft …">Nhãn</span>.
+   Vị trí dùng (danh sách đầy đủ để thay sau): source/spec.md §9 và brief.md "Việc nhắc lại: thay Badge tạm".
+   ====================================================================== */
+.sa-label__badge--draft {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border-radius: var(--sa-radius-full, 999px);
+  background: var(--sa-surface-success-muted, #ecffea);
+  color: #229a16; /* text/success — gate E */
+  font-family: var(--sa-typography-family-display, "Public Sans"), system-ui, sans-serif;
+  font-weight: 400;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+/* Pill nhỏ: primitive-label md | sm | xs và nhãn tên trong _content-label */
+.sa-label__badge--draft-sm {
+  padding: var(--sa-spacing-xxs, 2px) var(--sa-spacing-xs-plus, 6px);
+  font-size: 10px; /* typography/size/fs-sm — gate E */
+}
+/* Pill lớn: primitive-label lg | xl */
+.sa-label__badge--draft-lg {
+  padding: var(--sa-spacing-xs, 4px) var(--sa-spacing-sm, 8px);
+  font-size: 12px; /* typography/size/fs-lg — gate E */
+}
+/* Thẻ bo 6px trong _content-label (Title & Badge, Sub & Badge) */
+.sa-label__badge--draft-tag {
+  padding: var(--sa-spacing-xs, 4px) var(--sa-spacing-sm, 8px);
+  border-radius: var(--sa-radius-sm-plus, 6px);
+  font-size: 12px; /* typography/size/fs-lg — gate E */
+}
+.sa-label__badge--draft-danger {
+  background: var(--sa-surface-danger-muted, #fceceb);
+  color: #e33e32; /* text/danger — gate E */
+}
+.sa-label__badge--draft-warning {
+  background: var(--sa-surface-warning-muted, #fff7e8);
+  color: #faad14; /* text/warning — gate E */
+}

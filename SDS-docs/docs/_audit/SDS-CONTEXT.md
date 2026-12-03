@@ -1,6 +1,6 @@
 # SDS-CONTEXT — SmartAds Design System · v3 (14/11/2026)
 
-> **Cập nhật 16/11/2026 (Figma đã đổi, đọc lại cùng ngày):** (1) `color/gray` + `color/secondary dark` gộp thành `color/neutral/{50,100,200,300,350,400,500,600,650,700,800,900,950}` (D3); 9 token `color/secondary dark/{10,30,50,100,200,300,400,600,700}` còn tồn tại với ghi chú `DEPRECATED`, không còn tham chiếu. (2) Người dùng **xóa 30 primitive**: `color/secondary light/*`, `color/red dark/*`, `color/orange/*`. Còn **660 variable** (Primitives 226). Gate: **A 36 · B 200 · E 424** (236/660 = 36% qua gate; E gồm 309 không dùng + 115 đang dùng nhưng lỗi). Cập nhật số liệu gate 25/11/2026: ngày 16/11 là A 17 · B 219; A tăng 17 → 36 và B giảm 219 → 200 (tổng qua gate 236 và E 424 không đổi) vì `website/scripts/theme-tokens.mjs` thêm 19 token cho tag trạng thái sidebar (3 Alias `surface/danger-muted`, `border/error`, `border/error-muted` và 16 primitive màu vàng, xanh dương, xanh lá, opacity); Figma và snapshot không đổi, `tokens/generated/tokens.json` sinh lại 25/11/2026. Nhóm A gồm cả token chỉ website docs dùng qua `website/scripts/theme-tokens.mjs` (không phải token sản phẩm; AGENTS.md mục 4). 3 alias mode Dark đang treo vào màu đã xóa: `border/primary-press`, `component/button/border/danger/default`, `component/button/border/danger/subtle`. Chi tiết: `FIGMA-CHANGELOG.md`, `NEUTRAL-MERGE.md`, `UNUSED-TOKENS.md`. Các số đếm khác trong file này vẫn là của ngày 14/11/2026.
+> **Cập nhật 16/11/2026 (Figma đã đổi, đọc lại cùng ngày):** (1) `color/gray` + `color/secondary dark` gộp thành `color/neutral/{50,100,200,300,350,400,500,600,650,700,800,900,950}` (D3); 9 token `color/secondary dark/{10,30,50,100,200,300,400,600,700}` còn tồn tại với ghi chú `DEPRECATED`, không còn tham chiếu. (2) Người dùng **xóa 30 primitive**: `color/secondary light/*`, `color/red dark/*`, `color/orange/*`. Còn **660 variable** (Primitives 226). Gate: **A 36 · B 200 · E 424** (236/660 = 36% qua gate; E gồm 309 không dùng + 115 đang dùng nhưng lỗi). Cập nhật số liệu gate 25/11/2026: ngày 16/11 là A 17 · B 219; A tăng 17 → 36 và B giảm 219 → 200 (tổng qua gate 236 và E 424 không đổi) vì `website/scripts/theme-tokens.mjs` thêm 19 token cho tag trạng thái sidebar (3 Alias `surface/danger-muted`, `border/error`, `border/error-muted` và 16 primitive màu vàng, xanh dương, xanh lá, opacity); Figma và snapshot không đổi, `tokens/generated/tokens.json` sinh lại 25/11/2026. Nhóm A gồm cả token chỉ website docs dùng qua `website/scripts/theme-tokens.mjs` (không phải token sản phẩm; AGENTS.md mục 4). 3 alias mode Dark đang treo vào màu đã xóa: `border/primary-press`, `component/button/border/danger/default`, `component/button/border/danger/subtle`. Chi tiết: `FIGMA-CHANGELOG.md`, `NEUTRAL-MERGE.md`, `UNUSED-TOKENS.md`. Các số đếm khác trong file này vẫn là của ngày 14/11/2026. **Cập nhật 03/12/2026** (quét lại usage trên cả 130 trang, `node scripts/build-tokens.mjs`): **A 36 · B 225 · E 399** (261/660 = 40% qua gate; E gồm 274 không dùng + 125 đang dùng nhưng lỗi). 25 token chuyển E → B vì phạm vi quét rộng hơn lần 14/11 (45 trang); số 16/11 và 25/11 ở trên là lịch sử.
 
 > Nguồn sự thật nén cho docs site và sinh code UI. **Chỉ chứa nội dung đã qua Quality Gate** (nhóm A/B trong `SDS-RECONCILIATION.md`). Mục không qua gate nằm ở `SDS-AUDIT.md`; §11 chỉ liệt kê tên để tra cứu. Tên giữ nguyên chữ hoa/thường như Figma. Phạm vi: **Light mode only** (dark mode đã loại, quyết định 14/11/2026); component bàn giao bằng **HTML/CSS/JS thuần**.
 
@@ -13,7 +13,7 @@
 | Repo (phụ) | `VAKhoa/SmartAds---Design-System-New` · nhánh `main` · commit `5571e94` (13/11/2026) · thư mục `SDS-docs/` |
 | Ngày đọc / cách đọc | 14/11/2026 · tài khoản `info@smartads.tech` (Full seat) · `get_metadata`, `get_variable_defs` + script **chỉ đọc** (`use_figma`). Snapshot repo 02/11 khớp Figma live 100% (hash 6/6 collection, 77/43 style). |
 | Quy mô Figma | 690 variable / 6 collection · 132 style (77 text, 43 effect, 7 paint, 5 grid) · **143 component set + 2 component đơn** trên 42 trang (~7.530 variant) + 13 set asset (Logo, File Icon, File Illustrator) |
-| Quy mô qua gate | Token: **A 36 · B 200** (236/660 = 36%, tính lại 25/11/2026; ngày 14/11: A 16 · B 219, 235/690 = 34%) · Style: **60/132** · Component: **77** (B) |
+| Quy mô qua gate | Token: **A 36 · B 225** (261/660 = 40%, `build-tokens.mjs` 03/12/2026; 25/11: B 200, 236/660 = 36%; ngày 14/11: A 16 · B 219, 235/690 = 34%) · Style: **70/132** (suy từ usage 03/12/2026; 14/11: 60/132) · Component: **77** (B) |
 | Repo | Docs site Next.js 16 + React 19 (JS, CSS thuần); **0 component sản phẩm**; 22 biến CSS sinh từ Figma; 50 biến CSS chỉ có ở repo |
 
 ## 2. Naming conventions đang dùng (đã xác minh, chỉ mô tả hiện trạng)
@@ -161,7 +161,7 @@ Ghi chú: một số semantic hợp lệ alias tới primitive đang chờ đổ
 
 ### 4.6 Border, shadow, motion, z-index, breakpoint, data-viz
 - **Border width / opacity / motion / z-index / density:** không có variable `[NOT FOUND]`. Viền đang biểu diễn bằng effect style `Border/*` (§5).
-- **Breakpoint:** collection `Viewport Desktop` (1280/1366/1440/1536/1920) và `Viewport Mobile Tablet` (390/428/843/1024) tồn tại nhưng **không token nào qua gate** (tên PascalCase, giá trị 1536→1563, 18/22 không được component dùng) → xem Audit.
+- **Breakpoint:** collection `Viewport Desktop` (1280/1366/1440/1536/1920) và `Viewport Mobile Tablet` (390/428/843/1024/375; mode 375 thêm, đọc 03/12/2026) tồn tại nhưng **không token nào qua gate** (tên PascalCase, giá trị 1536→1563, 18/22 không được component dùng) → xem Audit.
 - **Data-viz:** chỉ `chart/heatmap-level-0..5` (→ `color/primary/50…`) qua gate; **không có palette series** `[NOT FOUND]`.
 
 ## 5. Styles (đang được component dùng, qua gate)
@@ -237,7 +237,7 @@ Source = F. Trạng thái code: chưa có (repo không có component sản phẩ
   - Hard-code trong Alias (15 đang dùng / 17): logo bên thứ ba, `component/icon/file/*`, `component/table/surface/tab-header`, `sematic/dashboard/*`.
   - Thang cỡ chữ `typography/size/*` (9): không đơn điệu.
   - Giá trị sai: `space/1536`=1563, `Screen/Container/size-screen-width`@1536-lg.
-- **Không được dùng (334 token)** và **70 style không được component dùng** → Audit (Deprecated-candidate).
+- **Không được dùng (274 token, 03/12/2026; 14/11: 334)** và **60 style không được component dùng (14/11: 70)** → Audit (Deprecated-candidate).
 - **Variable ngoài thư viện local bị bind:** ~90 tên (remote: `Text/text-white-on-color` ×1074, `icon/size`, `Typography/*`; stale: `radius/4 (4px)` ×848, `padding/none`, `margin/4`, `text/black-inverse`…).
 - **68 component set không qua gate** (typo trong prop, remote/stale binding, hard-code, `Property 1`) → Audit CP-*.
 - `[NOT FOUND]`: palette data-viz, token delta/status, density, z-index, motion, border-width, timezone, quy tắc format số/tiền, targeting selector, compare date range.

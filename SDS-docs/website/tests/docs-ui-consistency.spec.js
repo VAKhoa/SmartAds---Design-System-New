@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { navigation, plannedNavigation } from '../src/lib/navigation.js';
 
-const routes = [...navigation.map(item => item.href), '/resource/figma/', ...plannedNavigation[0].items.map(item => item.href), '/components/avatar/', '/components/checkbox/', '/components/radio-button/', '/components/button/', '/components/button-group/', '/components/alert/'];
+const routes = [...navigation.map(item => item.href), '/resource/figma/', ...plannedNavigation[0].items.map(item => item.href), '/components/avatar/', '/components/checkbox/', '/components/radio-button/', '/components/button/', '/components/button-group/', '/components/alert/', '/components/label/'];
 
 test('all populated routes share a source layout and table UI in both themes', async ({ page }) => {
   // Every populated route, two widths and two themes exceed the default 30s.
@@ -25,7 +25,8 @@ test('all populated routes share a source layout and table UI in both themes', a
           await expect(page.locator('.sa-guideline')).toHaveCount(2);
           await expect(page.locator('.sa-guideline iframe')).toHaveCount(2);
           // Alert lists the Figma properties under one H3 per set (four sets), not under a single 'Thuộc tính' heading.
-          if (route === '/components/alert/') await expect(page.getByRole('heading', { level: 3, name: /^(alert-plain-inline|toast-alert|inline-alert|_notification-alert)/ })).toHaveCount(4);
+          if (route === '/components/label/') await expect(page.getByRole('heading', { level: 3, name: /^(primitive-label|_content-label|_count-character|_hint-text|_password-strength)/ })).toHaveCount(5);
+          else if (route === '/components/alert/') await expect(page.getByRole('heading', { level: 3, name: /^(alert-plain-inline|toast-alert|inline-alert|_notification-alert)/ })).toHaveCount(4);
           else await expect(page.getByRole('heading', { name: /^Thuộc tính Figma/ })).toBeVisible();
         }
         await expect(page.getByRole('navigation', { name: 'Tra cứu Foundation theo nhiệm vụ' })).toHaveCount(0);

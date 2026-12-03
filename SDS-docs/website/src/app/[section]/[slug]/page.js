@@ -13,7 +13,9 @@ import RadioReference from '../../../components/RadioReference';
 import CheckboxReference from '../../../components/CheckboxReference';
 import ButtonReference from '../../../components/ButtonReference';
 import ButtonGroupReference from '../../../components/ButtonGroupReference';
+import LabelReference from '../../../components/LabelReference';
 import AlertReference from '../../../components/AlertReference';
+import DatePickerReference from '../../../components/DatePickerReference';
 
 const pages = plannedNavigation.flatMap(group => group.items.map(item => ({ ...item, section: group.slug })));
 
@@ -46,7 +48,9 @@ export default async function SectionPage({ params }) {
   if (page.id === 'components/checkbox') return <CheckboxReference />;
   if (page.id === 'components/button') return <ButtonReference />;
   if (page.id === 'components/button-group') return <ButtonGroupReference />;
+  if (page.id === 'components/label') return <LabelReference />;
   if (page.id === 'components/alert') return <AlertReference />;
+  if (page.id === 'components/date-picker') return <DatePickerReference />;
   return <DocsShell document={document} searchIndex={searchIndex}>
     <div className="sa-prose" dangerouslySetInnerHTML={{ __html: document.html }} />
   </DocsShell>;

@@ -2,7 +2,7 @@
 title: Colors
 description: Tra màu theo vai trò và xem nguồn Primitive của SDS.
 section: Foundation
-updated: 01/12/2026
+updated: 03/12/2026
 status: draft
 sources:
   - label: Figma SmartAds Design System — Color
@@ -30,7 +30,7 @@ Theo D9, token **sản phẩm chỉ triển khai Light mode**. D12 đã chốt *
 
 ## Cách chọn màu khi thiết kế và lập trình
 
-Catalog Alias cung cấp tìm kiếm, lọc và số kết quả của 293 variable màu nguồn. Mỗi **Token badge (nhãn token)** nền xám chứa tên Figma và CSS custom property theo rule; các giá trị trong bảng và metadata giữ đúng snapshot. Danh mục màu gốc vẫn là các dãy bậc/HEX để xem thang màu, không bị thay bằng bảng token mới. Bảng dài có lựa chọn mật độ Thoáng/Gọn và header cố định trong vùng cuộn nội bộ.
+Catalog Alias cung cấp tìm kiếm, lọc và số kết quả của 293 variable màu nguồn. Mỗi **Token badge (nhãn token)** nền xám chứa tên Figma và CSS custom property theo rule; mã HEX có ô màu vuông ngay cạnh để đối chiếu. Metadata được giữ trong nguồn, không thêm dropdown trên từng thẻ. Danh mục màu gốc vẫn là các dãy bậc/HEX để xem thang màu, không bị thay bằng bảng token mới. Bảng dài có lựa chọn mật độ Thoáng/Gọn và header cố định trong vùng cuộn nội bộ.
 
 1. **Bắt đầu từ vai trò**: chọn variable trong `Alias` theo mục đích như `background/*`, `surface/*`, `text/*`, `border/*` hoặc `component/*`. Đối chiếu giá trị Light cho sản phẩm hiện tại.
 2. **Dùng token component khi có**: ví dụ nút chính đã có `component/button/surface/primary-accent/default`. Đừng tự lấy token của một component khác để dùng lại.

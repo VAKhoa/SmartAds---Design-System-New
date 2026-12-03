@@ -120,10 +120,15 @@ test('Radio Playground and examples show readable panes while copy preserves can
     await viewer.getByRole('tab', { name: 'HTML', exact: true }).click();
     const pane = await viewer.locator('.sa-code-source:not([hidden])').textContent();
     for (const variant of radio.variants) expect(pane).not.toContain(variant.id);
-    await viewer.getByRole('button', { name: 'Sao chép HTML', exact: true }).click();
+    // The Playground's "Copy code" gives exactly what is shown; example viewers still copy the canonical source.
+    const playground = await viewer.getByRole('button', { name: 'Copy code', exact: true }).count();
+    await viewer.getByRole('button', { name: playground ? 'Copy code' : 'Sao chép HTML', exact: true }).click();
     const copied = await page.evaluate(() => navigator.clipboard.readText());
-    expect(copied).toMatch(/data-sa-source="\d+:\d+"/);
-    expect(copied).toMatch(/value="\d+:\d+"/);
+    if (playground) for (const variant of radio.variants) expect(copied).not.toContain(variant.id);
+    else {
+      expect(copied).toMatch(/data-sa-source="\d+:\d+"/);
+      expect(copied).toMatch(/value="\d+:\d+"/);
+    }
   }
 });
 
@@ -144,9 +149,12 @@ test('Button readable panes omit diagnostics while clipboard and live native con
   const pane = viewer.locator('.sa-code-source:not([hidden])');
   await expect(pane).not.toContainText('data-sa-node=');
   await expect(pane).not.toContainText('data-sa-variant=');
-  await viewer.getByRole('button', { name: 'Sao chép HTML', exact: true }).click();
+  await viewer.getByRole('button', { name: 'Copy code', exact: true }).click();
   const clipboard = await page.evaluate(() => navigator.clipboard.readText());
-  expect(clipboard).toContain('data-sa-node="4772:61266"');
-  expect(clipboard).toContain('data-sa-variant="4772:61266"');
+  expect(clipboard).toContain('class="sa-button ');
+  expect(clipboard).not.toContain('data-sa-node=');
+  expect(clipboard).not.toContain('4772:61266');
+  // The live specimen keeps the source hooks.
+  await expect(frame.locator('[data-sa-node="4772:61266"]')).not.toHaveCount(0);
   await expect(viewer.getByRole('link', { name: /Mở thiết kế trong Figma/ })).toHaveAttribute('href', /node-id=4772-61266/);
 });

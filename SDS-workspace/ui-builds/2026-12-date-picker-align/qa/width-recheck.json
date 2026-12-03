@@ -1,0 +1,84 @@
+[
+  {
+    "name": "PC initialPlaceholder142",
+    "ok": true
+  },
+  {
+    "name": "PC openPlaceholder143",
+    "ok": true
+  },
+  {
+    "name": "PC CancelPlaceholder142",
+    "ok": true
+  },
+  {
+    "name": "PC committedMin214AndContained",
+    "ok": true,
+    "data": {
+      "w": 218.046875,
+      "labelLeft": 202.984375,
+      "left": 181.984375,
+      "labelRight": 359.03125,
+      "iconLeft": 367.03125,
+      "iconRight": 387.03125,
+      "right": 400.03125
+    }
+  },
+  {
+    "name": "PC committedCentered",
+    "ok": true,
+    "data": {
+      "dx": 0.0078125,
+      "dy": 0.25
+    }
+  },
+  {
+    "name": "PC committedCancelPreserved",
+    "ok": true
+  },
+  {
+    "name": "PC committedEscPreserved",
+    "ok": true
+  },
+  {
+    "name": "Mobile initialPlaceholder142",
+    "ok": true
+  },
+  {
+    "name": "Mobile openPlaceholder143",
+    "ok": true
+  },
+  {
+    "name": "Mobile CancelPlaceholder142",
+    "ok": true
+  },
+  {
+    "name": "Mobile committedMin214AndContained",
+    "ok": true,
+    "data": {
+      "w": 218.046875,
+      "labelLeft": 87.984375,
+      "left": 66.984375,
+      "labelRight": 244.03125,
+      "iconLeft": 252.03125,
+      "iconRight": 272.03125,
+      "right": 285.03125
+    }
+  },
+  {
+    "name": "Mobile committedCentered",
+    "ok": true,
+    "data": {
+      "dx": 0.0078125,
+      "dy": 0.25
+    }
+  },
+  {
+    "name": "Mobile committedCancelPreserved",
+    "ok": true
+  },
+  {
+    "name": "Mobile committedEscPreserved",
+    "ok": true
+  }
+]
